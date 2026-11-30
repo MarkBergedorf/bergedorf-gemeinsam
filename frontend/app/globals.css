@@ -294,7 +294,7 @@
 
 /* Independent guest and tourism section. */
 .tourism-page{--tourism-ink:#173a31;--tourism-line:#d7e0d9;color:var(--ink)}
-.tourism-intro{padding-top:clamp(28px,5vw,58px)}
+.tourism-intro{min-height:0;padding-top:clamp(28px,5vw,58px);padding-bottom:12px}
 .tourism-intro h1{max-width:1000px;margin:12px 0 18px;font-size:clamp(2rem,4.3vw,3.25rem);line-height:1.15;color:var(--tourism-ink)}
 .tourism-intro>p{max-width:78ch;line-height:1.75;font-size:17px}
 .tourism-note,.tourism-caution{padding:14px 16px;border-left:4px solid #a77528;background:#fff7e8;line-height:1.65}
@@ -323,6 +323,12 @@
 .tourism-rail-route-controls legend{padding:0 6px;color:var(--green);font-weight:650}
 .tourism-route-controls{display:flex;flex-wrap:wrap;gap:8px 22px;margin:14px 0;padding:10px 14px;border:1px solid var(--line);border-radius:10px}
 .tourism-route-controls legend{padding:0 6px;color:var(--green);font-weight:650}
+.tourism-route-selection{margin:12px 0 18px}
+.tourism-route-selection .tourism-route-controls{margin:0;gap:6px 16px}
+.tourism-route-selection .tourism-route-option{min-height:42px;padding:4px 8px;margin:0}
+.tourism-route-selection .tourism-route-option span{line-height:1.35}
+.tourism-station-marker{border:0!important;background:transparent!important}
+.tourism-station-marker span{display:grid;place-items:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:#a92832;color:#fff;font-size:13px;font-weight:800;box-shadow:0 1px 5px #0008}
 .tourism-route-key--kirchentour{background:#c72a35;border-color:#9c1722}
 .tourism-route-key--marschbahndamm{background:#8a3f08;border-color:#713304}
 .tourism-route-key--vierlaender-bahndamm{background:repeating-linear-gradient(90deg,#08727c 0 6px,transparent 6px 10px);border-color:#075d65}
