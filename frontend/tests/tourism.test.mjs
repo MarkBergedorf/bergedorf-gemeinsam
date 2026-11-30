@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {tourismCategories,tourismItems,tourismMarkers,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
-import {isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
+import {getTourismRouteStationBounds,isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {parseRoute} from '../lib/navigation.mjs';
 
 test('tourism directory has all 12 requested categories and stable unique records',()=>{
@@ -370,9 +370,16 @@ test('Arbeitsauftrag 36 preserves the directory while applying requested visitor
   for(const station of byId.get('kirchentour').routeStations)if(station.mapPointId)assert.ok(mapPointIds.has(station.mapPointId),station.name);
   for(const station of byId.get('geschichtskontor').routeStations)if(station.mapPointId)assert.ok(mapPointIds.has(station.mapPointId),station.name);
   assert.deepEqual(tourismRouteMapPoints.filter(point=>point.routeId==='vierlaender-kirchentour').map(point=>point.number),[1,3,4,5,6,7,8,9,10,11,12,13]);
-  assert.deepEqual(tourismRouteMapPoints.filter(point=>point.routeId==='geschichtskontor-audiotour').map(point=>point.number),[1,3,6,7]);
+  const audioStations=tourismRouteMapPoints.filter(point=>point.routeId==='geschichtskontor-audiotour');
+  assert.deepEqual(audioStations.map(point=>point.number),[1,2,3,4,5,6,7]);
+  assert.equal(new Set(audioStations.map(point=>point.id)).size,7);
+  assert.equal(new Set(audioStations.map(point=>`${point.lat}:${point.lon}`)).size,7);
+  assert.ok(audioStations.every(point=>point.officialUrl?.includes(`/audiotour_serrahn_${point.number}/`)));
+  assert.ok(byId.get('geschichtskontor').routeStations.every(station=>station.mapPointId&&mapPointIds.has(station.mapPointId)));
+  assert.equal(audioStations.filter(point=>point.positionApproximate).map(point=>point.number).join(','),'2,4,5,7');
+  assert.deepEqual(getTourismRouteStationBounds('geschichtskontor-audiotour'),[[53.4869,10.20768],[53.48948,10.21231]]);
+  assert.equal(getTourismRouteStationBounds('unknown-route'),null);
   assert.equal(byId.get('kirchentour').routeStations[1].mapPointId,undefined);
-  assert.equal(byId.get('geschichtskontor').routeStations[1].mapPointId,undefined);
   assert.ok(tourismRouteMapPoints.some(point=>point.id==='sternwarte-sonnenbau'&&point.coordinateSource.endsWith('/way/40038355')));
   assert.ok(tourismRouteMapPoints.some(point=>point.id==='schifffahrtslinie-buero'));
   assert.ok(tourismRouteMapPoints.some(point=>point.id==='berg-museum'&&point.itemId==='berg-museumslandschaft'));

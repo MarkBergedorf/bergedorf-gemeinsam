@@ -3,7 +3,7 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {MapPin,Search,ExternalLink,ArrowUpRight} from 'lucide-react';
 import {tourismCategories,tourismItems,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
-import {isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
+import {getTourismRouteStationBounds,isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {useMapPrivacy} from './map-privacy-dialog';
 import {districtBounds} from '../lib/directory-map.mjs';
 import {districtOverview} from '../lib/map-constraints.mjs';
@@ -75,9 +75,12 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
      const pointItems=(point.itemIds||[point.itemId]).map((id:string)=>itemsRef.current.find((entry:any)=>entry.id===id)).filter(Boolean);
      const item=pointItems[0];
      if(!item||!pointItems.some((entry:any)=>relatedIds(entry).some((id:string)=>selectedRef.current.has(id)))||(point.routeId&&!visibleMapRoutesRef.current.has(point.routeId)))continue;
-     const icon=L.divIcon({className:'tourism-station-marker',html:`<span>${point.number||'•'}</span>`,iconSize:[30,30],iconAnchor:[15,15]}),marker=L.marker([point.lat,point.lon],{icon}).addTo(markers);
-     const box=document.createElement('div'),heading=document.createElement('strong'),sourceLink=document.createElement('a');
-     heading.textContent=point.number?`Station ${point.number}: ${point.name}`:point.name;sourceLink.href=point.coordinateSource;sourceLink.target='_blank';sourceLink.rel='noopener noreferrer';sourceLink.textContent='OpenStreetMap-Koordinatenquelle';box.append(heading,document.createElement('br'),sourceLink);
+     const icon=L.divIcon({className:'tourism-station-marker',html:`<span>${point.number||'•'}</span>`,iconSize:[30,30],iconAnchor:[15,15]}),marker=L.marker([point.lat,point.lon],{icon,zIndexOffset:1000,riseOnHover:true}).addTo(markers);
+     const box=document.createElement('div'),heading=document.createElement('strong'),sourceLink=document.createElement('a'),coordinateLink=document.createElement('a');
+     heading.textContent=point.number?`Station ${point.number}: ${point.name}`:point.name;sourceLink.href=point.officialUrl||point.coordinateSource;sourceLink.target='_blank';sourceLink.rel='noopener noreferrer';sourceLink.textContent=point.officialUrl?'Offizielle Audio- und Informationsseite öffnen':'OpenStreetMap-Koordinatenquelle';box.append(heading,document.createElement('br'),sourceLink);
+     coordinateLink.href=point.coordinateSource;coordinateLink.target='_blank';coordinateLink.rel='noopener noreferrer';coordinateLink.textContent='Position in OpenStreetMap ansehen';box.append(document.createElement('br'),coordinateLink);
+     if(point.positionSourceUrl){const positionLink=document.createElement('a');positionLink.href=point.positionSourceUrl;positionLink.target='_blank';positionLink.rel='noopener noreferrer';positionLink.textContent='Offiziellen Lageplan der sieben Tafeln öffnen';box.append(document.createElement('br'),positionLink)}
+     if(point.positionApproximate){const note=document.createElement('p');note.textContent='Position aus dem offiziellen schematischen Lageplan digitalisiert; keine GPS-Einmessung der Tafel.';box.append(note)}
      for(const linkedItem of pointItems){const listLink=document.createElement('a');listLink.href='#tourismus-results';listLink.textContent=`Zum Eintrag „${linkedItem.name}“`;listLink.addEventListener('click',event=>{event.preventDefault();onFocus(linkedItem.id);document.querySelector(`[data-tourism-id="${linkedItem.id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})});box.append(document.createElement('br'),listLink)}
      marker.bindTooltip(heading.textContent,{direction:'top'}).bindPopup(box,{maxWidth:320});stationLayers.current.set(point.id,marker);
     }
@@ -141,7 +144,9 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
      }
     }
    };
-   draw.current=repaint;repaint();setMapReady(true);
+   draw.current=repaint;repaint();
+   if(visibleMapRoutesRef.current.has('geschichtskontor-audiotour')){const bounds=getTourismRouteStationBounds('geschichtskontor-audiotour');if(bounds)instance.fitBounds(bounds,{padding:[40,40],maxZoom:16,animate:false})}
+   setMapReady(true);
    observer=new ResizeObserver(()=>instance.invalidateSize({pan:false}));observer.observe(root.current);
   }).catch(()=>live&&setError('Die touristische Karte konnte nicht gestartet werden. Die verlinkte Ortsliste bleibt verfügbar.'));
   return()=>{live=false;observer?.disconnect();setMapReady(false);if(map.current){map.current.remove();map.current=null;layer.current=null}draw.current=()=>{};mapRouteLayers.current=new Map()};
@@ -157,7 +162,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
   {!consent?<div id="tourism-map-access" className="tourism-map-access"><button className="outline small" type="button" onClick={privacy.ask}>Touristenkarte laden</button></div>:<div id="tourism-map-access" className="tourism-map-access"><div className="map-toolbar"><button className="outline small" type="button" onClick={()=>{const v=districtOverview(districtBounds,root.current?.clientWidth||800,root.current?.clientHeight||420);map.current?.setView([v.lat,v.lon],v.zoom)}}>Bezirk Bergedorf anzeigen</button><button className="text-button" type="button" onClick={()=>{setConsent(false);setError('')}}>Karte entladen</button></div><div ref={root} className="private-map tourism-map-canvas" role="application" tabIndex={0} aria-label="Touristische Karte für Bergedorf mit ausgewählten Orten, Routen, Stadtteilgrenzen, Bodenlehrpfad und Natur-Infowegen"/>{error&&<p role="status">{error}</p>}</div>}
   <div className="tourism-route-selection" aria-label="Touren auf der Karte ein- oder ausblenden">
    <fieldset className="tourism-route-controls tourism-rail-route-controls"><legend>Touren einblenden</legend>
-    {tourismMapRoutes.map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleMapRoutes.has(route.id)} onChange={()=>setVisibleMapRoutes(current=>{const next=new Set(current);next.has(route.id)?next.delete(route.id):next.add(route.id);return next})}/><span>{route.name}</span></label>)}
+    {tourismMapRoutes.map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleMapRoutes.has(route.id)} onChange={event=>{const enabled=event.currentTarget.checked;setVisibleMapRoutes(current=>{const next=new Set(current);enabled?next.add(route.id):next.delete(route.id);return next});if(enabled&&route.id==='geschichtskontor-audiotour'){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16})}}}/><span>{route.name}</span></label>)}
     {tourismRailRoutes.map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleRailRoutes.has(route.id)} onChange={()=>setVisibleRailRoutes(current=>{const next=new Set(current);next.has(route.id)?next.delete(route.id):next.add(route.id);return next})}/><span>{route.name}</span></label>)}
     {tourismItems.filter((item:any)=>item.natureTrail).map((item:any)=><label className="tourism-route-option" key={item.id}><input type="checkbox" checked={visibleGopRoutes.has(item.id)} onChange={()=>setVisibleGopRoutes(current=>{const next=new Set(current);next.has(item.id)?next.delete(item.id):next.add(item.id);return next})}/><span>{item.name.replace(' – Natur-Infoweg Boberger Niederung','')}</span></label>)}
    </fieldset>
