@@ -3,6 +3,16 @@ export const tourismMapRoutes=[
  {id:'geschichtskontor-audiotour',itemId:'geschichtskontor',name:'Audiotour Serrahn',officialUrl:'https://geschichts-kontor.de/audiotour_serrahn/',officialLabel:'Audiotour beim Kultur- & Geschichtskontor',geometryStatus:'Keine geprüfte Routengeometrie; belegte Einzelstationen werden markiert.'}
 ];
 
+// Die BUKEA-Bodenlehrpfad-Datei enthält neben Informationstafeln drei Wege,
+// die zusätzlich in der GÖP-Routenebene geführt werden. Auf der Karte bleiben
+// die Tafeln sichtbar; die auswählbaren GÖP-Linien sind die einzige Darstellung
+// der vier Boberger Wanderrouten.
+export const isBobergReferenceFeatureVisible=feature=>feature?.properties?.lehrpfad==='Boberg'&&feature?.properties?.objektart==='tafel';
+export const isSelectedGopNatureRoute=(feature,activeIds,selectedIds)=>{
+ const id=feature?.properties?.id;
+ return Boolean(id&&activeIds.has(id)&&selectedIds.has(id));
+};
+
 // Stationen mit OpenStreetMap-Objekt und Koordinatenquelle; fehlende Quellenpunkte
 // bleiben bewusst ohne erfundene Marker.
 export const tourismRouteMapPoints=[

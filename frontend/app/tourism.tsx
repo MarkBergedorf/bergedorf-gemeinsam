@@ -3,7 +3,7 @@ import {useEffect,useMemo,useRef,useState} from 'react';
 import {MapPin,Search,ExternalLink,ArrowUpRight} from 'lucide-react';
 import {tourismCategories,tourismItems,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
-import {tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
+import {isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {useMapPrivacy} from './map-privacy-dialog';
 import {districtBounds} from '../lib/directory-map.mjs';
 import {districtOverview} from '../lib/map-constraints.mjs';
@@ -83,11 +83,9 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
     }
     const showBobergTrail=itemsRef.current.some((item:any)=>item.id==='bodenlehrpfad-boberg'&&relatedIds(item).some((id:string)=>selectedRef.current.has(id)))&&mapKindsRef.current.has('trails');
     if(showBobergTrail&&trailGeoJSON){
-     const routeColors:Record<string,string>={'Moorweg':'#9a541f','Terrassenweg':'#70469a','Dünenweg':'#16746a'};
-     L.geoJSON(trailGeoJSON,{filter:(feature:any)=>feature?.properties?.lehrpfad==='Boberg',style:(feature:any)=>({color:routeColors[feature?.properties?.typ]||'#245b50',weight:5,opacity:.9}),pointToLayer:(feature:any,latlng:any)=>L.circleMarker(latlng,{radius:7,color:'#fff',weight:2,fillColor:'#1c4260',fillOpacity:1}),onEachFeature:(feature:any,routeLayer:any)=>{
+     L.geoJSON(trailGeoJSON,{filter:isBobergReferenceFeatureVisible,pointToLayer:(feature:any,latlng:any)=>L.circleMarker(latlng,{radius:7,color:'#fff',weight:2,fillColor:'#1c4260',fillOpacity:1}),onEachFeature:(feature:any,routeLayer:any)=>{
       const p=feature.properties||{};
-      if(p.objektart==='route')routeLayer.bindTooltip(`Bodenlehrpfad Boberg · ${p.typ}`,{sticky:true}).bindPopup(`<strong>Bodenlehrpfad Boberg – ${p.typ}</strong><br>Amtliche Weggeometrie der Freien und Hansestadt Hamburg, BUKEA.`);
-      else if(p.objektart==='tafel'){
+      if(p.objektart==='tafel'){
        const box=document.createElement('div'),heading=document.createElement('strong'),text=document.createElement('p'),link=document.createElement('a');
        heading.textContent=`Station ${p.punkt_bez}: ${p.titel}`;text.textContent=p.kurztext||'';link.href=String(p.link_artikel||'').replace(/^http:/,'https:');link.target='_blank';link.rel='noopener noreferrer';link.textContent='Erläuterung bei Hamburg.de öffnen';box.append(heading,text,link);routeLayer.bindPopup(box);
       }
@@ -96,7 +94,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
     gopRouteLayers.current=new Map();
     const activeGopIds=new Set(itemsRef.current.filter((item:any)=>item.natureTrail&&relatedIds(item).some((id:string)=>selectedRef.current.has(id))).map((item:any)=>item.id));
     if(mapKindsRef.current.has('trails')&&gopGeoJSON){
-     L.geoJSON(gopGeoJSON,{filter:(feature:any)=>activeGopIds.has(feature?.properties?.id)&&visibleGopRoutesRef.current.has(feature?.properties?.id),style:(feature:any)=>({color:feature?.properties?.color||'#315f52',weight:5,opacity:.96,lineCap:'round',lineJoin:'round'}),onEachFeature:(feature:any,routeLayer:any)=>{
+     L.geoJSON(gopGeoJSON,{filter:(feature:any)=>isSelectedGopNatureRoute(feature,activeGopIds,visibleGopRoutesRef.current),style:(feature:any)=>({color:feature?.properties?.color||'#315f52',weight:5,opacity:.96,lineCap:'round',lineJoin:'round'}),onEachFeature:(feature:any,routeLayer:any)=>{
       const p=feature.properties||{},item=itemsRef.current.find((entry:any)=>entry.id===p.id);
       if(item)gopRouteLayers.current.set(p.id,routeLayer);
       if(Array.isArray(p.labelPosition)&&p.labelPosition.length===2){const label=document.createElement('span');label.className=`tourism-route-label__text tourism-route-label__text--${p.id.replace(/[^a-z0-9-]/gi,'')}`;label.textContent=`${p.symbol} · ${p.name}`;routeLabels.addLayer(L.tooltip({permanent:true,direction:'center',offset:[0,-12],className:'tourism-route-label',opacity:1}).setLatLng([p.labelPosition[1],p.labelPosition[0]]).setContent(label))}
