@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {tourismCategories,tourismItems,tourismMarkers,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
-import {tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
+import {isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {parseRoute} from '../lib/navigation.mjs';
 
 test('tourism directory has all 12 requested categories and stable unique records',()=>{
@@ -400,5 +400,36 @@ test('Arbeitsauftrag 36 preserves the directory while applying requested visitor
   assert.ok(byId.get('spaziergang').additionalSources.some(x=>x.url==='https://www.entdeckerrouten.org/wp-content/uploads/2021/10/vum-route-6-gpx.zip'));
   assert.ok(byId.get('kirchentour').additionalSources.some(x=>x.url==='https://www.entdeckerrouten.org/wp-content/uploads/2021/10/vum-route-4-gpx.zip'));
   assert.ok(byId.get('karoline').additionalSources.some(x=>x.url.endsWith('/GE_FPL_2026-J.pdf')));
+});
+
+test('Boberger Wanderwege are drawn once and each route obeys its checkbox',async()=>{
+  const bukea=JSON.parse(await readFile(new URL('../public/assets/bodenlehrpfad-boberg.geojson',import.meta.url),'utf8'));
+  const goep=JSON.parse(await readFile(new URL('../public/assets/goep-naturwege-boberg.geojson',import.meta.url),'utf8'));
+  const retainedReferenceFeatures=bukea.features.filter(isBobergReferenceFeatureVisible);
+  const retainedReferenceRoutes=bukea.features.filter(feature=>feature.properties?.objektart==='route'&&isBobergReferenceFeatureVisible(feature));
+  assert.equal(retainedReferenceRoutes.length,0,'BUKEA route lines must not duplicate selectable GÖP routes');
+  assert.equal(retainedReferenceFeatures.length,10,'all ten BUKEA information boards remain on the map');
+  assert.ok(retainedReferenceFeatures.every(feature=>feature.properties?.objektart==='tafel'));
+
+  const activeIds=new Set(tourismItems.filter(item=>item.natureTrail).map(item=>item.id));
+  const routeIds=goep.features.map(feature=>feature.properties.id);
+  assert.deepEqual(new Set(routeIds),activeIds,'all four selectable walks have exactly one GÖP route feature');
+  assert.equal(routeIds.length,4);
+  const shown=selectedIds=>goep.features.filter(feature=>isSelectedGopNatureRoute(feature,activeIds,selectedIds));
+  assert.equal(shown(new Set(routeIds)).length,4,'all selected routes are visible');
+  assert.equal(shown(new Set()).length,0,'no selected routes means no selectable route lines');
+  for(const id of routeIds){
+    const onlyThisRoute=shown(new Set([id]));
+    assert.equal(onlyThisRoute.length,1,`${id} alone is visible`);
+    assert.equal(onlyThisRoute[0].properties.id,id);
+  }
+  const multipleIds=new Set([routeIds[0],routeIds[2]]);
+  const multiple=shown(multipleIds);
+  assert.equal(multiple.length,2,'a freely selected combination shows exactly those routes');
+  assert.deepEqual(new Set(multiple.map(feature=>feature.properties.id)),multipleIds);
+
+  const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
+  assert.match(page,/filter:isBobergReferenceFeatureVisible/);
+  assert.match(page,/isSelectedGopNatureRoute\(feature,activeGopIds,visibleGopRoutesRef\.current\)/);
 });
 
