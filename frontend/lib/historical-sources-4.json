@@ -862,5 +862,113 @@
     "type": "Zeitzeugenbericht",
     "verificationStatus": "als Zeitzeugenaussage gekennzeichnet; nicht unabhängig bestätigt",
     "limitations": "Hausnummer, eindeutige Gebäudeidentität und Zeitraum der Wohnnutzung sind nicht unabhängig bestätigt. Keine Koordinate oder sichere Nutzungsfolge daraus abgeleitet."
+  },
+  {
+    "id": "sub-bergedorfblog-stadt-luebeck-1915",
+    "publisher": "Staats- und Universitätsbibliothek Hamburg – Bergedorf Blog",
+    "title": "Hotel „Stadt Lübeck“ im Kriegsjahr 1915",
+    "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=1993",
+    "locator": "Erwähnung 1557; Neubau des Vorderteils 1883; Jugendheim ab 1919; Abriss 1928 im Zusammenhang mit der heutigen Vierlandenstraße; historische Herbergs- und Reisendenüberlieferung.",
+    "type": "Hochschulquelle",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "Sekundärbeitrag mit historischen Belegen und Bildbeschreibung; kein eigenständiger Nachweis für Betreiber C./Carl Hess oder den übermittelten Familienbericht.",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "auftrag40-bildhinweise",
+    "publisher": "Auftraggeber – Arbeitsauftrag 40",
+    "title": "Historische Ansichten und Beschriftungsvorschläge zu Bergedorfer Gaststätten",
+    "url": null,
+    "locator": "Übermittelte Beschreibungen von 13 Bildmotiven zu Stadt Lübeck, Stadtgraben/Blickgraben, Brink/Brunnenstraße, Stadt Schwerin, Vierländer Hof und Hansa-Saal. Die Bilddateien selbst liegen nicht im geprüften Website-Repository vor.",
+    "type": "Projektarchiv / Recherchehinweis",
+    "checked": "2026-12-02",
+    "verificationStatus": "Auftragshinweis; Bilddateien nicht verfügbar",
+    "limitations": "Beschreibungen sind Recherchehinweise und keine unabhängigen Bild-, Orts- oder Datierungsnachweise. Keine Bildrechte oder Veröffentlichungserlaubnis erteilt.",
+    "imageRights": "Keine Bildfreigabe. Motive nicht als vorhandene Website-Dateien oder Medienobjekte ausgeben."
+  },
+  {
+    "id": "auftrag40-familienerinnerung-luebeck",
+    "publisher": "Ursprünglicher Beitragsverfasser (im Arbeitsauftrag 40 übermittelte Erinnerung)",
+    "title": "Familienerinnerung zum Hotel Stadt Lübeck",
+    "url": null,
+    "locator": "Übermittelte Aussage, dass die Großeltern des ursprünglichen Beitragsverfassers zeitweise im Gebäude lebten und das Haus zuletzt infolge ausbleibender Investitionen teilweise marode gewesen sei.",
+    "type": "Zeitzeugenbericht",
+    "checked": "2026-12-02",
+    "verificationStatus": "übermittelte persönliche Aussage; nicht unabhängig bestätigt",
+    "limitations": "Name des ursprünglichen Beitragsverfassers ist in der übermittelten Unterlage nicht angegeben. Nicht Mark Petersen zuschreiben. Keine unabhängige Bestätigung oder personenbezogene Einzelheiten ergänzt.",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "bz-stadt-schwerin-1889",
+    "publisher": "Staats- und Universitätsbibliothek Hamburg – Digitalisierte Bergedorfer Zeitung",
+    "title": "Bergedorfer Zeitung, 31.08.1889",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18890831/PDF/00000004.pdf#page=1",
+    "locator": "Seite 3 des Digitalisats: Speiseangebot unter „Gasthof Stadt Schwerin“; darunter Johannes Sievers. Außerdem separate Nennung des Vereinslokals „St. Petersburg“, die nicht als Beleg für einen Gasthof Stadt Petersburg gewertet wird.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "bz-stadt-schwerin-1893",
+    "publisher": "Staats- und Universitätsbibliothek Hamburg – Digitalisierte Bergedorfer Zeitung",
+    "title": "Bergedorfer Zeitung, 02.05.1893",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18930502/PDF/PPN1012344304_18930502.pdf#page=5",
+    "locator": "Zeitungsbericht zur Amateur-Reitbahn auf dem Platz des Gasthofs Stadt Schwerin; nennt Herrn Ruth im Zusammenhang mit dem Gasthof. Belegt den Ort und eine Wirtsverbindung, keine sichere Eigentumsfolge oder Adresse.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "bz-stadt-schwerin-1896",
+    "publisher": "Staats- und Universitätsbibliothek Hamburg – Digitalisierte Bergedorfer Zeitung",
+    "title": "Bergedorfer Zeitung, 08.12.1896",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18961208/PDF/PPN1012344304_18961208.pdf#page=5",
+    "locator": "Seite 5: Anzeige „Gasthof Stadt Schwerin“ mit Austernangebot; weiterer redaktioneller Hinweis auf ein Gastspiel.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "bz-stadt-schleswig-1930",
+    "publisher": "Staats- und Universitätsbibliothek Hamburg – Digitalisierte Bergedorfer Zeitung",
+    "title": "Bergedorfer Zeitung, 12.08.1930",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19300812/PDF/PPN1012344304_19300812.pdf#page=5",
+    "locator": "Seite 5: Gasthof „Stadt Schleswig“ von Wilhelm Stock, Lohbrügge, Große Straße 27; Anzeige zur Versteigerung im Lokal.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "hamburg-gasthaus-stadt-hamburg",
+    "publisher": "Freie und Hansestadt Hamburg, Bezirksamt Bergedorf",
+    "title": "L(i)ebenswertes Bergedorf – Ein Rundgang",
+    "url": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/planen-bauen-wohnen/standort/rundgang-bergedorf-429968",
+    "locator": "Abschnitt „Innenstadt – der Stadtkern“: Gasthaus Stadt Hamburg gegenüber der Kirche; Ursprünge um 1550; 1959 renoviert und leicht versetzt neu aufgebaut.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
+  },
+  {
+    "id": "hamburg-denkmalliste-sachsentor-2",
+    "publisher": "Freie und Hansestadt Hamburg, Denkmalschutzamt",
+    "title": "Denkmalliste Hamburg – Bezirk Bergedorf",
+    "url": "https://www.hamburg.de/resource/blob/104684/995de5c8693997727227daacf679e4c4/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=139",
+    "locator": "Denkmaleintrag 27974, Sachsentor 2, Typ Gasthaus, Datierungen 1550; 1650; 1958/1959. Stützt die heutige Adressangabe, nicht die Lage der vor 1959 vorhandenen Gebäudeteile.",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "geprüft",
+    "limitations": "",
+    "imageRights": "Textbeleg; daraus werden keine Rechte an historischen Bildmotiven abgeleitet."
   }
 ]

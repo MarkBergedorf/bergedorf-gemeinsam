@@ -6601,26 +6601,35 @@
       {
         "name": "Gasthof/Hotel Stadt Lübeck",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Geschichtskontor nennt Abbruch 1928 für Straßenbau. Karten sollen C./Carl Hess, Garten, Gaststube/Billardzimmer und Saal zeigen. Angaben zu Reisenden/Wohnungen und geringer Investition stammen aus persönlicher Erinnerung, nicht amtlichem Bauaktennachweis.",
+        "statement": "Das Geschichtskontor ordnet eine Ansicht um 1910 der damaligen Großen Straße zu und beschreibt den Gasthof am linken Bildrand; der Abriss erfolgte 1928 im Zuge des Baus der Vierlandenstraße. Der Bergedorf Blog nennt 1557 als erste Erwähnung, einen 1883 erneuerten Vorderbau und die Nutzung als Jugendheim ab 1919. Die Überlieferung zu hochgestellten Reisenden bezieht sich auf ältere Herbergsphasen. Die übermittelten Bildbeschreibungen nennen Biergarten, Gaststube, Billardzimmer und Saal; die Originalbilder sind im Websitebestand nicht vorhanden. C./Carl Hess bleibt ein zu prüfender Namenshinweis. Laut dem ursprünglichen Beitragsverfasser lebten dessen Großeltern zeitweise in Teilen des Hauses; derselbe Verfasser beschreibt den letzten baulichen Zustand als teilweise marode infolge ausbleibender Investitionen. Diese persönliche Überlieferung ist nicht unabhängig bestätigt und wird nicht Mark Petersen zugeschrieben.",
         "status": "teilweise_belegt",
         "sources": [
-          "kontor-serrahn-2"
+          "kontor-serrahn-2",
+          "sub-bergedorfblog-stadt-luebeck-1915",
+          "auftrag40-bildhinweise",
+          "auftrag40-familienerinnerung-luebeck"
         ]
       }
     ],
-    "socialFunction": "Beschriebene Räume belegen Begegnungsmöglichkeiten; Gästegeschichten bleiben Erinnerung.",
+    "socialFunction": "Ältere Quellen überliefern die Herberge für hochgestellte Reisende. Die im Auftrag übermittelten Bildbeschreibungen nennen Biergarten, Gaststube, Billardzimmer und Saal; mangels vorliegender Originale bleiben diese Raumzuordnungen bis zur Bildprüfung als Recherchehinweise gekennzeichnet.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
-      "kontor-serrahn-2"
+      "kontor-serrahn-2",
+      "sub-bergedorfblog-stadt-luebeck-1915",
+      "auftrag40-bildhinweise",
+      "auftrag40-familienerinnerung-luebeck"
     ],
     "openQuestions": [
-      "Parzelle und Betreiber anhand Adressbüchern/Karten verifizieren.",
-      "Die im Inventar P38/P42–P59 genannten Dateien liegen nicht als freigegebene Website-Dateien vor."
+      "Betreibername C. beziehungsweise Carl Hess und genaue Betriebsphasen anhand zeitgenössischer Adressbücher, Anzeigen oder Originalkarten verifizieren.",
+      "Ehemalige Große Straße, heutige Einmündung der Vierlandenstraße, Mohnhof-Bezug und genaue Parzelle mit historischen Plänen weiter abgleichen; kein Kartenpunkt ohne belastbare Standortbestimmung.",
+      "Blickgraben und alter Stadtgraben als eigenständige Motive behandeln; genaue Bildstandorte und die Beziehung zum Hotel nur anhand der Originale und historischer Karten klären.",
+      "Die Familienerinnerung des ursprünglichen Beitragsverfassers zu dessen Großeltern und zum Gebäudezustand ist eine nicht unabhängig bestätigte persönliche Aussage.",
+      "Die im Auftrag beschriebenen Bildmotive und die Inventarbezüge P38/P42–P59 liegen nicht als freigegebene Website-Dateien vor; Bildrechte, RH-Cards-Nachweise und Varianten/Ausschnitte müssen vor einer Veröffentlichung einzeln geklärt werden."
     ],
     "related": [],
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
@@ -6649,21 +6658,43 @@
       {
         "name": "Gasthof Stadt Schwerin",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Historische Karte soll Stadt Schwerin bzw. Hansa-Saal zeigen. Hausnummer, Betreiber, Zeitraum und Saalbezug anhand von Adressbüchern prüfen.",
+        "statement": "Zeitgenössische Bergedorfer Zeitungen belegen den Gasthof Stadt Schwerin spätestens 1889, darunter ein Speiseangebot mit dem Namen Johannes Sievers, sowie 1896 ein Angebot von Austern und ein Gastspiel. Die Nennung Johannes Sievers belegt seine Verbindung mit der Anzeige, nicht abschließend Eigentum oder genaue Betreiberrolle. Ein Zeitungsbericht von 1893 nennt zudem den Gasthof als Veranstaltungsort. Eine im Auftrag beschriebene Ansichtskarte „Bergedorf – Brink-Brunnenstrasse“ soll den Gasthof und außerdem den Vierländer Hof sowie ein Gebäude mit Hansa-Saal-Hinweis zeigen; die Karte selbst liegt hier nicht vor, daher bleiben Gebäudezuordnung und exakte Anschrift offen.",
         "status": "belegt_mit_vorbehalt",
-        "sources": []
+        "sources": [
+          "bz-stadt-schwerin-1889",
+          "bz-stadt-schwerin-1893",
+          "bz-stadt-schwerin-1896",
+          "auftrag40-bildhinweise"
+        ]
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
-    "openQuestions": [
-      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    "sources": [
+      "bz-stadt-schwerin-1889",
+      "bz-stadt-schwerin-1893",
+      "bz-stadt-schwerin-1896",
+      "auftrag40-bildhinweise"
     ],
-    "related": [],
-    "checked": "2026-11-30",
+    "openQuestions": [
+      "Hausnummer und genaue Lage im Bereich Brink/Brunnenstraße anhand der Originalansichtskarte, historischer Pläne und Adressbücher identifizieren.",
+      "Eigentum und Betreiberfolge prüfen; Johannes Sievers ist 1889 im Anzeigenzusammenhang belegt, die Rolle weiterer genannter Personen bleibt offen.",
+      "Gebäude mit Hansa-Saal-Hinweis auf der beschriebenen Karte identifizieren; keine räumliche oder betriebliche Verbindung zum Gasthof unterstellen.",
+      "Die Ansichtskarte und ihre Rechte liegen im Repository nicht vor; keine Bilddatei oder Bildnummer angelegt."
+    ],
+    "related": [
+      {
+        "id": "vierlaender-hof",
+        "relation": "Die beiden Namen werden laut übermittelter Beschreibung auf derselben Ansichtskarte genannt; konkrete räumliche Zuordnung ist mangels Bildoriginal offen."
+      },
+      {
+        "id": "hansa-saal",
+        "relation": "Der Hansa-Saal-Hinweis soll laut übermittelter Beschreibung auf derselben Ansichtskarte erscheinen; Gebäudeidentität und Lage sind offen."
+      }
+    ],
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
@@ -6692,21 +6723,35 @@
       {
         "name": "Zum Vierländer Hof",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Eigenständiger lesbarer Name auf einer historischen Karte; Lage, Hausnummer, Betriebszeit und Verhältnis zum Gasthof Stadt Schwerin bleiben offen.",
-        "status": "belegt_mit_vorbehalt",
-        "sources": []
+        "statement": "Die im Auftrag beschriebene Ansichtskarte soll links den lesbaren Namen „Zum Vierländer Hof“ zeigen. Die Karte selbst liegt im geprüften Repository nicht vor; genaue Lage, Hausnummer, Betriebszeit und Verhältnis zum Gasthof Stadt Schwerin sind nicht unabhängig festgestellt.",
+        "status": "Auftragshinweis; Originalkarte nicht verfügbar",
+        "sources": [
+          "auftrag40-bildhinweise"
+        ]
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
-    "openQuestions": [
-      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    "sources": [
+      "auftrag40-bildhinweise"
     ],
-    "related": [],
-    "checked": "2026-11-30",
+    "openQuestions": [
+      "Originalansichtskarte zur Prüfung von Beschriftung, Motiv, Datierung und Nutzungsrechten anfordern.",
+      "Lage, Hausnummer, Betriebszeit und Verhältnis zum Gasthof Stadt Schwerin anhand von Originalquellen klären."
+    ],
+    "related": [
+      {
+        "id": "stadt-schwerin",
+        "relation": "Die beiden Namen werden laut übermittelter Beschreibung auf derselben Ansichtskarte genannt; konkrete räumliche Zuordnung ist mangels Bildoriginal offen."
+      },
+      {
+        "id": "hansa-saal",
+        "relation": "Der Hansa-Saal-Hinweis soll laut übermittelter Beschreibung auf derselben Ansichtskarte erscheinen; Gebäudeidentität und Lage sind offen."
+      }
+    ],
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
@@ -6724,7 +6769,7 @@
     "aliases": [
       "Höhe Wittenburg (möglicher früherer Name desselben Hauses)"
     ],
-    "address": "Alte Holstenstraße, Lohbrügge; Hausnummer offen",
+    "address": "Lohbrügge, Große Straße 27 (Bergedorfer Zeitung, 12.08.1930); frühere/abweichende Hausnummern bleiben zu klären",
     "district": "Lohbrügge",
     "kind": "Gasthof",
     "recordType": "unlocalized_lead",
@@ -6735,21 +6780,26 @@
       {
         "name": "Gasthof Stadt Schleswig",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Historische Fassade soll „Gasthof Stadt Schleswig“ zeigen. Beitragsangabe verortet „Höhe Wittenburg“ früher an der Alten Holstenstraße; ob dasselbe Haus und eine frühere Namensphase vorliegt, ist offen.",
+        "statement": "Die Bergedorfer Zeitung nennt am 12.08.1930 den Gasthof „Stadt Schleswig“ von Wilhelm Stock in Lohbrügge, Große Straße 27. Eine weitere lokalhistorische Angabe verweist auf ein Nachbargebäude Nr. 18; ob dies eine frühere Nummerierung, ein anderes Haus oder eine abweichende Zuordnung ist, bleibt ungeklärt. Der Bezug „Höhe Wittenburg“ zur Alten Holstenstraße und eine mögliche frühere Namensphase sind ebenfalls offen.",
         "status": "belegt_mit_vorbehalt",
-        "sources": []
+        "sources": [
+          "bz-stadt-schleswig-1930"
+        ]
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "bz-stadt-schleswig-1930"
+    ],
     "openQuestions": [
-      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+      "Adress- und Hausnummernfolge Große Straße 27 / Nr. 18 mit historischen Kataster- und Adressbuchständen auflösen.",
+      "Beziehung des Gasthofs zu „Höhe Wittenburg“ und zur Alten Holstenstraße prüfen; Betriebsbeginn, Ende und spätere Nutzung bleiben offen."
     ],
     "related": [],
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
@@ -6778,21 +6828,26 @@
       {
         "name": "Gasthof Stadt Petersburg",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Name als weiterer Bergedorfer Gasthof übermittelt. Adresse, Zeitraum, Betreiber und Bildbeleg fehlen; offener Recherchehinweis.",
+        "statement": "Name als weiterer Bergedorfer Gasthof übermittelt. Adresse, Zeitraum, Betreiber und Bildbeleg fehlen; offener Recherchehinweis. Die Bergedorfer Zeitung nennt 1889 ein Vereinslokal „St. Petersburg“; diese Benennung belegt nicht, dass es sich um den hier gesuchten eigenständigen „Gasthof Stadt Petersburg“ handelt.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "bz-stadt-schwerin-1889"
+        ]
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "bz-stadt-schwerin-1889"
+    ],
     "openQuestions": [
-      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen.",
+      "Die zeitgenössische Nennung des Vereinslokals „St. Petersburg“ nicht mit einem eigenständigen Gasthof „Stadt Petersburg“ gleichsetzen; dessen Existenz, Standort und Zeitraum benötigen einen eigenen Beleg."
     ],
     "related": [],
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
@@ -8195,5 +8250,119 @@
       }
     ],
     "reportSections": []
+  },
+  {
+    "id": "stadt-hamburg",
+    "name": "Historisches Gasthaus Stadt Hamburg",
+    "aliases": [
+      "Stadt Hamburg",
+      "Gasthaus Stadt Hamburg"
+    ],
+    "address": "Sachsentor 2 (Denkmalliste); gegenüber St. Petri und Pauli. 1959 leicht versetzt neu aufgebaut.",
+    "district": "Bergedorf",
+    "kind": "Gasthaus / historischer Gasthof",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "address_documented",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthaus Stadt Hamburg",
+        "period": "Ursprünge um 1550; mehrfach baulich verändert; Wiederaufbau 1959.",
+        "statement": "Die Stadt Hamburg nennt das Gasthaus Stadt Hamburg als Teil des historischen Stadtkerns gegenüber der Kirche St. Petri und Pauli und datiert seine Ursprünge auf etwa 1550. 1959 wurde das Gasthaus renoviert und leicht versetzt neu aufgebaut. Die Denkmalliste führt Sachsentor 2 als Gasthaus mit Datierungen 1550, 1650 und 1958/1959. Die genaue historische Gebäudeparzelle vor dem versetzten Wiederaufbau ist hier nicht kartiert.",
+        "status": "belegt",
+        "sources": [
+          "hamburg-gasthaus-stadt-hamburg",
+          "hamburg-denkmalliste-sachsentor-2"
+        ]
+      }
+    ],
+    "socialFunction": "Historischer Gasthof des Bergedorfer Stadtkerns; die Quellen belegen den Ort und seine lange Geschichte, nicht einzelne frühere Betreiber oder gesellschaftliche Gruppen.",
+    "transition": "1959 renoviert und leicht versetzt neu aufgebaut. Heutige betriebliche Nutzung wird in diesem historischen Datensatz nicht bewertet.",
+    "currentUse": "Der aktuelle Betreiber- und Betriebsstatus wurde für diesen Auftrag nicht geprüft.",
+    "images": [],
+    "sources": [
+      "hamburg-gasthaus-stadt-hamburg",
+      "hamburg-denkmalliste-sachsentor-2"
+    ],
+    "openQuestions": [
+      "Verhältnis des historischen Gasthauses Stadt Hamburg zum separat im Bestand geführten Eintrag Blockhaus (ebenfalls Sachsentor 2) anhand datierter Belege klären; keine betriebliche oder personelle Kontinuität unterstellen.",
+      "Historische Gebäudeparzelle und genaue Lage vor dem leicht versetzten Wiederaufbau von 1959 nur anhand belastbarer Pläne bestimmen.",
+      "Keine zugeordneten freigegebenen historischen Bilddateien im Medienbestand gefunden."
+    ],
+    "related": [
+      {
+        "id": "blockhaus",
+        "relation": "Beide Einträge beziehen sich auf Sachsentor 2. Ob der separat geführte Betrieb Blockhaus mit dem historischen Gasthaus personell oder betrieblich zusammenhängt, ist nicht belegt; die Einträge bleiben getrennt."
+      }
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine Bilddateien zugeordnet; keine Bildnummern oder Kartenmarker neu angelegt.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag40-gasthaeuser-bilddokumentation.md",
+        "lines": [
+          1
+        ],
+        "status": "Arbeitsauftrag 40; beim Hansa-Saal ausschließlich unbestätigter Auftragshinweis"
+      }
+    ]
+  },
+  {
+    "id": "hansa-saal",
+    "name": "Hansa-Saal (Recherchehinweis)",
+    "aliases": [
+      "Hansa Saal"
+    ],
+    "address": "Bergedorf; genaue Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Veranstaltungssaal / Recherchehinweis",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "unknown",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Hansa-Saal – bislang nicht verifizierter Kartenhinweis",
+        "period": "Zeitstellung und Betriebszeit offen.",
+        "statement": "Der Arbeitsauftrag beschreibt eine Ansichtskarte „Bergedorf – Brink-Brunnenstrasse“, auf der ein Gebäude einen Hansa-Saal-Hinweis tragen soll. Die Ansichtskarte liegt im geprüften Repository nicht vor; Gebäude, Betrieb, Adresse, Zeitraum und Verhältnis zu den benachbarten Gaststätten sind nicht unabhängig verifiziert.",
+        "status": "Auftragshinweis; Originalkarte nicht verfügbar",
+        "sources": [
+          "auftrag40-bildhinweise"
+        ]
+      }
+    ],
+    "socialFunction": "Ein möglicher Saal-/Veranstaltungsort als offene Recherchefrage; Art und Nutzung sind nicht unabhängig bestätigt.",
+    "transition": "Nicht ermittelt.",
+    "currentUse": "Nicht ermittelt.",
+    "images": [],
+    "sources": [
+      "auftrag40-bildhinweise"
+    ],
+    "openQuestions": [
+      "Original der Ansichtskarte mit lesbarem Hansa-Saal-Hinweis anfordern und das Gebäude gegen historische Pläne und Adressbücher abgleichen.",
+      "Keine Verbindung zum Gasthof Stadt Schwerin oder Vierländer Hof annehmen, bevor die Gebäudezuordnung belegt ist."
+    ],
+    "related": [
+      {
+        "id": "stadt-schwerin",
+        "relation": "Der Arbeitsauftrag beschreibt beide Hinweise auf derselben Ansichtskarte; konkrete Nachbarschaft und Gebäudeidentität sind mangels Originalkarte offen."
+      },
+      {
+        "id": "vierlaender-hof",
+        "relation": "Der Arbeitsauftrag beschreibt beide Hinweise auf derselben Ansichtskarte; konkrete Nachbarschaft und Gebäudeidentität sind mangels Originalkarte offen."
+      }
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Kein Bildobjekt, keine Bildnummer, kein Kartenpunkt angelegt; Originalkarte nicht im Repository.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag40-gasthaeuser-bilddokumentation.md",
+        "lines": [
+          1
+        ],
+        "status": "Arbeitsauftrag 40; beim Hansa-Saal ausschließlich unbestätigter Auftragshinweis"
+      }
+    ]
   }
 ]
