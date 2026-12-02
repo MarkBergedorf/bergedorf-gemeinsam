@@ -23,3 +23,12 @@ Das beschriebene Außenfoto des Oller Kotten sowie sämtliche Bilder und Pressea
 ## Veröffentlichungsschutz
 
 Persönliche Einzelheiten von Melanie Maria Geisler sowie private Schul-, Familien- und Kindheitserinnerungen ohne dokumentierte ausdrückliche Freigabe wurden nicht in den öffentlichen Datensatz aufgenommen. Aus der Namenskorrektur zur Erinnerung an das Loma wurde keine Veröffentlichungsfreigabe abgeleitet. Unbestätigte Erinnerungen werden im Datensatz als solche gekennzeichnet.
+
+## Nachtrag Arbeitsauftrag 39.1
+
+- **Galerie Nyx:** Die Zeitzeugin Uta Geisler erinnert Michael Striewe als damaligen Inhaber beziehungsweise Gründer, als Englischlehrer an der Schule Spieringstraße und eine Eröffnung um 1977/78 in den ehemaligen Brauereigewölben am Ende der Sander Straße. Dies ist ausdrücklich eine Zeitzeugenaussage. Die frühe Sander-Straßen-Lage und der bestehende Standortdatensatz Neuer Weg 43a bleiben unterscheidbar; eine Umzugsfolge ist nicht unabhängig belegt. Private Schul- und Kindheitserinnerungen sind davon getrennt.
+- **Betreibergruppe ab 01.01.1983:** Die im Projekt zuvor ausgewertete Thomas-Schramm-Dokumentation nennt Hannelore Matscheck, Thomas Schramm, Ulf Borgeest und Rainer beziehungsweise Reiner Scholz. Die Datei liegt im aktuellen Arbeitszweig nicht vor. Datum, Schreibweise und individuelle Rollen bleiben daher als nicht erneut am Original prüfbare Archivangabe gekennzeichnet. Die HCU-Quelle bestätigt unabhängig nur Thomas Schramms Mitgastronomie 1983–1988.
+- **Weitere Recherchefragen:** Ein möglicher Nyx-Standort in Reinbek sowie die Beziehungen zwischen Galerie Nyx, Vinis vinifera und Barcks/Bark’s Weinstuben bleiben offen; es erfolgte keine Gleichsetzung. Die historische Homepage `http://homepage.o2mail.de/tom.schramm/` ist als Recherchehinweis eingetragen. Ihr Inhalt ließ sich beim Abruf am 02.12.2026 wegen Zeitüberschreitung nicht prüfen.
+- **Weidenbaumsweg:** Andreas Köchers Hinweis auf eine spätere Wiederaufnahme der Wohnnutzung am betreffenden Gebäude ist als unbestätigte Zeitzeugenaussage ergänzt. Hausnummer, eindeutige Gebäudeidentität und Zeitraum bleiben offen; es wurden keine Koordinaten ergänzt.
+
+Der Quellenbestand umfasst nach dem Nachtrag 72 Einträge. Ortsdatensätze (145), Medienobjekte (85), Bildnummern (88) und Kartenpunkte (21) blieben unverändert. Es wurden keine Bilddateien oder Bildnummern ergänzt.

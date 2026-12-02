@@ -1457,6 +1457,15 @@
         "sources": []
       },
       {
+        "name": "Erste Galerie am Ende der Sander Straße",
+        "period": "Eröffnung um 1977/78 laut Zeitzeugin; Zeitraum nicht unabhängig bestätigt.",
+        "statement": "Uta Geisler erinnert Michael Striewe als damaligen Inhaber beziehungsweise Gründer der Galerie Nyx. Sie berichtet, er sei Englischlehrer an der Schule Spieringstraße gewesen und die Galerie habe um 1977/78 in ehemaligen Brauereigewölben am Ende der Sander Straße eröffnet. Die genaue Räumlichkeit sowie die Beziehung dieses frühen Standorts zum später in diesem Datensatz geführten Neuer Weg 43a sind nicht unabhängig belegt. Private Schul- und Kindheitserinnerungen bleiben davon getrennt.",
+        "status": "Zeitzeugenaussage; nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-uta-geisler-nyx"
+        ]
+      },
+      {
         "name": "Galerie Nyx – frühere Lage und Kultur",
         "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
         "statement": "Ein Zeitzeugenhinweis verortet eine frühere Galerie am Ende der Sander Straße in alten Brauereigewölben und datiert die Eröffnung ungefähr auf 1977/78. Der konkrete Eingang und das Gewölbe sind nicht unabhängig bestätigt. Private Erinnerungsdetails sind mangels Freigabe nicht Teil des öffentlichen Textes.",
@@ -1469,16 +1478,17 @@
       },
       {
         "name": "Kultureller Betrieb und Betreiberwechsel",
-        "period": "Thomas Schramm 1983–1988 als Mitgastronom belegt; weitere Übergaben ungefähr 1984 und 1989 laut projektseitig ausgewerteter Dokumentation.",
-        "statement": "Die HafenCity Universität Hamburg führt Thomas Schramm von 1983 bis 1988 als Mitgastronomen der Galerie Nyx. Eine zuvor im Projekt ausgewertete historische Dokumentation berichtet eine Betreibergruppe ab 01.01.1983, einen Kauf ungefähr ein Jahr später und eine Übergabe nach etwa sechs Jahren an Harald Niekrenz. Sie beschreibt die Galerie als Weinstube und kulturellen Treffpunkt mit Kunstausstellungen, kleinen Konzerten, Veranstaltungen und Biergarten. Die HCU-Quelle bestätigt nur Schramms Mitgastronomie; genaue Übergabedaten und die übrigen Einzelheiten sind im aktuellen Repository nicht am Originaldokument überprüfbar.",
+        "period": "Thomas Schramm 1983–1988 als Mitgastronom belegt; Betreibergruppe ab 01.01.1983 und weitere Übergaben laut nicht erneut eingesehener Dokumentation.",
+        "statement": "Die HafenCity Universität Hamburg führt Thomas Schramm von 1983 bis 1988 als Mitgastronomen der Galerie Nyx. Eine zuvor im Projekt ausgewertete historische Dokumentation nennt eine Betreibergruppe ab 01.01.1983: Hannelore Matscheck, Thomas Schramm, Ulf Borgeest und Rainer beziehungsweise Reiner Scholz. Die Dokumentation bezeichnet dies als Übernahme zum 1. Januar 1983; Schreibweise „Rainer/Reiner“, genaue Rollen und die Zuordnung der einzelnen Beteiligten sind am Original derzeit nicht erneut prüfbar. Sie berichtet außerdem einen Kauf ungefähr ein Jahr später und eine Übergabe nach etwa sechs Jahren an Harald Niekrenz. Die HCU bestätigt ausschließlich Schramms Mitgastronomie 1983–1988. Die Dokumentation beschreibt Weinstube, Kunstausstellungen, kleine Konzerte, Veranstaltungen und Biergarten; diese weitergehenden Angaben bleiben als nicht erneut am Original geprüfte Archivzusammenfassung gekennzeichnet.",
         "status": "teilweise belegt; Archivzusammenfassung separat gekennzeichnet",
         "sources": [
           "hcu-schramm-nyx",
-          "nyx-dokumentation-schramm"
+          "nyx-dokumentation-schramm",
+          "nyx-historische-homepage-schramm"
         ]
       }
     ],
-    "socialFunction": "Galerie Nyx verband Gastronomie mit Kunst und kulturellen Begegnungen. Eine projektseitig ausgewertete historische Dokumentation beschreibt Weinstube, Ausstellungen, kleine Konzerte, Veranstaltungen, Biergarten und ein vielfältiges Weinangebot. Die HCU bestätigt Thomas Schramm als Mitgastronomen 1983–1988; weitere Betriebs- und Betreiberphasen sind nur soweit angegeben und bleiben zu prüfen.",
+    "socialFunction": "Galerie Nyx verband Gastronomie mit Kunst und kulturellen Begegnungen. Uta Geisler erinnert Michael Striewe als Gründer beziehungsweise damaligen Inhaber und die Eröffnung des ersten Standorts am Ende der Sander Straße um 1977/78. Eine historische Dokumentation beschreibt Weinstube, Ausstellungen, kleine Konzerte, Veranstaltungen und Biergarten; die Betreibergruppe ab 1983 ist dort nur in einer nicht erneut am Original überprüften Zusammenfassung überliefert. Die HCU bestätigt Thomas Schramm als Mitgastronomen 1983–1988.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -1489,14 +1499,25 @@
       "mapio-sander-12",
       "hcu-schramm-nyx",
       "nyx-dokumentation-schramm",
-      "zeitzeuge-galerie-nyx"
+      "zeitzeuge-galerie-nyx",
+      "zeitzeuge-uta-geisler-nyx",
+      "nyx-historische-homepage-schramm"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
-      "Original der historischen Thomas-Schramm-Dokumentation erneut prüfen und die Betreibergruppe, Kauf- und Übergabejahre sowie den späteren Betrieb mit Fundstellen präzisieren."
+      "Original der historischen Thomas-Schramm-Dokumentation erneut prüfen und die Betreibergruppe, Kauf- und Übergabejahre sowie den späteren Betrieb mit Fundstellen präzisieren.",
+      "Zeitzeugenangabe Uta Geisler zu Michael Striewe, Schule Spieringstraße und erster Galerie am Ende der Sander Straße unabhängig prüfen; exakte Räume und Betriebsbeginn bleiben offen.",
+      "Original der historischen Thomas-Schramm-Dokumentation beschaffen; Betreibergruppe ab 01.01.1983, Schreibweise Rainer/Reiner Scholz und individuelle Rollen prüfen.",
+      "Möglichen weiteren Galerie-Nyx-Standort in Reinbek mit Adresse, Zeitraum und eigenständigem Beleg prüfen; derzeit nur Recherchehinweis.",
+      "Beziehung zwischen Galerie Nyx, Vinis vinifera und Barcks/Bark’s Weinstuben anhand von Anzeigen, Adressbüchern und Originaldokumentation klären; keine Gleichsetzung vornehmen."
     ],
-    "related": [],
-    "checked": "2026-11-12",
+    "related": [
+      {
+        "id": "nyx-sander-strasse",
+        "relation": "Als frühere Sander-Straßen-Lage derselben Galerie in einer Zeitzeugenaussage erinnert; genauer Eingang und Umzugsfolge offen."
+      }
+    ],
+    "checked": "2026-12-02",
     "reportRefs": [
       {
         "file": "Eingefügtes Markdown(8).md",
@@ -6245,7 +6266,8 @@
     ],
     "openQuestions": [
       "Adressbücher, Anzeigen und Bildaufschriften zum Standort/Zeitraum prüfen.",
-      "Nachfolgenutzung getrennt belegen."
+      "Nachfolgenutzung getrennt belegen.",
+      "Möglichen Zusammenhang mit Galerie Nyx und Vinis vinifera anhand zeitgenössischer Belege prüfen; derzeit keine Verknüpfung als identischer Betrieb."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -7322,19 +7344,30 @@
         "sources": [
           "zeitzeuge-weidenbaumsweg-gastronomie"
         ]
+      },
+      {
+        "name": "Spätere Wohnnutzung des Gebäudes",
+        "period": "Zeitraum offen; laut Andreas Köcher spätere Wiederaufnahme der Wohnnutzung.",
+        "statement": "Andreas Köcher berichtet, dass das betreffende Gebäude am Weidenbaumsweg nach der gastronomischen Nutzung später wieder als Wohnhaus genutzt wurde. Die genaue Hausnummer, Gebäudeidentität und der Zeitraum sind nicht unabhängig bestätigt; dies bleibt eine Zeitzeugenaussage.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-andreas-koecher-weidenbaumsweg-wohnen"
+        ]
       }
     ],
-    "socialFunction": "Ein Zeitzeugenhinweis beschreibt den Ort als regelmäßigen Kaffeetreff von Taxifahrern. Die erinnerten Namen Post/Luftpost, Café Kabuff und Eldorado sind als mögliche Betriebsphasen desselben ungeklärten Standorts dokumentiert; Reihenfolge, Hausnummer, Betreiber und genaue Identität bleiben offen.",
+    "socialFunction": "Ein Zeitzeugenhinweis beschreibt den Ort als regelmäßigen Kaffeetreff von Taxifahrern. Die erinnerten Namen Post/Luftpost, Café Kabuff und Eldorado sind als mögliche Betriebsphasen desselben ungeklärten Standorts dokumentiert; Reihenfolge, Hausnummer, Betreiber und genaue Identität bleiben offen. Andreas Köcher erinnert eine spätere Wiederaufnahme der Wohnnutzung im Gebäude; Hausnummer, Gebäudeidentität und Zeitraum bleiben offen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
-      "zeitzeuge-weidenbaumsweg-gastronomie"
+      "zeitzeuge-weidenbaumsweg-gastronomie",
+      "zeitzeuge-andreas-koecher-weidenbaumsweg-wohnen"
     ],
     "openQuestions": [
       "Hausnummer, Phasenfolge und Namen durch Adressbücher/Anzeigen bestätigen.",
       "Keine Zuordnung zu anderen Weidenbaumsweg-Orten ohne Beleg.",
-      "Phasenfolge und Betreiber durch historische Adressbücher, Anzeigen und gegebenenfalls Bauakten prüfen; keine Hausnummer oder Koordinate ergänzen, bevor die Parzelle gesichert ist."
+      "Phasenfolge und Betreiber durch historische Adressbücher, Anzeigen und gegebenenfalls Bauakten prüfen; keine Hausnummer oder Koordinate ergänzen, bevor die Parzelle gesichert ist.",
+      "Spätere Wohnnutzung laut Andreas Köcher durch Adressbücher, Melderegister-/Bauakten oder andere unabhängige Quellen zeitlich und gebäudegenau prüfen."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -7475,7 +7508,8 @@
     ],
     "openQuestions": [
       "Historische Anzeigen/Gewerbeverzeichnisse zur Schreibweise und Lage prüfen.",
-      "Nicht als Alias oder Phase von Galerie Nyx zusammenführen ohne Beleg."
+      "Nicht als Alias oder Phase von Galerie Nyx zusammenführen ohne Beleg.",
+      "Beziehung zu Galerie Nyx und Barcks/Bark’s Weinstuben anhand unabhängiger zeitgenössischer Quellen klären; keine Identität oder Betriebsfolge voraussetzen."
     ],
     "related": [
       {
@@ -7509,28 +7543,32 @@
     "phases": [
       {
         "name": "Galerie Nyx – frühere Lage Sander Straße",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Ein Zeitzeugenhinweis verortet eine frühere Galerie am Ende der Sander Straße in alten Brauereigewölben und schätzt die Eröffnung auf 1977/78. Die dokumentierten Quellen belegen den Eiskellerkomplex, aber nicht den Galerieeingang oder das konkrete Gewölbe. Private Erinnerungsdetails werden mangels Freigabe nicht öffentlich wiedergegeben.",
+        "period": "Eröffnung um 1977/78 laut Uta Geisler; nicht unabhängig bestätigt.",
+        "statement": "Uta Geisler erinnert Michael Striewe als damaligen Inhaber beziehungsweise Gründer der Galerie Nyx. Er sei Englischlehrer an der Schule Spieringstraße gewesen; die Galerie habe um 1977/78 in ehemaligen Brauereigewölben am Ende der Sander Straße eröffnet. Der Eingang und das konkrete Gewölbe sind nicht unabhängig bestätigt. Private Schul- und Kindheitserinnerungen bleiben davon getrennt.",
         "status": "erinnerung",
         "sources": [
           "zeitzeuge-galerie-nyx",
           "wir-sind-bergedorf-2010",
-          "mapio-sander-12"
+          "mapio-sander-12",
+          "zeitzeuge-uta-geisler-nyx"
         ]
       }
     ],
-    "socialFunction": "Frühere Galerie am Ende der Sander Straße und Eröffnung um 1977/78 sind als Orts- und Zeitzeugenhinweis überliefert; die genaue Räumlichkeit bleibt offen.",
+    "socialFunction": "Uta Geisler erinnert Michael Striewe als Gründer beziehungsweise damaligen Inhaber und eine Eröffnung der Galerie Nyx um 1977/78 in ehemaligen Brauereigewölben am Ende der Sander Straße. Dies bleibt eine Zeitzeugenaussage; genaue Räumlichkeit und Zeitraum sind nicht unabhängig bestätigt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
       "wir-sind-bergedorf-2010",
       "mapio-sander-12",
-      "zeitzeuge-galerie-nyx"
+      "zeitzeuge-galerie-nyx",
+      "zeitzeuge-uta-geisler-nyx"
     ],
     "openQuestions": [
       "Frühere Räumlichkeit/Eiskellerparzelle bestätigen.",
-      "1977/78 bleibt Schätzung; keine Koordinate setzen."
+      "1977/78 bleibt Schätzung; keine Koordinate setzen.",
+      "Michael Striewe als Gründer/Inhaber und die Eröffnung 1977/78 unabhängig belegen.",
+      "Möglichen weiteren Galerie-Nyx-Standort in Reinbek mit Adresse, Zeitraum und eigenständigem Beleg prüfen."
     ],
     "related": [
       {
@@ -7538,7 +7576,7 @@
         "relation": "Gleiche Galerie, früherer Standort laut Zeitzeugin; Umzugszeit offen."
       }
     ],
-    "checked": "2026-11-30",
+    "checked": "2026-12-02",
     "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen.",
     "reportRefs": [
       {
