@@ -762,10 +762,10 @@
     "publisher": "Historische Dokumentation von Thomas Schramm, im Projekt zuvor ausgewertet",
     "title": "Galerie Nyx – historische Presse- und Bilddokumentation",
     "url": null,
-    "locator": "Zusammenfassung der im Arbeitsauftrag 39 benannten Dokumentation; Originaldatei in diesem Arbeitszweig nicht vorhanden",
+    "locator": "Zusammenfassung der im Projekt zuvor ausgewerteten Dokumentation: Betreibergruppe Hannelore Matscheck, Thomas Schramm, Ulf Borgeest und Rainer/Reiner Scholz; Übernahme 01.01.1983. Originaldatei in diesem Arbeitszweig nicht vorhanden.",
     "type": "Projektarchiv / Recherchehinweis",
     "verificationStatus": "Projektangabe, nicht erneut am Original prüfbar",
-    "limitations": "Im Auftrag wiedergegebene Angaben zu Betreibergruppe, Kauf, Übergabe um 1989, Kulturprogramm und späterer Weiterführung sind hier nicht am Originaldokument nachprüfbar. Die HCU-Quelle bestätigt ausschließlich Thomas Schramms Mitgastronomie 1983–1988. Bild- und Presserechte bleiben gesondert zu klären."
+    "limitations": "Die im Projekt überlieferte Zusammenfassung nennt die Betreibergruppe und eine Übernahme am 01.01.1983, jedoch sind Namen, Schreibweise Rainer/Reiner Scholz, individuelle Rollen, Kauf, Übergabe um 1989, Kulturprogramm und spätere Weiterführung hier nicht am Originaldokument nachprüfbar. Die HCU-Quelle bestätigt ausschließlich Thomas Schramms Mitgastronomie 1983–1988. Bild- und Presserechte bleiben gesondert zu klären."
   },
   {
     "checked": "2026-12-02",
@@ -826,5 +826,41 @@
     "type": "Zeitzeugenbericht",
     "verificationStatus": "als Erinnerung gekennzeichnet; nicht unabhängig bestätigt",
     "limitations": "Schreibweise Gräfe/Graeve, Rolle, Betriebszeit und Zuordnung zum Gebäude Boberger Furtweg 1 offen. Keine Verbindung zum Hotel Boberger Höhe an der Lohbrügger Landstraße 168."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenangaben abgeleitet.",
+    "id": "zeitzeuge-uta-geisler-nyx",
+    "publisher": "Uta Geisler (Zeitzeugenaussage, übermittelt im Arbeitsauftrag 39.1)",
+    "title": "Erinnerung an Gründung und ersten Standort der Galerie Nyx",
+    "url": null,
+    "locator": "Michael Striewe als damaliger Inhaber beziehungsweise Gründer; Englischlehrer an der Schule Spieringstraße; Eröffnung um 1977/78 in ehemaligen Brauereigewölben am Ende der Sander Straße.",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Zeitzeugenaussage gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Die Erinnerung belegt die Aussage der Zeitzeugin, nicht unabhängig Gründerrolle, genaue Eröffnung, Räumlichkeit oder einen späteren Umzug. Private Schul- und Kindheitserinnerungen sind davon getrennt und nicht übernommen."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenangaben abgeleitet.",
+    "id": "nyx-historische-homepage-schramm",
+    "publisher": "Historische persönliche Homepage von Thomas Schramm (Recherchehinweis)",
+    "title": "Galerie Nyx – historische Homepage",
+    "url": "http://homepage.o2mail.de/tom.schramm/",
+    "locator": "Vom Auftraggeber als frühere Homepage genannt; Abruf am 02.12.2026 mit Zeitüberschreitung, Inhalt nicht geprüft.",
+    "type": "Historischer Webauftritt / Recherchehinweis",
+    "verificationStatus": "nicht erneut geprüft",
+    "limitations": "Der aktuelle Inhalt und die Erreichbarkeit sind nicht verifiziert. Die Adresse wird als Recherchehinweis erhalten; keine Aussage daraus wird ohne prüfbaren Seiteninhalt als belegt gewertet."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenangaben abgeleitet.",
+    "id": "zeitzeuge-andreas-koecher-weidenbaumsweg-wohnen",
+    "publisher": "Andreas Köcher (Zeitzeugenaussage, übermittelt im Arbeitsauftrag 39.1)",
+    "title": "Erinnerung an spätere Wohnnutzung am Weidenbaumsweg",
+    "url": null,
+    "locator": "Hinweis, dass das betreffende Gebäude nach der gastronomischen Nutzung später wieder als Wohnhaus genutzt wurde.",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Zeitzeugenaussage gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Hausnummer, eindeutige Gebäudeidentität und Zeitraum der Wohnnutzung sind nicht unabhängig bestätigt. Keine Koordinate oder sichere Nutzungsfolge daraus abgeleitet."
   }
 ]
