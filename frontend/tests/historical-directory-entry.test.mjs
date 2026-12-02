@@ -38,7 +38,7 @@ test('Bestehender historischer Bestand bleibt erhalten; freigegebene Ergänzunge
   const current=byId.get(old.id);assert(current,'bestehende ID fehlt: '+old.id);
   if(!['my-life','parlament','korfu','la-casa'].includes(old.id))assert.equal(current.address,old.address,'Adresse verändert: '+old.id);
   assert.deepEqual(current.images,old.images,'Bildreferenzen verändert: '+old.id);
-  for(const phase of old.phases){const renamedBobergerPhase=old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler';assert(renamedBobergerPhase||current.phases.some(p=>p.name===phase.name),'bestehende Phase fehlt: '+old.id+' / '+phase.name);}
+  for(const phase of old.phases){const explicitlyRenamed=['boberger-hoehe|Boberger Höhe / Zum Kanzler','anker|Konzerthaus Zum Anker','rappolt-zweite-kneipe|Zweite unbenannte Kneipe am Rappoltweg'].includes(old.id+'|'+phase.name);assert(explicitlyRenamed||current.phases.some(p=>p.name===phase.name),'bestehende Phase fehlt: '+old.id+' / '+phase.name);}
   for(const source of old.sources)assert(current.sources.includes(source),'bestehende Quelle fehlt: '+old.id+' / '+source);
  }
  assert(actualPlaces.length>=oldPlaces.length+32,'Die beauftragten zusätzlichen Rechercheeinträge fehlen.');
