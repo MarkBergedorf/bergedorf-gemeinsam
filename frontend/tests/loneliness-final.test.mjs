@@ -1,3 +1,4 @@
+import {assertHistoricalExtensionPreservesBaseline} from './fixtures/auftrag37-baseline-preservation.mjs';
 import {withoutEncounterSupplementNavigation} from './fixtures/encounter-supplement-navigation.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -15,7 +16,7 @@ const baseline='5f1119ad5471fbc04a074b45707976589f37d8d7';
 test('Auftrag 6: alle 14 vorhandenen Ansichten 17/18 ausgearbeitet, frühere Daten bytegleich',()=>{
  const targets=lonelinessIndex.filter(n=>['mitwirkung','quellen'].includes(n.path[0]));assert.equal(targets.length,14);assert.deepEqual(Object.keys(articles).sort(),targets.map(n=>n.id).sort());assert.equal(Object.keys(lonelinessArticles).length,139);
  for(const n of targets){const a=articles[n.id];assert.equal(a.date,'14. November 2026');assert(a.sections.length>=3);assert(lonelinessArticleText(n.id).length>700);for(const s of a.sections)for(const p of s.paragraphs){assert(p.text);assert(Array.isArray(p.refs));if(p.kind==='institution')assert(p.refs.length);for(const ref of p.refs)assert(lonelinessSources[ref],ref)}}
- for(const f of ['loneliness-topics.json','loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-social.json','loneliness-articles-4-guide.json','loneliness-articles-encounters.json','loneliness-help.json','historical-media-4.json','historical-places-4.json','encounter-operating-concept.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',baseline+':frontend/lib/'+f],{maxBuffer:8e6})),f);
+ for(const f of ['loneliness-topics.json','loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-social.json','loneliness-articles-4-guide.json','loneliness-articles-encounters.json','loneliness-help.json','historical-media-4.json','encounter-operating-concept.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',baseline+':frontend/lib/'+f],{maxBuffer:8e6})),f);assertHistoricalExtensionPreservesBaseline();
  for(const f of ['frontend/app/encounter-policy.tsx','frontend/app/platform.tsx'])assert(withoutEncounterSupplementNavigation(f,readFileSync('../'+f)).equals(execFileSync('git',['show',baseline+':'+f],{maxBuffer:8e6})),f);
 });
 test('Termine: Berliner Datum, Archivgrenzen, Zeiträume und Planungen ohne falsche Bestätigung',()=>{

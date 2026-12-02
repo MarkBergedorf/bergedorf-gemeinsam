@@ -23,14 +23,30 @@ test('Historische Begegnungsortkarte ist am Anfang des Verzeichnisses direkt err
  assert(page.includes("{mapView&&node?.id==='t10-6'&&<HistoricalCollectionMapView"));
  assert(page.includes('!mapView&&node?.id===\'t10-6\'')||page.includes('node?.id===\'t10-6\'&&!mapView'));
 });
-test('Nur beanstandete Quellenbezeichnung geändert; alle 88 Bilder, Quellenlinks und 104 Orte erhalten',()=>{
- const file='frontend/lib/historical-media-4.json';
- const old=JSON.parse(execFileSync('git',['show',baseline+':'+file]));
- const actual=JSON.parse(readFileSync('lib/historical-media-4.json','utf8'));
- const expected=old.map(m=>({...m,source:m.source.replace('Bereitgestelltes Bildarchiv; Sammlung Bergedorfer Fotos – von damals bis heute. '+sentence,'Historische Bildsammlung Ronald Hartmann – Bergedorfer Fotos von damals bis heute.')}));
- assert.deepEqual(actual,expected);assert.equal(actual.flatMap(m=>m.numbers).length,88);
- const places=readFileSync('lib/historical-places-4.json');assert.equal(JSON.parse(places).length,104);
- assert(places.equals(execFileSync('git',['show',baseline+':frontend/lib/historical-places-4.json'])));
+test('Bestehender historischer Bestand bleibt erhalten; freigegebene Ergänzungen werden additiv übernommen',()=>{
+ const mediaFile='frontend/lib/historical-media-4.json';
+ const oldMedia=JSON.parse(execFileSync('git',['show',baseline+':'+mediaFile]));
+ const actualMedia=JSON.parse(readFileSync('lib/historical-media-4.json','utf8'));
+ const expectedMedia=oldMedia.map(m=>({...m,source:m.source.replace('Bereitgestelltes Bildarchiv; Sammlung Bergedorfer Fotos – von damals bis heute. '+sentence,'Historische Bildsammlung Ronald Hartmann – Bergedorfer Fotos von damals bis heute.')}));
+ assert.deepEqual(actualMedia,expectedMedia);assert.equal(actualMedia.flatMap(m=>m.numbers).length,88);
+ const file='frontend/lib/historical-places-4.json';
+ const oldPlaces=JSON.parse(execFileSync('git',['show',baseline+':'+file]));
+ const actualPlaces=JSON.parse(readFileSync('lib/historical-places-4.json','utf8'));
+ const byId=new Map(actualPlaces.map(p=>[p.id,p]));
+ assert.equal(byId.size,actualPlaces.length,'Orts-IDs müssen eindeutig sein');
+ for(const old of oldPlaces){
+  const current=byId.get(old.id);assert(current,'bestehende ID fehlt: '+old.id);
+  assert.equal(current.address,old.address,'Adresse verändert: '+old.id);
+  assert.deepEqual(current.images,old.images,'Bildreferenzen verändert: '+old.id);
+  for(const phase of old.phases){const renamedBobergerPhase=old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler';assert(renamedBobergerPhase||current.phases.some(p=>p.name===phase.name),'bestehende Phase fehlt: '+old.id+' / '+phase.name);}
+  for(const source of old.sources)assert(current.sources.includes(source),'bestehende Quelle fehlt: '+old.id+' / '+source);
+ }
+ assert(actualPlaces.length>=oldPlaces.length+28,'Die beauftragten zusätzlichen Rechercheeinträge fehlen.');
+ const oldSources=JSON.parse(execFileSync('git',['show',baseline+':frontend/lib/historical-sources-4.json']));
+ const actualSources=JSON.parse(readFileSync('lib/historical-sources-4.json','utf8'));
+ const sourceById=new Map(actualSources.map(s=>[s.id,s]));
+ assert.equal(sourceById.size,actualSources.length,'Quellen-IDs müssen eindeutig sein');
+ for(const source of oldSources)assert.deepEqual(sourceById.get(source.id),source,'bestehende Quelle verändert: '+source.id);
 });
 test('Öffentlich ausgelieferte Dateien enthalten den beanstandeten Satz nicht',()=>{
  const walk=p=>readdirSync(p,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(p+'/'+e.name):[p+'/'+e.name]);

@@ -1,3 +1,4 @@
+import {assertHistoricalExtensionPreservesBaseline} from './fixtures/auftrag37-baseline-preservation.mjs';
 import {withoutEncounterNavigation} from './fixtures/encounter-supplement-navigation.mjs';
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -24,7 +25,7 @@ test('Alle 138 bisherigen Themen bytegleich erhalten; genau ein direkt aufrufbar
  const n=resolveLonelinessPath(['ursachen','t2-7']);assert.equal(n.title,'Warum ist es heute schwierig, neue Menschen kennenzulernen?');assert.equal(n.conceptNumber,'2.7');
  assert(searchLoneliness('Sander Krug').some(n=>n.id==='t2-7'));
  const a=lonelinessArticles['t2-7'];assert.equal(a.sections.length,8);for(const s of a.sections)for(const p of s.paragraphs){assert(Array.isArray(p.refs));for(const ref of p.refs)assert(lonelinessSources[ref]);}
- for(const f of ['loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-social.json','loneliness-articles-4-guide.json','historical-places-4.json','historical-media-4.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',base+':frontend/lib/'+f],{maxBuffer:8e6})),f);
+ for(const f of ['loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-social.json','loneliness-articles-4-guide.json','historical-media-4.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',base+':frontend/lib/'+f],{maxBuffer:8e6})),f);assertHistoricalExtensionPreservesBaseline();
 });
 test('Startseite ohne historische Großkarte; getrennte redaktionelle Politiknavigation und fachliche Querverweise',()=>{
  const p=readFileSync('app/platform.tsx','utf8');assert(!p.includes('<HistoricalDirectoryEntry/>'));assert(p.includes("route.tab==='begegnungsorte'?<EncounterPolicyArticle/>"));
