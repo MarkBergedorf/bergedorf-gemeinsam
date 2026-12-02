@@ -742,5 +742,89 @@
     "verificationStatus": "researched",
     "limitations": "Die Anzeige belegt die Ankündigung eines Künstlerkonzerts mit Klavier, Harmonium, Cello und Geige; nicht den tatsächlichen Ablauf oder einzelne Künstlerauftritte.",
     "imageRights": "Digitalisat und Rechtehinweis der SUB Hamburg beachten; aus dem Quellenverweis werden keine Rechte an Zeitungsausschnitten oder Abbildungen abgeleitet."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "hcu-schramm-nyx",
+    "publisher": "HafenCity Universität Hamburg",
+    "title": "Thomas Schramm – Werdegang",
+    "url": "https://www.hcu-hamburg.de/geomatik/thomas-schramm",
+    "locator": "1983–1988 Mitgastronom der Galerie Nyx in Bergedorf",
+    "type": "Hochschulquelle",
+    "verificationStatus": "geprüft",
+    "limitations": "Bestätigt Schramms Mitgastronomie 1983–1988, nicht die übrigen Betreiber, Eigentumswechsel, Standorte oder das kulturelle Programm."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "nyx-dokumentation-schramm",
+    "publisher": "Historische Dokumentation von Thomas Schramm, im Projekt zuvor ausgewertet",
+    "title": "Galerie Nyx – historische Presse- und Bilddokumentation",
+    "url": null,
+    "locator": "Zusammenfassung der im Arbeitsauftrag 39 benannten Dokumentation; Originaldatei in diesem Arbeitszweig nicht vorhanden",
+    "type": "Projektarchiv / Recherchehinweis",
+    "verificationStatus": "Projektangabe, nicht erneut am Original prüfbar",
+    "limitations": "Im Auftrag wiedergegebene Angaben zu Betreibergruppe, Kauf, Übergabe um 1989, Kulturprogramm und späterer Weiterführung sind hier nicht am Originaldokument nachprüfbar. Die HCU-Quelle bestätigt ausschließlich Thomas Schramms Mitgastronomie 1983–1988. Bild- und Presserechte bleiben gesondert zu klären."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "zeitzeuge-oller-kotten",
+    "publisher": "Birgitta Meyer",
+    "title": "Persönliche Erinnerung an den Oller Kotten (Arbeitsauftrag 39)",
+    "url": null,
+    "locator": "Besuch am 28.07.1977; ausdrückliche Freigabe zur Aufnahme und Veröffentlichung laut Auftrag",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "Veröffentlichung ausdrücklich freigegeben",
+    "limitations": "Belegt persönliche Erinnerung, nicht Betriebsdauer, genaue Adresse, Betreiber oder Schließungsdatum. Die Freigabe der Erzählung umfasst keine Bildrechte; das Außenfoto bleibt gesperrt."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "zeitzeuge-gewerkschaftshaus",
+    "publisher": "Zeitzeugenhinweis, im Arbeitsauftrag 39 übermittelt",
+    "title": "Erinnerungen zur Gaststätte im Gewerkschaftshaus",
+    "url": null,
+    "locator": "Zusammengefasste Erinnerung zu Räumen, Betreiberfolge, Sparclub und möglichem Gast; keine wörtliche Wiedergabe",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Erinnerung gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Hausnummer, Namensfolge und Zeiträume bleiben offen. Anwesenheit Helmut Schmidts ist nur unbestätigt erinnert. Private Familien- und Kindheitserinnerungen werden nicht veröffentlicht."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "zeitzeuge-galerie-nyx",
+    "publisher": "Zeitzeugenhinweis, im Arbeitsauftrag 39 übermittelt",
+    "title": "Erinnerungen zu Galerie Nyx und Vinis vinifera",
+    "url": null,
+    "locator": "Früherer Ort in der Sander Straße und erinnerte Beziehung der Namen; paraphrasiert, ohne private Schulgeschichten",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Erinnerung gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Eröffnung 1977/78, konkretes Gewölbe, Beziehung zu Vinis vinifera und frühere Adresse sind nicht unabhängig belegt. Keine Zusammenlegung der Datensätze."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "zeitzeuge-weidenbaumsweg-gastronomie",
+    "publisher": "Zeitzeugenhinweis, im Arbeitsauftrag 39 übermittelt",
+    "title": "Erinnerungen zur Gaststättenfolge am Weidenbaumsweg",
+    "url": null,
+    "locator": "Post/Luftpost, Café Kabuff und Eldorado gegenüber der Stuhlrohrstraße; Taxifahrer als Gäste",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Erinnerung gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Hausnummer, genaue Reihenfolge, Betreiber und Identität der Namensphasen sind nicht durch Adressbücher oder Anzeigen bestätigt."
+  },
+  {
+    "checked": "2026-12-02",
+    "imageRights": "Keine Bildrechte aus Textbelegen oder Zeitzeugenfreigaben abgeleitet.",
+    "id": "zeitzeuge-zum-kanzler-billwerder",
+    "publisher": "Zeitzeugenhinweis, im Arbeitsauftrag 39 übermittelt",
+    "title": "Erinnerungen zum Zum Kanzler in Billwerder",
+    "url": null,
+    "locator": "Möglicher letzter Wirt, örtliche Landwirte und einfacher Charakter; persönliche Kindheitserinnerung nicht übernommen",
+    "type": "Zeitzeugenbericht",
+    "verificationStatus": "als Erinnerung gekennzeichnet; nicht unabhängig bestätigt",
+    "limitations": "Schreibweise Gräfe/Graeve, Rolle, Betriebszeit und Zuordnung zum Gebäude Boberger Furtweg 1 offen. Keine Verbindung zum Hotel Boberger Höhe an der Lohbrügger Landstraße 168."
   }
 ]

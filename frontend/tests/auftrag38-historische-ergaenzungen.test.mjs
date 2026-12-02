@@ -15,7 +15,7 @@ test('Auftrag 38 ergänzt Bestandsorte ohne IDs zu duplizieren oder Bildbestand 
   assert.equal(new Set(places.map(({ id }) => id)).size, places.length);
   assert.equal(media.length, 85);
   assert.deepEqual(media.flatMap(({ numbers }) => numbers).sort(), Array.from({ length: 88 }, (_, i) => `B${String(i + 1).padStart(3, '0')}`));
-  assert.equal(sources.length, 62);
+  assert.equal(sources.length, 69);
   for (const id of ['my-life', 'rainbow', 'mister-x', 'time', 'bei-eleonore', 'la-casa', 'parlament', 'rastro', 'toepferkrug', 'eckermann', 'destille', 'korfu', 'sander-krug', 'sander-treff', 'rappolt-stuebchen', 'frische-quelle', 'gerstenkrug', 'gaststaette-wrobel', 'zum-glueckshaus', 'bahnhofsklause', 'kleckersdorf', 'lauenburger-hof', 'die-13', 'eldorado', 'tasso', 'bahnhofsklause', 'kleckersdorf', 'bei-alex']) {
     assert(byId.has(id), `preserved ${id}`);
   }
@@ -67,7 +67,7 @@ test('Auftrag 38.1 ergänzt Anker-Quellen, bestätigt die vier Sander-Betriebe u
   assert.match(loma.socialFunction, /Wochenmarkts/);
 });
 
-test('Neue Ortsangaben bleiben nachvollziehbar, ungeprüfte Zeitzeugenaussagen werden nicht als Quellen ausgegeben', () => {
+test('Auftrag-38-Ortsangaben bleiben nachvollziehbar; Facebook-Erinnerungen bleiben getrennt vom Quellenregister', () => {
   const ids = ['my-life', 'rainbow', 'mister-x', 'time', 'bei-eleonore', 'la-casa', 'parlament', 'rastro', 'toepferkrug', 'eckermann', 'destille', 'korfu', 'sander-krug', 'sander-treff', 'rappolt-stuebchen', 'frische-quelle', 'gerstenkrug', 'gaststaette-wrobel', 'zum-glueckshaus', 'bahnhofsklause', 'kleckersdorf', 'nikos-treff-historischer-hinweis', 'weinstube-90-bacchus', 'tante-emma-nagel', 'zum-briefkasten-rappoltweg'];
   for (const id of ids) {
     const place = byId.get(id);
