@@ -706,5 +706,41 @@
     "verificationStatus": "researched",
     "limitations": "Kontext, kein My-Life-Adressbeleg.",
     "imageRights": "Textquelle; daraus werden keine Bildrechte abgeleitet."
+  },
+  {
+    "id": "bz-anker-1908-12-20",
+    "publisher": "Bergedorfer Zeitung / Digitalisat: Staats- und Universitätsbibliothek Hamburg",
+    "title": "Bergedorfer Zeitung, 20. Dezember 1908",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19081220/PDF/PPN1012344304_19081220.pdf#page=12",
+    "locator": "S. 12 / Zeitungstitelseite; Anzeige „Gastwirtschaft Zum Anker“, Serrahnstraße 9",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "researched",
+    "limitations": "Die Anzeige belegt die historische Bezeichnung und Adresse sowie eine Veranstaltungsankündigung; sie belegt nicht den tatsächlichen Ablauf oder eine durchgehende Betriebszeit. OCR-Lesung einzelner Namenszeilen ist unsicher.",
+    "imageRights": "Digitalisat und Rechtehinweis der SUB Hamburg beachten; aus dem Quellenverweis werden keine Rechte an Zeitungsausschnitten oder Abbildungen abgeleitet."
+  },
+  {
+    "id": "bz-anker-1909-12-28",
+    "publisher": "Bergedorfer Zeitung / Digitalisat: Staats- und Universitätsbibliothek Hamburg",
+    "title": "Bergedorfer Zeitung, 28. Dezember 1909",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19091228/PDF/PPN1012344304_19091228.pdf#page=3",
+    "locator": "Zeitungsseite 3, Meldung „Grundstücksverkauf“: Gasthof zum Anker, Serrahnstraße; Verkauf an Musiker Witthoefft in Sande",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "researched",
+    "limitations": "Belegt den berichteten Grundstücksverkauf und die Bezeichnung Gasthof zum Anker; keine vollständige Eigentums- oder Betreiberchronologie.",
+    "imageRights": "Digitalisat und Rechtehinweis der SUB Hamburg beachten; aus dem Quellenverweis werden keine Rechte an Zeitungsausschnitten oder Abbildungen abgeleitet."
+  },
+  {
+    "id": "bz-anker-1912-07-14",
+    "publisher": "Bergedorfer Zeitung / Digitalisat: Staats- und Universitätsbibliothek Hamburg",
+    "title": "Bergedorfer Zeitung, 14. Juli 1912",
+    "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19120714/PDF/PPN1012344304_19120714.pdf#page=9",
+    "locator": "Zeitungsseite 9, Anzeige „Konzerthaus zum Anker“ mit angekündigtem Künstlerkonzert",
+    "type": "historical-or-official-source",
+    "checked": "2026-12-02",
+    "verificationStatus": "researched",
+    "limitations": "Die Anzeige belegt die Ankündigung eines Künstlerkonzerts mit Klavier, Harmonium, Cello und Geige; nicht den tatsächlichen Ablauf oder einzelne Künstlerauftritte.",
+    "imageRights": "Digitalisat und Rechtehinweis der SUB Hamburg beachten; aus dem Quellenverweis werden keine Rechte an Zeitungsausschnitten oder Abbildungen abgeleitet."
   }
 ]
