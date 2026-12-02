@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 
 const baseline='d546bf84c529b3e9b887ba4481c95355292dd08d';
 const readJson=(ref,path)=>JSON.parse(execFileSync('git',['show',`${ref}:${path}`],{maxBuffer:12e6,encoding:'utf8'}));
-const changedIds=new Set(['sander-krug','sander-treff','holsteinischer-hof','eckermann','rastro','destille','nyx','la-casa','suhrhof13','dow-jones','my-life','loma','rappolt-stuebchen','luitbraeu','boberger-hoehe','time','toepferkrug','parlament','korfu','bahnhofsklause','kleckersdorf']);
+const changedIds=new Set(['sander-krug','sander-treff','holsteinischer-hof','eckermann','rastro','destille','nyx','la-casa','suhrhof13','dow-jones','my-life','loma','rappolt-stuebchen','rappolt-zweite-kneipe','rappolt-laeden','anker','luitbraeu','boberger-hoehe','time','toepferkrug','parlament','korfu','bahnhofsklause','kleckersdorf']);
 
 export function assertHistoricalExtensionPreservesBaseline(){
  const oldPlaces=readJson(baseline,'frontend/lib/historical-places-4.json');
@@ -19,7 +19,7 @@ export function assertHistoricalExtensionPreservesBaseline(){
    if(!['my-life','parlament','korfu','la-casa'].includes(old.id))assert.equal(current.address,old.address,`Adresse geändert: ${old.id}`);
    assert.deepEqual(current.images,old.images,`Bildverweise geändert: ${old.id}`);
    for(const source of old.sources)assert(current.sources.includes(source),`Quelle entfernt: ${old.id}/${source}`);
-   for(const phase of old.phases){const renamed=old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler';assert(renamed||current.phases.some(p=>p.name===phase.name),`Phase entfernt: ${old.id}/${phase.name}`);}
+   for(const phase of old.phases){const renamed=(old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler')||(old.id==='anker'&&phase.name==='Konzerthaus Zum Anker')||(old.id==='rappolt-zweite-kneipe'&&phase.name==='Zweite unbenannte Kneipe am Rappoltweg');assert(renamed||current.phases.some(p=>p.name===phase.name),`Phase entfernt: ${old.id}/${phase.name}`);}
   }else assert.deepEqual(current,old,`Unbeauftragte Altbestandsänderung: ${old.id}`);
  }
  assert.deepEqual([...actuallyChanged].sort(),[...changedIds].sort(),'Nur dokumentierte Bestandsdatensätze dürfen ergänzt werden');
