@@ -72,7 +72,7 @@ test('Kategorie-Overlays gruppieren Punkte, ohne Einträge mit identischer Posit
  const clusters=clusterPoints(rows,p=>({x:p.lon*10000,y:p.lat*10000}),36);assert.equal(clusters.reduce((n,c)=>n+c.entries.length,0),3);
 });
 test('Historische Sammlung wird direkt verlinkt; ungeoreferenzierte Einträge erhalten keine erfundenen Kartenpunkte',()=>{
- assert.equal(historicalPlaces.length,147);assert.equal(historicalPlaces.filter(p=>p.coordinates).length,0);
+ assert.equal(historicalPlaces.length,149);assert.equal(historicalPlaces.filter(p=>p.coordinates).length,0);
  const s=readFileSync(new URL('../app/history-map.tsx',import.meta.url),'utf8');assert(s.includes('#einsamkeit/stadtteile/t10-6'));assert(s.includes('ohne belegten Standort keine historische Kartenmarkierung'));
 });
 test('Infrastrukturdatei wird erst nach Geschichtskartenfreigabe geladen und Kategorien sind nur dort schaltbar',()=>{

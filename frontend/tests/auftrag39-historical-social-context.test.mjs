@@ -8,7 +8,7 @@ const points=JSON.parse(readFileSync('lib/historical-map-points-1.json','utf8'))
 const byId=new Map(places.map(p=>[p.id,p]));
 const sourceById=new Map(sources.map(s=>[s.id,s]));
 test('Arbeitsauftrag 39 erweitert die vorhandenen Orte ohne IDs, Bilder oder Marker zu vervielfachen',()=>{
- assert.equal(places.length,147);assert.equal(new Set(places.map(p=>p.id)).size,147);
+ assert.equal(places.length,149);assert.equal(new Set(places.map(p=>p.id)).size,149);
  assert.equal(media.length,85);assert.equal(media.flatMap(m=>m.numbers).length,88);
  assert.equal(new Set(sources.map(s=>s.id)).size,sources.length);
  for(const p of places){for(const id of [...p.sources,...p.phases.flatMap(x=>x.sources||[])])assert(sourceById.has(id),p.id+': '+id);}
@@ -77,7 +77,7 @@ test('Wohnnutzung am Weidenbaumsweg bleibt als nicht bestätigte Aussage von And
  assert.equal(w.recordType,'unlocalized_lead');assert.equal(w.coordinates,null);
 });
 test('Nachtrag 39.1 erhält IDs, Medienobjekte, Bildnummern und Kartenpunkte',()=>{
- assert.equal(places.length,147);assert.equal(new Set(places.map(p=>p.id)).size,147);
+ assert.equal(places.length,149);assert.equal(new Set(places.map(p=>p.id)).size,149);
  assert.equal(media.length,85);assert.equal(media.flatMap(m=>m.numbers).length,88);
  assert.equal(points.length,21);
 });

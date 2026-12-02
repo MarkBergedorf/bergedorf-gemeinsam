@@ -781,10 +781,11 @@
       {
         "name": "Die 13 / Billard-Treff 13",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Zeitungsartikel 2013 über Schließung nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis.",
+        "statement": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Zeitungsartikel 2013 über Schließung nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis. Mathias Kähler bestätigt ergänzend aus Erinnerung die Lage im Köhnckeweg; Hausnummer und Betriebsdetails stützt der Branchenflyer 2003.",
         "status": "teilweise_belegt",
         "sources": [
-          "dehoga2003"
+          "dehoga2003",
+          "zeitzeuge-mathias-kaehler-auftrag41"
         ]
       }
     ],
@@ -793,7 +794,8 @@
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
     "sources": [
-      "dehoga2003"
+      "dehoga2003",
+      "zeitzeuge-mathias-kaehler-auftrag41"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
@@ -1396,7 +1398,7 @@
       {
         "name": "La Mirage / Schniedewind / BeLaMi",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Erinnerte Namensfolge an einem Standort: La Mirage etwa 1989/90–1992, danach Schniedewind und BeLaMi. Anschrift und Wechseljahre nicht bestätigt; nicht drei Schließungen zählen.",
+        "statement": "Erinnerte Namensfolge an einem Standort: La Mirage etwa 1989/90–1992, danach Schniedewind und BeLaMi. Anschrift und Wechseljahre nicht bestätigt; nicht drei Schließungen zählen. Martina Diedrich erinnert Karsten Schniedewind als Betreiber des Schniedewind und zugleich als Beteiligten am Hasenhof; die Betreiberverbindung ist nicht unabhängig bestätigt.",
         "status": "erinnerung",
         "sources": []
       }
@@ -1405,11 +1407,18 @@
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-martina-diedrich-auftrag41"
+    ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "schuetzenhof",
+        "relation": "Martina Diedrich erinnert Karsten Schniedewind als Beteiligten am Hasenhof und als Betreiber des Schniedewind. Die Betreiberverbindung ist nicht unabhängig bestätigt und belegt keine Standortidentität oder Namensfolge zwischen den Datensätzen."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -2041,28 +2050,44 @@
     "phases": [
       {
         "name": "Parlament",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Früherer Kneipenname erinnert; Anschrift, Zeit und Betreiber offen.",
+        "period": "Zeitraum offen; keine Jahreszahlen übermittelt.",
+        "statement": "Martina Diedrich erinnert das Parlament als Bar und Diskothek an der Bergedorfer Schloßstraße 15. Betreiber und Betriebsjahre sind nicht unabhängig bestätigt; Einzelheiten zur erinnerten Abfolge mit Double Dutch und Fidelio folgen in der nachstehenden Phase.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-martina-diedrich-auftrag41",
+          "zeitzeuge-mathias-zaum-auftrag41"
+        ]
       },
       {
-        "name": "Fidelio → Parlament → Double Dutch",
-        "period": "Betriebsjahre offen",
-        "statement": "Martina Diedrich erinnert diese Abfolge an Bergedorfer Schloßstraße 15. Die drei Namen werden als mögliche Betriebsphasen eines gemeinsamen Standorts geführt, nicht als drei bestätigte Einzeladressen. Mathias Zaum nannte Frank Blin als möglichen Betreiber des Parlaments, ausdrücklich ungesichert. Ein gemeinsamer Kartenpunkt bleibt bis zur unabhängigen Gebäudeprüfung aus.",
+        "name": "Parlament → Double Dutch → Fidelio",
+        "period": "Betriebsjahre offen; keine Jahreszahlen übermittelt.",
+        "statement": "Martina Diedrich korrigiert ihre frühere Erinnerung ausdrücklich zu Parlament → Double Dutch → Fidelio an der Bergedorfer Schloßstraße 15. Das Parlament war nach ihrer Erinnerung eine Bar und Diskothek, geführt von einem türkischen Gastronomen; Double Dutch eine Kneipe mit Tanzveranstaltungen; Fidelio zog erst danach in die Räumlichkeiten ein. Sämtliche Angaben sind Erinnerungen ohne Gewähr, konkrete Jahre fehlen. Mathias Zaum nannte Frank Blin als möglichen Betreiber des Parlaments; dieser Hinweis bleibt ungesichert und klärt die Betreiberfrage nicht. Die Reihenfolge benennt erinnerte Nutzungsphasen und bestätigt keine voneinander unabhängigen Adressen oder Gebäudeidentität.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-martina-diedrich-auftrag41",
+          "zeitzeuge-mathias-zaum-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Früherer Kneipenname erinnert; Anschrift, Zeit und Betreiber offen. Eine neue Erinnerung nennt Fidelio, Parlament und Double Dutch als Standortfolge an der Bergedorfer Schloßstraße 15; Phasen und Betreiber bleiben ungeprüft.",
+    "socialFunction": "Zeitzeugenaussage erinnert Parlament als Bar und Diskothek, Double Dutch als Kneipe mit Tanzveranstaltungen und danach Fidelio in den Räumlichkeiten. Die Korrektur von Martina Diedrich lautet Parlament → Double Dutch → Fidelio; sie nennt keine gesicherten Jahreszahlen und macht ihre Erinnerung ohne Gewähr. Frank Blin bleibt ein ungesicherter möglicher Betreiberhinweis von Mathias Zaum.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
-    "sources": [],
-    "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+    "sources": [
+      "zeitzeuge-martina-diedrich-auftrag41",
+      "zeitzeuge-mathias-zaum-auftrag41"
     ],
-    "related": [],
+    "openQuestions": [
+      "Reihenfolge und Betriebsjahre der erinnerte Phasen anhand datierter Quellen prüfen.",
+      "Betreiber des Parlaments klären; Frank Blin bleibt unbestätigter Hinweis, Martina Diedrichs Erinnerung nennt keine abschließende Betreiberidentität.",
+      "Räumliche Abgrenzung zu anderen Lokalen nur mit unabhängigen Gebäude- oder Adressbelegen vornehmen."
+    ],
+    "related": [
+      {
+        "id": "schuetzenhof",
+        "relation": "Martina Diedrich erinnert, dass dieselben Personen nach dem Double Dutch auch den Hasenhof betrieben. Die beteiligte Gruppe ist nicht vollständig benannt; dies begründet keine gemeinsame Standortidentität oder einen belegten Übergang des Betriebs."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -2093,7 +2118,9 @@
   {
     "id": "my-life",
     "name": "My Life",
-    "aliases": [],
+    "aliases": [
+      "Yachia (ungeklärte Schreibvariante)"
+    ],
     "address": "Vierlandenstraße, Bergedorf; Ladenzeile gegenüber damaligem Hotel (Hausnummer offen; ältere Lohbrügger-Landstraße-Zuordnung widersprüchlich)",
     "district": "Bergedorf",
     "kind": "Gaststätte",
@@ -2112,31 +2139,53 @@
       {
         "name": "My Life – Vierlandenstraße und Wirtserinnerung",
         "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
-        "statement": "Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten.",
+        "statement": "Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine erinnert den Beginn Anfang der 1990er-Jahre nach Rainbow, die andere den Standort anhand einer Außenaufnahme. „My Life/Disco-Bar“ belegt den Lokalnamen, nicht Hausnummer oder Jahr. Diese Chronologie widerspricht Sonja Wendts zusätzlicher Angabe „ca. 1982/83–88?“; beide Angaben bleiben als unterschiedliche Erinnerungen erhalten, ohne sie zu einer gesicherten Folge zu verbinden. Tanja Oerding nennt Rainer Rohloff als letzten Wirt; unabhängig bestätigt ist dies nicht. Die frühere Lohbrügger-Landstraße-Angabe bleibt als abweichender Altbestand dokumentiert.",
         "status": "erinnerung",
         "sources": [
-          "hotel-holzhude"
+          "hotel-holzhude",
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41",
+          "zeitzeuge-tanja-oerding-auftrag41"
         ]
       },
       {
         "name": "My Life – Betreiber- und Zeitzeugenhinweis aus Arbeitsauftrag 38",
-        "period": "Anfang der 1990er ungefähr; Eröffnungs-, Übergabe- und Schließungsdatum offen",
-        "statement": "Mehrere übermittelte Erinnerungen nennen Yachja beziehungsweise Yachia als Betreiber zu Beginn; derselbe Betreiber soll zuvor das Rainbow geführt haben. Tanja Oerding nennt Rainer Rohloff als letzten Wirt; Sonja Wendt bestätigt Yachja zu Beginn. Schreibweise, vollständiger Name und Betriebsdaten sind nicht unabhängig bestätigt. Frühere Hausnummernangabe an der Lohbrügger Landstraße bleibt als abweichender Altbestand dokumentiert.",
+        "period": "Widersprüchliche Erinnerungsangaben: ca. 1982/83–1988? beziehungsweise Anfang der 1990er-Jahre; Bezug auf Eröffnung, Übergabe oder Betriebszeit nicht eindeutig.",
+        "statement": "Sonja Wendt nennt Yachja Ergün als Betreiber zu Beginn; Heinz Gauger bestätigt den Nachnamen Ergün. Tanja Oerding erinnert Rainer Rohloff als letzten Wirt. Sonja Wendt nennt „ca. 1982/83–88?“; die Angabe steht im Widerspruch zur Erinnerung eines Beginns Anfang der 1990er-Jahre nach der Schließung des Rainbow. Es ist nicht geklärt, ob die Jahresangabe den Beginn, Übergang oder eine Betriebsphase meint. Der Name Yachia bleibt ungeklärte Schreibvariante; Betreiberrollen und Jahre sind nicht durch Geschäftsunterlagen bestätigt.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41",
+          "zeitzeuge-tanja-oerding-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen. Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten. Neue Erinnerungen nennen Yachja/Yachia zu Beginn und Rainer Rohloff als letzten Wirt; beide Zuordnungen bleiben unbestätigt.",
+    "socialFunction": "Zeitzeuginnen erinnern zahlreiche Stammgäste und regelmäßige Karaoke-Abende. Sonja Wendt berichtet, dass sich das Konzept beim Betreiberwechsel nicht wesentlich verändert habe; vergleichbare Veranstaltungen habe es auch im Time und Mister X gegeben. Yachja Ergün wird als früher Betreiber und Rainer Rohloff als letzter Wirt erinnert; diese Rollen sind nicht unabhängig bestätigt. Für den Beginn/Betriebszeitraum stehen „ca. 1982/83–88?“ und Anfang der 1990er-Jahre nach Rainbow widersprüchlich nebeneinander.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
     "sources": [
-      "hotel-holzhude"
+      "hotel-holzhude",
+      "zeitzeuge-sonja-wendt-auftrag41",
+      "zeitzeuge-heinz-gauger-auftrag41",
+      "zeitzeuge-tanja-oerding-auftrag41"
     ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Widersprüchliche Angaben „ca. 1982/83–88?“ und Anfang der 1990er-Jahre zeitlich auflösen; offen ist, auf welche Betriebs- oder Übergabejahre sich die frühere Angabe bezieht.",
+      "Betreiberrollen von Yachja Ergün und Rainer Rohloff sowie die Schreibvariante Yachia unabhängig prüfen.",
+      "Hausnummer in der Vierlandenstraße und abweichende Lohbrügger-Landstraße-Angabe mit historischen Verzeichnissen abgleichen.",
+      "Mögliche zeitliche Folge Rainbow → My Life anhand datierter Belege klären."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "mister-x",
+        "relation": "Sonja Wendt erinnert denselben Betreiber Yachja Ergün und ähnliche Karaoke-Angebote; gemeinsame Adresse und gesicherte zeitliche Betriebsfolge sind nicht belegt."
+      },
+      {
+        "id": "rainbow",
+        "relation": "Sonja Wendt erinnert Yachja Ergün als Betreiber beider Lokale und einen möglichen Übergang; die Jahresangaben widersprechen sich. Keine bestätigte Standort- oder Betriebsnachfolge."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -2509,31 +2558,43 @@
       },
       {
         "name": "Udos Stübchen – Namenshinweis",
-        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
-        "statement": "Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; heutiger Lokalname, widersprüchliche Hausnummern 1/11 und möglicher Zusammenhang mit Bei Michael ungeklärt.",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert; weitere Reaktion erinnert etwa Mitte der 1980er-Jahre.",
+        "statement": "Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; eine weitere, nicht näher bezeichnete Facebook-Reaktion erinnert das Lokal ungefähr für die Mitte der 1980er-Jahre. Die widersprüchlichen Hausnummern 1 und 11 sowie ein möglicher Zusammenhang mit Bei Michael bleiben offen. Ein Umzug von Udo 70 im Reetwerder ist nicht nachgewiesen.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-unbekannt-udos-stuebchen-auftrag41"
+        ]
       },
       {
         "name": "Stübchen – Namensbestätigung",
         "period": "Zeitraum offen",
         "statement": "Rainer Tiedemann benennt eines der zwei Lokale als „Stübchen“. Verbindung zu Udos Stübchen, Nummer 1 oder 11, Keller und Dart bleiben mit den vorhandenen Erinnerungen abzugleichen.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft. B002 nennt Zum Stübchen, Rappoltweg 11; eine amtliche Liste von 2013 nennt Stübchen, Rappoltweg 1. Rainer Tiedemann benennt die zwei Lokale im ehemaligen Einkaufszentrum als „Zum Briefkasten“ und „Stübchen“. Die frühere unbenannte Recherche-ID wird wahrscheinlich dem Briefkasten zugeordnet und nicht als dritte Gaststätte gezählt. Räumliche Identität und Hausnummern bleiben offen.",
+    "socialFunction": "Überlieferte Erinnerungen nennen einen Dartkeller und eine Fußballmannschaft. Eine weitere, nicht näher bezeichnete Reaktion ordnet Udos Stübchen ungefähr der Mitte der 1980er-Jahre zu. B002 nennt Zum Stübchen, Rappoltweg 11; eine amtliche Liste 2013 nennt Stübchen, Rappoltweg 1. Rainer Tiedemann benennt die zwei Lokale des ehemaligen Einkaufszentrums als Zum Briefkasten und Stübchen. Die frühere unbenannte ID wird wahrscheinlich Zum Briefkasten zugeordnet und wird nicht als dritte Gaststätte gezählt. Räumliche Identität und Verbindung zu Udo 70 bleiben offen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-sonja-wendt-auftrag41",
+      "zeitzeuge-unbekannt-udos-stuebchen-auftrag41"
+    ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
+      "Mögliche Verbindung zwischen Udo 70 im Reetwerder und Udos Stübchen am Rappoltweg prüfen; Umzug oder gleiche Betreiberperson nicht voraussetzen."
     ],
     "related": [
       {
         "id": "zum-briefkasten-rappoltweg",
         "relation": "Rainer Tiedemann benennt die zwei Lokale als Zum Briefkasten und Stübchen; die frühere unbenannte Recherche-ID dürfte Zum Briefkasten entsprechen. Keine dritte Gaststätte belegt."
+      },
+      {
+        "id": "udo-70",
+        "relation": "Offene Recherchefrage: Die Namen Udo 70 und Udos Stübchen legen einen möglichen Zusammenhang nahe; eine gemeinsame Betreiberperson, ein Umzug oder eine Standortfolge sind nicht belegt."
       }
     ],
     "checked": "2026-11-12",
@@ -3350,6 +3411,15 @@
         "sources": [
           "loh-schuetzenhof"
         ]
+      },
+      {
+        "name": "Schloss Hasenhof – Betreiberverbindung laut Erinnerung",
+        "period": "Zeitraum offen.",
+        "statement": "Martina Diedrich erinnert, dass die Personen, die das Double Dutch betrieben, anschließend auch den Hasenhof betrieben hätten. Karsten Schniedewind sei am Hasenhof beteiligt gewesen. Betreibergruppe, Zeitraum und konkrete Rolle sind nicht unabhängig bestätigt; keine gemeinsame Standortidentität mit Double Dutch wird behauptet.",
+        "status": "Zeitzeugenaussage; nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-martina-diedrich-auftrag41"
+        ]
       }
     ],
     "socialFunction": "Stadtteilverein: Eröffnung am 16. Dezember 1900 durch Ernst Vögt; Ausflugslokal mit Aussichtsturm, Schießstand, Saal und Kaffeegarten. Ramm ab 1930. Schloss Hasenhof und heutige Rindock’s-Nutzung mit dieser Quelle nicht bestätigt.",
@@ -3359,12 +3429,22 @@
       "B002"
     ],
     "sources": [
-      "loh-schuetzenhof"
+      "loh-schuetzenhof",
+      "zeitzeuge-martina-diedrich-auftrag41"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "parlament",
+        "relation": "Martina Diedrich erinnert, dass dieselben Personen nach dem Double Dutch auch den Hasenhof betrieben. Die beteiligte Gruppe ist nicht vollständig benannt; dies begründet keine gemeinsame Standortidentität oder einen belegten Übergang des Betriebs."
+      },
+      {
+        "id": "belami",
+        "relation": "Martina Diedrich erinnert Karsten Schniedewind als Beteiligten am Hasenhof und als Betreiber des Schniedewind. Die Betreiberverbindung ist nicht unabhängig bestätigt und belegt keine Standortidentität oder Namensfolge zwischen den Datensätzen."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -3521,22 +3601,37 @@
       {
         "name": "Time – ergänzender Betreiberhinweis aus Arbeitsauftrag 38",
         "period": "Zeitraum offen",
-        "statement": "Sonja Wendt nennt Heinz Gauger als Betreiber. Personenzuordnung, genaue Hausnummer einschließlich Suffix und Betreiberzeitraum sind nicht unabhängig bestätigt. Time out und Mendel-Stube bleiben getrennte Einträge.",
+        "statement": "Sonja Wendt nennt Heinz Gauger als Betreiber und erinnert Karaoke-Veranstaltungen. Sie verortet das Time räumlich nahe Mister X und dem Parkplatz des Einkaufszentrums. Personenzuordnung, genaue Hausnummer einschließlich Suffix und Betreiberzeitraum sind nicht unabhängig bestätigt. Time out, Mendel-Stube, Mister X und Miami Beach bleiben eigenständige Einträge; räumliche Nähe begründet keine Lokalidentität oder Nachfolge.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt. Eine weitere Zeitzeugenaussage nennt Heinz Gauger als Betreiber; die Zuordnung ist ungeprüft.",
+    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Sonja Wendt erinnert Heinz Gauger als Betreiber und Karaoke als Veranstaltungsangebot. Die räumliche Nähe zu Mister X und dem Einkaufszentrum ist eine Zeitzeugenaussage. Das heutige time out, die Mendel-Stube, Mister X und Miami Beach bleiben getrennte Einträge.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
       "B002"
     ],
-    "sources": [],
-    "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+    "sources": [
+      "zeitzeuge-sonja-wendt-auftrag41"
     ],
-    "related": [],
+    "openQuestions": [
+      "Betriebsjahre und Betreiberrolle Heinz Gaugers anhand datierter Originalquellen prüfen.",
+      "Hausnummer einschließlich möglichem Suffix und räumliche Lage zu Mister X/Miami Beach prüfen.",
+      "Time, Time out, Mendel-Stube, Mister X und Miami Beach nicht ohne weitere Belege gleichsetzen."
+    ],
+    "related": [
+      {
+        "id": "mister-x",
+        "relation": "Sonja Wendt verortet die Lokale räumlich nahe beieinander und erinnert Karaoke bei beiden; dies belegt weder eine gemeinsame Adresse noch Lokalidentität oder Nachfolge."
+      },
+      {
+        "id": "miami-beach",
+        "relation": "Sonja Wendt beschreibt eine räumliche Nähe zum Miami Beach; daraus folgt keine Lokalidentität oder Betriebsnachfolge."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -6956,7 +7051,8 @@
     "id": "rainbow",
     "name": "Rainbow",
     "aliases": [
-      "Diskothek Rainbow"
+      "Diskothek Rainbow",
+      "Yachia (ungeklärte Schreibvariante)"
     ],
     "address": "Bergedorf-West; historische Aldi-Nähe erinnert, exakte Adresse offen",
     "district": "Bergedorf-West",
@@ -6968,31 +7064,46 @@
     "phases": [
       {
         "name": "Rainbow",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Zeitzeugin erinnert Rainbow in Bergedorf-West mit Eingang zu den Bahnschienen. Betreiberperson und Namensform sind nicht unabhängig geklärt; eine Schließung etwa Ende der 1980er-/Anfang der 1990er-Jahre wird erinnert. Eine Eröffnung von My Life danach ist keine bestätigte Standort-/Betreiberkette.",
+        "period": "1980er- und möglicherweise 1990er-Jahre; Schließung Ende der 1980er-/Anfang der 1990er-Jahre nur ungefähr erinnert.",
+        "statement": "Zeitzeugin erinnert Rainbow in Bergedorf-West im Bereich des späteren Aldi-Marktes; der Eingang habe auf der Seite der Bahnschienen gelegen. Die Betriebszeit wird in die 1980er- und möglicherweise 1990er-Jahre eingeordnet. Eine Schließung Ende der 1980er-/Anfang der 1990er-Jahre bleibt ungefähr erinnert. Yachja Ergün wird von Sonja Wendt genannt und von Heinz Gauger hinsichtlich des Nachnamens bestätigt; historische Geschäftsunterlagen bestätigen die Betreiberrolle nicht. Die chronologische Verbindung zum My Life bleibt wegen widersprüchlicher Jahresangaben offen.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41"
+        ]
       },
       {
         "name": "Rainbow – Betreiber- und Chronologiehinweis aus Arbeitsauftrag 38",
         "period": "Schließung vermutlich Ende der 1980er/Anfang der 1990er; nicht unabhängig datiert",
-        "statement": "Ergänzende Zeitzeugenaussagen nennen Yachja/Yachia als Betreiber und erinnern, dass anschließend My Life eröffnet wurde. Identität, Schreibweise, Betriebsfolge und Schließungszeit bleiben ungeprüft; die Aldi-Nähe ist eine zeitbezogene Gebietserinnerung, keine historische Adresse.",
+        "statement": "Ergänzende Zeitzeugenaussagen nennen Yachja Ergün als Betreiber. Die abweichende Schreibweise Yachia bleibt als ungeklärte Suchvariante erhalten. Aldi-Nähe und Eingang zur Bahnseite sind zeitbezogene Gebietserinnerungen, keine genaue Adresse oder kartierbare Position.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Als Diskothek erinnerter Begegnungsort; Besuche und Betriebszeit sind nicht unabhängig belegt. Zusätzliche Erinnerung nennt Yachja/Yachia als Betreiber und eine spätere Eröffnung des My Life; die Folge ist nicht unabhängig bestätigt.",
+    "socialFunction": "Als Diskothek erinnerter Begegnungsort; Betriebszeit und Betreiberrolle sind nicht durch historische Geschäftsunterlagen unabhängig belegt. Sonja Wendt nennt Yachja Ergün als Betreiber; Heinz Gauger bestätigt die Schreibweise Ergün, nicht jedoch unabhängig die Betriebsrolle. Der Eingang lag nach Erinnerung auf der Seite der Bahnschienen. Eine spätere Eröffnung des My Life ist nicht als gesicherte Betriebsfolge belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-sonja-wendt-auftrag41",
+      "zeitzeuge-heinz-gauger-auftrag41"
+    ],
     "openQuestions": [
-      "Heutige Aldi-Adresse nicht auf historische Lokaladresse übertragen."
+      "Genaue historische Adresse und Eingangslage anhand datierter Karten oder anderer Originalquellen prüfen.",
+      "Betriebszeit und Betreiberrolle Yachja Ergüns unabhängig bestätigen.",
+      "Widersprüchliche Chronologie und mögliche Nachfolge zum My Life klären; keine ungeprüfte Zeitfolge festschreiben."
     ],
     "related": [
       {
         "id": "my-life",
-        "relation": "Zeitzeugin erinnert spätere Eröffnung durch dieselbe Person; Standortfolge nicht bestätigt."
+        "relation": "Sonja Wendt erinnert Yachja Ergün als Betreiber beider Lokale und einen möglichen zeitlichen Übergang; die Betriebsjahre widersprechen sich. Keine bestätigte gemeinsame Adresse oder gesicherte Nachfolge."
+      },
+      {
+        "id": "mister-x",
+        "relation": "Zeitzeugenaussage nennt denselben erinnerten Betreiber Yachja Ergün; eine gemeinsame Adresse, zeitliche Folge oder Lokalidentität ist nicht belegt."
       }
     ],
     "checked": "2026-11-30",
@@ -7784,10 +7895,12 @@
   {
     "id": "mister-x",
     "name": "Mister X",
-    "aliases": [],
-    "address": "Mendelstraße, Hausnummer offen",
+    "aliases": [
+      "Yachia (ungeklärte Schreibvariante)"
+    ],
+    "address": "Mendelstraße, Lohbrügge; auf Höhe des Parkplatzes des Einkaufszentrums, im Bereich des Weges zum Time (Zeitzeugenaussage; Hausnummer offen)",
     "district": "Lohbrügge",
-    "kind": "Lokal, Typ ungeklärt",
+    "kind": "Lokal; genaue Art nicht unabhängig geklärt",
     "recordType": "unlocalized_lead",
     "evidenceLevel": "eyewitness",
     "geolocationStatus": "area_only",
@@ -7796,39 +7909,53 @@
       {
         "name": "Mister X",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Zeitzeugin erinnert Mister X in der Mendelstraße. Lokaltyp, Hausnummer, Zeitraum und Betreiber sind ungeklärt; der Betreibername aus dem privaten Hinweis wird hier nicht wiedergegeben. Keine Zuordnung zu Time oder Mendel-Stube allein wegen der Straße.",
+        "statement": "Sonja Wendt verortet Mister X in der Mendelstraße auf Höhe des Einkaufszentrumsparkplatzes und in dem Bereich, von dem aus man zum Time gelangte. Yachja Ergün wird als Betreiber erinnert. Karaoke-Veranstaltungen gehörten nach ihrer Erinnerung zum Angebot. Hausnummer, genauer Zeitraum, Lokaltyp und Betreiberrolle sind nicht unabhängig bestätigt; die räumliche Nähe belegt keine gemeinsame Lokalität oder Betriebsnachfolge.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41"
+        ]
       },
       {
         "name": "Mister X – möglicher Betreiberzusammenhang",
         "period": "Zeitraum offen",
-        "statement": "Sonja Wendt nennt Yachja als Betreiber und erinnert einen Zusammenhang mit Rainbow und My Life. Das bleibt ungeprüft; Mister X bleibt ein eigenständiger Recherchehinweis, keine bestätigte gemeinsame Betriebsphase.",
+        "statement": "Sonja Wendt nennt Yachja Ergün als Betreiber und erinnert Verbindungen zu Rainbow und My Life. Heinz Gauger bestätigt die Schreibweise Ergün als Nachnamen, nicht unabhängig die Betreiberrolle. Betreiberbezug, Betriebsfolge und mögliche gemeinsame Betriebszeiten bleiben unbestätigt.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41",
+          "zeitzeuge-heinz-gauger-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "socialFunction": "Zeitzeugin erinnert Mister X als Begegnungsort in der Mendelstraße und Karaoke als Angebot. Die Standortbeschreibung auf Höhe des Einkaufszentrumparkplatzes und nahe dem Weg zum Time erlaubt keine genaue Hausnummer. Yachja Ergün wird als Betreiber erinnert; Rainbow und My Life sind über Betreibererinnerungen verknüpft, nicht über gemeinsame Adressen oder bestätigte Betriebsfolgen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-sonja-wendt-auftrag41",
+      "zeitzeuge-heinz-gauger-auftrag41"
+    ],
     "openQuestions": [
-      "Mr. X bleibt Suchvariante, nicht gesicherter Alias.",
-      "Yachja/Yachia und mögliche Verbindungen zu Rainbow/My Life anhand unabhängiger Quellen prüfen; Hausnummer und Zeitraum offen."
+      "Mr. X bleibt Erinnerungsname, kein unabhängig bestätigter offizieller Name.",
+      "Hausnummer, Lokaltyp, Betriebszeit und Betreiberrolle unabhängig prüfen.",
+      "Räumliche Nähe zu Time/Miami Beach und mögliche Betreiberverbindungen getrennt von einer Lokalidentität oder Nachfolge prüfen."
     ],
     "related": [
       {
         "id": "rainbow",
-        "relation": "Nur offene Recherchefrage."
+        "relation": "Zeitzeugenaussage nennt denselben erinnerten Betreiber Yachja Ergün; eine gemeinsame Adresse, zeitliche Folge oder Lokalidentität ist nicht belegt."
       },
       {
         "id": "time",
-        "relation": "Gleicher Suchraum, keine gemeinsame Lokalidentität."
+        "relation": "Sonja Wendt verortet die Lokale räumlich nahe beieinander und erinnert Karaoke bei beiden; dies belegt weder eine gemeinsame Adresse noch Lokalidentität oder Nachfolge."
       },
       {
         "id": "my-life",
-        "relation": "Zeitzeugenaussage erinnert einen Zusammenhang; keine bestätigte gemeinsame Betriebsphase oder Betreiberfolge."
+        "relation": "Sonja Wendt erinnert denselben Betreiber Yachja Ergün und ähnliche Karaoke-Angebote; gemeinsame Adresse und gesicherte zeitliche Betriebsfolge sind nicht belegt."
+      },
+      {
+        "id": "miami-beach",
+        "relation": "Sonja Wendt beschreibt räumliche Nähe im selben Einkaufszentrumsumfeld; eine gemeinsame Lokalität oder Betriebsnachfolge ist nicht belegt."
       }
     ],
     "checked": "2026-11-30",
@@ -7852,12 +7979,12 @@
   },
   {
     "id": "bei-eleonore",
-    "name": "Kneipe bei Eleonore",
+    "name": "Kneipe bei Eleonore (Erinnerungsbezeichnung)",
     "aliases": [
       "Bei Eleonore"
     ],
-    "address": "Bergedorf; genaue Anschrift offen",
-    "district": "Bergedorf",
+    "address": "Ehemaliges Einkaufszentrum am Rappoltweg; genaue Räumlichkeit offen",
+    "district": "Lohbrügge",
     "kind": "Gaststätte",
     "recordType": "unlocalized_lead",
     "evidenceLevel": "eyewitness",
@@ -7866,26 +7993,33 @@
     "phases": [
       {
         "name": "Kneipe bei Eleonore",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Informelle Erinnerungsbezeichnung. Die Zahl 13 im Facebook-Listenbezug ist keine Hausnummer. Offizieller Name, Ort, Zeitraum und Verhältnis zu bestehenden Lokalen sind offen.",
+        "period": "1970er-Jahre laut Zeitzeugin; genaue Betriebszeit offen.",
+        "statement": "Sonja Wendt erinnert eine Kneipe im ehemaligen Einkaufszentrum am Rappoltweg, die in den 1970er-Jahren existierte. Eleonore war der Vorname der Wirtin; der offizielle Lokalname ist nicht mehr bekannt. „Kneipe bei Eleonore“ ist eine vorläufige Erinnerungsbezeichnung und kein gesicherter Geschäftsname. Eine Zuordnung zu Zum Briefkasten oder Stübchen ist nicht möglich; die Aussage belegt auch keine dritte gleichzeitig betriebene Gaststätte.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41"
+        ]
       },
       {
         "name": "Kneipe bei Eleonore – Klärung Listennummer",
         "period": "Zeitraum offen",
-        "statement": "Sonja Wendt bezeichnet den Listeneintrag als „Kneipe bei Eleonore“. Die erwähnte Nummer 13 gehört zur nummerierten Ursprungsliste; der Bezug lässt sich ohne diese Liste nicht mit Sicherheit auflösen und ist weder Datenbank-ID noch Hausnummer.",
+        "statement": "Sonja Wendt präzisiert, dass Eleonore der Vorname der Wirtin war und das Lokal im Einkaufszentrum am Rappoltweg lag. Die frühere Nummer 13 war der Listenplatz im übermittelten Facebook-Bezug, keine Hausnummer. Offizieller Name und konkrete Räumlichkeit bleiben offen.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-sonja-wendt-auftrag41"
+        ]
       }
     ],
-    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "socialFunction": "Zeitzeugin erinnert ein Lokal im Einkaufszentrum Rappoltweg in den 1970er-Jahren und eine Wirtin namens Eleonore. Name und genaue Räumlichkeit sind unbekannt. Keine Gleichsetzung mit Zum Briefkasten oder Stübchen und keine Annahme eines dritten gleichzeitig betriebenen Lokals.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-sonja-wendt-auftrag41"
+    ],
     "openQuestions": [
-      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+      "Offiziellen Lokalnamen und konkrete Räumlichkeit im ehemaligen Einkaufszentrum anhand unabhängiger Quellen klären.",
+      "Verhältnis zu den erinnerten Betrieben Zum Briefkasten und Stübchen nur anhand konkreter Standort- und Zeitbelege prüfen; keine dritte Gaststätte voraussetzen."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -8362,6 +8496,118 @@
           1
         ],
         "status": "Arbeitsauftrag 40; beim Hansa-Saal ausschließlich unbestätigter Auftragshinweis"
+      }
+    ]
+  },
+  {
+    "id": "miami-beach",
+    "name": "Miami Beach",
+    "aliases": [
+      "Miami Beach, Mendelstraße"
+    ],
+    "address": "Mendelstraße, neben dem damaligen Aldi (Zeitzeugenaussage; Hausnummer offen)",
+    "district": "Lohbrügge",
+    "kind": "Lokal; genaue Betriebsart nicht unabhängig geklärt",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Miami Beach",
+        "period": "1980er-Jahre laut Bildbeschreibung; nicht unabhängig datiert.",
+        "statement": "Heinz Gauger übermittelte die Beschreibung zu zwei historischen Außenaufnahmen: „80er Jahre – Miami Beach, Bergedorf, Lohbrügge, Mendelstraße (neben Aldi)“. Der Name Miami Beach ist laut Auftrag auf beiden Bildern lesbar. Die Originaldateien wurden mit dem Arbeitsauftrag nicht übertragen. Betreiber, Hausnummer, genaue Lage und Verhältnis zu Mister X oder Time sind offen.",
+        "status": "Zeitzeugen-/Bildhinweis; Originaldateien nicht vorliegend",
+        "sources": [
+          "zeitzeuge-heinz-gauger-auftrag41"
+        ]
+      }
+    ],
+    "socialFunction": "Historischer Lokalhinweis mit zwei beschriebenen Außenaufnahmen. Weitere Aussagen über Angebot oder gesellschaftliche Nutzung liegen nicht vor.",
+    "transition": "Schließung, Umzug oder spätere Nutzung sind nicht belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht geprüft.",
+    "images": [],
+    "sources": [
+      "zeitzeuge-heinz-gauger-auftrag41"
+    ],
+    "openQuestions": [
+      "Hausnummer und genaue historische Lage in der Mendelstraße unabhängig bestimmen.",
+      "Betreiber und Betriebszeit anhand unabhängiger Quellen prüfen.",
+      "Verhältnis zu Mister X und Time klären, ohne räumliche Nähe als Lokalidentität oder Nachfolge zu deuten.",
+      "Originaldateien der Außenaufnahmen 41-01 und 41-02 beschaffen; Datierung, Bildzuordnung und Nutzungsrechte separat prüfen."
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Arbeitsauftrag 41 beschreibt zwei Fotos (interne Kennungen 41-01 „bei Tageslicht“ und 41-02 „bei Dunkelheit“), die nicht als Dateien mit dem Auftrag übertragen wurden. Diese Kennungen sind keine Dateinamen oder B-Bildnummern. Keine Bilder eingebunden, keine Bildnummern vergeben und keine Nutzungsrechte unterstellt.",
+    "related": [
+      {
+        "id": "mister-x",
+        "relation": "Sonja Wendt beschreibt räumliche Nähe im selben Einkaufszentrumsumfeld; eine gemeinsame Lokalität oder Betriebsnachfolge ist nicht belegt."
+      },
+      {
+        "id": "time",
+        "relation": "Sonja Wendt beschreibt eine räumliche Nähe zum Time; daraus folgt keine Lokalidentität oder Betriebsnachfolge."
+      }
+    ],
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag41-zeitzeugen-ergaenzungen.md",
+        "lines": [
+          1
+        ],
+        "status": "Arbeitsauftrag 41; Zeitzeugen- und Bildhinweise, nicht unabhängig bestätigt"
+      }
+    ]
+  },
+  {
+    "id": "udo-70",
+    "name": "Udo 70",
+    "aliases": [],
+    "address": "Reetwerder; Hausnummer unbekannt",
+    "district": "Bergedorf",
+    "kind": "Gaststätte / Lokal (genaue Art ungeklärt)",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Udo 70",
+        "period": "1970er- bis Anfang der 1980er-Jahre; erinnerter Zeitraum.",
+        "statement": "Mathias Kähler erinnert Udo 70 im Reetwerder in den 1970er- und frühen 1980er-Jahren. Eine weitere übermittelte Facebook-Reaktion stützt die Erinnerung an Udo 70 Anfang der 1980er-Jahre. Hausnummer, Betreiber und genauere Betriebsdaten sind unbekannt.",
+        "status": "Zeitzeugenaussagen; nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-mathias-kaehler-auftrag41",
+          "zeitzeuge-quarkbaellchen-auftrag41"
+        ]
+      }
+    ],
+    "socialFunction": "Historischer Recherchehinweis auf eine Gaststätte im Reetwerder. Weitere Angaben zur Nutzung oder gesellschaftlichen Bedeutung liegen bislang nicht vor.",
+    "transition": "Schließung, Umzug oder spätere Nutzung sind nicht belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht geprüft.",
+    "images": [],
+    "sources": [
+      "zeitzeuge-mathias-kaehler-auftrag41",
+      "zeitzeuge-quarkbaellchen-auftrag41"
+    ],
+    "openQuestions": [
+      "Hausnummer, Betreiber und genaue Betriebszeit anhand unabhängiger Quellen klären.",
+      "Mögliche Verbindung zu Udos Stübchen am Rappoltweg prüfen; eine gemeinsame Betreiberidentität oder ein Umzug ist nicht belegt."
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine Bilddateien übermittelt; keine Medienobjekte oder Bildnummern zugeordnet.",
+    "related": [
+      {
+        "id": "rappolt-stuebchen",
+        "relation": "Offene Recherchefrage: Die Namen Udo 70 und Udos Stübchen legen einen möglichen Zusammenhang nahe; eine gemeinsame Betreiberperson, ein Umzug oder eine Standortfolge sind nicht belegt."
+      }
+    ],
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag41-zeitzeugen-ergaenzungen.md",
+        "lines": [
+          1
+        ],
+        "status": "Arbeitsauftrag 41; Zeitzeugenaussagen, nicht unabhängig bestätigt"
       }
     ]
   }
