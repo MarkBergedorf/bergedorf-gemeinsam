@@ -15,7 +15,7 @@ test('Auftrag 38 ergänzt Bestandsorte ohne IDs zu duplizieren oder Bildbestand 
   assert.equal(new Set(places.map(({ id }) => id)).size, places.length);
   assert.equal(media.length, 85);
   assert.deepEqual(media.flatMap(({ numbers }) => numbers).sort(), Array.from({ length: 88 }, (_, i) => `B${String(i + 1).padStart(3, '0')}`));
-  assert.equal(sources.length, 59);
+  assert.equal(sources.length, 62);
   for (const id of ['my-life', 'rainbow', 'mister-x', 'time', 'bei-eleonore', 'la-casa', 'parlament', 'rastro', 'toepferkrug', 'eckermann', 'destille', 'korfu', 'sander-krug', 'sander-treff', 'rappolt-stuebchen', 'frische-quelle', 'gerstenkrug', 'gaststaette-wrobel', 'zum-glueckshaus', 'bahnhofsklause', 'kleckersdorf', 'lauenburger-hof', 'die-13', 'eldorado', 'tasso', 'bahnhofsklause', 'kleckersdorf', 'bei-alex']) {
     assert(byId.has(id), `preserved ${id}`);
   }
@@ -35,6 +35,36 @@ test('Auftrag 38 ergänzt Bestandsorte ohne IDs zu duplizieren oder Bildbestand 
   assert(!points.some(({ id }) => id === 'korfu'));
   assert.equal(points.filter(({ id }) => id === 'weinstube-90-bacchus').length, 1);
   assert.equal(points.length, 21);
+});
+
+test('Auftrag 38.1 verknüpft die frühere Rappoltweg-Recherche mit Zum Briefkasten und erhält die IDs', () => {
+  const second = byId.get('rappolt-zweite-kneipe');
+  const briefkasten = byId.get('zum-briefkasten-rappoltweg');
+  const stuebchen = byId.get('rappolt-stuebchen');
+  assert.equal(second.name.includes('wahrscheinlich Zum Briefkasten'), true);
+  assert(second.related.some(({ id }) => id === briefkasten.id));
+  assert(briefkasten.related.some(({ id }) => id === second.id));
+  assert(stuebchen.related.some(({ id }) => id === briefkasten.id));
+  assert.match(second.socialFunction, /kein dritter Betrieb ist nicht belegt|ein dritter Betrieb ist nicht belegt/i);
+  assert.match(stuebchen.socialFunction, /nicht als dritte Gaststätte gezählt/i);
+});
+
+test('Auftrag 38.1 ergänzt Anker-Quellen, bestätigt die vier Sander-Betriebe und entfernt nicht freigegebene Loma-Details', () => {
+  const anker = byId.get('anker');
+  assert.equal(anker.name, 'Konzerthaus „Zum Anker“');
+  assert.deepEqual(anker.images, ['B082', 'B083', 'B084', 'B085']);
+  for (const id of ['bz-anker-1908-12-20', 'bz-anker-1909-12-28', 'bz-anker-1912-07-14']) {
+    assert(sources.some(({ id: sourceId }) => sourceId === id));
+    assert(anker.sources.includes(id));
+    assert(anker.phases[0].sources.includes(id));
+  }
+  for (const id of ['sander-krug', 'holsteinischer-hof', 'sander-treff', 'loma']) {
+    assert(byId.get(id).sources.includes('kontor-sander'), `${id} links to the verified Roland Sander interview`);
+  }
+  const loma = byId.get('loma');
+  const publicLomaText = JSON.stringify({ statement: loma.phases[1].statement, socialFunction: loma.socialFunction, openQuestions: loma.openQuestions });
+  assert(!/Biergläser|Trinkgeld|ihr Vater|Arbeitszeitraum des Vaters|Toilettenfrau|private Wohnsituation/i.test(publicLomaText));
+  assert.match(loma.socialFunction, /Wochenmarkts/);
 });
 
 test('Neue Ortsangaben bleiben nachvollziehbar, ungeprüfte Zeitzeugenaussagen werden nicht als Quellen ausgegeben', () => {
