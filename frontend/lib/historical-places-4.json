@@ -222,9 +222,18 @@
         "statement": "Zeitzeugin erinnert Besuche und Livemusik vor dem alten Filmeck. Zusammenhang Holsteinischer Hof/Fledermaus/Filmeck bleibt; Raum, Zeit und heutige Parzelle offen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Fledermaus (Holsteinischer Hof) – Betreiber Roland Sander",
+        "period": "Ab 1974 laut Geschichtskontor; einzelner Betriebszeitraum offen.",
+        "statement": "Das Geschichtskontor bestätigt Roland Sander als Betreiber der Fledermaus (Holsteinischer Hof) und nennt den Beginn seiner Lohbrügger Gaststättenbetriebe mit 1974. Daraus wird keine vollständige Einzelchronologie für die Fledermaus abgeleitet.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "kontor-sander"
+        ]
       }
     ],
-    "socialFunction": "Historische Anzeigen belegen Tanz- und Kabarettwerbung. SUB-Auswertung dokumentiert Eröffnung des Sander Lichtspielhauses am 9. November 1918, nicht erst 1950. Saal wechselweise Kino und Tanz; Filmeck-Anbau erst in den 1950ern. Erste Zollstation und später verlegtes Zollhaus nicht als denselben Standort behandeln. Zeitzeugin erinnert Besuche und Livemusik vor dem alten Filmeck. Zusammenhang Holsteinischer Hof/Fledermaus/Filmeck bleibt; Raum, Zeit und heutige Parzelle offen.",
+    "socialFunction": "Historische Anzeigen belegen Tanz- und Kabarettwerbung. SUB-Auswertung dokumentiert Eröffnung des Sander Lichtspielhauses am 9. November 1918, nicht erst 1950. Saal wechselweise Kino und Tanz; Filmeck-Anbau erst in den 1950ern. Erste Zollstation und später verlegtes Zollhaus nicht als denselben Standort behandeln. Zeitzeugin erinnert Besuche und Livemusik vor dem alten Filmeck. Zusammenhang Holsteinischer Hof/Fledermaus/Filmeck bleibt; Raum, Zeit und heutige Parzelle offen. Das Geschichtskontor bestätigt Roland Sander als Betreiber der Fledermaus (Holsteinischer Hof); individuelle Betriebsjahre bleiben offen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -234,7 +243,8 @@
     ],
     "sources": [
       "sub-filmeck",
-      "loh-zollstation"
+      "loh-zollstation",
+      "kontor-sander"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
@@ -877,27 +887,33 @@
   },
   {
     "id": "anker",
-    "name": "Konzerthaus Zum Anker",
-    "aliases": [],
+    "name": "Konzerthaus „Zum Anker“",
+    "aliases": [
+      "Gastwirtschaft „Zum Anker“",
+      "Gasthof „Zum Anker“"
+    ],
     "address": "Serrahnstraße 9",
     "district": "Bergedorf",
-    "kind": "Konzerthaus und Gaststätte",
+    "kind": "Gaststätte und Konzertlokal",
     "recordType": "physical_site",
     "evidenceLevel": "independent",
     "geolocationStatus": "address_documented",
     "coordinates": null,
     "phases": [
       {
-        "name": "Konzerthaus Zum Anker",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "B082 nennt Konzerthaus Zum Anker, R. Störmer und Serrahnstraße 9 mit beworbenen Konzerten. Geschichtskontor zeigt die Gaststätte um 1915 und beschreibt spätere gastronomische Nutzung desselben Hauses. Keine lückenlose Betreiberfolge oder heutige Einzelangebote daraus ableiten.",
+        "name": "Konzerthaus „Zum Anker“",
+        "period": "Nachweise 1908, 1909, 1912 und um 1915; vollständige Betriebszeit offen.",
+        "statement": "Die Bergedorfer Zeitung vom 20.12.1908 nennt die Gastwirtschaft „Zum Anker“ an der Serrahnstraße 9. Am 28.12.1909 berichtet sie über den Verkauf des Gasthofs Zum Anker an den Musiker Witthoefft. Am 14.07.1912 kündigt das ausdrücklich „Konzerthaus zum Anker“ ein Künstlerkonzert mit Klavier, Harmonium, Cello und Geige an; die Anzeige belegt eine Ankündigung, nicht den tatsächlichen Ablauf. Das Geschichtskontor zeigt die Gaststätte um 1915 und beschreibt gastronomische Weiternutzung des Hauses. Die Quellen belegen unterschiedliche Bezeichnungen und Nutzungshinweise, aber keine lückenlose Betreiberfolge.",
         "status": "teilweise_belegt",
         "sources": [
-          "kontor-anker"
+          "kontor-anker",
+          "bz-anker-1908-12-20",
+          "bz-anker-1909-12-28",
+          "bz-anker-1912-07-14"
         ]
       }
     ],
-    "socialFunction": "B082 nennt Konzerthaus Zum Anker, R. Störmer und Serrahnstraße 9 mit beworbenen Konzerten. Geschichtskontor zeigt die Gaststätte um 1915 und beschreibt spätere gastronomische Nutzung desselben Hauses. Keine lückenlose Betreiberfolge oder heutige Einzelangebote daraus ableiten.",
+    "socialFunction": "Die Bergedorfer Zeitung vom 20.12.1908 nennt die Gastwirtschaft „Zum Anker“ an der Serrahnstraße 9. Am 28.12.1909 berichtet sie über den Verkauf des Gasthofs Zum Anker an den Musiker Witthoefft. Am 14.07.1912 kündigt das ausdrücklich „Konzerthaus zum Anker“ ein Künstlerkonzert mit Klavier, Harmonium, Cello und Geige an; die Anzeige belegt eine Ankündigung, nicht den tatsächlichen Ablauf. Das Geschichtskontor zeigt die Gaststätte um 1915 und beschreibt gastronomische Weiternutzung des Hauses. Die Quellen belegen unterschiedliche Bezeichnungen und Nutzungshinweise, aber keine lückenlose Betreiberfolge.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -907,13 +923,16 @@
       "B085"
     ],
     "sources": [
-      "kontor-anker"
+      "kontor-anker",
+      "bz-anker-1908-12-20",
+      "bz-anker-1909-12-28",
+      "bz-anker-1912-07-14"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
     "related": [],
-    "checked": "2026-11-12",
+    "checked": "2026-12-02",
     "reportRefs": [
       {
         "file": "Eingefügtes Markdown(8).md",
@@ -2369,12 +2388,14 @@
         "period": "Betriebszeit nicht vollständig gesichert.",
         "statement": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht.",
         "status": "materialbeleg",
-        "sources": []
+        "sources": [
+          "kontor-sander"
+        ]
       },
       {
         "name": "Loma – Alltagserinnerungen und Nutzungswechsel",
         "period": "Zeitzeugin schätzt Anfang der 2000er; Bistro seit 2009 laut Stadtteilrundgang.",
-        "statement": "Stadtteilrundgang 2012 berichtet, dass seit 2009 ein Bistro im Flachdachanbau neben den öffentlichen Toiletten besteht und dort zuvor das beliebte Loma war; dies ist kein exaktes Schließungsdatum. Zeitzeugin erinnert eine kleine, ausgelassene Kneipe mit älteren Stammgästen, besonders samstags beim Wochenmarkt/Frühschoppen; ihr Vater habe dort gearbeitet, sie durfte Biergläser zu Gästen stellen und Trinkgeld behalten. Eine Zeitzeugin erinnert eine ältere Toilettenfrau und deren herzliche, direkte Art. Vorname und private Wohnsituation werden mangels Freigabe nicht veröffentlicht.",
+        "statement": "Der Stadtteilrundgang 2012 berichtet, dass seit 2009 ein Bistro im Flachdachanbau neben den öffentlichen Toiletten besteht und sich dort zuvor das beliebte Loma befand; dies ist kein exaktes Schließungsdatum. Eine allgemeine Zeitzeugenerinnerung beschreibt das Loma als kleine, lebhafte Kneipe mit Stammgästen, besonders samstags im Umfeld des Wochenmarkts und des Frühschoppens. Persönliche Einzelheiten bleiben bis zur gesonderten Freigabe zurückgestellt.",
         "status": "teilweise_belegt",
         "sources": [
           "stadtteilzeitung-2012",
@@ -2382,7 +2403,7 @@
         ]
       }
     ],
-    "socialFunction": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht. Samstagvormittag zum Wochenmarkt als besonders belebt erinnert; anonymisierte Anekdote, keine statistische Altersbeschreibung.",
+    "socialFunction": "Liste B002 nennt Loma am Lohbrügger Markt 1; das Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung sind offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht. Eine Zeitzeugenerinnerung beschreibt das Loma als kleine, lebhafte Kneipe mit Stammgästen, besonders samstags im Umfeld des Wochenmarkts und des Frühschoppens.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -2393,9 +2414,7 @@
       "kontor-sander"
     ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
-      "Arbeitszeitraum des Vaters bleibt ungefähr; keine Gästennamen ergänzen.",
-      "Vorname der Toilettenfrau und private Wohnsituation bleiben mangels Veröffentlichungsfreigabe unveröffentlicht."
+      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
     "related": [],
     "checked": "2026-11-12",
@@ -2435,7 +2454,7 @@
       {
         "name": "Stübchen am Rappoltweg – Identität offen",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen. Rainer Tiedemann benennt die zweite Gaststätte als „Zum Briefkasten“; dieses Lokal wird getrennt erfasst.",
+        "statement": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Rainer Tiedemann benennt die zwei Lokale im ehemaligen Einkaufszentrum als „Zum Briefkasten“ und „Stübchen“. Die frühere unbenannte Recherche-ID wird wahrscheinlich dem Briefkasten zugeordnet; sie ist kein Beleg für eine dritte Gaststätte. Räume, Hausnummern und Verbindung zu Udos Stübchen bleiben offen.",
         "status": "erinnerung",
         "sources": []
       },
@@ -2454,7 +2473,7 @@
         "sources": []
       }
     ],
-    "socialFunction": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen. Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; heutiger Lokalname, widersprüchliche Hausnummern 1/11 und möglicher Zusammenhang mit Bei Michael ungeklärt.",
+    "socialFunction": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft. B002 nennt Zum Stübchen, Rappoltweg 11; eine amtliche Liste von 2013 nennt Stübchen, Rappoltweg 1. Rainer Tiedemann benennt die zwei Lokale im ehemaligen Einkaufszentrum als „Zum Briefkasten“ und „Stübchen“. Die frühere unbenannte Recherche-ID wird wahrscheinlich dem Briefkasten zugeordnet und nicht als dritte Gaststätte gezählt. Räumliche Identität und Hausnummern bleiben offen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -2462,7 +2481,12 @@
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "zum-briefkasten-rappoltweg",
+        "relation": "Rainer Tiedemann benennt die zwei Lokale als Zum Briefkasten und Stübchen; die frühere unbenannte Recherche-ID dürfte Zum Briefkasten entsprechen. Keine dritte Gaststätte belegt."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -5529,12 +5553,12 @@
       {
         "name": "Einkaufszentrum Rappoltweg",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Zwei Kneipen erinnert; Identitäten und Stübchen-Hausnummernkonflikt offen.",
+        "statement": "Rainer Tiedemann erinnert zwei Gaststätten im ehemaligen Einkaufszentrum und benennt sie als Zum Briefkasten und Stübchen. Die frühere unbenannte Recherche-ID wird wahrscheinlich Zum Briefkasten zugeordnet. Abweichende Hausnummern und die genaue Lage bleiben offen; es wird keine dritte Gaststätte gezählt.",
         "status": "erinnerung",
         "sources": []
       }
     ],
-    "socialFunction": "Zwei Kneipen erinnert; Identitäten und Stübchen-Hausnummernkonflikt offen.",
+    "socialFunction": "Rainer Tiedemann erinnert zwei Gaststätten im ehemaligen Einkaufszentrum und benennt sie als Zum Briefkasten und Stübchen. Die frühere unbenannte Recherche-ID wird wahrscheinlich Zum Briefkasten zugeordnet. Abweichende Hausnummern und die genaue Lage bleiben offen; es wird keine dritte Gaststätte gezählt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -5542,7 +5566,16 @@
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "rappolt-stuebchen",
+        "relation": "Eines der zwei von Rainer Tiedemann benannten Lokale."
+      },
+      {
+        "id": "zum-briefkasten-rappoltweg",
+        "relation": "Eines der zwei von Rainer Tiedemann benannten Lokale; frühere unbenannte Recherche-ID wahrscheinlich derselbe Betrieb."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -5892,8 +5925,10 @@
   },
   {
     "id": "rappolt-zweite-kneipe",
-    "name": "Zweite unbenannte Kneipe am Rappoltweg",
-    "aliases": [],
+    "name": "Zweite unbenannte Kneipe am Rappoltweg (Recherche-ID; wahrscheinlich Zum Briefkasten)",
+    "aliases": [
+      "Zum Briefkasten (wahrscheinliche Zuordnung)"
+    ],
     "address": "Einkaufszentrum Rappoltweg; genaue Räume offen",
     "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
     "kind": "Gaststätte",
@@ -5903,14 +5938,14 @@
     "coordinates": null,
     "phases": [
       {
-        "name": "Zweite unbenannte Kneipe am Rappoltweg",
+        "name": "Zweite unbenannte Kneipe – wahrscheinlich Zum Briefkasten",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Zusätzliche unbenannte Kneipe neben dem erinnerten Stübchen. Räume und Identität offen; kein zusätzlicher bestätigter Standort.",
+        "statement": "Diese bestehende Recherche-ID erfasste die früher unbenannte zweite Kneipe neben dem Stübchen. Rainer Tiedemann benennt die zwei Lokale im ehemaligen Einkaufszentrum als „Zum Briefkasten“ und „Stübchen“; deshalb dürfte dieser Hinweis denselben Betrieb wie der Datensatz Zum Briefkasten (Rappoltweg) betreffen. Die Identität ist eine redaktionelle Zuordnung aus derselben Zeitzeugenaussage, keine unabhängig belegte Standort- oder Betriebsbestätigung; ein dritter Betrieb ist nicht belegt.",
         "status": "erinnerung",
         "sources": []
       }
     ],
-    "socialFunction": "Zusätzliche unbenannte Kneipe neben dem erinnerten Stübchen. Räume und Identität offen; kein zusätzlicher bestätigter Standort.",
+    "socialFunction": "Diese bestehende Recherche-ID erfasste die früher unbenannte zweite Kneipe neben dem Stübchen. Rainer Tiedemann benennt die zwei Lokale im ehemaligen Einkaufszentrum als „Zum Briefkasten“ und „Stübchen“; deshalb dürfte dieser Hinweis denselben Betrieb wie der Datensatz Zum Briefkasten (Rappoltweg) betreffen. Die Identität ist eine redaktionelle Zuordnung aus derselben Zeitzeugenaussage, keine unabhängig belegte Standort- oder Betriebsbestätigung; ein dritter Betrieb ist nicht belegt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -5920,8 +5955,12 @@
     ],
     "related": [
       {
-        "id": "rappolt-laeden",
-        "relation": "Zusätzlicher unlokalisierter Recherchehinweis."
+        "id": "zum-briefkasten-rappoltweg",
+        "relation": "Wahrscheinliche Zuordnung derselben zweiten Gaststätte; beide IDs bleiben als verknüpfte Recherchehistorie erhalten."
+      },
+      {
+        "id": "rappolt-stuebchen",
+        "relation": "Rainer Tiedemann benennt Stübchen und Zum Briefkasten als die zwei Lokale; kein dritter Betrieb belegt."
       }
     ],
     "checked": "2026-11-12",
@@ -7970,6 +8009,10 @@
       {
         "id": "rappolt-stuebchen",
         "relation": "Zeitzeuge benennt zwei getrennte Betriebe im ehemaligen EKZ; genaue Räume sind nicht geklärt."
+      },
+      {
+        "id": "rappolt-zweite-kneipe",
+        "relation": "Bestehende unbenannte Recherche-ID, wahrscheinlich derselbe von Rainer Tiedemann als Zum Briefkasten benannte Betrieb; nicht als zusätzliche Gaststätte zählen."
       }
     ],
     "checked": "2026-12-02",
