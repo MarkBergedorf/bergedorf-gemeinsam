@@ -11,11 +11,11 @@ const sources = readJson('lib/historical-sources-4.json');
 const audit = readFileSync('../docs/einsamkeit/auftrag38-facebook-abgleich.md', 'utf8');
 
 test('Auftrag 38 ergänzt Bestandsorte ohne IDs zu duplizieren oder Bildbestand zu verändern', () => {
-  assert.equal(places.length, 145);
+  assert.equal(places.length, 147);
   assert.equal(new Set(places.map(({ id }) => id)).size, places.length);
   assert.equal(media.length, 85);
   assert.deepEqual(media.flatMap(({ numbers }) => numbers).sort(), Array.from({ length: 88 }, (_, i) => `B${String(i + 1).padStart(3, '0')}`));
-  assert.equal(sources.length, 72);
+  assert.equal(sources.length, 81);
   for (const id of ['my-life', 'rainbow', 'mister-x', 'time', 'bei-eleonore', 'la-casa', 'parlament', 'rastro', 'toepferkrug', 'eckermann', 'destille', 'korfu', 'sander-krug', 'sander-treff', 'rappolt-stuebchen', 'frische-quelle', 'gerstenkrug', 'gaststaette-wrobel', 'zum-glueckshaus', 'bahnhofsklause', 'kleckersdorf', 'lauenburger-hof', 'die-13', 'eldorado', 'tasso', 'bahnhofsklause', 'kleckersdorf', 'bei-alex']) {
     assert(byId.has(id), `preserved ${id}`);
   }
