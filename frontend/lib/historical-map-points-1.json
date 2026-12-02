@@ -8,7 +8,7 @@
   {"id":"garbers","lat":53.4204642,"lon":10.1482695,"basis":"OSM-Gebäudeweg 273677667; heutige Hausnummer 552 am Kirchwerder Landweg bestätigt","osm":"https://www.openstreetmap.org/way/273677667"},
   {"id":"loma","lat":53.4951379,"lon":10.2062617,"basis":"OSM-Gebäudeweg 218331524; heutige Hausnummer 1 am Lohbrügger Markt bestätigt","osm":"https://www.openstreetmap.org/way/218331524"},
   {"id":"holstenhof","lat":53.4984496,"lon":10.2032414,"basis":"OSM-Gebäudeweg 221638721; heutige Hausnummer 38 an der Lohbrügger Landstraße bestätigt","osm":"https://www.openstreetmap.org/way/221638721"},
-  {"id":"korfu","lat":53.5012909,"lon":10.197602,"basis":"OSM-Hauspunkt 7504591740; heutige Hausnummer 90 an der Lohbrügger Landstraße bestätigt","osm":"https://www.openstreetmap.org/node/7504591740"},
+  {"id":"weinstube-90-bacchus","lat":53.5012909,"lon":10.197602,"basis":"OSM-Hauspunkt 7504591740; heutige Hausnummer 90 an der Lohbrügger Landstraße bestätigt. Historische Belegung durch Weinstube 90/Bacchus laut Zeitzeugenaussage; genauer früherer Eingang nicht belegt.","osm":"https://www.openstreetmap.org/node/7504591740"},
   {"id":"lenz","lat":53.4810915,"lon":10.2266239,"basis":"OSM-Hauspunkt 2950249115; heutige Hausnummer 122 an der Holtenklinker Straße bestätigt","osm":"https://www.openstreetmap.org/node/2950249115"},
   {"id":"boberger-hoehe","lat":53.5064886,"lon":10.18441,"basis":"OSM-Gebäudeweg 475544285; heutige Hausnummer 168 an der Lohbrügger Landstraße bestätigt","osm":"https://www.openstreetmap.org/way/475544285"},
   {"id":"schuetzenhof","lat":53.5027575,"lon":10.1930958,"basis":"OSM-Gebäudeweg 243630819; heutige Hausnummer 119 an der Lohbrügger Landstraße bestätigt","osm":"https://www.openstreetmap.org/way/243630819"},

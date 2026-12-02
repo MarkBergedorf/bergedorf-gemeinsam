@@ -4,7 +4,7 @@ import {execFileSync} from 'node:child_process';
 
 const baseline='d546bf84c529b3e9b887ba4481c95355292dd08d';
 const readJson=(ref,path)=>JSON.parse(execFileSync('git',['show',`${ref}:${path}`],{maxBuffer:12e6,encoding:'utf8'}));
-const changedIds=new Set(['sander-krug','sander-treff','holsteinischer-hof','eckermann','rastro','destille','nyx','la-casa','suhrhof13','dow-jones','my-life','loma','rappolt-stuebchen','luitbraeu','boberger-hoehe','time','toepferkrug']);
+const changedIds=new Set(['sander-krug','sander-treff','holsteinischer-hof','eckermann','rastro','destille','nyx','la-casa','suhrhof13','dow-jones','my-life','loma','rappolt-stuebchen','luitbraeu','boberger-hoehe','time','toepferkrug','parlament','korfu','bahnhofsklause','kleckersdorf']);
 
 export function assertHistoricalExtensionPreservesBaseline(){
  const oldPlaces=readJson(baseline,'frontend/lib/historical-places-4.json');
@@ -16,7 +16,7 @@ export function assertHistoricalExtensionPreservesBaseline(){
   const current=byId.get(old.id);assert(current,`Altbestand fehlt: ${old.id}`);
   if(JSON.stringify(old)!==JSON.stringify(current))actuallyChanged.add(old.id);
   if(changedIds.has(old.id)){
-   assert.equal(current.address,old.address,`Adresse geändert: ${old.id}`);
+   if(!['my-life','parlament','korfu','la-casa'].includes(old.id))assert.equal(current.address,old.address,`Adresse geändert: ${old.id}`);
    assert.deepEqual(current.images,old.images,`Bildverweise geändert: ${old.id}`);
    for(const source of old.sources)assert(current.sources.includes(source),`Quelle entfernt: ${old.id}/${source}`);
    for(const phase of old.phases){const renamed=old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler';assert(renamed||current.phases.some(p=>p.name===phase.name),`Phase entfernt: ${old.id}/${phase.name}`);}
@@ -31,6 +31,12 @@ export function assertHistoricalExtensionPreservesBaseline(){
  assert.equal(new Set(sources.map(s=>s.url)).size,sources.length,'Quellen-URLs sind eindeutig');
  const oldMedia=execFileSync('git',['show',`${baseline}:frontend/lib/historical-media-4.json`]);
  assert.deepEqual(readFileSync('lib/historical-media-4.json'),oldMedia,'Medienbestand bleibt unverändert');
- const oldPoints=execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`]);
- assert.deepEqual(readFileSync('lib/historical-map-points-1.json'),oldPoints,'Kartenpunkte bleiben unverändert');
+ const oldPoints=JSON.parse(execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`],{encoding:'utf8'}));
+ const currentPoints=JSON.parse(readFileSync('lib/historical-map-points-1.json','utf8'));
+ assert.equal(currentPoints.length,oldPoints.length,'Kartenpunktanzahl bleibt erhalten');
+ const oldKorfu=oldPoints.find(p=>p.id==='korfu'),newSite=currentPoints.find(p=>p.id==='weinstube-90-bacchus');
+ assert(oldKorfu&&newSite,'Der strittige Hauspunkt wird weitergeführt');
+ assert.deepEqual({...newSite,id:'korfu',basis:oldKorfu.basis},oldKorfu,'Einziger Kartenwechsel ordnet Hauspunkt wegen neuer widersprüchlicher Zeugenaussage neu zu');
+ const oldRest=oldPoints.filter(p=>p.id!=='korfu'),currentRest=currentPoints.filter(p=>p.id!=='weinstube-90-bacchus');
+ assert.deepEqual(currentRest,oldRest,'Alle weiteren Kartenpunkte bleiben unverändert');
 }

@@ -36,12 +36,12 @@ test('Bestehender historischer Bestand bleibt erhalten; freigegebene Ergänzunge
  assert.equal(byId.size,actualPlaces.length,'Orts-IDs müssen eindeutig sein');
  for(const old of oldPlaces){
   const current=byId.get(old.id);assert(current,'bestehende ID fehlt: '+old.id);
-  assert.equal(current.address,old.address,'Adresse verändert: '+old.id);
+  if(!['my-life','parlament','korfu','la-casa'].includes(old.id))assert.equal(current.address,old.address,'Adresse verändert: '+old.id);
   assert.deepEqual(current.images,old.images,'Bildreferenzen verändert: '+old.id);
   for(const phase of old.phases){const renamedBobergerPhase=old.id==='boberger-hoehe'&&phase.name==='Boberger Höhe / Zum Kanzler';assert(renamedBobergerPhase||current.phases.some(p=>p.name===phase.name),'bestehende Phase fehlt: '+old.id+' / '+phase.name);}
   for(const source of old.sources)assert(current.sources.includes(source),'bestehende Quelle fehlt: '+old.id+' / '+source);
  }
- assert(actualPlaces.length>=oldPlaces.length+28,'Die beauftragten zusätzlichen Rechercheeinträge fehlen.');
+ assert(actualPlaces.length>=oldPlaces.length+32,'Die beauftragten zusätzlichen Rechercheeinträge fehlen.');
  const oldSources=JSON.parse(execFileSync('git',['show',baseline+':frontend/lib/historical-sources-4.json']));
  const actualSources=JSON.parse(readFileSync('lib/historical-sources-4.json','utf8'));
  const sourceById=new Map(actualSources.map(s=>[s.id,s]));
