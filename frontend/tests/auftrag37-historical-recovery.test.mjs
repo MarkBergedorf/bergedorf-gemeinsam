@@ -13,7 +13,7 @@ test('Arbeitsauftrag 37: alle historischen Ergänzungen auffindbar und Dubletten
  for(const p of places){for(const id of [...p.sources,...p.phases.flatMap(x=>x.sources)])assert(sources.some(s=>s.id===id),'fehlende Quelle '+id+' bei '+p.id);}
  const ids=places.map(p=>p.id);assert.equal(new Set(ids).size,ids.length);
  const sourceIds=sources.map(s=>s.id);assert.equal(new Set(sourceIds).size,sourceIds.length);
- const urls=sources.map(s=>s.url);assert.equal(new Set(urls).size,urls.length,'Quellen-URLs dürfen nicht doppelt angelegt werden');
+ const urls=sources.map(s=>s.url).filter(Boolean);assert.equal(new Set(urls).size,urls.length,'vorhandene Quellen-URLs dürfen nicht doppelt angelegt werden');
 });
 test('Arbeitsauftrag 37: Zeitzeugen, Archivbelege und offene Standorte bleiben getrennt',()=>{
  const loma=byId.get('loma'), frische=byId.get('frische-quelle'), boberger=byId.get('boberger-hoehe'), dorfkrug=byId.get('boberger-dorfkrug'), eldorado=byId.get('eldorado');
@@ -24,6 +24,6 @@ test('Arbeitsauftrag 37: Zeitzeugen, Archivbelege und offene Standorte bleiben g
  assert(dorfkrug.address.includes('Boberger Furtweg 1'));
  assert(dorfkrug.related.some(r=>r.id==='boberger-hoehe'));
  assert(frische.sources.includes('heidi-bei-han'));
- assert(/nicht bestätigt|offen|ungeklärt/i.test(eldorado.phases[0].statement));
+ assert(/nicht bestätigt|nicht belegt|offen|ungeklärt/i.test(eldorado.phases[0].statement));
  assert.equal(media.length,85);
 });

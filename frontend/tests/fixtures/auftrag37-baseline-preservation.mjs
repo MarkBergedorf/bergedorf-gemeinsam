@@ -28,7 +28,7 @@ export function assertHistoricalExtensionPreservesBaseline(){
  const sourceById=new Map(sources.map(s=>[s.id,s]));
  assert.equal(sourceById.size,sources.length,'Quellen-IDs sind eindeutig');
  for(const source of oldSources)assert.deepEqual(sourceById.get(source.id),source,`Bestehende Quelle geändert: ${source.id}`);
- assert.equal(new Set(sources.map(s=>s.url)).size,sources.length,'Quellen-URLs sind eindeutig');
+ const urls=sources.map(s=>s.url).filter(Boolean);assert.equal(new Set(urls).size,urls.length,'vorhandene Quellen-URLs sind eindeutig');
  const oldMedia=execFileSync('git',['show',`${baseline}:frontend/lib/historical-media-4.json`]);
  assert.deepEqual(readFileSync('lib/historical-media-4.json'),oldMedia,'Medienbestand bleibt unverändert');
  const oldPoints=JSON.parse(execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`],{encoding:'utf8'}));

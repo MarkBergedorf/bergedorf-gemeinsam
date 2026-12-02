@@ -58,6 +58,10 @@
       {
         "id": "sander-treff",
         "relation": "Verschiedene Standorte, kein automatisch belegter Umzug."
+      },
+      {
+        "id": "loma",
+        "relation": "Getrennte Gaststätte; das Geschichtskontor nennt Roland Sander als Betreiber beider Betriebe. Keine Betriebs- oder Standortidentität belegt."
       }
     ],
     "checked": "2026-11-12",
@@ -1455,15 +1459,26 @@
       {
         "name": "Galerie Nyx – frühere Lage und Kultur",
         "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
-        "statement": "Zeitzeugin erinnert früheren Standort am Ende Sander Straße in Brauereigewölben, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen Eiskellerkomplex, aber nicht Galerieeingang oder Gewölbe.",
+        "statement": "Ein Zeitzeugenhinweis verortet eine frühere Galerie am Ende der Sander Straße in alten Brauereigewölben und datiert die Eröffnung ungefähr auf 1977/78. Der konkrete Eingang und das Gewölbe sind nicht unabhängig bestätigt. Private Erinnerungsdetails sind mangels Freigabe nicht Teil des öffentlichen Textes.",
         "status": "teilweise_belegt",
         "sources": [
+          "zeitzeuge-galerie-nyx",
           "wir-sind-bergedorf-2010",
           "mapio-sander-12"
         ]
+      },
+      {
+        "name": "Kultureller Betrieb und Betreiberwechsel",
+        "period": "Thomas Schramm 1983–1988 als Mitgastronom belegt; weitere Übergaben ungefähr 1984 und 1989 laut projektseitig ausgewerteter Dokumentation.",
+        "statement": "Die HafenCity Universität Hamburg führt Thomas Schramm von 1983 bis 1988 als Mitgastronomen der Galerie Nyx. Eine zuvor im Projekt ausgewertete historische Dokumentation berichtet eine Betreibergruppe ab 01.01.1983, einen Kauf ungefähr ein Jahr später und eine Übergabe nach etwa sechs Jahren an Harald Niekrenz. Sie beschreibt die Galerie als Weinstube und kulturellen Treffpunkt mit Kunstausstellungen, kleinen Konzerten, Veranstaltungen und Biergarten. Die HCU-Quelle bestätigt nur Schramms Mitgastronomie; genaue Übergabedaten und die übrigen Einzelheiten sind im aktuellen Repository nicht am Originaldokument überprüfbar.",
+        "status": "teilweise belegt; Archivzusammenfassung separat gekennzeichnet",
+        "sources": [
+          "hcu-schramm-nyx",
+          "nyx-dokumentation-schramm"
+        ]
       }
     ],
-    "socialFunction": "Liste B002 nennt Galerie Nyx und Neuer Weg 43a. Kulturelle Geselligkeit erinnert; regelmäßiges Konzertprogramm daraus nicht allein belegt. Zeitzeugin erinnert früheren Standort am Ende Sander Straße in Brauereigewölben, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen Eiskellerkomplex, aber nicht Galerieeingang oder Gewölbe.",
+    "socialFunction": "Galerie Nyx verband Gastronomie mit Kunst und kulturellen Begegnungen. Eine projektseitig ausgewertete historische Dokumentation beschreibt Weinstube, Ausstellungen, kleine Konzerte, Veranstaltungen, Biergarten und ein vielfältiges Weinangebot. Die HCU bestätigt Thomas Schramm als Mitgastronomen 1983–1988; weitere Betriebs- und Betreiberphasen sind nur soweit angegeben und bleiben zu prüfen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -1471,10 +1486,14 @@
     ],
     "sources": [
       "wir-sind-bergedorf-2010",
-      "mapio-sander-12"
+      "mapio-sander-12",
+      "hcu-schramm-nyx",
+      "nyx-dokumentation-schramm",
+      "zeitzeuge-galerie-nyx"
     ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
+      "Original der historischen Thomas-Schramm-Dokumentation erneut prüfen und die Betreibergruppe, Kauf- und Übergabejahre sowie den späteren Betrieb mit Fundstellen präzisieren."
     ],
     "related": [],
     "checked": "2026-11-12",
@@ -2386,7 +2405,7 @@
       {
         "name": "Loma / möglicherweise Lohmann",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht.",
+        "statement": "Liste B002 nennt Loma am Lohbrügger Markt 1. Das Geschichtskontor bestätigt Roland Sander als Betreiber und unterscheidet Loma von Sander Treff und Sander Krug. Die getrennten Datensätze bezeichnen eigenständige Gaststätten; genaue Betreiberzeiträume und Eigentumsverhältnisse bleiben offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht.",
         "status": "materialbeleg",
         "sources": [
           "kontor-sander"
@@ -2416,7 +2435,16 @@
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
-    "related": [],
+    "related": [
+      {
+        "id": "sander-treff",
+        "relation": "Das Geschichtskontor bestätigt Roland Sander als Betreiber beider getrennt geführter Gaststätten; daraus folgen keine Betriebs- oder Standortidentität."
+      },
+      {
+        "id": "sander-krug",
+        "relation": "Das Geschichtskontor bestätigt Roland Sander als Betreiber beider getrennt geführter Gaststätten; daraus folgen keine Betriebs- oder Standortidentität."
+      }
+    ],
     "checked": "2026-11-12",
     "reportRefs": [
       {
@@ -6976,18 +7004,20 @@
       {
         "name": "Oller Kotten",
         "period": "Letzter Besuch laut Zeitzeugin am 28.07.1977; Betriebsspanne offen.",
-        "statement": "Zeitzeugin erinnert Ort am Ende der Weberade und letzten persönlichen Besuch am 28.07.1977; dieses Besuchsdatum ist kein Schließungsdatum. Beschriebene Außenaufnahme mit Name liegt nicht als freigegebene Datei vor und belegt weder Adresse noch Datum. Identität mit Treff exclusiv nicht nachgewiesen.",
-        "status": "erinnerung",
+        "statement": "Birgitta Meyer besuchte das Lokal am 28.07.1977 zum letzten Mal. Seit diesem Besuch ist sie mit ihrem späteren Ehemann zusammen. An die Einrichtung erinnert sie sich nur teilweise; auf der rechten Seite standen Vierertische. Dieses Besuchsdatum ist kein belegtes Schließungsdatum und ersetzt keine genaue historische Anschrift.",
+        "status": "Zeitzeugenbericht – Veröffentlichung freigegeben",
         "sources": [
+          "zeitzeuge-oller-kotten",
           "aldi-weberade"
         ]
       }
     ],
-    "socialFunction": "Besuch mit persönlicher Lebensgeschichte erinnert; nur anonymisiert.",
+    "socialFunction": "Birgitta Meyers ausdrücklich zur Veröffentlichung freigegebene Erinnerung verbindet den Oller Kotten mit einer nachhaltigen persönlichen Begegnung am 28.07.1977. Sie erinnert außerdem Vierertische auf der rechten Seite des Lokals. Betriebsdauer, Betreiber und genaue Hausnummer bleiben offen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
+      "zeitzeuge-oller-kotten",
       "aldi-weberade"
     ],
     "openQuestions": [
@@ -7037,9 +7067,18 @@
           "pa-1985",
           "dehoga2003"
         ]
+      },
+      {
+        "name": "Gaststätte, Klubzimmer und Saal – ergänzende Erinnerung",
+        "period": "Zeitpunkt und Betriebsfolge nicht gesichert.",
+        "statement": "Ein Zeitzeugenhinweis erinnert an Gaststättenraum, Klubzimmer und Saal sowie an einen Sparclub. Horst Kellinghusen wird als Betreiber und Heidi Erdmann als spätere Wirtin erinnert; genaue Jahre und die Namensfolge „Bei Toni“ sind nicht unabhängig bestätigt. Die gelegentliche Anwesenheit Helmut Schmidts ist ebenfalls nur überliefert und wird nicht als Tatsache dargestellt.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-gewerkschaftshaus"
+        ]
       }
     ],
-    "socialFunction": "Politische, gewerkschaftliche, Vereins- und gastronomische Nutzung erscheint in Quellen; Einzelphasen zu verifizieren.",
+    "socialFunction": "Historische Quellen belegen eine politische, gewerkschaftliche, Vereins- und gastronomische Nutzung. Ergänzend erinnert ein Zeitzeugenhinweis Gaststättenraum, Klubzimmer, Saal und einen Sparclub. Betreiberangaben und die mögliche Anwesenheit Helmut Schmidts bleiben ausdrücklich unbestätigte Erinnerungen; private Familien- und Kindheitserlebnisse werden nicht öffentlich wiedergegeben.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
@@ -7050,7 +7089,8 @@
     ],
     "openQuestions": [
       "Adresshistorie, Hausnummern und Namensfolge anhand Originalbelegen klären.",
-      "Keine Koordinate ohne genaue Parzelle."
+      "Keine Koordinate ohne genaue Parzelle.",
+      "Die erinnerte gelegentliche Anwesenheit Helmut Schmidts anhand von Zeitungsarchiven, Gewerkschaftsunterlagen oder weiteren unabhängigen Quellen prüfen."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -7257,21 +7297,44 @@
     "coordinates": null,
     "phases": [
       {
-        "name": "Post / Luftpost / Café Kabuff / Eldorado",
-        "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Ein Zeitzeugenhinweis vermutet am selben Standort die Namen Post oder Luftpost, anschließend Café Kabuff und später Eldorado. Reihenfolge, Betreiber und Identität mit einem zuvor genannten Eldorado sind nicht bestätigt. Als gemeinsamer Recherchehinweis geführt, nicht als vier bestätigte Standorte. Taxifahrer-Kaffeepause ist Erinnerung.",
-        "status": "erinnerung",
-        "sources": []
+        "name": "Post / Luftpost",
+        "period": "Zeitraum offen; Reihenfolge nicht gesichert.",
+        "statement": "Ein Zeitzeugenhinweis erinnert an die Bezeichnungen Post beziehungsweise Luftpost am Weidenbaumsweg gegenüber der Stuhlrohrstraße. Eine Hausnummer oder Identität der späteren Betriebe ist nicht belegt.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-weidenbaumsweg-gastronomie"
+        ]
+      },
+      {
+        "name": "Café Kabuff",
+        "period": "Zeitraum offen; nach Post/Luftpost erinnert.",
+        "statement": "Café Kabuff wird für denselben ungefähren Standort erinnert. H. Büsselmann wird als Betreiber genannt; Schreibweise, Zeitraum und Standort sind noch nicht unabhängig durch Anzeigen oder Adressbücher bestätigt.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-weidenbaumsweg-gastronomie"
+        ]
+      },
+      {
+        "name": "Eldorado",
+        "period": "Spätere Phase erinnert; Zeitraum offen.",
+        "statement": "Als spätere Bezeichnung wird Eldorado mit R. Disch als Betreiber erinnert. Betreiberzuordnung und Namensfolge sind noch nicht unabhängig bestätigt. Taxifahrer sollen dort regelmäßig Kaffee getrunken haben; dies bleibt eine soziale Funktion aus der Zeitzeugenerinnerung.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-weidenbaumsweg-gastronomie"
+        ]
       }
     ],
-    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "socialFunction": "Ein Zeitzeugenhinweis beschreibt den Ort als regelmäßigen Kaffeetreff von Taxifahrern. Die erinnerten Namen Post/Luftpost, Café Kabuff und Eldorado sind als mögliche Betriebsphasen desselben ungeklärten Standorts dokumentiert; Reihenfolge, Hausnummer, Betreiber und genaue Identität bleiben offen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-weidenbaumsweg-gastronomie"
+    ],
     "openQuestions": [
       "Hausnummer, Phasenfolge und Namen durch Adressbücher/Anzeigen bestätigen.",
-      "Keine Zuordnung zu anderen Weidenbaumsweg-Orten ohne Beleg."
+      "Keine Zuordnung zu anderen Weidenbaumsweg-Orten ohne Beleg.",
+      "Phasenfolge und Betreiber durch historische Adressbücher, Anzeigen und gegebenenfalls Bauakten prüfen; keine Hausnummer oder Koordinate ergänzen, bevor die Parzelle gesichert ist."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -7396,16 +7459,20 @@
       {
         "name": "Vinis vinifera",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Zeitzeugin erinnert Galerie Nyx und Vinis vinifera in früheren Brauereigewölben am Ende der Sander Straße. Ob dasselbe Lokal, verschiedene Nutzungen oder Betreiberfolge, ist offen. Hausnummer, Zeitraum und offizielle Schreibweise sind nicht unabhängig belegt.",
+        "statement": "Ein Zeitzeugenhinweis erinnert den Namen Vinis vinifera im Zusammenhang mit der Galerie Nyx und früheren Brauereigewölben an der Sander Straße. Ob ein eigenständiger Betrieb, eine integrierte Weinstube oder eine Namensfolge gemeint ist, ist nicht bestätigt. Schreibweise, Standort und Zeitraum bleiben offen; der Datensatz wird nicht mit Galerie Nyx zusammengeführt.",
         "status": "erinnerung",
-        "sources": []
+        "sources": [
+          "zeitzeuge-galerie-nyx"
+        ]
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "zeitzeuge-galerie-nyx"
+    ],
     "openQuestions": [
       "Historische Anzeigen/Gewerbeverzeichnisse zur Schreibweise und Lage prüfen.",
       "Nicht als Alias oder Phase von Galerie Nyx zusammenführen ohne Beleg."
@@ -7443,21 +7510,23 @@
       {
         "name": "Galerie Nyx – frühere Lage Sander Straße",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Der bestehende Eintrag Galerie Nyx am Neuen Weg bleibt. Zeitzeugin erinnert einen früheren Standort am Ende der Sander Straße, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen den Eiskellerkomplex, aber nicht Galerie, Eingang oder konkretes Gewölbe.",
+        "statement": "Ein Zeitzeugenhinweis verortet eine frühere Galerie am Ende der Sander Straße in alten Brauereigewölben und schätzt die Eröffnung auf 1977/78. Die dokumentierten Quellen belegen den Eiskellerkomplex, aber nicht den Galerieeingang oder das konkrete Gewölbe. Private Erinnerungsdetails werden mangels Freigabe nicht öffentlich wiedergegeben.",
         "status": "erinnerung",
         "sources": [
+          "zeitzeuge-galerie-nyx",
           "wir-sind-bergedorf-2010",
           "mapio-sander-12"
         ]
       }
     ],
-    "socialFunction": "Lokales Ausstellungsangebot und Mithilfe von Klassenkameraden anonymisiert erinnert.",
+    "socialFunction": "Frühere Galerie am Ende der Sander Straße und Eröffnung um 1977/78 sind als Orts- und Zeitzeugenhinweis überliefert; die genaue Räumlichkeit bleibt offen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
       "wir-sind-bergedorf-2010",
-      "mapio-sander-12"
+      "mapio-sander-12",
+      "zeitzeuge-galerie-nyx"
     ],
     "openQuestions": [
       "Frühere Räumlichkeit/Eiskellerparzelle bestätigen.",
@@ -7506,20 +7575,31 @@
           "hamburg-dorfkrug",
           "rfv-chronik"
         ]
+      },
+      {
+        "name": "Zum Kanzler – ergänzende Erinnerung aus Billwerder",
+        "period": "Betriebszeit und letzte Bewirtung offen.",
+        "statement": "Ein Zeitzeugenhinweis beschreibt eine einfache Gaststätte Zum Kanzler in Billwerder, die von örtlichen Landwirten besucht worden sei. Als möglicher letzter Wirt wird Wolfgang Gräfe oder Graeve erinnert; Schreibweise, Rolle und Zeitraum sind nicht unabhängig bestätigt. Die Zuordnung zur konkret belegten Anschrift Boberger Furtweg 1 ist noch nicht sicher. Die persönliche Kindheitserinnerung sowie Angaben zum privaten Wohnort einer Familie werden nicht veröffentlicht. Dieser Hinweis begründet keine Verbindung zur Boberger Höhe an der Lohbrügger Landstraße 168.",
+        "status": "Zeitzeugenaussage, nicht unabhängig bestätigt",
+        "sources": [
+          "zeitzeuge-zum-kanzler-billwerder"
+        ]
       }
     ],
-    "socialFunction": "Vereinsversammlung 1949 belegt; weitere Alltagserinnerungen anonymisiert und als Erinnerung.",
+    "socialFunction": "Vereinsversammlung 1949 im Zum Kanzler ist belegt. Ergänzend sind ein einfacher Gaststättencharakter, örtliche Landwirte als Gäste und ein möglicher letzter Wirt als Zeitzeugenerinnerung überliefert; diese Angaben und die genaue Gebäudezuordnung bleiben offen. Der Datensatz ist strikt vom Hotel Boberger Höhe an der Lohbrügger Landstraße 168 getrennt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
     "sources": [
       "iba-dorfkrug",
       "hamburg-dorfkrug",
-      "rfv-chronik"
+      "rfv-chronik",
+      "zeitzeuge-zum-kanzler-billwerder"
     ],
     "openQuestions": [
       "Interview von archivalischen Phasen trennen; frühe Nutzung bei Bedarf in Adressbüchern vertiefen.",
-      "Keine privaten Angaben zu Gästen/früheren Wirten ohne Beleg."
+      "Keine privaten Angaben zu Gästen/früheren Wirten ohne Beleg.",
+      "Prüfen, ob die Erinnerung an Zum Kanzler und die Adresse Boberger Furtweg 1 dieselbe Betriebsphase bezeichnet; Gräfe/Graeve durch Adressbücher oder Gewerbeverzeichnisse verifizieren."
     ],
     "related": [
       {
