@@ -20,9 +20,19 @@
           "loh-krug2023",
           "kontor-sander"
         ]
+      },
+      {
+        "name": "Sander Krug – zeitlicher Vergleich mit Loma",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin erinnert eine frühere Schließung als beim Loma. Das Bistro seit 2009 gibt nur einen relativen Prüfhinweis, kein Schließungsjahr. Konflikt 1971/1974 zur Übernahme bleibt offen.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "stadtteilzeitung-2012",
+          "kontor-sander"
+        ]
       }
     ],
-    "socialFunction": "Gedruckte Liste B002 nennt die Adresse; B027 führt Sander Krug getrennt vom Kegler-Treff. Stadtteilzeitung Nr. 59 (2023), S. 8 erinnert ihn als nicht mehr vorhandenes Geschäft. Erinnerung an Übernahme 1971 steht gegen 1974 im Geschichtskontor-Projektintro; Konflikt bleibt offen. Kein belegter Umzug zum Sander Treff.",
+    "socialFunction": "Gedruckte Liste B002 nennt die Adresse; B027 führt Sander Krug getrennt vom Kegler-Treff. Stadtteilzeitung Nr. 59 (2023), S. 8 erinnert ihn als nicht mehr vorhandenes Geschäft. Erinnerung an Übernahme 1971 steht gegen 1974 im Geschichtskontor-Projektintro; Konflikt bleibt offen. Kein belegter Umzug zum Sander Treff. Zeitzeugin erinnert eine frühere Schließung als beim Loma. Das Bistro seit 2009 gibt nur einen relativen Prüfhinweis, kein Schließungsjahr. Konflikt 1971/1974 zur Übernahme bleibt offen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -31,7 +41,8 @@
     ],
     "sources": [
       "loh-krug2023",
-      "kontor-sander"
+      "kontor-sander",
+      "stadtteilzeitung-2012"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
@@ -88,9 +99,19 @@
         "sources": [
           "kontor-sander"
         ]
+      },
+      {
+        "name": "Sander Treff – Stadtteilrundgang 2012",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Stadtteilrundgang erwähnt den Sander Treff im Umfeld Kurt-Adams-Platz; kein exaktes Schließungsjahr.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "stadtteilzeitung-2012",
+          "kontor-sander"
+        ]
       }
     ],
-    "socialFunction": "Geschichtskontor unterscheidet Sander Treff (früher Weißer Rabe/Kegler-Treff) vom Sander Krug und beschreibt Fortführung unter neuer Bewirtung. Übernahme 1991 und Tätigkeit 2008–2018 sind Interviewangaben, keine belegten Schließungsjahre. Undatierte Fortführung ist keine Vor-Ort-Prüfung für November 2026.",
+    "socialFunction": "Geschichtskontor unterscheidet Sander Treff (früher Weißer Rabe/Kegler-Treff) vom Sander Krug und beschreibt Fortführung unter neuer Bewirtung. Übernahme 1991 und Tätigkeit 2008–2018 sind Interviewangaben, keine belegten Schließungsjahre. Undatierte Fortführung ist keine Vor-Ort-Prüfung für November 2026. Stadtteilrundgang erwähnt den Sander Treff im Umfeld Kurt-Adams-Platz; kein exaktes Schließungsjahr.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Undatiertes Geschichtskontor-Intro beschreibt Fortführung unter neuer Bewirtung; kein aktueller Vor-Ort-Nachweis.",
     "images": [
@@ -100,7 +121,8 @@
       "B060"
     ],
     "sources": [
-      "kontor-sander"
+      "kontor-sander",
+      "stadtteilzeitung-2012"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
@@ -161,9 +183,16 @@
           "sub-filmeck",
           "loh-zollstation"
         ]
+      },
+      {
+        "name": "Fledermaus – Musikveranstaltungen",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin erinnert Besuche und Livemusik vor dem alten Filmeck. Zusammenhang Holsteinischer Hof/Fledermaus/Filmeck bleibt; Raum, Zeit und heutige Parzelle offen.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Historische Anzeigen belegen Tanz- und Kabarettwerbung. SUB-Auswertung dokumentiert Eröffnung des Sander Lichtspielhauses am 9. November 1918, nicht erst 1950. Saal wechselweise Kino und Tanz; Filmeck-Anbau erst in den 1950ern. Erste Zollstation und später verlegtes Zollhaus nicht als denselben Standort behandeln.",
+    "socialFunction": "Historische Anzeigen belegen Tanz- und Kabarettwerbung. SUB-Auswertung dokumentiert Eröffnung des Sander Lichtspielhauses am 9. November 1918, nicht erst 1950. Saal wechselweise Kino und Tanz; Filmeck-Anbau erst in den 1950ern. Erste Zollstation und später verlegtes Zollhaus nicht als denselben Standort behandeln. Zeitzeugin erinnert Besuche und Livemusik vor dem alten Filmeck. Zusammenhang Holsteinischer Hof/Fledermaus/Filmeck bleibt; Raum, Zeit und heutige Parzelle offen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -330,6 +359,16 @@
         "sources": [
           "loh-eckermann"
         ]
+      },
+      {
+        "name": "Zumsel – ergänzende Adresse und Betreiberhinweis",
+        "period": "Zumsel-Phase zeitlich offen; Gebäude laut Bestand 1983 abgebrochen.",
+        "statement": "Wahllokalverzeichnis 1954 nennt Eckermann am Höperfeld 10; Stadtteilzeitung dokumentiert Verbindung Eckermann/Zumsel. Zeitzeuge erinnert einen nicht unabhängig bestätigten Betreiber und einen Kompagnon; Personenangaben werden hier nicht veröffentlicht.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "wahl-1954",
+          "stadtteilzeitung-2013"
+        ]
       }
     ],
     "socialFunction": "Ein Standort mit Namensfolge: Gasthof Timm vermutlich 1891; um 1900 Willy Lange; etwa 1910 Eckermann, Familienbetrieb bis 1968. Saal später Supermarkt, Schankraum Zumsel; Abbruch 1983 laut Stadtteilverein. Politische, Vereins- und Bühnenfunktion dokumentiert. Von Hacht bleibt ungeprüfte Erinnerungsphase. Stadtteilverein nennt Gründung SPD-Ortsverein Sande 1893, Turnvereinsgeschichte 1911, erste Aufführung der Hans-Sachs-Bühne 1946 und Gründung der Baugenossenschaft Bille 1948.",
@@ -340,7 +379,9 @@
       "B073"
     ],
     "sources": [
-      "loh-eckermann"
+      "loh-eckermann",
+      "wahl-1954",
+      "stadtteilzeitung-2013"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
@@ -412,9 +453,16 @@
           "dnb-rastro",
           "bv-rastro"
         ]
+      },
+      {
+        "name": "Rastro – erinnerter Vorname des Wirts",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin erinnert einen Vornamen des Wirts. Name, Rolle und Betriebszeit sind nicht unabhängig nachgewiesen und werden hier nicht veröffentlicht.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Zeitung 28. Juni 2025 verbindet Rastro mit Alte Holstenstraße 45/47; B057 zeigt direkt den Namen. Amtlich: Abbruchantrag 24. Oktober 2025, Genehmigung 19. Januar 2026. Kein Betriebs-Schließungsdatum daraus ableiten. Musik, Tapas, Dekoration und Frühschoppen sind Erinnerungen; private Betreiberangaben nicht veröffentlichen.",
+    "socialFunction": "Zeitung 28. Juni 2025 verbindet Rastro mit Alte Holstenstraße 45/47; B057 zeigt direkt den Namen. Amtlich: Abbruchantrag 24. Oktober 2025, Genehmigung 19. Januar 2026. Kein Betriebs-Schließungsdatum daraus ableiten. Musik, Tapas, Dekoration und Frühschoppen sind Erinnerungen; private Betreiberangaben nicht veröffentlichen. Zeitzeugin erinnert einen Vornamen des Wirts. Name, Rolle und Betriebszeit sind nicht unabhängig nachgewiesen und werden hier nicht veröffentlicht.",
     "transition": "Abbruchgenehmigung 19. Januar 2026 ist kein Schließungsdatum des Rastro.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -575,15 +623,26 @@
         "statement": "Erinnerung an Stammkneipe, zwei Wirte, Tuborg für 2,30 DM und benachbarten Bücher-/Comictauschladen. B081 zeigt lediglich Straßenbebauung. Abriss- und Umzugsfolge mit Adressbüchern prüfen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Destille – Standortkandidat Penny",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeuge erinnert Destille am heutigen Penny-Standort; heute Alte Holstenstraße 23–25. Das ist nur Kandidat, keine historische Hausnummer. Karl Stoller ist unsichere Erinnerung. B081 bleibt Straßenkontext; Beziehung zum Buchladen bleibt.",
+        "status": "erinnerung",
+        "sources": [
+          "penny-holsten"
+        ]
       }
     ],
-    "socialFunction": "Erinnerung an Stammkneipe, zwei Wirte, Tuborg für 2,30 DM und benachbarten Bücher-/Comictauschladen. B081 zeigt lediglich Straßenbebauung. Abriss- und Umzugsfolge mit Adressbüchern prüfen.",
+    "socialFunction": "Erinnerung an Stammkneipe, zwei Wirte, Tuborg für 2,30 DM und benachbarten Bücher-/Comictauschladen. B081 zeigt lediglich Straßenbebauung. Abriss- und Umzugsfolge mit Adressbüchern prüfen. Zeitzeuge erinnert Destille am heutigen Penny-Standort; heute Alte Holstenstraße 23–25. Das ist nur Kandidat, keine historische Hausnummer. Karl Stoller ist unsichere Erinnerung. B081 bleibt Straßenkontext; Beziehung zum Buchladen bleibt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
       "B081"
     ],
-    "sources": [],
+    "sources": [
+      "penny-holsten"
+    ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
@@ -1297,15 +1356,28 @@
         "statement": "Liste B002 nennt Galerie Nyx und Neuer Weg 43a. Kulturelle Geselligkeit erinnert; regelmäßiges Konzertprogramm daraus nicht allein belegt.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "Galerie Nyx – frühere Lage und Kultur",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin erinnert früheren Standort am Ende Sander Straße in Brauereigewölben, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen Eiskellerkomplex, aber nicht Galerieeingang oder Gewölbe.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "wir-sind-bergedorf-2010",
+          "mapio-sander-12"
+        ]
       }
     ],
-    "socialFunction": "Liste B002 nennt Galerie Nyx und Neuer Weg 43a. Kulturelle Geselligkeit erinnert; regelmäßiges Konzertprogramm daraus nicht allein belegt.",
+    "socialFunction": "Liste B002 nennt Galerie Nyx und Neuer Weg 43a. Kulturelle Geselligkeit erinnert; regelmäßiges Konzertprogramm daraus nicht allein belegt. Zeitzeugin erinnert früheren Standort am Ende Sander Straße in Brauereigewölben, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen Eiskellerkomplex, aber nicht Galerieeingang oder Gewölbe.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
       "B002"
     ],
-    "sources": [],
+    "sources": [
+      "wir-sind-bergedorf-2010",
+      "mapio-sander-12"
+    ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
@@ -1470,9 +1542,16 @@
         "statement": "Adresskonflikt erhalten: Liste B002 nennt Neuer Weg 19, Erinnerung Bergedorfer Straße unter NKD. Umzug oder räumliche Identität nicht nachgewiesen; keine zusätzlichen bestätigten Standorte zählen.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "La Casa – Eingang im Neuen Weg / Kellergaststätte",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zwei Erinnerungen verorten den Eingang im Neuen Weg; eine persönliche Erinnerung beschreibt Stufen in ein Kellerlokal. Spätere Planungs-/NKD-Quellen stützen den Eckgebäudebezug, aber belegen nicht das frühere Lokal, Hausnummer oder Kellereingang. Keine Eingangskoordinate.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Adresskonflikt erhalten: Liste B002 nennt Neuer Weg 19, Erinnerung Bergedorfer Straße unter NKD. Umzug oder räumliche Identität nicht nachgewiesen; keine zusätzlichen bestätigten Standorte zählen.",
+    "socialFunction": "Adresskonflikt erhalten: Liste B002 nennt Neuer Weg 19, Erinnerung Bergedorfer Straße unter NKD. Umzug oder räumliche Identität nicht nachgewiesen; keine zusätzlichen bestätigten Standorte zählen. Zwei Erinnerungen verorten den Eingang im Neuen Weg; eine persönliche Erinnerung beschreibt Stufen in ein Kellerlokal. Spätere Planungs-/NKD-Quellen stützen den Eckgebäudebezug, aber belegen nicht das frühere Lokal, Hausnummer oder Kellereingang. Keine Eingangskoordinate.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -1522,9 +1601,16 @@
         "statement": "Liste B002 nennt Tschako, Zum Treppchen und Jazz-Forum Suhrhof unter Weidenbaumsweg 13; B051 zeigt Zum Treppchen. Gleiche Räume, parallele Teilbereiche oder Nutzungsfolge offen. Ein Adresskomplex, keine drei gesicherten Schließungen.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "Suhrhof – Zeitungsausschnitt Ostern 1987",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Übermittelter Zeitungsausschnitt nennt Tschako und Jazz-Forum am Suhrhof sowie den getrennt genannten Anker im Serrahn-Umfeld. Keine separaten Hausnummern und kein Beleg gleicher Räume oder Bauabschluss.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Liste B002 nennt Tschako, Zum Treppchen und Jazz-Forum Suhrhof unter Weidenbaumsweg 13; B051 zeigt Zum Treppchen. Gleiche Räume, parallele Teilbereiche oder Nutzungsfolge offen. Ein Adresskomplex, keine drei gesicherten Schließungen.",
+    "socialFunction": "Liste B002 nennt Tschako, Zum Treppchen und Jazz-Forum Suhrhof unter Weidenbaumsweg 13; B051 zeigt Zum Treppchen. Gleiche Räume, parallele Teilbereiche oder Nutzungsfolge offen. Ein Adresskomplex, keine drei gesicherten Schließungen. Übermittelter Zeitungsausschnitt nennt Tschako und Jazz-Forum am Suhrhof sowie den getrennt genannten Anker im Serrahn-Umfeld. Keine separaten Hausnummern und kein Beleg gleicher Räume oder Bauabschluss.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -1685,9 +1771,16 @@
         "statement": "Frühere Kneipe im Bereich des Taxistands erinnert. Beziehung zum Namen Klatsch nicht belegt.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Dow Jones – Konzept und Zeitungsbeleg",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugenmaterial erinnert wechselnde Bierpreis-Kurse auf Bildschirmen; Betriebsdauer, genauer Ort und Betreiber offen. Keine Gleichsetzung mit Bierbörse, Klatsch oder anderen Lokalen.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Frühere Kneipe im Bereich des Taxistands erinnert. Beziehung zum Namen Klatsch nicht belegt.",
+    "socialFunction": "Frühere Kneipe im Bereich des Taxistands erinnert. Beziehung zum Namen Klatsch nicht belegt. Zeitzeugenmaterial erinnert wechselnde Bierpreis-Kurse auf Bildschirmen; Betriebsdauer, genauer Ort und Betreiber offen. Keine Gleichsetzung mit Bierbörse, Klatsch oder anderen Lokalen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -1843,13 +1936,24 @@
         "statement": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "My Life – Vierlandenstraße und Wirtserinnerung",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten.",
+        "status": "erinnerung",
+        "sources": [
+          "hotel-holzhude"
+        ]
       }
     ],
-    "socialFunction": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen.",
+    "socialFunction": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen. Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
-    "sources": [],
+    "sources": [
+      "hotel-holzhude"
+    ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
     ],
@@ -2139,17 +2243,32 @@
         "statement": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "Loma – Alltagserinnerungen und Nutzungswechsel",
+        "period": "Zeitzeugin schätzt Anfang der 2000er; Bistro seit 2009 laut Stadtteilrundgang.",
+        "statement": "Stadtteilrundgang 2012 berichtet, dass seit 2009 ein Bistro im Flachdachanbau neben den öffentlichen Toiletten besteht und dort zuvor das beliebte Loma war; dies ist kein exaktes Schließungsdatum. Zeitzeugin erinnert eine kleine, ausgelassene Kneipe mit älteren Stammgästen, besonders samstags beim Wochenmarkt/Frühschoppen; ihr Vater habe dort gearbeitet, sie durfte Biergläser zu Gästen stellen und Trinkgeld behalten. Eine Zeitzeugin erinnert eine ältere Toilettenfrau und deren herzliche, direkte Art. Vorname und private Wohnsituation werden mangels Freigabe nicht veröffentlicht.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "stadtteilzeitung-2012",
+          "kontor-sander"
+        ]
       }
     ],
-    "socialFunction": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht.",
+    "socialFunction": "Liste B002 nennt Loma am Lohbrügger Markt 1; Geschichtskontor unterscheidet es von den anderen Sander-Betrieben. Betreiberfolge und spätere italienische Nutzung offen. Berichtete Hygienevorwürfe werden nicht als behördlich festgestellte Tatsachen veröffentlicht. Samstagvormittag zum Wochenmarkt als besonders belebt erinnert; anonymisierte Anekdote, keine statistische Altersbeschreibung.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
       "B002"
     ],
-    "sources": [],
+    "sources": [
+      "stadtteilzeitung-2012",
+      "kontor-sander"
+    ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
+      "Arbeitszeitraum des Vaters bleibt ungefähr; keine Gästennamen ergänzen.",
+      "Vorname der Toilettenfrau und private Wohnsituation bleiben mangels Veröffentlichungsfreigabe unveröffentlicht."
     ],
     "related": [],
     "checked": "2026-11-12",
@@ -2189,9 +2308,16 @@
         "statement": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Udos Stübchen – Namenshinweis",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; heutiger Lokalname, widersprüchliche Hausnummern 1/11 und möglicher Zusammenhang mit Bei Michael ungeklärt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen.",
+    "socialFunction": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen. Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; heutiger Lokalname, widersprüchliche Hausnummern 1/11 und möglicher Zusammenhang mit Bei Michael ungeklärt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -2648,9 +2774,16 @@
         "statement": "Erinnerter Name und Standortbereich; genaue Anschrift, Zeiträume und spätere Nutzung unabhängig prüfen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Luitbräu – Anzeigenhinweis 1989",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Übermittelter, am 23.08.1989 datierter Werbetext nennt Luitbräu, Serrahnstraße 3–5 und eine Eröffnung an diesem Tag. Dies belegt Ankündigung und Adresse, nicht allein Durchführung oder Schließungsdatum.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Erinnerter Name und Standortbereich; genaue Anschrift, Zeiträume und spätere Nutzung unabhängig prüfen.",
+    "socialFunction": "Erinnerter Name und Standortbereich; genaue Anschrift, Zeiträume und spätere Nutzung unabhängig prüfen. Übermittelter, am 23.08.1989 datierter Werbetext nennt Luitbräu, Serrahnstraße 3–5 und eine Eröffnung an diesem Tag. Dies belegt Ankündigung und Adresse, nicht allein Durchführung oder Schließungsdatum.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -2872,7 +3005,7 @@
   },
   {
     "id": "boberger-hoehe",
-    "name": "Boberger Höhe / Zum Kanzler",
+    "name": "Boberger Höhe",
     "aliases": [],
     "address": "Lohbrügger Landstraße 168",
     "district": "Lohbrügge",
@@ -2883,9 +3016,9 @@
     "coordinates": null,
     "phases": [
       {
-        "name": "Boberger Höhe / Zum Kanzler",
+        "name": "Boberger Höhe",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "B002 nennt Boberger Höhe an Lohbrügger Landstraße 168. Zum Kanzler als berichteter früherer Name; Datierung offen.",
+        "statement": "B002 nennt Boberger Höhe an Lohbrügger Landstraße 168. Zum Kanzler als berichteter früherer Name; Datierung offen. Korrektur: Das Hotel Boberger Höhe an Lohbrügger Landstraße 168 ist nicht mit Zum Kanzler in Billwerder gleichzusetzen; frühere Verknüpfung unbelegt.",
         "status": "materialbeleg",
         "sources": []
       }
@@ -2896,9 +3029,13 @@
     "images": [
       "B002"
     ],
-    "sources": [],
+    "sources": [
+      "drs-boberger-hoehe"
+    ],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen.",
+      "Drs. 20/9162 bestätigt das ehemalige Hotel; dokumentiert 2013 eine geplante, nicht deren spätere tatsächliche Nutzung.",
+      "Zum Kanzler ist keine bestätigte Alias-/Nutzungsphase der Boberger Höhe."
     ],
     "related": [],
     "checked": "2026-11-12",
@@ -3148,9 +3285,16 @@
         "statement": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "Time – Betreiberhinweis",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen.",
+    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -3344,9 +3488,16 @@
         "statement": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Im Material möglicherweise weiterhin aktiv; nicht als geschlossen zählen.",
         "status": "materialbeleg",
         "sources": []
+      },
+      {
+        "name": "Töpferkrug – Betreibererinnerung",
+        "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
+        "statement": "Zeitzeugin erinnert Ende der 1980er-/Anfang der 1990er eine Wirtin. Zeitraum, Name und Rolle sind offen; weder Herkunft noch gesamte Betriebsdauer abgeleitet.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Im Material möglicherweise weiterhin aktiv; nicht als geschlossen zählen.",
+    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Im Material möglicherweise weiterhin aktiv; nicht als geschlossen zählen. Zeitzeugin erinnert Ende der 1980er-/Anfang der 1990er eine Wirtin. Zeitraum, Name und Rolle sind offen; weder Herkunft noch gesamte Betriebsdauer abgeleitet.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -5664,5 +5815,1408 @@
         "endLine": 287
       }
     ]
+  },
+  {
+    "id": "portici",
+    "name": "Portici",
+    "aliases": [],
+    "address": "Neue Straße 25 (historische Nummerierung am Original zu prüfen)",
+    "district": "Bergedorf",
+    "kind": "Vergnügungshaus / Gaststätte",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Portici",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Werbung und Ortsbeiträge verweisen auf ein Vergnügungs- und Gastronomiehaus; genannt werden Gesellschaftsräume, Rotunde, Speiseraum, Kegelbahn und Pferdestall. Baujahr 1842 und Hausnummer bleiben bis zum Originalabgleich Rechercheangaben.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": [
+          "sub-portici",
+          "sub-neue"
+        ]
+      }
+    ],
+    "socialFunction": "Überlieferte Werbung weist auf Gesellschafts- und Veranstaltungsräume sowie gemeinsame Freizeit hin.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "sub-portici",
+      "sub-neue"
+    ],
+    "openQuestions": [
+      "Originalanzeige auf Betreiber, lesbare Angaben, Adresse und Baujahr prüfen.",
+      "Parzelle abgleichen; keine Koordinate schätzen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "colosseum",
+    "name": "Colosseum / Kurbel",
+    "aliases": [
+      "Neues Stadttheater Bergedorf",
+      "Kurbel (spätere Phase zu prüfen)"
+    ],
+    "address": "Neue Straße; historische Hausnummer 21 oder 23 ungeklärt",
+    "district": "Bergedorf",
+    "kind": "Theater / Veranstaltungshaus / Kino",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Colosseum / Kurbel",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Hinweise benennen Colosseum bzw. Neues Stadttheater in der Neuen Straße. Ein Beleg von 1917 weicht bei der Hausnummer ab. Die spätere Bezeichnung Kurbel und ihr Beginn 1953 bleiben zu verifizieren; bei bestätigter Gebäudegleichheit als Phase desselben Orts führen.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "sub-colosseum",
+          "sub-neue-1917"
+        ]
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "sub-colosseum",
+      "sub-neue-1917"
+    ],
+    "openQuestions": [
+      "Hausnummern 21/23 und Parzelle mit Primärquellen klären.",
+      "Nutzungsphase als Kurbel und Abrisszeit belegen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "hitschers-gesellschaftshaus",
+    "name": "Hitschers Gesellschaftshaus / Baumann",
+    "aliases": [],
+    "address": "Neue Straße 19 (Rechercheansatz)",
+    "district": "Bergedorf",
+    "kind": "Gesellschaftshaus",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Hitschers Gesellschaftshaus / Baumann",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Ein historischer Veranstaltungs-/Namensbeleg aus 1917 nennt den Rechercheansatz Neue Straße 19. Ob Hitschers Gesellschaftshaus und Baumann dasselbe Gebäude oder eine Betreiberfolge bezeichnen, ist offen.",
+        "status": "erinnerung",
+        "sources": [
+          "sub-neue-1917"
+        ]
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "sub-neue-1917"
+    ],
+    "openQuestions": [
+      "Originalbeleg und Adressbücher zur Identität prüfen.",
+      "Keine Bildzuordnung aus der Colosseum-Serie ohne unabhängigen Nachweis."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "barcks-weinstuben",
+    "name": "Barcks Weinstuben",
+    "aliases": [
+      "Bark's Weinstuben"
+    ],
+    "address": "Chrysanderstraße 142 (historische Verbindung abzugleichen)",
+    "district": "Bergedorf",
+    "kind": "Weinstube / Ausflugslokal",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Barcks Weinstuben",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Recherche verbindet die Weinstuben mit ehemaligem Brauerei-/Eiskellerteich und Hubertusburg. Barcks/Bark's werden als Namensvarianten geführt. Zeitraum 1950–1981 bleibt zu prüfen; spätere Hubertusburg-Nutzung wird getrennt erfasst.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "metropol-eiskeller",
+          "sub-weinstuben",
+          "schlaraffia-hubertusburg"
+        ]
+      }
+    ],
+    "socialFunction": "Quelle beschreibt Terrasse und Innenräume eines Ausflugslokals; Einzelheiten am Original verifizieren.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "metropol-eiskeller",
+      "sub-weinstuben",
+      "schlaraffia-hubertusburg"
+    ],
+    "openQuestions": [
+      "Adressbücher, Anzeigen und Bildaufschriften zum Standort/Zeitraum prüfen.",
+      "Nachfolgenutzung getrennt belegen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "napoli-sachsentor",
+    "name": "Eiscafé Napoli (Sachsentor)",
+    "aliases": [
+      "Napoli"
+    ],
+    "address": "Sachsentor 29/31 (Hausnummernzuordnung offen)",
+    "district": "Bergedorf",
+    "kind": "Eiscafé",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Eiscafé Napoli (Sachsentor)",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Für das Sachsentor sind Nr. 29/31 und die Zeitspanne 1952–1982 als Rechercheangaben überliefert; Fimmen-Namensphase und Ladenfront sind am Originalfundstück zu prüfen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Lichtwark-Heft 2019, S. 93 und Hausnummern 29/31 prüfen.",
+      "Nicht mit Napoli-Standorten in Lohbrügge oder Parkcafé zusammenführen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "napoli-lohbruegge",
+    "name": "Eiscafé Napoli (Lohbrügge)",
+    "aliases": [
+      "Napoli gegenüber Haspa-Hochhaus (Rechercheangabe)"
+    ],
+    "address": "Lohbrügge, Nähe Haspa-Hochhaus/Ärztezentrum laut Kontext; Adresse offen",
+    "district": "Lohbrügge",
+    "kind": "Eiscafé",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Eiscafé Napoli (Lohbrügge)",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Luftbild von 1965 als grobe Orientierung, belegt ohne Zuordnung weder Lokalräume noch Hausnummer. Bildmaterial ohne gesicherten Aufnahmeort bleibt Umfeldkontext.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Luftbild und angrenzendes Ärztezentrum mit Adressquellen abgleichen.",
+      "Keine Koordinate aus grober Orientierung ableiten."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "parkcafe-napoli",
+    "name": "Parkcafé Napoli",
+    "aliases": [
+      "Napoli im Hotel Sachsentor (Rechercheangabe)"
+    ],
+    "address": "Bergedorfer Schloßstraße 10 (Rechercheadresse; Betrieb/Phase offen)",
+    "district": "Bergedorf",
+    "kind": "Café",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Parkcafé Napoli",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Bildmaterial soll einen Schildzug „Parkcafé Napoli“ und Außenplätze zeigen. Hotel-/Adressverbindung bleibt Rechercheangabe; Betriebszeit und genaue Phase sind nicht verifiziert.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Bildaufschrift und historische Adresse/Betriebszeit prüfen.",
+      "Kein Bild ohne Datei und geklärte Nutzungsrechte einbinden."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "marienburg",
+    "name": "Restaurant Marienburg",
+    "aliases": [],
+    "address": "Bergedorfer Gehölz/Bille; genaue Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Restaurant / Ausflugslokal",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Restaurant Marienburg",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Postkarte bezeichnet ein Restaurant Marienburg am Bergedorfer Gehölz und zeigt Bootsbereich mit Gästen. Betreiber-/Jahresangaben bleiben bis zum Belegabgleich offen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Postkarte und zeitgenössische Quellen zu Betreiber/Jahren prüfen.",
+      "Lage an Bezirksgrenze klären; keine Koordinate schätzen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "restaurant-billthal",
+    "name": "Restaurant Billthal",
+    "aliases": [
+      "Restaurant Billthal, L. Biervert"
+    ],
+    "address": "Bergedorfer Gehölz/Bille laut Postkartenaufschrift; Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Restaurant",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Restaurant Billthal",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Postkarte ist ausdrücklich mit „Restaurant Billthal, L. Biervert“ beschriftet. Dies belegt die Aufschrift, aber keine konkrete Adresse. Nicht mit Restaurant Marienburg zusammenführen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Karten, Adressbücher und Bildrückseite zur Lage prüfen.",
+      "Bezirksgrenze beachten."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "alter-schuetzengrund",
+    "name": "Zum alten Schützengrund",
+    "aliases": [],
+    "address": "Bergedorf; genaue Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Gastwirtschaft",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Zum alten Schützengrund",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Übermitteltes Bildmaterial zeigt laut Beschreibung den Schriftzug „Zum alten Schützengrund“/Gastwirtschaft und Personen am Eingang. Adresse, Betreiber und Betriebszeit unbekannt; keine Identität mit Schützenhof/Schloss Hasenhof.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "kaisergarten",
+    "name": "Kaisergarten",
+    "aliases": [],
+    "address": "Große Straße 16 / heute Sachsentor 13 (Zuordnung zu prüfen)",
+    "district": "Bergedorf",
+    "kind": "Gastwirtschaft / Gesellschaftshaus",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Kaisergarten",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Gastwirtschaft wird mit Große Straße 16 bzw. heutiger Sachsentor 13 in Verbindung gebracht. Hinweise auf Paul Pilz, Rudolf Remstedt, Festsaal, Veranden und Tanz-/Konzert-/Vereinsleben sind anhand Adressbüchern/Anzeigen zu prüfen. Übermittelte Ansichten zeigen vor allem Brunnen und Schlossgarten.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Adresse und Betreiberfolge in Adressbüchern/Anzeigen prüfen.",
+      "Bildmaterial nur als Umfeld führen, solange das Gebäude nicht identifiziert ist."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "stadt-luebeck",
+    "name": "Gasthof/Hotel Stadt Lübeck",
+    "aliases": [
+      "Stadt Lübeck",
+      "C. Hess / Carl Hess (Betreiberfolge prüfen)"
+    ],
+    "address": "Frühere Große Straße, Einmündung Vierlandenstraße; heutige Alte Holstenstraße",
+    "district": "Bergedorf",
+    "kind": "Gasthof / Hotel",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthof/Hotel Stadt Lübeck",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Geschichtskontor nennt Abbruch 1928 für Straßenbau. Karten sollen C./Carl Hess, Garten, Gaststube/Billardzimmer und Saal zeigen. Angaben zu Reisenden/Wohnungen und geringer Investition stammen aus persönlicher Erinnerung, nicht amtlichem Bauaktennachweis.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "kontor-serrahn-2"
+        ]
+      }
+    ],
+    "socialFunction": "Beschriebene Räume belegen Begegnungsmöglichkeiten; Gästegeschichten bleiben Erinnerung.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "kontor-serrahn-2"
+    ],
+    "openQuestions": [
+      "Parzelle und Betreiber anhand Adressbüchern/Karten verifizieren.",
+      "Die im Inventar P38/P42–P59 genannten Dateien liegen nicht als freigegebene Website-Dateien vor."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "stadt-schwerin",
+    "name": "Gasthof Stadt Schwerin",
+    "aliases": [
+      "Stadt Schwerin"
+    ],
+    "address": "Brink / Brunnenstraße laut Bildbeschreibung; Hausnummer offen",
+    "district": "Bergedorf",
+    "kind": "Gasthof",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthof Stadt Schwerin",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Karte soll Stadt Schwerin bzw. Hansa-Saal zeigen. Hausnummer, Betreiber, Zeitraum und Saalbezug anhand von Adressbüchern prüfen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "vierlaender-hof",
+    "name": "Zum Vierländer Hof",
+    "aliases": [
+      "Vierländer Hof"
+    ],
+    "address": "Brink / Brunnenstraße laut Bildbeschreibung; Hausnummer offen",
+    "district": "Bergedorf",
+    "kind": "Gasthof",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Zum Vierländer Hof",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Eigenständiger lesbarer Name auf einer historischen Karte; Lage, Hausnummer, Betriebszeit und Verhältnis zum Gasthof Stadt Schwerin bleiben offen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "stadt-schleswig",
+    "name": "Gasthof Stadt Schleswig",
+    "aliases": [
+      "Höhe Wittenburg (möglicher früherer Name desselben Hauses)"
+    ],
+    "address": "Alte Holstenstraße, Lohbrügge; Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Gasthof",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthof Stadt Schleswig",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Fassade soll „Gasthof Stadt Schleswig“ zeigen. Beitragsangabe verortet „Höhe Wittenburg“ früher an der Alten Holstenstraße; ob dasselbe Haus und eine frühere Namensphase vorliegt, ist offen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "stadt-petersburg",
+    "name": "Gasthof Stadt Petersburg",
+    "aliases": [
+      "Stadt Petersburg"
+    ],
+    "address": "Bergedorf; genaue Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Gasthof",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthof Stadt Petersburg",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Name als weiterer Bergedorfer Gasthof übermittelt. Adresse, Zeitraum, Betreiber und Bildbeleg fehlen; offener Recherchehinweis.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "bremer-hof",
+    "name": "Gasthof Bremer Hof",
+    "aliases": [
+      "Bremer Hof",
+      "Hotel-Restaurant Kuhberg (spätere Nutzung ungeklärt)"
+    ],
+    "address": "Wiebekingweg 2a als Rechercheansatz; historische Adresse offen",
+    "district": "Bergedorf",
+    "kind": "Gasthof / Hotel",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gasthof Bremer Hof",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "DDB-Katalognachweis nennt „Gasthof Bremer Hof (Bergedorf)“, Signatur 731-8_A 902. Weitere Hinweise verbinden ein rotes Haus am Hinterm Graben mit Restaurant/Hotel und Wiebekingweg 2a; Gebäudeidentität und spätere Hotel-Restaurant-Kuhberg-Nutzung offen.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": [
+          "ddb-bremer-hof"
+        ]
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "ddb-bremer-hof"
+    ],
+    "openQuestions": [
+      "DDB-Bestand, Denkmalliste und Adressbücher zur Adresse prüfen.",
+      "Archivscan ist keine Bildfreigabe; kein Kartenpunkt ohne Zuordnung."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "schlosscafe",
+    "name": "Schlosscafé",
+    "aliases": [
+      "Schloss-Café"
+    ],
+    "address": "Bergedorfer Schloss; genaue Räume und Adresse offen",
+    "district": "Bergedorf",
+    "kind": "Café",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Schlosscafé",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Schlosscafé wird im übermittelten Kontext erwähnt. Adresse im Schloss, Betreiber und Betriebszeit sowie Identität mit Kaffee Möller oder Parkcafé Napoli sind nicht belegt.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Betriebs-/Adressquellen im Schloss prüfen.",
+      "Keine Bilder aus Kaffee Möller/Napoli ohne Zuordnungsbeleg."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "rainbow",
+    "name": "Rainbow",
+    "aliases": [
+      "Diskothek Rainbow"
+    ],
+    "address": "Bergedorf-West; historische Aldi-Nähe erinnert, exakte Adresse offen",
+    "district": "Bergedorf-West",
+    "kind": "Diskothek",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Rainbow",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeugin erinnert Rainbow in Bergedorf-West mit Eingang zu den Bahnschienen. Betreiberperson und Namensform sind nicht unabhängig geklärt; eine Schließung etwa Ende der 1980er-/Anfang der 1990er-Jahre wird erinnert. Eine Eröffnung von My Life danach ist keine bestätigte Standort-/Betreiberkette.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Als Diskothek erinnerter Begegnungsort; Besuche und Betriebszeit sind nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Heutige Aldi-Adresse nicht auf historische Lokaladresse übertragen."
+    ],
+    "related": [
+      {
+        "id": "my-life",
+        "relation": "Zeitzeugin erinnert spätere Eröffnung durch dieselbe Person; Standortfolge nicht bestätigt."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "bei-alex",
+    "name": "„Bei Alex“ / Alex Treff 90",
+    "aliases": [
+      "Alex Treff 90"
+    ],
+    "address": "Reetwerder 9 (Verzeichnisfundstelle, historische Identität nicht bestätigt)",
+    "district": "Bergedorf",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "„Bei Alex“ / Alex Treff 90",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Erinnerung nennt „bei Alex“, Dart und griechischen Inhaber Ende der 1980er-/Anfang der 1990er. Verzeichnis nennt Alex Treff 90 am Reetwerder 9; heutige Verzeichnisse führen dort Niko's Treff. Rechercheansatz, keine bestätigte Betreiberkontinuität; „90“ ist kein Gründungsjahr.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": [
+          "stadtleben-alex",
+          "nikos-official",
+          "nikos-tsg"
+        ]
+      }
+    ],
+    "socialFunction": "Dartspielen wird als Zeitzeugenerinnerung berichtet.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "stadtleben-alex",
+      "nikos-official",
+      "nikos-tsg"
+    ],
+    "openQuestions": [
+      "Historische Adresse, Betreiber und Nutzungswechsel bestätigen.",
+      "Heutige Verzeichnisse nicht als Beleg vergangener Phasen behandeln."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "oller-kotten",
+    "name": "Oller Kotten",
+    "aliases": [],
+    "address": "Ende Weberade / heutiger ALDI 21–23 als Orientierung; historische Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Gaststätte / Tanzlokal?",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Oller Kotten",
+        "period": "Letzter Besuch laut Zeitzeugin am 28.07.1977; Betriebsspanne offen.",
+        "statement": "Zeitzeugin erinnert Ort am Ende der Weberade und letzten persönlichen Besuch am 28.07.1977; dieses Besuchsdatum ist kein Schließungsdatum. Beschriebene Außenaufnahme mit Name liegt nicht als freigegebene Datei vor und belegt weder Adresse noch Datum. Identität mit Treff exclusiv nicht nachgewiesen.",
+        "status": "erinnerung",
+        "sources": [
+          "aldi-weberade"
+        ]
+      }
+    ],
+    "socialFunction": "Besuch mit persönlicher Lebensgeschichte erinnert; nur anonymisiert.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "aldi-weberade"
+    ],
+    "openQuestions": [
+      "Betriebszeit, Betreiber, Lokalart und genaue Hausnummer ermitteln.",
+      "P62 fehlt als freigegebene Datei; nicht öffentlich einbinden."
+    ],
+    "related": [
+      {
+        "id": "exclusiv",
+        "relation": "Nähe in Weberade erinnert; Identität/Phasenfolge nicht belegt."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "gewerkschaftshaus",
+    "name": "Gaststätte zum Gewerkschaftshaus / bei Toni",
+    "aliases": [
+      "Gewerkschaftshaus",
+      "Bei Toni"
+    ],
+    "address": "Ecke Am Pool/Vierlandenstraße erinnert; Am Pool 11 (1932) und 41 (1985) ungeklärt",
+    "district": "Bergedorf",
+    "kind": "Gaststätte / Gesellschaftshaus",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gaststätte zum Gewerkschaftshaus / bei Toni",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Historische Quellen nennen unterschiedliche Adressen am Pool; Straßennummern, Gebäude oder Adressgeschichte sind zu klären. DEHOGA-Text beschreibt Saal/Clubräume und den Namen Bei Toni; keine sichere Namensfolge ohne Beleg.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "reichsbanner-1932",
+          "pa-1985",
+          "dehoga2003"
+        ]
+      }
+    ],
+    "socialFunction": "Politische, gewerkschaftliche, Vereins- und gastronomische Nutzung erscheint in Quellen; Einzelphasen zu verifizieren.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "reichsbanner-1932",
+      "pa-1985",
+      "dehoga2003"
+    ],
+    "openQuestions": [
+      "Adresshistorie, Hausnummern und Namensfolge anhand Originalbelegen klären.",
+      "Keine Koordinate ohne genaue Parzelle."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "gerstenkrug",
+    "name": "Gerstenkrug",
+    "aliases": [],
+    "address": "Leuschnerstraße, Lohbrügge; Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Gerstenkrug",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "DLF-Manuskript erwähnt den Gerstenkrug im Kontext der Berichterstattung 1986 über rechtsextreme Skinheads. Dies belegt weder Hausnummer/Betreiber noch Ereignisse im Lokal. Zeitzeugenangabe verortet ihn an der Leuschnerstraße.",
+        "status": "belegt_mit_vorbehalt",
+        "sources": [
+          "dlf-gerstenkrug"
+        ]
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "dlf-gerstenkrug"
+    ],
+    "openQuestions": [
+      "Genaue Adresse und lokalbezogene Ereignisse durch Primärquellen prüfen.",
+      "Keine Vorwürfe gegen Betreiber oder Gäste aus dem Kontext ableiten."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "frische-quelle",
+    "name": "Zur frischen Quelle / Bei Han",
+    "aliases": [
+      "Zur Quelle",
+      "Bei Han"
+    ],
+    "address": "Holtenklinker Straße 30, Ecke Bleichertwiete",
+    "district": "Bergedorf-Süd",
+    "kind": "Gaststätte / Eckkneipe",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "address_documented",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Zur frischen Quelle / Bei Han",
+        "period": "Nutzung seit 1898 laut Rückblick; Übernahme 1968; Bei Han ab 2000; Schließung im Sommer 2016 berichtet.",
+        "statement": "Rückblick nennt Gaststättennutzung seit 1898 und Übernahme 1968 durch Gunda Kopek und Ehemann. Ab 2000 hieß das Lokal Bei Han. Zeitungsartikel vom 15.07.2016 verortet Bei Han an Holtenklinker Straße 30 und berichtet die bevorstehende Schließung im Sommer 2016; letzter Öffnungstag nicht gesichert. Wohnnutzung danach bleibt Erinnerung.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "heidi-bei-han"
+        ]
+      }
+    ],
+    "socialFunction": "Quellen nennen Feierabendtreffen, Gespräche, Dart, Fußballschauen und Vereinsstammgäste; Kommentare sind davon getrennt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "heidi-bei-han"
+    ],
+    "openQuestions": [
+      "Letzten Öffnungstag und Betreiberphasen nicht ohne datierte Primärquelle ergänzen.",
+      "Wohnnutzung nach Schließung nicht als amtlich bestätigten Umbau darstellen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "gaststaette-wrobel",
+    "name": "Unbenannte Gaststätte an der Holtenklinker Straße",
+    "aliases": [],
+    "address": "Holtenklinker Straße gegenüber asiatischem Restaurant; Adresse offen",
+    "district": "Bergedorf",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Unbenannte Gaststätte an der Holtenklinker Straße",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Ein Kommentar erinnert eine unbenannte Gaststätte gegenüber einem asiatischen Restaurant. Name des Lokals, Hausnummer, Zeitraum und Betreiber sind nicht unabhängig belegt. Keine Zuordnung zu BeLaMi, Hanne-Beck oder Bei Kalle.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen.",
+      "Ein nicht öffentlich bestätigter Betreibername aus dem Zeitzeugenhinweis wird hier nicht wiedergegeben."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "eldorado",
+    "name": "Post / Luftpost / Café Kabuff / Eldorado",
+    "aliases": [],
+    "address": "Weidenbaumsweg gegenüber Stuhlrohrstraße erinnert; Hausnummer/Räume offen",
+    "district": "Bergedorf",
+    "kind": "Café / Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Post / Luftpost / Café Kabuff / Eldorado",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Ein Zeitzeugenhinweis vermutet am selben Standort die Namen Post oder Luftpost, anschließend Café Kabuff und später Eldorado. Reihenfolge, Betreiber und Identität mit einem zuvor genannten Eldorado sind nicht bestätigt. Als gemeinsamer Recherchehinweis geführt, nicht als vier bestätigte Standorte. Taxifahrer-Kaffeepause ist Erinnerung.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Hausnummer, Phasenfolge und Namen durch Adressbücher/Anzeigen bestätigen.",
+      "Keine Zuordnung zu anderen Weidenbaumsweg-Orten ohne Beleg."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "tasso",
+    "name": "Tasso",
+    "aliases": [],
+    "address": "Boberg? Adresse und Stadtteilzuordnung offen",
+    "district": "Bergedorf",
+    "kind": "Gaststätte?",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Tasso",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Name Tasso als möglicher Lokalhinweis übermittelt; Adresse und Gaststättentyp sind unbelegt. Keine Zuordnung zu gleichnamigem Betrieb in Boberg.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "lauenburger-hof",
+    "name": "Lauenburger Hof",
+    "aliases": [],
+    "address": "Wentorfer Straße 3 (historische Adresse; heutige Parzelle offen)",
+    "district": "Bergedorf",
+    "kind": "Gasthof / Hotel",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "address_documented",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Lauenburger Hof",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitgenössische Quellen führen Versammlungen 1912/1917; nachrangiger Hotelrückblick beschreibt durchreisende Butter-/Gemüsebauern um 1900. Wohnbauplanung 3–5 belegt nicht den Bauabschluss. Verein, Zeit, Betreiber und Hausnummernfolge anhand Originalen prüfen.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "sub-lauen-1912",
+          "sub-lauen-1917",
+          "hotel-lauen",
+          "sub-wentorfer-plan"
+        ]
+      }
+    ],
+    "socialFunction": "Vereinsversammlungen belegen gemeinschaftliche Nutzung.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "sub-lauen-1912",
+      "sub-lauen-1917",
+      "hotel-lauen",
+      "sub-wentorfer-plan"
+    ],
+    "openQuestions": [
+      "Originalanzeigen für Vereinsnamen, Datum und Uhrzeit prüfen.",
+      "Adresse/Parzelle abgleichen; keine Koordinate schätzen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "vinis-vinifera",
+    "name": "Vinis vinifera",
+    "aliases": [
+      "Vitis vinifera (Suchvariante, nicht bestätigte Schreibweise)"
+    ],
+    "address": "Sander Straße, frühere Brauereigewölbe erinnert; genaue Stelle offen",
+    "district": "Lohbrügge",
+    "kind": "Weinstube? / Galeriebezug offen",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Vinis vinifera",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeugin erinnert Galerie Nyx und Vinis vinifera in früheren Brauereigewölben am Ende der Sander Straße. Ob dasselbe Lokal, verschiedene Nutzungen oder Betreiberfolge, ist offen. Hausnummer, Zeitraum und offizielle Schreibweise sind nicht unabhängig belegt.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anzeigen/Gewerbeverzeichnisse zur Schreibweise und Lage prüfen.",
+      "Nicht als Alias oder Phase von Galerie Nyx zusammenführen ohne Beleg."
+    ],
+    "related": [
+      {
+        "id": "nyx",
+        "relation": "Zeitzeugin verknüpft beide Namen mit dem früheren Eiskellerbereich; genaue Beziehung unbestätigt."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "nyx-sander-strasse",
+    "name": "Galerie Nyx – frühere Lage Sander Straße",
+    "aliases": [],
+    "address": "Kehre am Ende der Sander Straße, Gewölbezugang erinnert; Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Galerie / Kulturort",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Galerie Nyx – frühere Lage Sander Straße",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Der bestehende Eintrag Galerie Nyx am Neuen Weg bleibt. Zeitzeugin erinnert einen früheren Standort am Ende der Sander Straße, Eröffnung ungefähr 1977/78 und Ausstellung eines Klassenkameraden. Quellen belegen den Eiskellerkomplex, aber nicht Galerie, Eingang oder konkretes Gewölbe.",
+        "status": "erinnerung",
+        "sources": [
+          "wir-sind-bergedorf-2010",
+          "mapio-sander-12"
+        ]
+      }
+    ],
+    "socialFunction": "Lokales Ausstellungsangebot und Mithilfe von Klassenkameraden anonymisiert erinnert.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "wir-sind-bergedorf-2010",
+      "mapio-sander-12"
+    ],
+    "openQuestions": [
+      "Frühere Räumlichkeit/Eiskellerparzelle bestätigen.",
+      "1977/78 bleibt Schätzung; keine Koordinate setzen."
+    ],
+    "related": [
+      {
+        "id": "nyx",
+        "relation": "Gleiche Galerie, früherer Standort laut Zeitzeugin; Umzugszeit offen."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "boberger-dorfkrug",
+    "name": "Zur Boberger Brücke / Zum Kanzler / Boberger Dorfkrug",
+    "aliases": [
+      "Dorfkrug",
+      "Boberger Dorfkrug"
+    ],
+    "address": "Boberger Furtweg 1, 21033 Hamburg",
+    "district": "Billwerder",
+    "kind": "Gasthof / Restaurant",
+    "recordType": "physical_site",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "address_documented",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Zur Boberger Brücke / Zum Kanzler / Boberger Dorfkrug",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "IBA-Interview nennt Gastronomienutzung ab 1900 sowie Namensphasen Zur Boberger Brücke, ab 1947 Zum Kanzler, ab 1978 Dorfkrug; als Betreibererinnerung kennzeichnen. Vereinschronik belegt Versammlung 1949 im Zum Kanzler; hamburg.de führt die Adresse. Nicht mit Hotel Boberger Höhe, Lohbrügger Landstraße 168, gleichsetzen.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "iba-dorfkrug",
+          "hamburg-dorfkrug",
+          "rfv-chronik"
+        ]
+      }
+    ],
+    "socialFunction": "Vereinsversammlung 1949 belegt; weitere Alltagserinnerungen anonymisiert und als Erinnerung.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "iba-dorfkrug",
+      "hamburg-dorfkrug",
+      "rfv-chronik"
+    ],
+    "openQuestions": [
+      "Interview von archivalischen Phasen trennen; frühe Nutzung bei Bedarf in Adressbüchern vertiefen.",
+      "Keine privaten Angaben zu Gästen/früheren Wirten ohne Beleg."
+    ],
+    "related": [
+      {
+        "id": "boberger-hoehe",
+        "relation": "Anderer Standort; nicht mit dem Hotel Boberger Höhe gleichzusetzen."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "zum-glueckshaus",
+    "name": "China-Restaurant Zum Glückshaus",
+    "aliases": [
+      "Zum Glückshaus"
+    ],
+    "address": "Alte Holstenstraße 54 oder 54b; Hauseinheit offen",
+    "district": "Bergedorf",
+    "kind": "Restaurant",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "archive",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "China-Restaurant Zum Glückshaus",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Verzeichnisse nennen Nr. 54/54b; zwei Einträge teilen eine Telefonnummer. Zeitzeug:innen erinnern Besuche 1995–1998 und 2000 bis ca. 2015, keine durchgehende Betriebszeit. Eine unsichere Betreiber-Namensvermutung bleibt intern und wird hier nicht veröffentlicht. Long Haw/Green Leaves kann Nachfolge oder Parallelbetrieb sein; Identität offen. Engel-Eintrag bleibt getrennt.",
+        "status": "teilweise_belegt",
+        "sources": [
+          "glueckshaus-tel",
+          "glueckshaus-11880",
+          "glueckshaus-r01",
+          "cylex-long-haw"
+        ]
+      }
+    ],
+    "socialFunction": "Erinnerungen nennen Mittagstisch und wiederkehrende Besuche, ohne weitere Gästedetails.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "glueckshaus-tel",
+      "glueckshaus-11880",
+      "glueckshaus-r01",
+      "cylex-long-haw"
+    ],
+    "openQuestions": [
+      "Hauseinheit und Betriebsräume klären.",
+      "Betriebsstatus, Betreiberfolge und Ende datiert belegen.",
+      "Keine Kartenposition ohne Gebäudezuordnung."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "mister-x",
+    "name": "Mister X",
+    "aliases": [],
+    "address": "Mendelstraße, Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Lokal, Typ ungeklärt",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Mister X",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeugin erinnert Mister X in der Mendelstraße. Lokaltyp, Hausnummer, Zeitraum und Betreiber sind ungeklärt; der Betreibername aus dem privaten Hinweis wird hier nicht wiedergegeben. Keine Zuordnung zu Time oder Mendel-Stube allein wegen der Straße.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Adresse, Lokaltyp, Zeitraum und Betreiber unabhängig bestätigen; den im privaten Hinweis genannten Namen nicht ohne Bestätigung veröffentlichen.",
+      "Mr. X bleibt Suchvariante, nicht gesicherter Alias."
+    ],
+    "related": [
+      {
+        "id": "rainbow",
+        "relation": "Nur offene Recherchefrage."
+      },
+      {
+        "id": "time",
+        "relation": "Gleicher Suchraum, keine gemeinsame Lokalidentität."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "bei-eleonore",
+    "name": "Kneipe bei Eleonore",
+    "aliases": [
+      "Bei Eleonore"
+    ],
+    "address": "Bergedorf; genaue Anschrift offen",
+    "district": "Bergedorf",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Kneipe bei Eleonore",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Informelle Erinnerungsbezeichnung. Die Zahl 13 im Facebook-Listenbezug ist keine Hausnummer. Offizieller Name, Ort, Zeitraum und Verhältnis zu bestehenden Lokalen sind offen.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "tankklause",
+    "name": "Tankklause",
+    "aliases": [
+      "Tanke (frühere Suchbezeichnung)"
+    ],
+    "address": "Kurt-A.-Körber-Chaussee, beim heutigen Hanse Grill 3 als Orientierungspunkt; historische Anschrift offen",
+    "district": "Lohbrügge",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Tankklause",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeugin nennt Tankklause als Name einer Kneipe neben einer früheren Tankstelle im Bereich Kurt-A.-Körber-Chaussee. „Tanke“ war frühere Suchbezeichnung. Heutiger Hanse Grill ist kein Beleg für historische Lokaladresse; Namens-, Zeit- und Betreiberbelege fehlen.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Als lokaler Treffpunkt erinnert; genaue Nutzung offen.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "ladenbeker-stuben",
+    "name": "Ladenbeker Stuben",
+    "aliases": [],
+    "address": "Krusestraße, Lohbrügge; Hausnummer offen",
+    "district": "Lohbrügge",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Ladenbeker Stuben",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeugin erinnert Ladenbeker Stuben in der Krusestraße. Bebauungsplan bestätigt den Straßennamen; Gaststätte Sander Tannen ist nur Vergleich, keine belegte Identität. Hausnummer, Jahre, Betreiber und Nachnutzung offen.",
+        "status": "erinnerung",
+        "sources": [
+          "lah-plan",
+          "sander-tannen"
+        ]
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [
+      "lah-plan",
+      "sander-tannen"
+    ],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
+  },
+  {
+    "id": "buddys-bierothek",
+    "name": "Buddys Bierothek",
+    "aliases": [
+      "Buddy's Bierothek",
+      "Buddies Bierothek"
+    ],
+    "address": "Ecke Ernst-Mantius-Straße (ungefähre Erinnerung; Hausnummer offen)",
+    "district": "Bergedorf",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Buddys Bierothek",
+        "period": "Betriebszeit nicht vollständig gesichert.",
+        "statement": "Zeitzeuge erinnert Kneipe unter unsicherer Namensform Buddys Bierothek. Früherer Name und Standort offen. Mögliche Folge nach Mulzer & Völkel ist nicht unabhängig bestätigt.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen."
+    ],
+    "related": [
+      {
+        "id": "mulzer-voelkel",
+        "relation": "Mögliche Folge laut Erinnerung, nicht unabhängig bestätigt."
+      }
+    ],
+    "checked": "2026-11-30",
+    "imageAssociationNote": "Keine neuen Bilddateien eingebunden. Übermittelte Bildhinweise und Bildrechte bleiben außerhalb des öffentlichen Medienbestands, bis Datei, Zuordnung und Nutzungsfreigabe vorliegen."
   }
 ]
