@@ -30,9 +30,16 @@
           "stadtteilzeitung-2012",
           "kontor-sander"
         ]
+      },
+      {
+        "name": "Sander Krug – Betreibererinnerung aus Arbeitsauftrag 38",
+        "period": "1970er- und 1980er-Jahre laut Erinnerung",
+        "statement": "Birgitta Meyer und Yvane Joachim nennen Roland Sander als Betreiber. Diese Ergänzung stützt den Namen als Zeitzeugenaussage; der Konflikt zur Übernahme 1971/1974 und der genaue Betriebszeitraum bleiben offen.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Gedruckte Liste B002 nennt die Adresse; B027 führt Sander Krug getrennt vom Kegler-Treff. Stadtteilzeitung Nr. 59 (2023), S. 8 erinnert ihn als nicht mehr vorhandenes Geschäft. Erinnerung an Übernahme 1971 steht gegen 1974 im Geschichtskontor-Projektintro; Konflikt bleibt offen. Kein belegter Umzug zum Sander Treff. Zeitzeugin erinnert eine frühere Schließung als beim Loma. Das Bistro seit 2009 gibt nur einen relativen Prüfhinweis, kein Schließungsjahr. Konflikt 1971/1974 zur Übernahme bleibt offen.",
+    "socialFunction": "Gedruckte Liste B002 nennt die Adresse; B027 führt Sander Krug getrennt vom Kegler-Treff. Stadtteilzeitung Nr. 59 (2023), S. 8 erinnert ihn als nicht mehr vorhandenes Geschäft. Erinnerung an Übernahme 1971 steht gegen 1974 im Geschichtskontor-Projektintro; Konflikt bleibt offen. Kein belegter Umzug zum Sander Treff. Zeitzeugin erinnert eine frühere Schließung als beim Loma. Das Bistro seit 2009 gibt nur einen relativen Prüfhinweis, kein Schließungsjahr. Konflikt 1971/1974 zur Übernahme bleibt offen. Weitere Zeitzeugenaussagen nennen Roland Sander als Betreiber in den 1970er/1980er-Jahren; die Jahresabweichungen 1971/1974 bleiben ungeklärt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -68,6 +75,13 @@
           362
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          45
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -109,9 +123,16 @@
           "stadtteilzeitung-2012",
           "kontor-sander"
         ]
+      },
+      {
+        "name": "Sander Treff – Betreiberbezug zu Loma",
+        "period": "Zeitraum und Eigentumsverhältnis offen",
+        "statement": "Melanie Maria Geisler erinnert denselben Eigentümer beziehungsweise Betreiber wie beim Loma; Yvane Joachim nennt Roland Sander. Das ist eine unbestätigte Betreiberbeziehung, kein Beleg für identische Betriebe oder Standorte. Sander Treff und Sander Krug bleiben getrennt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Geschichtskontor unterscheidet Sander Treff (früher Weißer Rabe/Kegler-Treff) vom Sander Krug und beschreibt Fortführung unter neuer Bewirtung. Übernahme 1991 und Tätigkeit 2008–2018 sind Interviewangaben, keine belegten Schließungsjahre. Undatierte Fortführung ist keine Vor-Ort-Prüfung für November 2026. Stadtteilrundgang erwähnt den Sander Treff im Umfeld Kurt-Adams-Platz; kein exaktes Schließungsjahr.",
+    "socialFunction": "Geschichtskontor unterscheidet Sander Treff (früher Weißer Rabe/Kegler-Treff) vom Sander Krug und beschreibt Fortführung unter neuer Bewirtung. Übernahme 1991 und Tätigkeit 2008–2018 sind Interviewangaben, keine belegten Schließungsjahre. Undatierte Fortführung ist keine Vor-Ort-Prüfung für November 2026. Stadtteilrundgang erwähnt den Sander Treff im Umfeld Kurt-Adams-Platz; kein exaktes Schließungsjahr. Eine neue Erinnerung verbindet den Betreiber mit Loma und nennt Roland Sander; die Zuordnung bleibt unbestätigt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Undatiertes Geschichtskontor-Intro beschreibt Fortführung unter neuer Bewirtung; kein aktueller Vor-Ort-Nachweis.",
     "images": [
@@ -131,6 +152,10 @@
       {
         "id": "sander-krug",
         "relation": "Verschiedene Standorte, kein automatisch belegter Umzug."
+      },
+      {
+        "id": "loma",
+        "relation": "Zeitzeugenaussage erinnert denselben Eigentümer/Betreiber; keine Standort- oder Betriebsidentität belegt."
       }
     ],
     "checked": "2026-11-12",
@@ -151,6 +176,13 @@
           359
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          48
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -369,9 +401,16 @@
           "wahl-1954",
           "stadtteilzeitung-2013"
         ]
+      },
+      {
+        "name": "Zumsel – ergänzende Betreibererinnerung aus Arbeitsauftrag 38",
+        "period": "Zumsel-Phase zeitlich offen",
+        "statement": "Mathias Zaum erinnert den Betreiber als Bruder von Jens Gugat; möglicherweise hieß er Thomas. Er soll das Zumsel gemeinsam mit einem Geschäftspartner geführt haben. Der Vorname Thomas und die Betreiberzuordnung bleiben ausdrücklich unbestätigt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Ein Standort mit Namensfolge: Gasthof Timm vermutlich 1891; um 1900 Willy Lange; etwa 1910 Eckermann, Familienbetrieb bis 1968. Saal später Supermarkt, Schankraum Zumsel; Abbruch 1983 laut Stadtteilverein. Politische, Vereins- und Bühnenfunktion dokumentiert. Von Hacht bleibt ungeprüfte Erinnerungsphase. Stadtteilverein nennt Gründung SPD-Ortsverein Sande 1893, Turnvereinsgeschichte 1911, erste Aufführung der Hans-Sachs-Bühne 1946 und Gründung der Baugenossenschaft Bille 1948.",
+    "socialFunction": "Ein Standort mit Namensfolge: Gasthof Timm vermutlich 1891; um 1900 Willy Lange; etwa 1910 Eckermann, Familienbetrieb bis 1968. Saal später Supermarkt, Schankraum Zumsel; Abbruch 1983 laut Stadtteilverein. Politische, Vereins- und Bühnenfunktion dokumentiert. Von Hacht bleibt ungeprüfte Erinnerungsphase. Stadtteilverein nennt Gründung SPD-Ortsverein Sande 1893, Turnvereinsgeschichte 1911, erste Aufführung der Hans-Sachs-Bühne 1946 und Gründung der Baugenossenschaft Bille 1948. Eine weitere Erinnerung nennt als möglichen Betreiber einen Bruder von Jens Gugat, vielleicht Thomas, mit Geschäftspartner; diese Zuordnung bleibt ausdrücklich unsicher.",
     "transition": "Gebäudeabbruch 1983 laut Stadtteilverein; genaues Ende des Zumsel offen.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -411,6 +450,13 @@
           396
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          36
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -460,9 +506,16 @@
         "statement": "Zeitzeugin erinnert einen Vornamen des Wirts. Name, Rolle und Betriebszeit sind nicht unabhängig nachgewiesen und werden hier nicht veröffentlicht.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Rastro – erinnerter Vorname Emilio",
+        "period": "Zeitraum offen",
+        "statement": "Uta Geisler nennt Emilio als Vornamen des Wirts. Nachname, genaue Rolle und Zeitraum sind nicht unabhängig verifiziert.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Zeitung 28. Juni 2025 verbindet Rastro mit Alte Holstenstraße 45/47; B057 zeigt direkt den Namen. Amtlich: Abbruchantrag 24. Oktober 2025, Genehmigung 19. Januar 2026. Kein Betriebs-Schließungsdatum daraus ableiten. Musik, Tapas, Dekoration und Frühschoppen sind Erinnerungen; private Betreiberangaben nicht veröffentlichen. Zeitzeugin erinnert einen Vornamen des Wirts. Name, Rolle und Betriebszeit sind nicht unabhängig nachgewiesen und werden hier nicht veröffentlicht.",
+    "socialFunction": "Zeitung 28. Juni 2025 verbindet Rastro mit Alte Holstenstraße 45/47; B057 zeigt direkt den Namen. Amtlich: Abbruchantrag 24. Oktober 2025, Genehmigung 19. Januar 2026. Kein Betriebs-Schließungsdatum daraus ableiten. Musik, Tapas, Dekoration und Frühschoppen sind Erinnerungen; private Betreiberangaben nicht veröffentlichen. Zeitzeugin erinnert einen Vornamen des Wirts. Name, Rolle und Betriebszeit sind nicht unabhängig nachgewiesen und werden hier nicht veröffentlicht. Uta Geisler erinnert Emilio als Vornamen des Wirts; Nachname und Betreiberrolle bleiben ungeprüft.",
     "transition": "Abbruchgenehmigung 19. Januar 2026 ist kein Schließungsdatum des Rastro.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -494,6 +547,13 @@
           395
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          30
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -666,6 +726,13 @@
           401
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          39
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -1049,7 +1116,9 @@
   {
     "id": "bahnhofsklause",
     "name": "Bahnhofsklause",
-    "aliases": [],
+    "aliases": [
+      "BK (Zeitzeugen-Kurzbezeichnung; nicht unabhängig bestätigt)"
+    ],
     "address": "Frühere Geschäftszeile am Bergedorfer Bahnhof",
     "district": "Bergedorf",
     "kind": "Gaststätte",
@@ -1089,6 +1158,13 @@
           278
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          72
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -1528,7 +1604,7 @@
     "id": "la-casa",
     "name": "La Casa",
     "aliases": [],
-    "address": "Neuer Weg 19 laut Liste B002; Erinnerung nennt Bergedorfer Straße unter NKD",
+    "address": "Historische Postanschrift laut Zeitzeugin: Neuer Weg 2; B002 nennt Neuer Weg 19; Erinnerung Bergedorfer Straße unter NKD; Eingang im Kurvenbereich Neuer Weg, Haus-/Eingangslage ungeklärt",
     "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
     "kind": "Restaurant",
     "recordType": "unlocalized_lead",
@@ -1549,9 +1625,16 @@
         "statement": "Zwei Erinnerungen verorten den Eingang im Neuen Weg; eine persönliche Erinnerung beschreibt Stufen in ein Kellerlokal. Spätere Planungs-/NKD-Quellen stützen den Eckgebäudebezug, aber belegen nicht das frühere Lokal, Hausnummer oder Kellereingang. Keine Eingangskoordinate.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "La Casa – Postanschrift, Eingang und Raumaufteilung",
+        "period": "1980er-Jahre laut Erinnerung; genaue Daten offen",
+        "statement": "Heike Karrenbrock nennt Neuer Weg 2 als historische Postanschrift. Uta Geisler bestätigt einen Eingang am Neuen Weg; Mark Petersen erinnert Kurvenbereich und mehrere Stufen in ein Kellergeschoss. Für die 1980er wird Franco als Betreiber erinnert; links eine kleine Diskothek, rechts ein spanisches Restaurant. Historische Postanschrift, tatsächlicher Eingang und heutige Adresse werden getrennt geführt; B002 Neuer Weg 19 sowie die Erinnerung Bergedorfer Straße unter NKD bleiben abweichende, ungeklärte Angaben. Google-Satellit/Street View wurden nur zur Orientierung übermittelt und werden nicht als Bildmaterial übernommen.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Adresskonflikt erhalten: Liste B002 nennt Neuer Weg 19, Erinnerung Bergedorfer Straße unter NKD. Umzug oder räumliche Identität nicht nachgewiesen; keine zusätzlichen bestätigten Standorte zählen. Zwei Erinnerungen verorten den Eingang im Neuen Weg; eine persönliche Erinnerung beschreibt Stufen in ein Kellerlokal. Spätere Planungs-/NKD-Quellen stützen den Eckgebäudebezug, aber belegen nicht das frühere Lokal, Hausnummer oder Kellereingang. Keine Eingangskoordinate.",
+    "socialFunction": "Adresskonflikt erhalten: Liste B002 nennt Neuer Weg 19, Erinnerung Bergedorfer Straße unter NKD. Umzug oder räumliche Identität nicht nachgewiesen; keine zusätzlichen bestätigten Standorte zählen. Zwei Erinnerungen verorten den Eingang im Neuen Weg; eine persönliche Erinnerung beschreibt Stufen in ein Kellerlokal. Spätere Planungs-/NKD-Quellen stützen den Eckgebäudebezug, aber belegen nicht das frühere Lokal, Hausnummer oder Kellereingang. Keine Eingangskoordinate. Weitere Zeitzeugenaussagen nennen Neuer Weg 2 als Postanschrift und beschreiben den Eingang im Kurvenbereich sowie ein Kellerlokal mit getrenntem Disco- und Restaurantbereich; Hausnummer, Eingang und B002-Angabe bleiben abzugleichen.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -1572,6 +1655,13 @@
           362
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          24
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -1657,7 +1747,9 @@
   {
     "id": "kleckersdorf",
     "name": "Klein Kleckersdorf",
-    "aliases": [],
+    "aliases": [
+      "Kleckersdorf neben dem Bergedorfer Bahnhof (Zeitzeug:innenvariante)"
+    ],
     "address": "Alte Holstenstraße, nahe altem Bahnhof",
     "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
     "kind": "Gaststätte",
@@ -1692,6 +1784,13 @@
           233
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          72
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -1873,7 +1972,7 @@
     "id": "parlament",
     "name": "Parlament",
     "aliases": [],
-    "address": "Genaue Anschrift nicht geklärt",
+    "address": "Bergedorfer Schloßstraße 15 (Zeitzeugenaussage; historische Hauseinheit und Eingänge nicht unabhängig geprüft)",
     "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
     "kind": "Gaststätte",
     "recordType": "unlocalized_lead",
@@ -1887,9 +1986,16 @@
         "statement": "Früherer Kneipenname erinnert; Anschrift, Zeit und Betreiber offen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Fidelio → Parlament → Double Dutch",
+        "period": "Betriebsjahre offen",
+        "statement": "Martina Diedrich erinnert diese Abfolge an Bergedorfer Schloßstraße 15. Die drei Namen werden als mögliche Betriebsphasen eines gemeinsamen Standorts geführt, nicht als drei bestätigte Einzeladressen. Mathias Zaum nannte Frank Blin als möglichen Betreiber des Parlaments, ausdrücklich ungesichert. Ein gemeinsamer Kartenpunkt bleibt bis zur unabhängigen Gebäudeprüfung aus.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Früherer Kneipenname erinnert; Anschrift, Zeit und Betreiber offen.",
+    "socialFunction": "Früherer Kneipenname erinnert; Anschrift, Zeit und Betreiber offen. Eine neue Erinnerung nennt Fidelio, Parlament und Double Dutch als Standortfolge an der Bergedorfer Schloßstraße 15; Phasen und Betreiber bleiben ungeprüft.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -1907,6 +2013,13 @@
           241
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          27
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -1922,8 +2035,8 @@
     "id": "my-life",
     "name": "My Life",
     "aliases": [],
-    "address": "Lohbrügger Landstraße",
-    "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
+    "address": "Vierlandenstraße, Bergedorf; Ladenzeile gegenüber damaligem Hotel (Hausnummer offen; ältere Lohbrügger-Landstraße-Zuordnung widersprüchlich)",
+    "district": "Bergedorf",
     "kind": "Gaststätte",
     "recordType": "unlocalized_lead",
     "evidenceLevel": "eyewitness",
@@ -1945,9 +2058,16 @@
         "sources": [
           "hotel-holzhude"
         ]
+      },
+      {
+        "name": "My Life – Betreiber- und Zeitzeugenhinweis aus Arbeitsauftrag 38",
+        "period": "Anfang der 1990er ungefähr; Eröffnungs-, Übergabe- und Schließungsdatum offen",
+        "statement": "Mehrere übermittelte Erinnerungen nennen Yachja beziehungsweise Yachia als Betreiber zu Beginn; derselbe Betreiber soll zuvor das Rainbow geführt haben. Tanja Oerding nennt Rainer Rohloff als letzten Wirt; Sonja Wendt bestätigt Yachja zu Beginn. Schreibweise, vollständiger Name und Betriebsdaten sind nicht unabhängig bestätigt. Frühere Hausnummernangabe an der Lohbrügger Landstraße bleibt als abweichender Altbestand dokumentiert.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen. Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten.",
+    "socialFunction": "Erinnerter Lokalname; Hausnummer und Betriebsjahre fehlen. Zwei Zeitzeuginnen verorten My Life in der Vierlandenstraße; eine gegenüber dem damaligen Hotel und Anfang der 1990er nach Rainbow, die andere anhand Außenfoto. „My Life/Disco-Bar“ belegt Lokalnamen, nicht Hausnummer/Jahr; Der erinnerte letzte Wirt ist nicht unabhängig bestätigt; Personenname wird hier nicht veröffentlicht. Ältere Lohbrügger Landstraße-Angabe bleibt erhalten. Neue Erinnerungen nennen Yachja/Yachia zu Beginn und Rainer Rohloff als letzten Wirt; beide Zuordnungen bleiben unbestätigt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
@@ -1967,6 +2087,13 @@
           242
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          6
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -2292,8 +2419,11 @@
   },
   {
     "id": "rappolt-stuebchen",
-    "name": "Stübchen am Rappoltweg – Identität offen",
-    "aliases": [],
+    "name": "Stübchen am Rappoltweg",
+    "aliases": [
+      "Udos Stübchen",
+      "Stübchen"
+    ],
     "address": "Rappoltweg; Angaben 1 und 11 widersprüchlich",
     "district": "Bergedorf/Lohbrügge – genaue Stadtteilzuordnung noch zu prüfen",
     "kind": "Gaststätte",
@@ -2305,7 +2435,7 @@
       {
         "name": "Stübchen am Rappoltweg – Identität offen",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen.",
+        "statement": "Material nennt Udos Stübchen mit Dartkeller und Fußballmannschaft sowie zweite unbenannte Kneipe. B002: Zum Stübchen, Rappoltweg 11; amtliche Liste 2013: Stübchen, Rappoltweg 1. Räumliche Identität offen, nicht drei Standorte zählen. Rainer Tiedemann benennt die zweite Gaststätte als „Zum Briefkasten“; dieses Lokal wird getrennt erfasst.",
         "status": "erinnerung",
         "sources": []
       },
@@ -2313,6 +2443,13 @@
         "name": "Udos Stübchen – Namenshinweis",
         "period": "Zusätzlicher Hinweis, Zeitraum nicht weiter gesichert.",
         "statement": "Persönliche Erinnerung nennt Udos Stübchen und Betreiber Udo; heutiger Lokalname, widersprüchliche Hausnummern 1/11 und möglicher Zusammenhang mit Bei Michael ungeklärt.",
+        "status": "erinnerung",
+        "sources": []
+      },
+      {
+        "name": "Stübchen – Namensbestätigung",
+        "period": "Zeitraum offen",
+        "statement": "Rainer Tiedemann benennt eines der zwei Lokale als „Stübchen“. Verbindung zu Udos Stübchen, Nummer 1 oder 11, Keller und Dart bleiben mit den vorhandenen Erinnerungen abzugleichen.",
         "status": "erinnerung",
         "sources": []
       }
@@ -2336,6 +2473,13 @@
           306
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          51
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -2562,19 +2706,19 @@
     "id": "korfu",
     "name": "Taverna Korfu",
     "aliases": [],
-    "address": "Lohbrügger Landstraße 90",
+    "address": "B002 nennt Lohbrügger Landstraße 90; die historische Zuordnung ist durch eine abweichende Zeitzeugenaussage umstritten; tatsächlicher Standort offen",
     "district": "Lohbrügge",
     "kind": "Restaurant",
-    "recordType": "physical_site",
+    "recordType": "unlocalized_lead",
     "evidenceLevel": "archive",
-    "geolocationStatus": "address_documented",
+    "geolocationStatus": "area_only",
     "coordinates": null,
     "phases": [
       {
         "name": "Taverna Korfu",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen.",
-        "status": "materialbeleg",
+        "statement": "Gedruckte Liste B002 nennt Taverna Korfu an der Lohbrügger Landstraße 90. Eine Zeitzeugenaussage erinnert unter derselben Anschrift stattdessen Weinstube 90 und danach Bacchus in denselben Räumen; der Zeitzeuge konnte Korfu dort nicht verorten. Die frühere Anschrift bleibt als widersprüchlicher Listeneintrag sichtbar, ist aber keine bestätigte Korfu-Position.",
+        "status": "widersprüchliche_angaben",
         "sources": []
       }
     ],
@@ -2586,7 +2730,8 @@
     ],
     "sources": [],
     "openQuestions": [
-      "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      "Tatsächliche historische Anschrift der Taverne Korfu anhand datierter Originalquellen ermitteln.",
+      "B002-Zuordnung Lohbrügger Landstraße 90 anhand einer unabhängigen historischen Quelle prüfen."
     ],
     "related": [],
     "checked": "2026-11-12",
@@ -2597,6 +2742,13 @@
           255
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          42
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -3292,9 +3444,16 @@
         "statement": "Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Time – ergänzender Betreiberhinweis aus Arbeitsauftrag 38",
+        "period": "Zeitraum offen",
+        "statement": "Sonja Wendt nennt Heinz Gauger als Betreiber. Personenzuordnung, genaue Hausnummer einschließlich Suffix und Betreiberzeitraum sind nicht unabhängig bestätigt. Time out und Mendel-Stube bleiben getrennte Einträge.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt.",
+    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Zeitzeugin nennt eine Betreiberperson. Name und Rolle sind nicht unabhängig bestätigt und werden hier nicht veröffentlicht. Das heutige time out und die eigenständige Mendel-Stube bleiben getrennt. Eine weitere Zeitzeugenaussage nennt Heinz Gauger als Betreiber; die Zuordnung ist ungeprüft.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -3313,6 +3472,13 @@
           259
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          15
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -3495,9 +3661,16 @@
         "statement": "Zeitzeugin erinnert Ende der 1980er-/Anfang der 1990er eine Wirtin. Zeitraum, Name und Rolle sind offen; weder Herkunft noch gesamte Betriebsdauer abgeleitet.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Töpferkrug – Name der Wirtin",
+        "period": "Ungefähr Ende der 1980er-/Anfang der 1990er-Jahre; genaue Zeit offen",
+        "statement": "Uta Geisler erinnert eine Wirtin namens Angeliki. Zeitraum und Rolle sind nicht unabhängig bestätigt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Im Material möglicherweise weiterhin aktiv; nicht als geschlossen zählen. Zeitzeugin erinnert Ende der 1980er-/Anfang der 1990er eine Wirtin. Zeitraum, Name und Rolle sind offen; weder Herkunft noch gesamte Betriebsdauer abgeleitet.",
+    "socialFunction": "Historische Liste B002 nennt Betrieb und Anschrift; Druckdatum und spätere Entwicklung offen. Im Material möglicherweise weiterhin aktiv; nicht als geschlossen zählen. Zeitzeugin erinnert Ende der 1980er-/Anfang der 1990er eine Wirtin. Zeitraum, Name und Rolle sind offen; weder Herkunft noch gesamte Betriebsdauer abgeleitet. Als Wirtin wird Angeliki ungefähr Ende der 1980er/Anfang der 1990er erinnert; genaue Zeit und Zuordnung sind ungeprüft.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
@@ -3516,6 +3689,13 @@
           268
         ],
         "status": "Ergänzungsbericht; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          33
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ],
     "imageAssociationNote": "Bildnummern sind gemeinsame Materialverweise, keine automatische Aussage, dass jede Aufnahme den Betrieb direkt zeigt. Umfeldaufnahmen, Datierung und Rechte im einzelnen Medienobjekt prüfen.",
@@ -6648,9 +6828,16 @@
         "statement": "Zeitzeugin erinnert Rainbow in Bergedorf-West mit Eingang zu den Bahnschienen. Betreiberperson und Namensform sind nicht unabhängig geklärt; eine Schließung etwa Ende der 1980er-/Anfang der 1990er-Jahre wird erinnert. Eine Eröffnung von My Life danach ist keine bestätigte Standort-/Betreiberkette.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Rainbow – Betreiber- und Chronologiehinweis aus Arbeitsauftrag 38",
+        "period": "Schließung vermutlich Ende der 1980er/Anfang der 1990er; nicht unabhängig datiert",
+        "statement": "Ergänzende Zeitzeugenaussagen nennen Yachja/Yachia als Betreiber und erinnern, dass anschließend My Life eröffnet wurde. Identität, Schreibweise, Betriebsfolge und Schließungszeit bleiben ungeprüft; die Aldi-Nähe ist eine zeitbezogene Gebietserinnerung, keine historische Adresse.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Als Diskothek erinnerter Begegnungsort; Besuche und Betriebszeit sind nicht unabhängig belegt.",
+    "socialFunction": "Als Diskothek erinnerter Begegnungsort; Besuche und Betriebszeit sind nicht unabhängig belegt. Zusätzliche Erinnerung nennt Yachja/Yachia als Betreiber und eine spätere Eröffnung des My Life; die Folge ist nicht unabhängig bestätigt.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
@@ -6673,6 +6860,13 @@
           27
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          9
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -6852,6 +7046,13 @@
         "sources": [
           "dlf-gerstenkrug"
         ]
+      },
+      {
+        "name": "Gerstenkrug – Standort-/Existenzhinweis aus Arbeitsauftrag 38",
+        "period": "Zeitraum offen",
+        "statement": "Uta Geisler nennt den Gerstenkrug an der Leuschnerstraße. Hausnummer, Betreiber und Betriebszeit bleiben offen.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
@@ -6875,6 +7076,13 @@
           31
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          60
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -6901,9 +7109,16 @@
         "sources": [
           "heidi-bei-han"
         ]
+      },
+      {
+        "name": "Zur frischen Quelle / Bei Han – Zeitzeugenhinweis zu 1986 und Betreiber ab 2000",
+        "period": "1986 und noch einige Jahre danach laut Erinnerung; Bei Han ab 2000 laut übermittelter Angabe",
+        "statement": "Petra Lüneburg erinnert, dass Zur frischen Quelle 1986 und noch einige Jahre danach bestand. Zusätzlich wird Niyazi Tarhan als Betreiber von Bei Han ab 2000 genannt. Der 1986-Hinweis ergänzt die vorhandene Rückschau; die bisherige Chronologie (Nutzung seit 1898 laut Rückblick, Übernahme 1968, Bei Han ab 2000, berichtete Schließung Sommer 2016) bleibt erhalten. Die neuen Datums-/Betreiberangaben sind noch nicht unabhängig bestätigt.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Quellen nennen Feierabendtreffen, Gespräche, Dart, Fußballschauen und Vereinsstammgäste; Kommentare sind davon getrennt.",
+    "socialFunction": "Quellen nennen Feierabendtreffen, Gespräche, Dart, Fußballschauen und Vereinsstammgäste; Kommentare sind davon getrennt. Petra Lüneburg erinnert die Quelle 1986 und danach; Niyazi Tarhan wird als Betreiber von Bei Han ab 2000 genannt. Beides bleibt unabhängig zu belegen.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
@@ -6924,6 +7139,13 @@
           32
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          54
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -6945,6 +7167,13 @@
         "statement": "Ein Kommentar erinnert eine unbenannte Gaststätte gegenüber einem asiatischen Restaurant. Name des Lokals, Hausnummer, Zeitraum und Betreiber sind nicht unabhängig belegt. Keine Zuordnung zu BeLaMi, Hanne-Beck oder Bei Kalle.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Unbenannte Gaststätte – Betreiberhinweis Marius Wrobel",
+        "period": "Zeitraum offen",
+        "statement": "Uta Geisler nennt Marius Wrobel als Betreiber einer unbenannten Gaststätte gegenüber einem asiatischen Restaurant an der Holtenklinker Straße. Betreiber, genaue Lage, Hausnummer, Name und Zeitraum sind nicht unabhängig bestätigt; der Ort bleibt unlokalisiert.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
@@ -6954,7 +7183,7 @@
     "sources": [],
     "openQuestions": [
       "Historische Anschrift, Betriebszeiten, Betreiber und spätere Nutzung anhand datierter Originalquellen prüfen.",
-      "Ein nicht öffentlich bestätigter Betreibername aus dem Zeitzeugenhinweis wird hier nicht wiedergegeben."
+      "Zeitzeugenaussage nennt Marius Wrobel als möglichen Betreiber; Name, Rolle, Lokalname und Standort unabhängig bestätigen."
     ],
     "related": [],
     "checked": "2026-11-30",
@@ -6966,6 +7195,13 @@
           33
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          63
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -7289,9 +7525,16 @@
           "glueckshaus-r01",
           "cylex-long-haw"
         ]
+      },
+      {
+        "name": "Zum Glückshaus – ergänzende Erinnerungen zu Besuchen",
+        "period": "Besuche 1995–1998 und ungefähr 2000–2015; keine durchgehende Betriebszeit belegt",
+        "statement": "Christoph Stempel erinnert regelmäßigen Mittagstisch 1995–1998 und vermutet Frau Li als damalige Wirtin. Nicole Jkh erinnert Besuche ungefähr 2000–2015 und konnte den Namen der Betreiberin nicht bestätigen. Diese Erinnerungen erweitern keine gesicherte Eröffnungs- oder Schließungszeit; Frau Li bleibt Vermutung.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
-    "socialFunction": "Erinnerungen nennen Mittagstisch und wiederkehrende Besuche, ohne weitere Gästedetails.",
+    "socialFunction": "Erinnerungen nennen Mittagstisch und wiederkehrende Besuche, ohne weitere Gästedetails. Weitere Erinnerungen belegen persönliche Besuche 1995–1998 und ungefähr 2000–2015, keine durchgehende Betriebsdauer; der Name Frau Li bleibt Vermutung.",
     "transition": "Betriebsende, Umzug oder spätere Nutzung sind nicht vollständig belegt; dieser historische Eintrag stellt keinen heute geöffneten Betrieb dar.",
     "currentUse": "Heutige Nutzung bzw. heutiger Betriebsstatus nicht unabhängig bestätigt.",
     "images": [],
@@ -7316,6 +7559,13 @@
           40
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          66
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -7337,6 +7587,13 @@
         "statement": "Zeitzeugin erinnert Mister X in der Mendelstraße. Lokaltyp, Hausnummer, Zeitraum und Betreiber sind ungeklärt; der Betreibername aus dem privaten Hinweis wird hier nicht wiedergegeben. Keine Zuordnung zu Time oder Mendel-Stube allein wegen der Straße.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Mister X – möglicher Betreiberzusammenhang",
+        "period": "Zeitraum offen",
+        "statement": "Sonja Wendt nennt Yachja als Betreiber und erinnert einen Zusammenhang mit Rainbow und My Life. Das bleibt ungeprüft; Mister X bleibt ein eigenständiger Recherchehinweis, keine bestätigte gemeinsame Betriebsphase.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
@@ -7345,8 +7602,8 @@
     "images": [],
     "sources": [],
     "openQuestions": [
-      "Adresse, Lokaltyp, Zeitraum und Betreiber unabhängig bestätigen; den im privaten Hinweis genannten Namen nicht ohne Bestätigung veröffentlichen.",
-      "Mr. X bleibt Suchvariante, nicht gesicherter Alias."
+      "Mr. X bleibt Suchvariante, nicht gesicherter Alias.",
+      "Yachja/Yachia und mögliche Verbindungen zu Rainbow/My Life anhand unabhängiger Quellen prüfen; Hausnummer und Zeitraum offen."
     ],
     "related": [
       {
@@ -7356,6 +7613,10 @@
       {
         "id": "time",
         "relation": "Gleicher Suchraum, keine gemeinsame Lokalidentität."
+      },
+      {
+        "id": "my-life",
+        "relation": "Zeitzeugenaussage erinnert einen Zusammenhang; keine bestätigte gemeinsame Betriebsphase oder Betreiberfolge."
       }
     ],
     "checked": "2026-11-30",
@@ -7367,6 +7628,13 @@
           41
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          12
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -7390,6 +7658,13 @@
         "statement": "Informelle Erinnerungsbezeichnung. Die Zahl 13 im Facebook-Listenbezug ist keine Hausnummer. Offizieller Name, Ort, Zeitraum und Verhältnis zu bestehenden Lokalen sind offen.",
         "status": "erinnerung",
         "sources": []
+      },
+      {
+        "name": "Kneipe bei Eleonore – Klärung Listennummer",
+        "period": "Zeitraum offen",
+        "statement": "Sonja Wendt bezeichnet den Listeneintrag als „Kneipe bei Eleonore“. Die erwähnte Nummer 13 gehört zur nummerierten Ursprungsliste; der Bezug lässt sich ohne diese Liste nicht mit Sicherheit auflösen und ist weder Datenbank-ID noch Hausnummer.",
+        "status": "erinnerung",
+        "sources": []
       }
     ],
     "socialFunction": "Früherer Begegnungsort bzw. Recherchehinweis; weitergehende soziale Nutzung ist nicht unabhängig belegt.",
@@ -7410,6 +7685,13 @@
           42
         ],
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
+      },
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          21
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
       }
     ]
   },
@@ -7551,5 +7833,206 @@
         "status": "Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg"
       }
     ]
+  },
+  {
+    "id": "nikos-treff-historischer-hinweis",
+    "name": "Niko’s Treff – historischer Recherchehinweis",
+    "aliases": [
+      "Nikos Treff"
+    ],
+    "address": "Standort offen",
+    "district": "Bergedorf; genaue Zuordnung offen",
+    "kind": "Gaststätte, Typ und historische Identität offen",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Niko’s Treff",
+        "period": "Zeitraum offen.",
+        "statement": "Sonja Wendt erwähnte „Nikos Treff“. Standort, Betreiber und Betriebszeitraum fehlen. Nicht mit dem heutigen Niko’s Treff am Reetwerder 9, Bei Alex, Time oder einer anderen Gaststätte gleichgesetzt.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Offener historischer Recherchehinweis aus einer Zeitzeugenaussage; Identität und soziale Nutzung nicht unabhängig belegt.",
+    "transition": "Betriebsende, Umzug oder Nutzungswechsel sind nicht belegt; dieser historische Hinweis stellt keinen heute geöffneten Betrieb dar.",
+    "currentUse": "Historischer Bezug und heutiger Status nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Historische Identität, Standort, Betreiber und Zeitraum anhand datierter Originalquellen klären."
+    ],
+    "related": [],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine neue Bilddatei eingebunden. Zeitzeugenaussage ist nicht unabhängig bestätigt; Standort und Betriebszeit nur im ausdrücklich genannten Umfang.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          18
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
+      }
+    ],
+    "reportSections": []
+  },
+  {
+    "id": "weinstube-90-bacchus",
+    "name": "Weinstube 90 / Bacchus",
+    "aliases": [
+      "Weinstube 90",
+      "Bacchus"
+    ],
+    "address": "Lohbrügger Landstraße 90 (Zeitzeugenaussage; historische Hauseinheit nicht unabhängig geprüft)",
+    "district": "Lohbrügge",
+    "kind": "Weinstube / Gaststätte",
+    "recordType": "physical_site",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "address_documented",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Weinstube 90",
+        "period": "Vor Bacchus; Zeitraum offen.",
+        "statement": "Birger Wolter erinnert eine Weinstube 90 an Lohbrügger Landstraße 90; genaue Betriebszeit nicht genannt.",
+        "status": "erinnerung",
+        "sources": []
+      },
+      {
+        "name": "Bacchus",
+        "period": "Nach Weinstube 90; Schließung im September, Jahr und genaues Datum ungesichert.",
+        "statement": "Birger Wolter erinnert dieselben Räume wie bei Weinstube 90, einen Wintergarten ab ungefähr Anfang der 2000er und eine Schließung im September. Der Aussagekontext deutet auf September 2026, bestätigt aber kein Jahr oder Datum. Keine Schließungsangabe als gesicherte Tatsache.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Standortfolge Weinstube 90 → Bacchus laut Zeitzeugenaussage; keine unabhängig bestätigte Betreiber- oder Datumsfolge. Der Kartenpunkt bezeichnet das heutige Gebäude an Nr. 90, nicht den ehemaligen Eingang.",
+    "transition": "Erinnerte Abfolge im selben Raum; konkrete Übergabe und Schließungsdatum offen.",
+    "currentUse": "Historische Nutzungsfolge; heutige Nutzung nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Betriebszeiten, Übergabe und Bacchus-Schließung durch zeitgenössische Quellen prüfen.",
+      "Historische Räume/Eingang mit heutiger Hausnummer 90 abgleichen."
+    ],
+    "related": [
+      {
+        "id": "korfu",
+        "relation": "B002 ordnet Korfu derselben Anschrift zu; die Zuordnung ist widersprüchlich und nicht bestätigt."
+      }
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine neue Bilddatei eingebunden. Zeitzeugenaussage ist nicht unabhängig bestätigt; Standort und Betriebszeit nur im ausdrücklich genannten Umfang.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          42
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
+      }
+    ],
+    "reportSections": []
+  },
+  {
+    "id": "zum-briefkasten-rappoltweg",
+    "name": "Zum Briefkasten (Rappoltweg)",
+    "aliases": [
+      "Zum Briefkasten"
+    ],
+    "address": "Ehemaliges EKZ Rappoltweg; Hausnummer und genaue Lage offen",
+    "district": "Lohbrügge",
+    "kind": "Gaststätte",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Zum Briefkasten",
+        "period": "Zeitraum offen.",
+        "statement": "Rainer Tiedemann benennt eine der zwei Gaststätten im ehemaligen EKZ Rappoltweg als „Zum Briefkasten“. Hausnummer, genaue Lage, Betreiber und Betriebszeit sind nicht unabhängig bestätigt; keine Identität mit dem getrennt erfassten Stübchen behauptet.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Offener Recherchehinweis zu einem von zwei getrennten Gaststättenbetrieben im ehemaligen EKZ Rappoltweg.",
+    "transition": "Betriebsende oder spätere Nutzung offen.",
+    "currentUse": "Heutiger Status nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Hausnummer, Räume, Betreiber und Zeitraum durch historische Verzeichnisse oder datierte Originalquellen klären."
+    ],
+    "related": [
+      {
+        "id": "rappolt-stuebchen",
+        "relation": "Zeitzeuge benennt zwei getrennte Betriebe im ehemaligen EKZ; genaue Räume sind nicht geklärt."
+      }
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine neue Bilddatei eingebunden. Zeitzeugenaussage ist nicht unabhängig bestätigt; Standort und Betriebszeit nur im ausdrücklich genannten Umfang.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          51
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
+      }
+    ],
+    "reportSections": []
+  },
+  {
+    "id": "tante-emma-nagel",
+    "name": "Tante-Emma-Laden Familie Nagel (Arnoldistieg)",
+    "aliases": [
+      "Tante-Emma-Laden Arnoldistieg",
+      "Getränkemarkt Arnoldistieg (mögliche spätere Nutzung)"
+    ],
+    "address": "Ecke Arnoldistieg/Holtenklinker Straße; Hausnummer offen",
+    "district": "Bergedorf",
+    "kind": "Einzelhandel / möglicher Getränkemarkt",
+    "recordType": "unlocalized_lead",
+    "evidenceLevel": "eyewitness",
+    "geolocationStatus": "area_only",
+    "coordinates": null,
+    "phases": [
+      {
+        "name": "Tante-Emma-Laden Familie Nagel",
+        "period": "Zeitraum offen.",
+        "statement": "Uta Geisler erinnert einen Tante-Emma-Laden der Familie Nagel an der Ecke Arnoldistieg/Holtenklinker Straße. Eine weitere Erinnerung nennt spätestens etwa 1988/89 eine Nutzung als Getränkemarkt. Betreiberfolge und Datierung sind ungeprüft. Dieser Laden ist von Zur frischen Quelle/Bei Han getrennt.",
+        "status": "erinnerung",
+        "sources": []
+      }
+    ],
+    "socialFunction": "Historischer Hinweis auf einen lokalen Einzelhandels- und Begegnungsort; weitere soziale Nutzung nicht belegt.",
+    "transition": "Geschäftsende und etwaige Folgenutzung offen.",
+    "currentUse": "Heutige Nutzung nicht unabhängig bestätigt.",
+    "images": [],
+    "sources": [],
+    "openQuestions": [
+      "Hausnummer, Betreiberzeit und Wechsel zum möglichen Getränkemarkt anhand datierter Quellen prüfen."
+    ],
+    "related": [
+      {
+        "id": "frische-quelle",
+        "relation": "Ecke/Umfeld genannt; ausdrücklich nicht dieselbe Gaststätte."
+      }
+    ],
+    "checked": "2026-12-02",
+    "imageAssociationNote": "Keine neue Bilddatei eingebunden. Zeitzeugenaussage ist nicht unabhängig bestätigt; Standort und Betriebszeit nur im ausdrücklich genannten Umfang.",
+    "reportRefs": [
+      {
+        "file": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+        "lines": [
+          57
+        ],
+        "status": "Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert"
+      }
+    ],
+    "reportSections": []
   }
 ]
