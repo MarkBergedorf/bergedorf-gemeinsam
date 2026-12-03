@@ -79,5 +79,5 @@ test('Wohnnutzung am Weidenbaumsweg bleibt als nicht bestätigte Aussage von And
 test('Nachtrag 39.1 erhält IDs, Medienobjekte, Bildnummern und Kartenpunkte',()=>{
  assert.equal(places.length,149);assert.equal(new Set(places.map(p=>p.id)).size,149);
  assert.equal(media.length,85);assert.equal(media.flatMap(m=>m.numbers).length,88);
- assert.equal(points.length,21);
+ assert.equal(points.length,24);
 });

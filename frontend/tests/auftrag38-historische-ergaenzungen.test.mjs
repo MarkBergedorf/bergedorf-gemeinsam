@@ -34,7 +34,7 @@ test('Auftrag 38 ergänzt Bestandsorte ohne IDs zu duplizieren oder Bildbestand 
   assert.equal(byId.get('korfu').coordinates, null);
   assert(!points.some(({ id }) => id === 'korfu'));
   assert.equal(points.filter(({ id }) => id === 'weinstube-90-bacchus').length, 1);
-  assert.equal(points.length, 21);
+  assert.equal(points.length, 24);
 });
 
 test('Auftrag 38.1 verknüpft die frühere Rappoltweg-Recherche mit Zum Briefkasten und erhält die IDs', () => {

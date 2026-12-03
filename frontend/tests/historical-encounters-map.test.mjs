@@ -9,11 +9,11 @@ test('historical encounter map accounts for every archival record without fabric
  const siteIds=new Set(places.map(p=>p.id));
  const mapped=points.filter(p=>!p.landmark);
  assert.equal(places.length,149);
- assert.equal(mapped.length,19);
+ assert.equal(mapped.length,22);
  assert.equal(mapped.filter(p=>p.lat===null||p.lon===null||!Number.isFinite(p.lat)||!Number.isFinite(p.lon)).length,0);
  assert.equal(new Set(points.map(p=>p.id)).size,points.length);
  for(const p of mapped){assert.ok(siteIds.has(p.id),`unknown historic record ${p.id}`);assert.ok(p.osm.startsWith('https://www.openstreetmap.org/'));assert.match(p.basis,/heutige|Hausnummer|Adresse|Gebäude|Einrichtung/i)}
- assert.equal(places.filter(p=>!hasHistoricalMapPoint(p.id)).length,130);
+ assert.equal(places.filter(p=>!hasHistoricalMapPoint(p.id)).length,127);
 });
 
 test('map route keeps a focused archive record in map mode and preserves its full-detail route',()=>{
@@ -32,7 +32,7 @@ test('historic landmarks stay separate from business records and exclude the mod
 
 test('map integration keeps the original archive view and exposes direct and reverse links',()=>{
  const page=readFileSync('app/loneliness.tsx','utf8'),archive=readFileSync('app/loneliness-local.tsx','utf8');
- assert.ok(page.includes('<HistoricalCollection key={pathKey} place={place||undefined}/>'));
+ assert.ok(page.includes('<HistoricalCollection key={pathKey+route.query} place={place||undefined} params={route.params}/>'));
  assert.ok(page.includes('<HistoricalCollectionMapView selectedId={route.params.ort||\'\'}/>'));
  assert.ok(page.includes('historicalMapHref(place.id)'));
  assert.ok(page.includes('historicalMapHref()'));
