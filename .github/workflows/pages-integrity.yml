@@ -35,6 +35,14 @@ jobs:
       - name: Rebuild and verify synchronized Pages output
         run: pnpm build
         working-directory: frontend
+      - name: Require generated Pages files to be committed
+        run: |
+          changes="$(git status --porcelain --untracked-files=all -- 404.html index.html asset-integrity.json assets/)"
+          if [ -n "$changes" ]; then
+            echo "Generated Pages files differ from the committed publication:" >&2
+            echo "$changes" >&2
+            exit 1
+          fi
       - name: Set up Python for PDF regression checks
         uses: actions/setup-python@v5
         with:
