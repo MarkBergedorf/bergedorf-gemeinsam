@@ -17,8 +17,9 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 });
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
- const stats=historicalDirectoryStats();assert.equal(stats.total,149);assert.equal(stats.mapped,22);assert.equal(stats.mapEntries,93);assert.equal(stats.streetReferenced,71);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),149);
- assert.deepEqual(stats.counts,{documented:19,address:16,street:63,approximate:7,conflicting:4,unknown:40});
+ const stats=historicalDirectoryStats();assert.equal(stats.total,149);assert.equal(stats.mapped,25);assert.equal(stats.mapEntries,95);assert.equal(stats.streetReferenced,70);assert.equal(stats.unlocated,54);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),149);
+ assert.deepEqual(stats.counts,{documented:19,address:15,street:63,approximate:8,conflicting:4,unknown:40});
+ assert.deepEqual(stats.pointCounts,{documented:19,address:5,approximate:1,conflicting:0});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='destille')),'street');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='hansa-saal')),'unknown');
@@ -27,7 +28,8 @@ test('Standortkategorien sind vollständig, automatisch gezählt und geografisch
 });
 
 test('Straßenhinweise verwenden aktuelle OSM-Linien statt erfundener Standortpunkte',()=>{
- assert.equal(points.filter(p=>!p.landmark).length,22);assert.equal(places.filter(p=>p.coordinates!==null).length,0);
+ assert.equal(points.filter(p=>!p.landmark).length,25);
+ assert.equal(points.find(p=>p.id==='kogge').precision,'address');assert.equal(points.find(p=>p.id==='frische-quelle').precision,'address');assert.equal(points.find(p=>p.id==='ali-neu').precision,'approximate');assert.equal(places.filter(p=>p.coordinates!==null).length,0);
  assert.equal(roadData.length,45);assert.equal(roadData.filter(r=>r.results.length).length,38);assert.equal(roadData.reduce((n,r)=>n+r.results.length,0),94);
  const mappedRoads=new Set(roadData.filter(r=>r.results.length).map(r=>r.name));
  for(const street of roadData.filter(r=>r.results.length))for(const road of street.results){assert.ok(road.osmId);assert.equal(road.geojson.type,'LineString');assert.ok(road.geojson.coordinates.length>1);for(const [lon,lat] of road.geojson.coordinates){assert(lon>=10.05&&lon<=10.36,street.name);assert(lat>=53.40&&lat<=53.56,street.name)}}
@@ -48,5 +50,6 @@ test('Vollständiges Verzeichnis, offene Recherchefilter und Kartendarstellung s
  for(const label of ['Standort gut belegt','Anschrift bekannt','Straße bekannt','Ungefährer Bereich bekannt','Standortangaben widersprüchlich','Standort unbekannt'])assert.ok(directory.includes(label));
  assert.ok(map.includes('historical-directory-content')===false);assert.ok(route.includes('historical-directory-content'));
  assert.ok(map.includes('Kartendaten: © OpenStreetMap-Mitwirkende'));
+ for(const label of ['Orte mit eigenem Kartenmarker','zusätzlich über Straßenlinien dargestellte Orte','insgesamt geografisch dargestellte Orte','noch nicht geografisch dargestellte Orte','Noch offen: '])assert.ok(map.includes(label));
  assert.ok(page.includes('historischeDirectoryNumber(place.id)')||page.includes('historicalDirectoryNumber(place.id)'));
 });

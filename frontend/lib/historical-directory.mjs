@@ -48,6 +48,8 @@ export function historicalLocationCategory(place){
  if(addressConflict.test(address))return 'conflicting';
  const point=exactPointById.get(place.id);
  if(point?.precision==='address')return 'address';
+ if(point?.precision==='approximate')return 'approximate';
+ if(point?.precision==='conflicting')return 'conflicting';
  if(mappedIds.has(place.id))return 'documented';
  if(place.geolocationStatus==='address_documented')return 'address';
  if(historicalStreet(place))return 'street';
@@ -96,8 +98,10 @@ export function filterHistoricalDirectory({query='',district='',street='',kind='
 export function historicalDirectoryStats(){
  const counts={documented:0,address:0,street:0,approximate:0,conflicting:0,unknown:0};
  for(const p of places)counts[historicalLocationCategory(p)]++;
+ const pointCounts={documented:0,address:0,approximate:0,conflicting:0};
+ for(const point of pointRows.filter(p=>!p.landmark)){const category=point.precision==='address'?'address':point.precision==='approximate'?'approximate':point.precision==='conflicting'?'conflicting':'documented';pointCounts[category]++}
  const roads=new Set(streetReferenceRows.filter(s=>(s.results||[]).length).map(s=>s.name));
  const streetReferenced=places.filter(p=>!exactPointById.has(p.id)&&roads.has(historicalStreetReferenceName(historicalStreet(p)))&&['street','address','conflicting','approximate'].includes(historicalLocationCategory(p)));
- return {total:places.length,mapped:exactPointById.size,streetReferenced:streetReferenced.length,mapEntries:exactPointById.size+streetReferenced.length,counts,unlocated:places.length-exactPointById.size-streetReferenced.length};
+ return {total:places.length,mapped:exactPointById.size,streetReferenced:streetReferenced.length,mapEntries:exactPointById.size+streetReferenced.length,counts,pointCounts,unlocated:places.length-exactPointById.size-streetReferenced.length};
 }
 export function historicalMapPoint(id){return exactPointById.get(id)||null}
