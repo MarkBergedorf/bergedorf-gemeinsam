@@ -138,6 +138,14 @@
 .site-header .header-actions>.menu-toggle{grid-column:1/-1;justify-self:center;margin-left:0}
 }
 
+/* Global in-app back/forward controls use the app-tagged visit history. */
+.site-header .history-nav{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto}
+.site-header .history-nav button{display:inline-flex;align-items:center;justify-content:center;width:44px;min-width:44px;min-height:44px;padding:0;border:1px solid #cbd6cc;border-radius:6px;background:#fff;color:var(--green)}
+.site-header .history-nav button:hover:not(:disabled){background:#edf2ec;border-color:#78927f}
+.site-header .history-nav button:disabled{color:#7d877f;background:#f2f4f1;border-color:#dfe4df;opacity:.65}
+.site-header .history-nav button:focus-visible{outline:3px solid #b47f28;outline-offset:3px}
+@media(max-width:700px){.site-header .history-nav{justify-self:start;min-height:48px}.site-header .history-nav button{width:48px;min-width:48px;min-height:48px}}
+
 .composer-edit-fields{border:0;padding:0;margin:0;min-width:0}
 
 /* Keep the mobile size control next to the map whose height it changes. */

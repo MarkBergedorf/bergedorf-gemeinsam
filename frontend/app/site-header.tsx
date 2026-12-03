@@ -1,17 +1,18 @@
 'use client';
 import {useEffect,useId,useRef,useState} from 'react';
-import {Menu,X} from 'lucide-react';
+import {Menu,X,ArrowLeft,ArrowRight} from 'lucide-react';
 import {sections} from '../lib/data';
 import {boroughById} from '../lib/boroughs.mjs';
 import {historyCreateHref} from '../lib/history-navigation.mjs';
 import {newsRoute} from '../lib/home-news.mjs';
 import {navigationTabLayout} from '../lib/navigation-tab-layout.mjs';
-import {navigate} from './navigation';
+import {backInAppHistory,forwardInAppHistory,navigate,useBrowserHistory} from './navigation';
 import {useFirebaseAuth} from './firebase-auth';
 import Crest from '../components/crest';
 
 export function SiteHeader({page,permissions={},districtId='bergedorf'}:{page:string,tab?:string,permissions?:any,districtId?:string}){
  const account=useFirebaseAuth();
+ const historyNavigation=useBrowserHistory();
  const [mobile,setMobile]=useState(false),[layout,setLayout]=useState<any>(undefined),navigationId=useId(),menuButton=useRef<HTMLButtonElement>(null),headerRoot=useRef<HTMLElement>(null),navList=useRef<HTMLDivElement>(null);
  const districtNavigation=districtId==='bergedorf';
  const items:any[]=[
@@ -59,6 +60,10 @@ export function SiteHeader({page,permissions={},districtId='bergedorf'}:{page:st
    <a className="brand" href={districtId==='bergedorf'?'#start':'#bezirk/'+districtId} aria-label={(boroughById(districtId)?.name||'Bergedorf')+' gemeinsam – Unabhängige Bürgerplattform'}>{districtId==='bergedorf'&&<Crest/>}<span>{boroughById(districtId)?.name||'Bergedorf'} <strong>gemeinsam</strong><small>Unabhängige Bürgerplattform</small></span></a>
    <div className="header-actions">
     <a href={districtId==='bergedorf'?'#beitraege':'#bezirk/'+districtId+'/anliegen'}>{districtId==='bergedorf'?'Alle Beiträge':'Beiträge im Bezirk'}</a>
+    <div className="history-nav" role="group" aria-label="Seitenverlauf">
+     <button type="button" aria-label="Zur vorherigen Seite" title="Zur vorherigen Seite" disabled={!historyNavigation.canGoBack} onClick={backInAppHistory}><ArrowLeft aria-hidden="true" size={21}/></button>
+     <button type="button" aria-label="Zur nächsten Seite" title="Zur nächsten Seite" disabled={!historyNavigation.canGoForward} onClick={forwardInAppHistory}><ArrowRight aria-hidden="true" size={21}/></button>
+    </div>
     <div className="mobile-header-auth">{account.user?<><a href="#konto">Mein Konto</a><button className="header-signout" onClick={()=>account.signOut()}>Abmelden</button></>:<><a href="#anmelden">Anmelden</a><a href="#registrieren">Registrieren</a></>}</div>
     {account.user?<><a className="desktop-signin-link" href="#konto">Mein Konto</a><button className="header-signout" onClick={()=>account.signOut()}>Abmelden</button></>:<><a className="desktop-signin-link" href="#anmelden">Anmelden</a><a className="desktop-signin-link" href="#registrieren">Registrieren</a></>}
     {permissions.canAuthor&&<><a href="#meine">Meine Beiträge &amp; Entwürfe</a><a className="primary small" href={page==='geschichte'?historyCreateHref(typeof window==='undefined'?'#geschichte':location.hash):'#meine/neu/anliegen'+(districtId==='bergedorf'?'':'?district='+districtId)}>Beitrag erstellen</a></>}
