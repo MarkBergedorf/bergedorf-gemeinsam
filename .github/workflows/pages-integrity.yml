@@ -61,7 +61,7 @@ jobs:
           if (htmlBytes.length !== index.bytes || sha256(htmlBytes) !== index.sha256) {
             throw new Error('Lokales index.html stimmt nicht mit asset-integrity.json überein');
           }
-          const script = htmlBytes.toString('utf8').match(/<script\\b[^>]*\\bsrc="([^"]+\\.js)"/);
+          const script = htmlBytes.toString('utf8').match(/<script\b[^>]*\bsrc="([^"]+\.js)"/);
           if (!script) throw new Error('Kein JavaScript-Bundle in index.html gefunden');
           const bundlePath = new URL(script[1], base).pathname.replace('/bergedorf-gemeinsam/', '');
           const bundle = expected.get(bundlePath);
