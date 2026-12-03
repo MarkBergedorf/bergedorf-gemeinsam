@@ -1,0 +1,95 @@
+name: GitHub Pages integrity guard
+
+on:
+  pull_request:
+    branches:
+      - main
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  verify-production-artifact:
+    name: Test committed Pages artifact and production build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.1
+          cache: pnpm
+          cache-dependency-path: frontend/pnpm-lock.yaml
+      - name: Enable Corepack
+        run: corepack enable
+      - name: Install dependencies
+        run: corepack pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Test committed files before rebuilding
+        run: corepack pnpm test
+        working-directory: frontend
+      - name: Rebuild and verify synchronized Pages output
+        run: corepack pnpm build
+        working-directory: frontend
+
+  verify-public-deployment:
+    name: Verify the deployed HTML and JavaScript bytes
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.1
+      - name: Compare live Pages files with the committed SHA-256 manifest
+        run: |
+          node --input-type=module <<'NODE'
+          import {createHash} from 'node:crypto';
+          import {readFile} from 'node:fs/promises';
+
+          const base = new URL('https://markbergedorf.github.io/bergedorf-gemeinsam/');
+          const manifest = JSON.parse(await readFile('asset-integrity.json', 'utf8'));
+          const expected = new Map(manifest.assets.map(asset => [asset.path, asset]));
+          const index = expected.get('index.html');
+          if (!index) throw new Error('index.html fehlt im Integritätsmanifest');
+          const htmlBytes = await readFile('index.html');
+          const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
+          if (htmlBytes.length !== index.bytes || sha256(htmlBytes) !== index.sha256) {
+            throw new Error('Lokales index.html stimmt nicht mit asset-integrity.json überein');
+          }
+          const script = htmlBytes.toString('utf8').match(/<script\b[^>]*\bsrc="([^"]+\.js)"/);
+          if (!script) throw new Error('Kein JavaScript-Bundle in index.html gefunden');
+          const bundlePath = new URL(script[1], base).pathname.replace('/bergedorf-gemeinsam/', '');
+          const bundle = expected.get(bundlePath);
+          if (!bundle) throw new Error('Bundle fehlt im Integritätsmanifest: ' + bundlePath);
+
+          async function check(path, record) {
+            const response = await fetch(new URL(path, base), {cache: 'no-store'});
+            if (!response.ok) throw new Error(path + ' liefert HTTP ' + response.status);
+            const bytes = Buffer.from(await response.arrayBuffer());
+            if (bytes.length !== record.bytes || sha256(bytes) !== record.sha256) {
+              throw new Error(path + ' stimmt nicht mit dem Manifest überein: ' + bytes.length + ' Bytes');
+            }
+          }
+
+          let lastError = 'Deployment noch nicht verfügbar';
+          for (let attempt = 1; attempt <= 40; attempt++) {
+            try {
+              await check('index.html', index);
+              await check(bundlePath, bundle);
+              console.log('Live-HTML und Bundle stimmen bytegenau mit asset-integrity.json überein.');
+              process.exit(0);
+            } catch (error) {
+              lastError = error.message;
+              console.log('Versuch ' + attempt + '/40: ' + lastError);
+              if (attempt < 40) await new Promise(resolve => setTimeout(resolve, 15000));
+            }
+          }
+          throw new Error('Pages-Liveprüfung nach 10 Minuten fehlgeschlagen: ' + lastError);
+          NODE
