@@ -86,3 +86,16 @@ test('mobile auth is available beside Alle Beiträge while the topic menu is clo
  assert.match(css,/@media\(max-width:1023px\)[\s\S]*\.site-header \.header-actions>\.mobile-header-auth\{display:flex/);
  assert.match(css,/mobile-header-auth>a,.site-header \.mobile-header-auth>button\{[^}]*min-height:44px/);
 });
+
+test('global history arrows stay in the app header and have accessible 44px targets',async()=>{
+ const component=await readFile(new URL('../app/site-header.tsx',import.meta.url),'utf8');
+ const css=await readFile(new URL('../app/globals.css',import.meta.url),'utf8');
+ assert.ok(component.includes('className="history-nav" role="group" aria-label="Seitenverlauf"'));
+ assert.ok(component.includes('aria-label="Zur vorherigen Seite"'));
+ assert.ok(component.includes('aria-label="Zur nächsten Seite"'));
+ assert.ok(component.includes('disabled={!historyNavigation.canGoBack}'));
+ assert.ok(component.includes('disabled={!historyNavigation.canGoForward}'));
+ assert.ok(component.includes('useBrowserHistory()'));
+ assert.match(css,/\.site-header \.history-nav button\{[^}]*width:44px;min-width:44px;min-height:44px/);
+ assert.ok(css.includes('.site-header .history-nav button{width:48px;min-width:48px;min-height:48px}'));
+});
