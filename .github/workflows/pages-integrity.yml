@@ -16,8 +16,10 @@ jobs:
     name: Test committed Pages artifact and production build
     runs-on: ubuntu-latest
     steps:
-      - name: Check out source
+      - name: Check out source with history for preservation tests
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
