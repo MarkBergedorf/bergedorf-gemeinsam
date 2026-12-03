@@ -10,7 +10,7 @@ const byId=new Map(places.map(x=>[x.id,x]));
 const sourceById=new Map(sources.map(x=>[x.id,x]));
 test('Auftrag 40 erhält Bestands-IDs und Medien, ergänzt nur Stadt Hamburg und den Hansa-Recherchehinweis',()=>{
  assert.equal(places.length,149);assert.equal(new Set(places.map(x=>x.id)).size,149);
- assert.equal(media.length,85);assert.equal(media.flatMap(x=>x.numbers).length,88);assert.equal(points.length,21);
+ assert.equal(media.length,85);assert.equal(media.flatMap(x=>x.numbers).length,88);assert.equal(points.length,24);
  assert.deepEqual(byId.get('anker').images,['B082','B083','B084','B085']);
  for(const id of ['stadt-luebeck','stadt-schwerin','vierlaender-hof','stadt-schleswig','stadt-petersburg','stadt-hamburg','hansa-saal']) assert(byId.has(id),id);
  assert.equal(byId.get('stadt-hamburg').coordinates,null);assert.equal(byId.get('hansa-saal').coordinates,null);
@@ -43,5 +43,5 @@ test('Nicht vorhandene Bilder und unbelegte Ortszuordnungen erhalten keine Medie
  const s=byId.get('auftrag40-bildhinweise');
  assert.equal(byId.get('hansa-saal').images.length,0);assert.equal(byId.get('vierlaender-hof').images.length,0);
  assert.match(sources.find(x=>x.id==='auftrag40-bildhinweise').limitations,/keine unabhängigen Bild/);
- assert.equal(points.length,21);
+ assert.equal(points.length,24);
 });

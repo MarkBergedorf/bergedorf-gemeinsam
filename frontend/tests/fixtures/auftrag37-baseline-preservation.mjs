@@ -33,10 +33,12 @@ export function assertHistoricalExtensionPreservesBaseline(){
  assert.deepEqual(readFileSync('lib/historical-media-4.json'),oldMedia,'Medienbestand bleibt unverändert');
  const oldPoints=JSON.parse(execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`],{encoding:'utf8'}));
  const currentPoints=JSON.parse(readFileSync('lib/historical-map-points-1.json','utf8'));
- assert.equal(currentPoints.length,oldPoints.length,'Kartenpunktanzahl bleibt erhalten');
+ const auftrag42AddedPointIds=new Set(['boberger-dorfkrug','lauenburger-hof','florida']);
+ assert.equal(currentPoints.length,oldPoints.length+auftrag42AddedPointIds.size,'Nur die drei ausdrücklich in Auftrag 42 ergänzten Anschriftsbezüge erweitern den Kartenbestand');
+ assert.deepEqual(currentPoints.filter(p=>auftrag42AddedPointIds.has(p.id)).map(p=>p.id).sort(),[...auftrag42AddedPointIds].sort(),'Die Auftrag-42-Ergänzungen sind genau die drei geprüften Anschriftsbezüge');
  const oldKorfu=oldPoints.find(p=>p.id==='korfu'),newSite=currentPoints.find(p=>p.id==='weinstube-90-bacchus');
  assert(oldKorfu&&newSite,'Der strittige Hauspunkt wird weitergeführt');
  assert.deepEqual({...newSite,id:'korfu',basis:oldKorfu.basis},oldKorfu,'Einziger Kartenwechsel ordnet Hauspunkt wegen neuer widersprüchlicher Zeugenaussage neu zu');
- const oldRest=oldPoints.filter(p=>p.id!=='korfu'),currentRest=currentPoints.filter(p=>p.id!=='weinstube-90-bacchus');
+ const oldRest=oldPoints.filter(p=>p.id!=='korfu'),currentRest=currentPoints.filter(p=>p.id!=='weinstube-90-bacchus'&&!auftrag42AddedPointIds.has(p.id));
  assert.deepEqual(currentRest,oldRest,'Alle weiteren Kartenpunkte bleiben unverändert');
 }
