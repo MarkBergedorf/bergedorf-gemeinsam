@@ -34,11 +34,14 @@ export function assertHistoricalExtensionPreservesBaseline(){
  const oldPoints=JSON.parse(execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`],{encoding:'utf8'}));
  const currentPoints=JSON.parse(readFileSync('lib/historical-map-points-1.json','utf8'));
  const auftrag42AddedPointIds=new Set(['boberger-dorfkrug','lauenburger-hof','florida']);
- assert.equal(currentPoints.length,oldPoints.length+auftrag42AddedPointIds.size,'Nur die drei ausdrücklich in Auftrag 42 ergänzten Anschriftsbezüge erweitern den Kartenbestand');
- assert.deepEqual(currentPoints.filter(p=>auftrag42AddedPointIds.has(p.id)).map(p=>p.id).sort(),[...auftrag42AddedPointIds].sort(),'Die Auftrag-42-Ergänzungen sind genau die drei geprüften Anschriftsbezüge');
+ const auftrag422AddedPointIds=new Set(['kogge','frische-quelle','ali-neu']);
+ const approvedAddedPointIds=new Set([...auftrag42AddedPointIds,...auftrag422AddedPointIds]);
+ assert.equal(currentPoints.length,oldPoints.length+approvedAddedPointIds.size,'Nur die drei Auftrag-42- und drei Auftrag-42.2-Ergänzungen erweitern den Kartenbestand');
+ assert.deepEqual(currentPoints.filter(p=>auftrag42AddedPointIds.has(p.id)).map(p=>p.id).sort(),[...auftrag42AddedPointIds].sort(),'Auftrag 42 ergänzt genau die drei geprüften Anschriftsbezüge');
+ assert.deepEqual(currentPoints.filter(p=>auftrag422AddedPointIds.has(p.id)).map(p=>p.id).sort(),[...auftrag422AddedPointIds].sort(),'Auftrag 42.2 ergänzt genau die drei überprüften Standortbezüge');
  const oldKorfu=oldPoints.find(p=>p.id==='korfu'),newSite=currentPoints.find(p=>p.id==='weinstube-90-bacchus');
  assert(oldKorfu&&newSite,'Der strittige Hauspunkt wird weitergeführt');
  assert.deepEqual({...newSite,id:'korfu',basis:oldKorfu.basis},oldKorfu,'Einziger Kartenwechsel ordnet Hauspunkt wegen neuer widersprüchlicher Zeugenaussage neu zu');
- const oldRest=oldPoints.filter(p=>p.id!=='korfu'),currentRest=currentPoints.filter(p=>p.id!=='weinstube-90-bacchus'&&!auftrag42AddedPointIds.has(p.id));
+ const oldRest=oldPoints.filter(p=>p.id!=='korfu'),currentRest=currentPoints.filter(p=>p.id!=='weinstube-90-bacchus'&&!approvedAddedPointIds.has(p.id));
  assert.deepEqual(currentRest,oldRest,'Alle weiteren Kartenpunkte bleiben unverändert');
 }
