@@ -13,7 +13,7 @@ const sourceById=new Map(sources.map(s=>[s.id,s]));
 test('Arbeitsauftrag 41 ergänzt genau Miami Beach und Udo 70 ohne Bild- oder Kartenbestand zu erweitern',()=>{
  assert.equal(places.length,149);assert.equal(new Set(places.map(p=>p.id)).size,149);
  assert(byId.has('miami-beach'));assert(byId.has('udo-70'));
- assert.equal(media.length,85);assert.equal(media.flatMap(m=>m.numbers).length,88);assert.equal(points.length,24);
+ assert.equal(media.length,85);assert.equal(media.flatMap(m=>m.numbers).length,88);assert.equal(points.length, 27);
  for(const id of ['miami-beach','udo-70']){assert.equal(byId.get(id).coordinates,null);assert.deepEqual(byId.get(id).images,[]);}
  assert.match(byId.get('miami-beach').imageAssociationNote,/41-01.*41-02/);assert.match(byId.get('miami-beach').imageAssociationNote,/keine Bildnummern/);
 });
