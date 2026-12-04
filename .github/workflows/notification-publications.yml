@@ -33,7 +33,7 @@ jobs:
         working-directory: frontend
         env:
           PUBLICATION_FIREBASE_PROJECT: bergedorf-gemeinsam
-          PUBLICATION_FIREBASE_API_KEY: ${{ vars.PUBLICATION_FIREBASE_API_KEY }}
+          PUBLICATION_FIREBASE_API_KEY: ${{ secrets.PUBLICATION_FIREBASE_API_KEY }}
           PUBLICATION_FIREBASE_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
           PUBLICATION_FIREBASE_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
         run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json --apply
