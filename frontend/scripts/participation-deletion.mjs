@@ -27,6 +27,8 @@ function categoryFor(path) {
 }
 async function scanDocuments(db, uid) {
   const found = new Map();
+  const notifications = await db.doc('notificationAccounts/' + uid).get();
+  if (notifications.exists) found.set(notifications.ref.path, notifications);
   async function walk(collectionRef) {
     let cursor = null;
     for (;;) {

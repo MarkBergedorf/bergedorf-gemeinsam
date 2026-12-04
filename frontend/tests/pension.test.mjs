@@ -13,7 +13,7 @@ test('Rententhema und Abschnitte haben eigene Hash-Adressen und einen Menüeintr
   assert.equal(parseRoute('#rente').page, 'rente');
   assert.equal(parseRoute('#rente/rechner').tab, 'rechner');
   assert.match(read('../app/platform.tsx'), /page==='rente'\?<PensionPage\/>/);
-  assert.match(read('../app/site-header.tsx'), /target:'#rente'/);
+  assert.match(read('../lib/main-navigation.mjs'), /target:'#rente'/);
 });
 
 test('ADG- und DRV-Beträge bleiben unterscheidbar', () => {

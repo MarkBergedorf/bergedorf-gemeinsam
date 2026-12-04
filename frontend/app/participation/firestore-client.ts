@@ -25,7 +25,7 @@ function assertParticipant(user: User) {
   if (!enabled) throw new Error('Die Beteiligungsfunktionen sind derzeit nicht freigeschaltet.');
   if (!user.emailVerified) throw new Error('Bitte bestätigen Sie zuerst Ihre E-Mail-Adresse.');
 }
-async function publicFirestore() {
+export async function publicFirestore() {
   const [{ getApp }, { getFirestore }] = await Promise.all([import('firebase/app'), import('firebase/firestore')]);
   const db = getFirestore(getApp('bergedorf-public-auth'), FIRESTORE_DATABASE_ID);
   if (firestoreEmulatorHost && !firestoreEmulatorConnected) {

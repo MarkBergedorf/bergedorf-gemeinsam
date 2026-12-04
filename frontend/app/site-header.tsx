@@ -1,10 +1,10 @@
 'use client';
 import {useEffect,useId,useRef,useState} from 'react';
 import {Menu,X,ArrowLeft,ArrowRight} from 'lucide-react';
-import {sections} from '../lib/data';
+import {mainNavigation} from '../lib/site-topics';
+import {NotificationBell} from './notifications';
 import {boroughById} from '../lib/boroughs.mjs';
 import {historyCreateHref} from '../lib/history-navigation.mjs';
-import {newsRoute} from '../lib/home-news.mjs';
 import {navigationTabLayout} from '../lib/navigation-tab-layout.mjs';
 import {backInAppHistory,forwardInAppHistory,navigate,useBrowserHistory} from './navigation';
 import {useFirebaseAuth} from './firebase-auth';
@@ -14,18 +14,7 @@ export function SiteHeader({page,permissions={},districtId='bergedorf'}:{page:st
  const account=useFirebaseAuth();
  const historyNavigation=useBrowserHistory();
  const [mobile,setMobile]=useState(false),[layout,setLayout]=useState<any>(undefined),navigationId=useId(),menuButton=useRef<HTMLButtonElement>(null),headerRoot=useRef<HTMLElement>(null),navList=useRef<HTMLDivElement>(null);
- const districtNavigation=districtId==='bergedorf';
- const items:any[]=[
-  ...(districtNavigation?sections.filter(s=>s.id!=='ueber'&&s.short!=='Über uns').map(s=>({id:s.id,label:s.id==='start'?'Startseite':s.short,lines:s.id==='anliegen'?['Anliegen &','Verbesserungen']:s.id==='geschichte'?['Geschichte und','Erinnerungen']:s.id==='organisation'?['Organisationen','stellen sich vor']:undefined,target:s.id})):[]),
-  ...(districtNavigation?[
-   {id:'nachrichten',label:'Nachrichten aus Bergedorf',lines:['Nachrichten aus','Bergedorf'],target:newsRoute},
-   {id:'veranstaltungen',label:'Aktuelle Veranstaltungen',lines:['Aktuelle','Veranstaltungen'],target:'#veranstaltungen'},
-   {id:'einsamkeit',label:'Einsamkeit in Bergedorf',lines:['Einsamkeit in','Bergedorf'],target:'#einsamkeit'},
-   {id:'rente',label:'Die Rente ist sicher',lines:['Die Rente','ist sicher'],target:'#rente'},
-   {id:'mietkosten',label:'Mietkosten bei Grundsicherung',lines:['Mietkosten bei','Grundsicherung'],target:'#mietkosten'},
-   {id:'tourismus',label:'Gäste und Tourismus',lines:['Gäste und','Tourismus'],target:'#tourismus'}
-  ]:[])
- ];
+ const items=districtId==='bergedorf'?mainNavigation:[];
  const itemKey=items.map(item=>item.id).join('|');
  const menuToggleLabel=mobile?'Themenübersicht schließen':`Alle ${items.length} Themen öffnen`;
  useEffect(()=>{
@@ -65,6 +54,7 @@ export function SiteHeader({page,permissions={},districtId='bergedorf'}:{page:st
      <button type="button" aria-label="Zur vorherigen Seite" title="Zur vorherigen Seite" disabled={!historyNavigation.canGoBack} onClick={backInAppHistory}><ArrowLeft aria-hidden="true" size={21}/></button>
      <button type="button" aria-label="Zur nächsten Seite" title="Zur nächsten Seite" disabled={!historyNavigation.canGoForward} onClick={forwardInAppHistory}><ArrowRight aria-hidden="true" size={21}/></button>
     </div>
+    {account.user?.emailVerified&&<NotificationBell key={account.user.uid} user={account.user}/>}
     <div className="mobile-header-auth">{account.user?<><a href="#konto">Mein Konto</a><button className="header-signout" onClick={()=>account.signOut()}>Abmelden</button></>:<><a href="#anmelden">Anmelden</a><a href="#registrieren">Registrieren</a></>}</div>
     {account.user?<><a className="desktop-signin-link" href="#konto">Mein Konto</a><button className="header-signout" onClick={()=>account.signOut()}>Abmelden</button></>:<><a className="desktop-signin-link" href="#anmelden">Anmelden</a><a className="desktop-signin-link" href="#registrieren">Registrieren</a></>}
     {permissions.canAuthor&&<><a href="#meine">Meine Beiträge &amp; Entwürfe</a><a className="primary small" href={page==='geschichte'?historyCreateHref(typeof window==='undefined'?'#geschichte':location.hash):'#meine/neu/anliegen'+(districtId==='bergedorf'?'':'?district='+districtId)}>Beitrag erstellen</a></>}

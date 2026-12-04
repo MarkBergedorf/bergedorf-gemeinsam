@@ -8,18 +8,19 @@ const extraLabels=['Nachrichten aus Bergedorf','Aktuelle Veranstaltungen','Einsa
 test('Desktop-Hauptnavigation zeigt alle zwölf unveränderten Ziele in einer geneigten Reihe',async()=>{
  const component=await readFile(new URL('../app/site-header.tsx',import.meta.url),'utf8');
  const data=await readFile(new URL('../lib/data.ts',import.meta.url),'utf8');
+ const topics=await readFile(new URL('../lib/main-navigation.mjs',import.meta.url),'utf8');
  const css=await readFile(new URL('../app/globals.css',import.meta.url),'utf8');
  const html=await readFile(new URL('../index.html',import.meta.url),'utf8');
  const boot=await readFile(new URL('../public/assets/navigation-boot.css',import.meta.url),'utf8');
  for(const label of ['Anliegen & Verbesserungen','Erfahrungsberichte','Geschichte und Erinnerungen','Politik','Verzeichnis','Organisationen stellen sich vor'])assert.ok(data.includes(`short:'${label}'`),label);
- for(const label of ['Startseite',...extraLabels])assert.ok(component.includes(label),label);
- for(const label of extraLabels)assert.ok(component.includes(label),label);
- assert.ok(component.includes("sections.filter(s=>s.id!=='ueber'&&s.short!=='Über uns')"));
+ for(const label of ['Startseite',...extraLabels])assert.ok(topics.includes(label),label);
+ for(const label of extraLabels)assert.ok(topics.includes(label),label);
+ assert.ok(topics.includes("sections.filter(s=>s.id!=='ueber'&&s.short!=='Über uns')"));
  assert.ok(component.includes('aria-current={page===item.id?\'page\':undefined}'));
  assert.ok(component.includes('className="nav-tab-slot"'));
  assert.ok(component.includes('navigationTabLayout(widths,width)'));
- assert.ok(component.includes("lines:['Mietkosten bei','Grundsicherung']"));
- assert.ok(component.includes("lines:['Gäste und','Tourismus']"));
+ assert.ok(topics.includes("lines:['Mietkosten bei','Grundsicherung']"));
+ assert.ok(topics.includes("lines:['Gäste und','Tourismus']"));
  assert.ok(component.includes("context.font='600 14px Arial, Helvetica, sans-serif'"));
  assert.ok(html.includes('%BASE_URL%assets/navigation-boot.css'));
  assert.match(boot,/\.site-header\.navigation-measuring nav\s*\{[\s\S]*display:\s*block\s*!important\s*;/);

@@ -31,7 +31,7 @@ test('tourism entries cover all 14 borough districts without fabricated map coor
 
 test('tourism feature is linked into navigation and preserves map consent and existing sections',async()=>{
   const platform=await readFile(new URL('../app/platform.tsx',import.meta.url),'utf8');
-  const navigation=await readFile(new URL('../app/site-header.tsx',import.meta.url),'utf8');
+  const navigation=await readFile(new URL('../lib/main-navigation.mjs',import.meta.url),'utf8');
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
   assert.match(platform,/import \{TourismPage\} from '\.\/tourism'/);
   assert.match(platform,/page==='tourismus'\?<TourismPage\/>/);
