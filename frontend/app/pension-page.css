@@ -1,0 +1,52 @@
+.pension-page { max-width: 76rem; margin-inline: auto; min-width: 0; overflow-wrap: anywhere; }
+.pension-hero, .pension-section, .pension-toc {
+  background: #fff;
+  border: 1px solid #d5e0e5;
+  border-radius: 1rem;
+  padding: clamp(1rem, 3vw, 2.5rem);
+  margin-block: 1rem;
+  color: #172f40;
+}
+.pension-hero { background: #eaf3f7; }
+.pension-hero h1 { font-size: clamp(2rem, 5vw, 4rem); }
+.pension-subtitle { font-size: clamp(1.05rem, 2.2vw, 1.4rem); }
+.pension-page .pension-total {
+  font-size: clamp(1.55rem, 6vw, 4.5rem);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.025em;
+  margin-block: .6em .12em;
+  color: #155e75;
+}
+.pension-section { scroll-margin-top: 9rem; }
+.pension-toc ol, .pension-results, .pension-stages {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: .75rem 1.4rem;
+}
+.pension-page a { color: #155e75; text-decoration: underline; }
+.pension-page :focus-visible { outline: 3px solid #155e75; outline-offset: 3px; }
+.pension-table { overflow-x: auto; margin-block: 1rem; }
+.pension-table table { width: 100%; border-collapse: collapse; }
+.pension-table caption { font-weight: 700; text-align: left; padding-block: .5rem; }
+.pension-table th, .pension-table td { border-bottom: 1px solid #d5e0e5; text-align: left; padding: .65rem; }
+.pension-table thead { background: #eaf3f7; }
+.pension-chart { margin: 1.25rem 0; border-top: 1px solid #d5e0e5; padding-top: 1rem; }
+.pension-chart figcaption, .pension-page dt { font-weight: 700; }
+.pension-plot { width: 100%; min-width: 0; }
+.pension-chart summary { cursor: pointer; min-height: 2.75rem; align-content: center; }
+.pension-sources { padding-inline-start: 1.2rem; }
+.pension-callout, .pension-results > div, .pension-stages > li, .pension-page blockquote {
+  background: #eaf3f7;
+  padding: 1rem;
+  border-radius: .55rem;
+}
+.pension-page blockquote { margin-inline: 0; border-inline-start: .35rem solid #155e75; }
+.pension-page dd { margin: .25rem 0 1rem; }
+.pension-page select { min-height: 2.75rem; font: inherit; }
+@media (max-width: 600px) {
+  .pension-table th, .pension-table td { padding: .45rem .3rem; }
+  .pension-section { scroll-margin-top: 5rem; }
+}
+
+.pension-page .pension-toc { display: block; }
