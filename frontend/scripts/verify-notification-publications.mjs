@@ -25,13 +25,13 @@ try {
       if (!response.ok) throw new Error('Öffentliche Datei nicht abrufbar.');
       return Buffer.from(await response.arrayBuffer());
     },
-    readContent: async url => {
+    readContent: async (url, expected) => {
       browser ??= await chromium.launch({executablePath:process.env.CHROMIUM_PATH || await chromiumBinary.executablePath(),args:chromiumBinary.args});
       const page = await browser.newPage({serviceWorkers:'block'});
       try {
         const response = await page.goto(url.href,{waitUntil:'domcontentloaded',timeout:15000});
         if (!response?.ok() || page.url() !== url.href) throw new Error('Öffentliches Linkziel nicht erreichbar.');
-        return await page.locator('main').innerText({timeout:15000});
+        return await page.locator('#main').filter({hasText:expected}).innerText({timeout:15000});
       } finally { await page.close(); }
     }
   });

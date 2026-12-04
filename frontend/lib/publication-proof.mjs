@@ -41,8 +41,9 @@ export async function verifyPublicationCandidates({candidates, previous, topicId
   const mainScript = manifest.assets.find(record => record.path === scriptPath);
   await assertPublishedAsset(publicSite, mainScript, readAsset);
   for (const [index, entry] of proposed.entries()) {
-    const content = normalizeVisibleText(await readContent(new URL(entry.href, publicSite)));
-    if (!content.includes(normalizeVisibleText(candidates[index].proofText))) {
+    const expected = normalizeVisibleText(candidates[index].proofText);
+    const content = normalizeVisibleText(await readContent(new URL(entry.href, publicSite), expected));
+    if (!content.includes(expected)) {
       throw new Error('Öffentlicher Inhaltsnachweis fehlt für '+publicationKey(entry));
     }
   }
