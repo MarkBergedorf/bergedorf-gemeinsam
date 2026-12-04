@@ -24,22 +24,23 @@ export async function publishVerifiedEntries({entries, projectId, apiKey, email,
     const fields = Object.fromEntries(Object.entries(entry).map(([field,value])=>[field,firestoreValue(value)]));
     const response = await fetcher(url,{method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),
       headers:{authorization:'Bearer '+idToken,'content-type':'application/json'},body:JSON.stringify({fields})});
-    if (response.status === 409) {
-      // Only a byte-equivalent public entry is an idempotent retry. The proof time may change on retry.
-      const current = new URL(url.pathname+'/'+encodeURIComponent(publicationKey(entry)),url.origin);
-      const existing = await fetcher(current,{redirect:'error',signal:AbortSignal.timeout(15000)});
-      if (!existing.ok) throw Error('Vorhandener Registereintrag konnte nicht verglichen werden.');
-      const actual = (await existing.json()).fields;
-      for (const [field,value] of Object.entries(fields)) {
-        if (field !== 'publishedAt' && JSON.stringify(actual?.[field]) !== JSON.stringify(value)) {
-          throw Error('Abweichender Inhalt unter gleicher Veröffentlichungskennung.');
-        }
-      }
-      continue;
-    }
+    const alreadyExists = response.status === 409;
     await response.body?.cancel();
-    if (!response.ok) throw Error('Firestore hat die Veröffentlichung abgelehnt (HTTP '+response.status+').');
-    count++;
+    if (!response.ok && !alreadyExists) throw Error('Firestore hat die Veröffentlichung abgelehnt (HTTP '+response.status+').');
+
+    const current = new URL(url.pathname+'/'+encodeURIComponent(publicationKey(entry)),url.origin);
+    // Public readback deliberately omits the writer token.
+    const published = await fetcher(current,{redirect:'error',signal:AbortSignal.timeout(15000)});
+    if (!published.ok) throw Error('Registereintrag ist öffentlich nicht nachweisbar (HTTP '+published.status+').');
+    const actual = (await published.json()).fields;
+    for (const [field,value] of Object.entries(fields)) {
+      // Proof time can change on retry, but the original date must still exist.
+      const matches = alreadyExists && field === 'publishedAt'
+        ? Number.isFinite(Date.parse(actual?.[field]?.stringValue))
+        : JSON.stringify(actual?.[field]) === JSON.stringify(value);
+      if (!matches) throw Error('Abweichender Inhalt unter gleicher Veröffentlichungskennung.');
+    }
+    if (!alreadyExists) count++;
   }
   return count;
 }
