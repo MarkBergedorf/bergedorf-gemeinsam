@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "rentenfinanzierungsrechner-entdecken",
+    "version": 1,
+    "topics": [
+      "rente"
+    ],
+    "kind": "new",
+    "title": "Interaktiver Finanzierungsrechner zur Rentenversicherung",
+    "summary": "Der Finanzierungsrechner auf der Themenseite zeigt, welcher rechnerische Betrag je nach gewähltem Verteilungszeitraum pro Jahr und pro Monat verfügbar wäre.",
+    "href": "#rente/rechner",
+    "proofText": "Interaktiver Finanzierungsrechner"
+  }
+]
