@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2769,
-      "sha256": "27c50ece3842f246f250f37b1a827936bc728be5da8c7294472e77de8bea98cd"
+      "sha256": "186d0a2eb6bfa3a3e1a5452b40bb65e80b9109845295e963ce4a65da80bcdabb"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -947,9 +947,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-ChtAQFkb.js",
+      "path": "assets/history-tiles-MWbPINIn.js",
       "bytes": 558642,
-      "sha256": "62090aea42e6217a41cdeb52656d2064b6ed79a20787886b1026c34ecbd4caf7"
+      "sha256": "5f5d7246cf39425bcdc812f93b364c9c800954bd97f6323f5304a53a3baa1f10"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -982,14 +982,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-BV7X7HIF.js",
-      "bytes": 3278021,
-      "sha256": "3f421b9f8e9887de3c22339cb710e88d7ca73a4824a8ed66751893da844f5212"
+      "path": "assets/index-BLWMMpZN.js",
+      "bytes": 3677714,
+      "sha256": "faee2581f00a9c13b43512bb4c136fe01face17b4c5684c90e60fb5c2104a1f3"
     },
     {
-      "path": "assets/index-BhqdBa-X.css",
-      "bytes": 255515,
-      "sha256": "766a4ac7312f6a2e1ed86f00a386856ae4c3d8043cb7c990bf799a5fca228934"
+      "path": "assets/index-CCFNfJLr.css",
+      "bytes": 257482,
+      "sha256": "a6905da1f18fd48010ba57359f1d2e2ec315cf5354ba030d7eb785bac1b43906"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -1012,9 +1012,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-D-VbeuJ7.js",
+      "path": "assets/leaflet-src-Bn-IuAZB.js",
       "bytes": 148818,
-      "sha256": "40db59ba0d949352a651776ded0cc329d85a9f424b0f43086c415c284ba66035"
+      "sha256": "852e0378364be9393d33bd8d39ecbc94f368cf3dc05e6bfeb7aac913ffc033b5"
     },
     {
       "path": "assets/leaflet.css",
@@ -1394,7 +1394,7 @@
     {
       "path": "index.html",
       "bytes": 2769,
-      "sha256": "27c50ece3842f246f250f37b1a827936bc728be5da8c7294472e77de8bea98cd"
+      "sha256": "186d0a2eb6bfa3a3e1a5452b40bb65e80b9109845295e963ce4a65da80bcdabb"
     },
     {
       "path": "manifest.webmanifest",
