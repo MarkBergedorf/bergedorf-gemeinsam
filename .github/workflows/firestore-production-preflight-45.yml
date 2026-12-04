@@ -20,15 +20,6 @@ jobs:
           const {FIREBASE_WEB_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
           if (!key || !email || !password) throw Error('Firebase-Workflowkonfiguration unvollständig.');
           const request=(url,options={})=>fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000),...options});
-          const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
-          auth.searchParams.set('key',key);
-          const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
-          if(!signIn.ok) throw Error('Firebase-Anmeldung fehlgeschlagen (HTTP '+signIn.status+').');
-          const {idToken,localId}=await signIn.json();
-          const claims=JSON.parse(Buffer.from(idToken.split('.')[1],'base64url'));
-          if (claims.aud!=='bergedorf-gemeinsam' || claims.sub!==localId || claims.email!==email ||
-              claims.email_verified!==true || claims.notificationPublicationWriter!==true) throw Error('Technisches Konto oder Claim weicht ab.');
-          console.log('Firebase-Anmeldung, E-Mail-Bestätigung und Writer-Claim bestätigt.');
           const base='https://firestore.googleapis.com/v1/projects/bergedorf-gemeinsam/databases/(default)/documents';
           async function check(label,path,wanted,authenticated=false) {
             const response=await request(base+path,{headers:authenticated?{authorization:'Bearer '+idToken}:{}});
@@ -37,6 +28,22 @@ jobs:
             console.log(label+' bestätigt (HTTP '+response.status+').');
           }
           await check('Öffentliches Register abrufbar','/notificationPublications?pageSize=1',[200]);
+          await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/regeltest-anonym',[403]);
+          await check('Anonymer Beteiligungszugriff gesperrt','/users/regeltest-anonym/interests/projekt-einsamkeitslotsen',[403]);
+          const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
+          auth.searchParams.set('key',key);
+          const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
+          if(!signIn.ok) {
+            const payload=await signIn.json().catch(()=>({}));
+            const safe=value=>typeof value==='string' && /^[A-Z0-9_]{3,80}$/.test(value)?value:null;
+            const reasons=[safe(payload.error?.status),safe(payload.error?.message),...(Array.isArray(payload.error?.details)?payload.error.details.map(x=>safe(x.reason)):[])].filter(Boolean);
+            throw Error('Firebase-Anmeldung fehlgeschlagen (HTTP '+signIn.status+'; '+reasons.join(', ')+').');
+          }
+          const {idToken,localId}=await signIn.json();
+          const claims=JSON.parse(Buffer.from(idToken.split('.')[1],'base64url'));
+          if (claims.aud!=='bergedorf-gemeinsam' || claims.sub!==localId || claims.email!==email ||
+              claims.email_verified!==true || claims.notificationPublicationWriter!==true) throw Error('Technisches Konto oder Claim weicht ab.');
+          console.log('Firebase-Anmeldung, E-Mail-Bestätigung und Writer-Claim bestätigt.');
           await check('Eigener Kontopfad','/notificationAccounts/'+encodeURIComponent(localId),[200,404],true);
           await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/'+encodeURIComponent(localId),[403]);
           await check('Fremder Kontozugriff gesperrt','/notificationAccounts/regeltest-fremde-uid',[403],true);
