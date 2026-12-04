@@ -1,0 +1,15 @@
+.auth-panel .notification-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-block: .75rem;
+}
+.auth-panel fieldset:has(.notification-actions) {
+  min-inline-size: 0;
+}
+.header-actions a.notification-bell {
+  display: inline-flex;
+  align-items: center;
+  gap: .25rem;
+  min-height: 44px;
+}

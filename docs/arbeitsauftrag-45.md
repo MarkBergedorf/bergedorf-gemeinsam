@@ -1,0 +1,48 @@
+# Arbeitsauftrag 45 · Newsletter und Plattform-Benachrichtigungen
+
+## Entwicklungsstand
+
+Die Plattformkomponente verwendet das vorhandene Firebase-Konto und leitet die 13 Themenoptionen aus der Hauptnavigation ab. Im Konto lassen sich alle aktuellen Themen, einzelne Themen oder auch zukünftige Themen abonnieren. Die Einstellung setzt eine ausdrückliche Einwilligung voraus. Die globale Glocke führt zur persönlichen Übersicht mit Ungelesen-Zähler, Themenfilter, Lesestatus und Entfernen. Die Auswahl und der Lesestatus werden in `notificationAccounts/{uid}` gespeichert. Jeder Zugriff erfolgt über die Benutzerkennung des angemeldeten Kontos. Produktionsoberfläche und Registrierungshinweis benötigen `VITE_PLATFORM_NOTIFICATIONS=true`. Der reguläre Produktionsbuild enthält diese Aktivierung derzeit nicht. Die Emulatorprüfung verwendet ein synthetisches Konto und eine separate Testkonfiguration.
+
+Das öffentliche Register liegt in `frontend/lib/publications.json`. Es beginnt leer, damit Altinhalte keine Meldungen auslösen. Jeder Eintrag enthält `id`, `version`, `topics`, `title`, `summary`, `publishedAt` (UTC), `status: "published"`, `kind` (new, update, cancellation) und `href` (interner Hash). Die Kombination aus ID und Version bezeichnet dasselbe Ereignis auch bei mehreren Themen. Zusammenhängende Änderungen können einen gemeinsamen Eintrag erhalten. Die Übersicht zeigt nur Ereignisse nach Aktivierung des betreffenden Themas und innerhalb von 90 Tagen. Alte Lesestände werden beim Speichern bereinigt, bei Widerruf bzw. Kontolöschung wird das persönliche Dokument gelöscht. Die Auswahl enthält keine E-Mail-Adressen. Die öffentliche Datenschutzerklärung beschreibt die Plattformfunktion nur bei aktivierter Konfiguration.
+
+Vor dem produktiven Einsatz muss die Aufnahme eines Registereintrags an den erfolgreichen Live-Nachweis des konkreten veröffentlichten Zielinhalts gekoppelt werden. Ein erfolgreicher Build oder HTTP 200 für das SPA-Dokument genügt hierfür nicht. Der derzeitige Entwicklungsstand prüft das Datenschema und die interne Linkform. Er vergibt keine Veröffentlichungsfreigabe anhand eines Datei-Diffs.
+
+## Versandvarianten und Kostenstand
+
+| Variante | Belegte Eigenschaften und konkrete Prüfgrenze |
+| --- | --- |
+| Bestehendes Projektpostfach | Zuerst Anbieter und Vertrag feststellen. SMTP/API-Zugriff, Serienversand, Kontingent, Überschreitungsverhalten, Zahlungsdaten, Verarbeitungsorte und AVV sind für das Projektpostfach noch nicht bestätigt. Die existierende Firebase-Authentifizierungsmail ist keine Versandfreigabe für Newsletter. |
+| Brevo Free | Anbieter nennt 0 US-Dollar, 300 Sendungen pro Tag ohne Übertrag und bis zu 100.000 gespeicherte Kontakte. 28–31 Kalendertage entsprechen rechnerisch 8.400–9.300 Sendungen. Kampagnen über dem Tageslimit erfordern laut Anbieter eine erneute Einreihung. Bei Transaktionsmails hält der Anbieter bis zu 1.000 weitere Mails in einer Warteschlange. Ohne Abmeldesicherung für bereits eingereihte Nachrichten darf dieser Rückstau nicht verwendet werden. Die beworbene kostenlose Transaktionsoption verlangt laut Anbieter keine Kreditkarte. Datenbankhosting nennt Brevo für Frankreich, Deutschland und Belgien. Zu bestätigen sind Vertragsbedingungen, AVV und Unterauftragnehmer, die Zulässigkeit des individualisierten Newsletter-Versandwegs, Tracking-Abschaltung und die konkrete Absenderkonfiguration. |
+| Resend Free | 3.000 Transaktionsmails pro Monat, 100 täglich. Diese Zahlen sind keine Zusage für das separate Marketingprodukt. Newsletter-Zulässigkeit über den vorgesehenen Versandweg, Vertragsbedingungen, AVV, Verarbeitungsorte, Zahlungsdaten und das Verhalten bei ausgeschöpftem Newsletter-Kontingent sind noch zu bestätigen. |
+| GitHub Actions | Kann nach verifizierter Veröffentlichung oder periodisch einen geschützten Prozess ausführen. Ein Maildienst bleibt erforderlich. GitHub dokumentiert Verzögerungen und mögliche Ausfälle geplanter Jobs sowie die Abschaltung nach 60 Tagen Inaktivität eines öffentlichen Repositories. Eine Sofortoption braucht deshalb einen ereignisbezogenen Start. |
+| Firebase Trigger Email | Offizielle Erweiterung für Firestore plus SMTP. Für den verlangten Spark-Betrieb kommt die Erweiterung nicht als freigegebener Versandweg infrage. Firestore erlaubt im Freikontingent 50.000 Lesezugriffe, je 20.000 Schreib- und Löschvorgänge pro Tag sowie 1 GiB Speicher. Automatische Firestore-TTL-Löschungen erfordern laut Dokumentation aktivierte Abrechnung. |
+
+Quellen
+- [Brevo Free und Verhalten am Tageslimit](https://help.brevo.com/hc/de/articles/208580669-FAQ-Welche-Einschr%C3%A4nkungen-gelten-f%C3%BCr-das-Free-Paket)
+- [Brevo Transaktions-E-Mail](https://www.brevo.com/products/transactional-email/)
+- [Brevo Speicherorte](https://help.brevo.com/hc/de/articles/360001005510-Speicherort-der-Daten)
+- [Resend Tarife](https://resend.com/pricing)
+- [GitHub Actions Ereignisse](https://docs.github.com/de/actions/reference/workflows-and-actions/events-that-trigger-workflows)
+- [Firestore Kontingente](https://firebase.google.com/docs/firestore/quotas)
+- [Firebase Trigger Email](https://firebase.google.com/docs/extensions/official/firestore-send-email)
+- [DSGVO, insbesondere Artikel 7 und 9](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32016R0679)
+
+## Inbetriebnahme und offene Arbeiten
+
+- **Plattform.** Vor dem Setzen der Produktionsoption die Regeln gegen den produktiven Regelstand abgleichen und gezielt bereitstellen. Die Beteiligungssperre bleibt bestehen. Für das Register fehlen ein an den erfolgreichen Live-Nachweis gekoppelter Veröffentlichungsprozess und die Prüfung direkter Inhaltsziele im Browser. Die Löschung bei konkurrierenden Kontositzungen und die regelmäßige serverseitige Bereinigung sind vor Produktivaktivierung zu ergänzen.
+- **E-Mail.** Es gibt eine getestete Text-/HTML-Vorlage und Hilfslogik für Berliner Tages-, Wochen- und Monatsgrenzen. Es fehlen eine freigegebene Versandkonfiguration, die Versandabonnements, Double-Opt-in, passwortfreie Token-Abmeldung, sendeseitige Kontingentgrenze und Widerrufsprüfung, Arbeitswarteschlange mit sicherem Umgang mit unklarem Versandstatus, Betreiberübersicht und produktive Datenschutzergänzung für den ausgewählten Dienst. Zeitpunkt und Version der E-Mail-Einwilligung müssen separat vom Konto und von Plattform-Benachrichtigungen nachvollziehbar sein. Themeninteressen dürfen keinen Rückschluss auf politische Meinungen als Verarbeitungszweck erhalten. Sind Daten nach Art. 9 DSGVO betroffen, ist die konkret anwendbare Ausnahme für die personenbezogene Verarbeitung zu dokumentieren.
+- **Externe Voraussetzungen.** Freigegebener Absender und Versanddienst mit Vertrag und Nachweis des kostenlosen Betriebs, sicher bereitgestellte Zugangsdaten und eine ausdrücklich für tatsächlichen Versand freigegebene Testadresse. Keine regulären Nutzer als Testempfänger. E-Mail-Link-Anmeldung allein ist kein Nachweis einer Newsletter-Einwilligung.
+- **Push.** Zusätzlicher Kanal ist offen. Vor einer Umsetzung sind Browser-/PWA-Kompatibilität, Token-Löschung, Nutzung einer vertrauenswürdigen Versandinstanz, Kosten und Datenverarbeitung zu prüfen. Es gibt keine Push-Einwilligung und keine Push-Geräteerfassung im vorliegenden Stand.
+- **Abschluss.** Echte Zustellung, Abmeldung und ausbleibender Folgeversand müssen gemeinsam anhand desselben kontrollierten Testkontos nachgewiesen werden. Anschließend den vollständigen Auftrag gegen die 33 Funktionsfälle prüfen, CI, Merge, GitHub-Pages-Auslieferung und Live-Kontrolle dokumentieren.
+
+## Lokale Prüfung
+
+```sh
+cd frontend
+pnpm test
+pnpm build
+pnpm exec firebase emulators:exec --project demo-bergedorf-gemeinsam --only auth,firestore "node --test tests/phase32-firestore.emulator.mjs tests/notifications-firestore.emulator.mjs && node scripts/test-notifications-browser.mjs"
+```
+
+Der lokale Stand bestand 506 Projekttests und 21 Firestore-Emulatortests. Der Browserlauf bestätigte den Einwilligungsdialog, die Synchronisierung zwischen zwei unabhängigen Sitzungen, den Widerruf, die Erreichbarkeit der Glocke per Tastatur und die Breiten 1440, 768 und 390 Pixel. Die Inbox wurde mit leerem Veröffentlichungsregister geprüft. Der Produktionsbuild verglich 284 Dateien lokal bytegenau mit dem GitHub-Pages-Root. Der Versand wurde bisher ausschließlich über Vorlagentests geprüft.
