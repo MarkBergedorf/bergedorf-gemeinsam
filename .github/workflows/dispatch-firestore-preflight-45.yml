@@ -16,3 +16,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh workflow run firestore-production-preflight-45.yml --repo MarkBergedorf/bergedorf-gemeinsam --ref main
+
+# Neuer manueller Prüfauftrag nach erfolgreichem Cloud-Shell-Anmeldetest.
