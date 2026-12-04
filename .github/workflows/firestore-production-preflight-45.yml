@@ -15,14 +15,14 @@ jobs:
           persist-credentials: false
       - name: Verify the technical account and read-only Firestore permissions
         env:
-          FIREBASE_WEB_KEY: ${{ vars.PUBLICATION_FIREBASE_API_KEY }}
+          FIREBASE_REGISTER_KEY: ${{ secrets.PUBLICATION_FIREBASE_API_KEY }}
           FIREBASE_WRITER_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
           FIREBASE_WRITER_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
         run: |
           node --input-type=module <<'NODE'
           import assert from 'node:assert/strict';
-          import {readFileSync} from 'node:fs';
-          const {FIREBASE_WEB_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
+
+          const {FIREBASE_REGISTER_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
           if (!key || !email || !password) throw Error('Firebase-Workflowkonfiguration unvollständig.');
           const request=(url,options={})=>fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000),...options});
           const base='https://firestore.googleapis.com/v1/projects/bergedorf-gemeinsam/databases/(default)/documents';
@@ -35,8 +35,6 @@ jobs:
           await check('Öffentliches Register abrufbar','/notificationPublications?pageSize=1',[200]);
           await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/regeltest-anonym',[403]);
           await check('Anonymer Beteiligungszugriff gesperrt','/users/regeltest-anonym/interests/projekt-einsamkeitslotsen',[403]);
-          const configuredKey=readFileSync('frontend/.env.production','utf8').match(/^VITE_FIREBASE_API_KEY=(.+)$/m)?.[1]?.trim();
-          console.log('GitHub-Variable und veröffentlichte Webkonfiguration stimmen '+(key===configuredKey?'überein.':'nicht überein.'));
           const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
           auth.searchParams.set('key',key);
           const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
@@ -76,3 +74,27 @@ jobs:
       - name: Verify the publicly served Pension calculator candidate without writes
         run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json
         working-directory: frontend
+
+  write-readback:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf'
+    needs: [verify, proof]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.13.1
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Insert the verified first candidate and verify public readback
+        working-directory: frontend
+        env:
+          PUBLICATION_FIREBASE_PROJECT: bergedorf-gemeinsam
+          PUBLICATION_FIREBASE_API_KEY: ${{ secrets.PUBLICATION_FIREBASE_API_KEY }}
+          PUBLICATION_FIREBASE_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
+          PUBLICATION_FIREBASE_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
+        run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json --apply
