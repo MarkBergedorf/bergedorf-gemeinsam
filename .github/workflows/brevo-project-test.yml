@@ -11,7 +11,7 @@ concurrency:
 
 jobs:
   test:
-    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && vars.BREVO_TEST_ANONYMOUS_TRACKING == 'verified'
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && (github.actor == 'MarkBergedorf' || github.actor == 'github-actions[bot]') && github.ref == 'refs/heads/main' && github.run_attempt == 1 && vars.BREVO_TEST_ANONYMOUS_TRACKING == 'verified'
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
@@ -23,7 +23,10 @@ jobs:
           const address = 'bergedorf.gemeinsam@outlook.de';
           const key = process.env.BREVO_API_KEY;
           if (!key) throw Error('Das Brevo-Secret ist nicht verfügbar.');
-          const text = 'Technischer Test für Bergedorf gemeinsam. Es wurden keine Newsletter-Abonnements angelegt.';
+          const text = [
+            'Technischer Reintext-Test für Bergedorf gemeinsam.',
+            'https://markbergedorf.github.io/bergedorf-gemeinsam/'
+          ].join('\n\n');
           let response;
           try {
             response = await fetch('https://api.brevo.com/v3/smtp/email',{
@@ -31,8 +34,8 @@ jobs:
               headers:{'api-key':key,'content-type':'application/json',accept:'application/json'},
               body:JSON.stringify({
                 sender:{name:'Bergedorf gemeinsam',email:address},replyTo:{email:address},
-                to:[{email:address}],subject:'[TEST] Bergedorf gemeinsam – Brevo-Versandprüfung',
-                textContent:text,htmlContent:'<p>'+text+'</p>',tags:['bergedorf-technical-test']
+                to:[{email:address}],subject:'[TEST] Bergedorf gemeinsam – Brevo-Reintext '+process.env.GITHUB_RUN_ID,
+                textContent:text,tags:['bergedorf-technical-test']
               })
             });
           } catch { throw Error('Versandstatus unbekannt. Keine automatische Wiederholung.'); }
