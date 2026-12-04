@@ -42,7 +42,24 @@ Quellen
 cd frontend
 pnpm test
 pnpm build
-pnpm exec firebase emulators:exec --project demo-bergedorf-gemeinsam --only auth,firestore "node --test tests/phase32-firestore.emulator.mjs tests/notifications-firestore.emulator.mjs && node scripts/test-notifications-browser.mjs"
+pnpm exec firebase emulators:exec --project demo-bergedorf-gemeinsam --only auth,firestore "node --test --test-concurrency=1 tests/phase32-firestore.emulator.mjs tests/notifications-firestore.emulator.mjs && node scripts/test-notifications-browser.mjs"
 ```
 
 Der lokale Stand bestand 506 Projekttests und 21 Firestore-Emulatortests. Der Browserlauf bestätigte den Einwilligungsdialog, die Synchronisierung zwischen zwei unabhängigen Sitzungen, den Widerruf, die Erreichbarkeit der Glocke per Tastatur und die Breiten 1440, 768 und 390 Pixel. Die Inbox wurde mit leerem Veröffentlichungsregister geprüft. Der Produktionsbuild verglich 284 Dateien lokal bytegenau mit dem GitHub-Pages-Root. Der Versand wurde bisher ausschließlich über Vorlagentests geprüft.
+
+## Ergänzungsauftrag 45.2 · Brevo und öffentlicher Inhaltsnachweis
+
+Der Betreiber hat Brevo Free mit 300 Nachrichten pro Tag ausgewählt. Absendername ist „Bergedorf gemeinsam“, die registrierte Absender- und Antwortadresse ist `bergedorf.gemeinsam@outlook.de`. Diese Adresse ist als einzige Testempfängerin freigegeben. Der Transaktionsschlüssel liegt nach Betreiberangabe als `BREVO_API_KEY` im Repository. Vor einem regulären Versand ist der ursprünglich im Screenshot sichtbare Schlüssel auszutauschen.
+
+Brevos [API-Änderungsprotokoll vom 29. Oktober 2026](https://developers.brevo.com/changelog?rl_entry=184d74014eef) dokumentiert, dass Transaktionsmails nur im Enterprise-Tarif mit `removeTrackingPixel` ohne Öffnungspixel verschickt werden können. Im Free-Tarif ignoriert Brevo das Feld. Klicktracking wird durch diese Einstellung nicht verändert. Brevos separate Anonymisierung erfasst laut Anbieter weiterhin Öffnungen und Klicks. Damit ist das verlangte vollständige Abschalten für diesen Versandweg im gewählten Tarif nicht nachgewiesen. Ein tatsächlicher Brevo-Versand, einschließlich Test, bleibt deshalb aus. Die Authentifizierung lässt sich unabhängig davon über den lesenden Zugriff auf das Transaktionsprotokoll prüfen. Der Preflight filtert auf die freigegebene Projektadresse, verwirft den Antwortinhalt und protokolliert ausschließlich das technische Ergebnis. Ein erfolgreiches HTTP 200 dieses Preflights belegt weder Versandberechtigung noch eine Zustellung.
+
+Technische Bestätigungsmails sind vom Versand regelmäßiger Newsletter zu trennen. Für einen etwaigen Kampagnenweg wären mindestens die autorisierten Operationen zum Anlegen und Auslösen von E-Mail-Kampagnen erforderlich, bei einem Kontaktlistenmodell zusätzlich die notwendigen Kontakt-/Listenrechte. Vor einer solchen Freigabe müssen insbesondere die vollständige Trackingabschaltung und der zulässige Versandweg für die geplanten personalisierten Informationsnachrichten nachgewiesen sein. Der bestehende Transaktionsschlüssel wird dafür nicht erweitert.
+
+Für das Veröffentlichungsregister gibt es jetzt einen lokalen Prüfbefehl. Er erzeugt erst nach Vergleich der öffentlichen HTML- und JavaScript-Dateien mit dem SHA-256-Manifest und nach einem Browsernachweis im Hauptinhalt der direkten Route einen Registervorschlag. Die Kandidatendatei enthält die redaktionellen Felder `id`, `version`, `topics`, `kind`, `title`, `summary`, `href` und einen sichtbaren, eindeutigen Textausschnitt `proofText`. Der Befehl überprüft doppelte IDs/Versionen, fehlende Zielinhalte und veraltete Veröffentlichungen. Er schreibt nichts in die Website und versendet keine Nachrichten.
+
+```sh
+cd frontend
+node scripts/verify-notification-publications.mjs /pfad/zu/veroeffentlichungskandidaten.json
+```
+
+Der Prüfbefehl verifiziert die öffentliche Fassung des ausgecheckten Manifests. Die automatische Übernahme seines Vorschlags in das Register und ein Nachweisverfahren für eine produktive Registeränderung sind offen. Die bestehende Pages-Integritätsprüfung ist unverändert. Ohne produktiv geprüfte Regeln und einen sicheren Betriebsablauf bleibt die Plattformoption deaktiviert.

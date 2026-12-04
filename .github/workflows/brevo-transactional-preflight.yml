@@ -1,0 +1,37 @@
+name: Brevo transactional access preflight
+
+on:
+  push:
+    branches:
+      - feat/auftrag-45-benachrichtigungen
+    paths:
+      - .github/workflows/brevo-transactional-preflight.yml
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  verify-brevo-access:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf' && github.ref == 'refs/heads/feat/auftrag-45-benachrichtigungen'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Check read-only transactional access for the approved project address
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          node --input-type=module <<'NODE'
+          const key = process.env.BREVO_API_KEY;
+          if (!key) throw new Error('Das Repository-Geheimnis BREVO_API_KEY ist nicht verfügbar.');
+          const url = new URL('https://api.brevo.com/v3/smtp/statistics/events');
+          url.search = new URLSearchParams({email:'bergedorf.gemeinsam@outlook.de',days:'1',limit:'1'});
+          let response;
+          try {
+            response = await fetch(url,{headers:{'api-key':key,accept:'application/json'},redirect:'error',signal:AbortSignal.timeout(15000)});
+            await response.body?.cancel();
+          } catch {
+            throw new Error('Der Brevo-Endpunkt war nicht erreichbar.');
+          }
+          if (response.status !== 200) throw new Error('Brevo hat den lesenden Zugriff mit HTTP '+response.status+' abgelehnt.');
+          console.log('Brevo hat den lesenden Zugriff auf das Transaktionsprotokoll bestätigt. Kein E-Mail-Versand.');
+          NODE

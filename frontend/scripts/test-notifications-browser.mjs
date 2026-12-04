@@ -68,12 +68,35 @@ try {
     await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
     await expect(first.getByRole('checkbox',{name:'Gäste und Tourismus'})).toBeChecked();
   }
+  const publishedAt = new Date(Date.now()-1000).toISOString();
+  const synthetic = [{
+    id:'test-tourismus',version:1,topics:['tourismus'],title:'Tourismus-Testmeldung',
+    summary:'Synthetische Veröffentlichung für den Browsertest.',href:'#tourismus',
+    kind:'new',status:'published',publishedAt
+  }];
+  await account.update({'topicSince.tourismus':Date.now()-60000});
+  for (const page of [first,second]) {
+    await page.route(/\/lib\/publications\.json(?:\?|$)/, route => route.fulfill({
+      contentType:'text/javascript',body:'export default '+JSON.stringify(synthetic)
+    }));
+    await page.reload();
+    await expect(page.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'})).toBeVisible();
+  }
+  await first.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'}).click();
+  await expect(first.getByRole('link',{name:'Tourismus-Testmeldung'})).toHaveAttribute('href','#tourismus');
+  await first.getByRole('button',{name:'Als gelesen markieren',exact:true}).click();
+  await expect(second.getByRole('link',{name:'Benachrichtigungen',exact:true})).toBeVisible();
+  await first.getByRole('button',{name:'Als ungelesen markieren',exact:true}).click();
+  await expect(second.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'})).toBeVisible();
+  await first.getByRole('button',{name:'Aus meiner Übersicht entfernen'}).click();
+  await expect(second.getByRole('link',{name:'Benachrichtigungen',exact:true})).toBeVisible();
+  await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
   await first.getByRole('button',{name:'Alle Themen abwählen'}).click();
   await first.getByRole('button',{name:'Einstellungen speichern'}).click();
   await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
   assert.equal((await account.get()).exists,false);
   assert.deepEqual(errors,[]);
-  console.log('Plattform-Einwilligung, Synchronisierung, Widerruf, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
+  console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
 } finally {
   await browser?.close();
   server.kill();
