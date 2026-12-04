@@ -7,7 +7,7 @@ import {personalNotifications, publicationKinds} from '../lib/notifications.mjs'
 import publications from '../lib/publications.json';
 import {
   observeNotifications, platformNotificationsEnabled, saveNotificationPreferences, saveNotificationStatus,
-  type NotificationMode, type NotificationPreferences, type NotificationStatus
+  type NotificationMode, type NotificationPreferences, type NotificationStatus, type Publication
 } from './notification-store';
 import './notifications.css';
 import {useRoute} from './navigation';
@@ -18,6 +18,7 @@ const berlinDate = new Intl.DateTimeFormat('de-DE', {dateStyle:'medium', timeSty
 function useNotifications(user: User) {
   const [preferences, setPreferences] = useState<NotificationPreferences | null | undefined>();
   const [failed, setFailed] = useState(false);
+  const [entries, setEntries] = useState<Publication[]>(publications);
   useEffect(() => {
     if (!platformNotificationsEnabled) return;
     let active = true;
@@ -28,26 +29,26 @@ function useNotifications(user: User) {
         setPreferences(value);
         setFailed(false);
       }
-    }, fail).then(unsubscribe => {
+    }, value => { if (active) setEntries(value); }, fail).then(unsubscribe => {
       if (active) stop = unsubscribe;
       else unsubscribe();
     }, fail);
     return () => { active = false; stop?.(); };
   }, [user.uid]);
-  return {preferences, failed};
+  return {preferences, failed, entries};
 }
 
 export function NotificationBell({user}: {user: User}) {
-  const {preferences, failed} = useNotifications(user);
+  const {preferences, failed, entries} = useNotifications(user);
   if (!platformNotificationsEnabled) return null;
-  const count = failed ? 0 : personalNotifications(publications, preferences).filter(row => row.status === 'unread').length;
+  const count = failed ? 0 : personalNotifications(entries, preferences).filter(row => row.status === 'unread').length;
   return <a className="notification-bell" href="#konto/benachrichtigungen" aria-label={count ? `Benachrichtigungen, ${count} ungelesen` : 'Benachrichtigungen'}>
     <Bell size={20} aria-hidden="true"/>{count > 0 && <span aria-hidden="true">{count}</span>}
   </a>;
 }
 
 export function NotificationAccount({user}: {user: User}) {
-  const {preferences, failed} = useNotifications(user);
+  const {preferences, failed, entries} = useNotifications(user);
   const route = useRoute();
   if (!platformNotificationsEnabled || !user.emailVerified) return null;
   return <section className="auth-disclosure" aria-labelledby="notification-heading">
@@ -55,12 +56,12 @@ export function NotificationAccount({user}: {user: User}) {
     {failed ? <p role="alert">Die Benachrichtigungen konnten nicht geladen werden.</p> :
       preferences === undefined ? <p role="status">Benachrichtigungen werden geladen.</p> :
       route.tab === 'benachrichtigungen'
-        ? <NotificationInbox user={user} preferences={preferences}/>
-        : <NotificationSettings user={user} preferences={preferences}/>}
+        ? <NotificationInbox user={user} preferences={preferences} entries={entries}/>
+        : <NotificationSettings user={user} preferences={preferences} entries={entries}/>}
   </section>;
 }
 
-function NotificationSettings({user, preferences}: {user: User, preferences: NotificationPreferences | null}) {
+function NotificationSettings({user, preferences, entries}: {user: User, preferences: NotificationPreferences | null, entries: Publication[]}) {
   const savedMode = preferences?.mode ?? 'off';
   const savedTopics = notificationTopics.filter(topic => Object.hasOwn(preferences?.topicSince ?? {}, topic.id)).map(topic => topic.id);
   const [draft, setDraft] = useState<{mode: NotificationMode, topics: string[]} | null>(null);
@@ -74,7 +75,7 @@ function NotificationSettings({user, preferences}: {user: User, preferences: Not
     setBusy(true);
     setMessage('');
     try {
-      await saveNotificationPreferences(user, mode, topics);
+      await saveNotificationPreferences(user, mode, topics, entries);
       setDraft(null);
       setConsent(false);
       setMessage('Ihre Einstellungen wurden gespeichert.');
@@ -117,19 +118,19 @@ function NotificationSettings({user, preferences}: {user: User, preferences: Not
   </>;
 }
 
-function NotificationInbox({user, preferences}: {user: User, preferences: NotificationPreferences | null}) {
+function NotificationInbox({user, preferences, entries}: {user: User, preferences: NotificationPreferences | null, entries: Publication[]}) {
   const [unread, setUnread] = useState(false);
   const [topic, setTopic] = useState('');
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
-  const rows = personalNotifications(publications, preferences);
+  const rows = personalNotifications(entries, preferences);
   const visible = rows.filter(row => (!unread || row.status === 'unread') && (!topic || row.topics.includes(topic)));
   const unreadKeys = rows.filter(row => row.status === 'unread').map(row => row.key);
 
   async function change(keys: string[], status: NotificationStatus) {
     setBusy(true);
     setFailed(false);
-    try { await saveNotificationStatus(user, keys, status); }
+    try { await saveNotificationStatus(user, keys, status, entries); }
     catch { setFailed(true); }
     finally { setBusy(false); }
   }

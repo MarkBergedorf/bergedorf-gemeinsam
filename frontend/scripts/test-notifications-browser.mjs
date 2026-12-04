@@ -53,11 +53,6 @@ try {
     summary:'Synthetische Veröffentlichung für den Browsertest.',href:'#tourismus',
     kind:'new',status:'published',publishedAt
   }];
-  for (const page of [first,second]) {
-    await page.route(/\/lib\/publications\.json(?:\?|$)/, route => route.fulfill({
-      contentType:'text/javascript',body:'export default '+JSON.stringify(synthetic)
-    }));
-  }
   await signIn(first);
   await signIn(second);
   await expect(first.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
@@ -79,6 +74,7 @@ try {
     await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
     await expect(first.getByRole('checkbox',{name:'Gäste und Tourismus'})).toBeChecked();
   }
+  await getFirestore(app).doc('notificationPublications/test-tourismus:1').set(synthetic[0]);
   await account.update({'topicSince.tourismus':Date.now()-60000});
   for (const page of [first,second]) {
     await expect(page.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'})).toBeVisible();

@@ -1,0 +1,39 @@
+name: Import verified notification publications
+
+on:
+  workflow_run:
+    workflows: [GitHub Pages integrity guard]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notification-publications-main
+  cancel-in-progress: false
+
+jobs:
+  import:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.event.workflow_run.event == 'push' && github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_repository.full_name == github.repository && vars.NOTIFICATION_PUBLICATION_IMPORT == 'enabled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.workflow_run.head_sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.13.1
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Confirm live files and content before inserting new publications
+        working-directory: frontend
+        env:
+          PUBLICATION_FIREBASE_PROJECT: bergedorf-gemeinsam
+          PUBLICATION_FIREBASE_API_KEY: ${{ vars.PUBLICATION_FIREBASE_API_KEY }}
+          PUBLICATION_FIREBASE_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
+          PUBLICATION_FIREBASE_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
+        run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json --apply

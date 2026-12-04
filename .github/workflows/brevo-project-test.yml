@@ -1,0 +1,43 @@
+name: Send one Brevo test to the project mailbox
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: brevo-project-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf' && github.ref == 'refs/heads/main' && github.run_attempt == 1 && vars.BREVO_TEST_ANONYMOUS_TRACKING == 'verified'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Send a technical test exclusively to the approved address
+        env:
+          BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+        run: |
+          node --input-type=module <<'NODE'
+          const address = 'bergedorf.gemeinsam@outlook.de';
+          const key = process.env.BREVO_API_KEY;
+          if (!key) throw Error('Das Brevo-Secret ist nicht verfügbar.');
+          const text = 'Technischer Test für Bergedorf gemeinsam. Es wurden keine Newsletter-Abonnements angelegt.';
+          let response;
+          try {
+            response = await fetch('https://api.brevo.com/v3/smtp/email',{
+              method:'POST',redirect:'error',signal:AbortSignal.timeout(15000),
+              headers:{'api-key':key,'content-type':'application/json',accept:'application/json'},
+              body:JSON.stringify({
+                sender:{name:'Bergedorf gemeinsam',email:address},replyTo:{email:address},
+                to:[{email:address}],subject:'[TEST] Bergedorf gemeinsam – Brevo-Versandprüfung',
+                textContent:text,htmlContent:'<p>'+text+'</p>',tags:['bergedorf-technical-test']
+              })
+            });
+          } catch { throw Error('Versandstatus unbekannt. Keine automatische Wiederholung.'); }
+          if (response.status !== 201) throw Error('Brevo hat keinen Versand bestätigt (HTTP '+response.status+').');
+          const result = await response.json();
+          if (!result.messageId) throw Error('Brevo meldet keine Nachrichtenkennung.');
+          console.log('Brevo hat die Testmail angenommen. Die Zustellung und der sichtbare Postfacheingang sind damit noch nicht bestätigt.');
+          NODE

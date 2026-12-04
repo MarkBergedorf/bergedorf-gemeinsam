@@ -2,9 +2,10 @@ import {readFile} from 'node:fs/promises';
 import {chromium} from '@playwright/test';
 import chromiumBinary from '@sparticuz/chromium';
 import {verifyPublicationCandidates} from '../lib/publication-proof.mjs';
+import {publishVerifiedEntries} from '../server/publication-writer.mjs';
 import {navigationItems} from '../lib/main-navigation.mjs';
 
-const [candidatePath] = process.argv.slice(2);
+const [candidatePath, mode] = process.argv.slice(2);
 if (!candidatePath) throw new Error('Pfad zur JSON-Datei der Veröffentlichungskandidaten erforderlich.');
 const readJson = async path => JSON.parse(await readFile(path,'utf8'));
 const [candidates,previous,manifest,data] = await Promise.all([
@@ -34,5 +35,12 @@ try {
       } finally { await page.close(); }
     }
   });
-  console.log(JSON.stringify(result,null,2));
+  if (mode === '--apply') {
+    const count = await publishVerifiedEntries({
+      entries:result.slice(previous.length), projectId:process.env.PUBLICATION_FIREBASE_PROJECT,
+      apiKey:process.env.PUBLICATION_FIREBASE_API_KEY, email:process.env.PUBLICATION_FIREBASE_EMAIL,
+      password:process.env.PUBLICATION_FIREBASE_PASSWORD
+    });
+    console.log(`Neue öffentliche Registereinträge: ${count}`);
+  } else console.log(JSON.stringify(result,null,2));
 } finally { await browser?.close(); }
