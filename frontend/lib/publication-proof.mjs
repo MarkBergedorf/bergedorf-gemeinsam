@@ -33,7 +33,11 @@ export async function verifyPublicationCandidates({candidates, previous, topicId
   }
   const source = await assertPublishedAsset(publicSite, manifest.assets.find(record => record.path === 'index.html'), readAsset);
   const script = source.toString('utf8').match(/<script\b[^>]*\bsrc="([^"]+\.js)"/u);
-  const scriptPath = script && new URL(script[1],publicSite).href.slice(publicSite.length);
+  const scriptUrl = script && new URL(script[1],publicSite);
+  if (!scriptUrl || !scriptUrl.href.startsWith(publicSite)) {
+    throw new Error('Das öffentliche HTML verweist nicht auf ein Bundle der Bürgerplattform.');
+  }
+  const scriptPath = scriptUrl.href.slice(publicSite.length);
   const mainScript = manifest.assets.find(record => record.path === scriptPath);
   await assertPublishedAsset(publicSite, mainScript, readAsset);
   for (const [index, entry] of proposed.entries()) {

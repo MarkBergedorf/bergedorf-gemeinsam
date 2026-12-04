@@ -63,3 +63,7 @@ node scripts/verify-notification-publications.mjs /pfad/zu/veroeffentlichungskan
 ```
 
 Der Prüfbefehl verifiziert die öffentliche Fassung des ausgecheckten Manifests. Die automatische Übernahme seines Vorschlags in das Register und ein Nachweisverfahren für eine produktive Registeränderung sind offen. Die bestehende Pages-Integritätsprüfung ist unverändert. Ohne produktiv geprüfte Regeln und einen sicheren Betriebsablauf bleibt die Plattformoption deaktiviert.
+
+Die GitHub-Prüfung [Brevo Preflight #1](https://github.com/MarkBergedorf/bergedorf-gemeinsam/actions/runs/47350262905) hat den lesenden Zugriff mit dem Repository-Geheimnis bestätigt. Versand, Annahme durch den Zielserver und Postfacheingang wurden nicht geprüft. Lokal waren 507 Projekttests, 21 Firestore-Emulatortests, der Produktionsbuild und der Abgleich von 284 Dateien erfolgreich. Der ergänzte Browserlauf hat eine synthetische Nachricht und die Synchronisierung von Gelesen, Ungelesen und Entfernen in zwei Sitzungen geprüft.
+
+Die auf GitHub Pages verfügbare Basisfassung von PR #108 wurde bytegenau für HTML und JavaScript abgeglichen und das bestehende Ziel `#rente` im Browser anhand seiner sichtbaren Inhalte kontrolliert. Der eigenständige Headless-Lauf konnte die Hostadresse nicht im Browser öffnen. Die veröffentlichte Basisfassung enthält keinen Stand von PR #109. Der nichtinteraktive Firebase-CLI-Zugriff scheitert an fehlender Authentifizierung. Es wurden keine produktiven Firestore-Regeln geändert.

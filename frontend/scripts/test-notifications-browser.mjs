@@ -39,13 +39,24 @@ try {
   const errors = [];
   async function signIn(page) {
     page.on('pageerror', error => errors.push(error.message));
-    await page.goto(origin+'/#konto');
+    await page.goto(origin+'/#konto',{waitUntil:'domcontentloaded'});
     await page.getByLabel(/möchte den Anmeldedienst jetzt öffnen/).check();
     await page.getByRole('button',{name:'Anmeldedienst öffnen'}).click();
     await page.locator('form.auth-form input[type=email]').fill(email);
     await page.locator('form.auth-form input[type=password]').fill(password);
     await page.getByRole('button',{name:'Mit E-Mail und Passwort anmelden'}).click();
     await expect(page.getByRole('heading',{name:'Mein Konto'})).toBeVisible();
+  }
+  const publishedAt = new Date(Date.now()-1000).toISOString();
+  const synthetic = [{
+    id:'test-tourismus',version:1,topics:['tourismus'],title:'Tourismus-Testmeldung',
+    summary:'Synthetische Veröffentlichung für den Browsertest.',href:'#tourismus',
+    kind:'new',status:'published',publishedAt
+  }];
+  for (const page of [first,second]) {
+    await page.route(/\/lib\/publications\.json(?:\?|$)/, route => route.fulfill({
+      contentType:'text/javascript',body:'export default '+JSON.stringify(synthetic)
+    }));
   }
   await signIn(first);
   await signIn(second);
@@ -68,18 +79,8 @@ try {
     await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
     await expect(first.getByRole('checkbox',{name:'Gäste und Tourismus'})).toBeChecked();
   }
-  const publishedAt = new Date(Date.now()-1000).toISOString();
-  const synthetic = [{
-    id:'test-tourismus',version:1,topics:['tourismus'],title:'Tourismus-Testmeldung',
-    summary:'Synthetische Veröffentlichung für den Browsertest.',href:'#tourismus',
-    kind:'new',status:'published',publishedAt
-  }];
   await account.update({'topicSince.tourismus':Date.now()-60000});
   for (const page of [first,second]) {
-    await page.route(/\/lib\/publications\.json(?:\?|$)/, route => route.fulfill({
-      contentType:'text/javascript',body:'export default '+JSON.stringify(synthetic)
-    }));
-    await page.reload();
     await expect(page.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'})).toBeVisible();
   }
   await first.getByRole('link',{name:'Benachrichtigungen, 1 ungelesen'}).click();
