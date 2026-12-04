@@ -1,0 +1,46 @@
+name: Firestore production preflight 45
+on:
+  push:
+    branches: [ops/auftrag45-firestore-preflight]
+permissions: {}
+jobs:
+  verify:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Verify the technical account and read-only Firestore permissions
+        env:
+          FIREBASE_WEB_KEY: ${{ vars.PUBLICATION_FIREBASE_API_KEY }}
+          FIREBASE_WRITER_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
+          FIREBASE_WRITER_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          const {FIREBASE_WEB_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
+          if (!key || !email || !password) throw Error('Firebase-Workflowkonfiguration unvollständig.');
+          const request=(url,options={})=>fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000),...options});
+          const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
+          auth.searchParams.set('key',key);
+          const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
+          if(!signIn.ok) throw Error('Firebase-Anmeldung fehlgeschlagen (HTTP '+signIn.status+').');
+          const {idToken,localId}=await signIn.json();
+          const claims=JSON.parse(Buffer.from(idToken.split('.')[1],'base64url'));
+          if (claims.aud!=='bergedorf-gemeinsam' || claims.sub!==localId || claims.email!==email ||
+              claims.email_verified!==true || claims.notificationPublicationWriter!==true) throw Error('Technisches Konto oder Claim weicht ab.');
+          console.log('Firebase-Anmeldung, E-Mail-Bestätigung und Writer-Claim bestätigt.');
+          const base='https://firestore.googleapis.com/v1/projects/bergedorf-gemeinsam/databases/(default)/documents';
+          async function check(label,path,wanted,authenticated=false) {
+            const response=await request(base+path,{headers:authenticated?{authorization:'Bearer '+idToken}:{}});
+            await response.body?.cancel();
+            assert.ok(wanted.includes(response.status),label+' liefert HTTP '+response.status+'.');
+            console.log(label+' bestätigt (HTTP '+response.status+').');
+          }
+          await check('Öffentliches Register abrufbar','/notificationPublications?pageSize=1',[200]);
+          await check('Eigener Kontopfad','/notificationAccounts/'+encodeURIComponent(localId),[200,404],true);
+          await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/'+encodeURIComponent(localId),[403]);
+          await check('Fremder Kontozugriff gesperrt','/notificationAccounts/regeltest-fremde-uid',[403],true);
+          await check('Auflistung privater Konten gesperrt','/notificationAccounts?pageSize=1',[403],true);
+          await check('Beteiligungspfad gesperrt','/users/'+encodeURIComponent(localId)+'/interests/projekt-einsamkeitslotsen',[403],true);
+          await check('Betreiberrollen privat','/platformStaff/'+encodeURIComponent(localId),[403],true);
+          NODE
