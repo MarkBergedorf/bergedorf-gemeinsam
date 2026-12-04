@@ -1,0 +1,104 @@
+name: Firestore production preflight 45
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (github.actor == 'MarkBergedorf' || github.actor == 'github-actions[bot]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify the technical account and read-only Firestore permissions
+        env:
+          FIREBASE_REGISTER_KEY: ${{ secrets.PUBLICATION_FIREBASE_API_KEY }}
+          FIREBASE_WRITER_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
+          FIREBASE_WRITER_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+
+          const {FIREBASE_REGISTER_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
+          if (!key || !email || !password) throw Error('Firebase-Workflowkonfiguration unvollständig.');
+          if (email!==email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/u.test(email)) throw Error('Das E-Mail-Secret enthält kein gültiges einzelnes E-Mail-Adressformat.');
+          if (/[\r\n]/u.test(password)) throw Error('Das Passwort-Secret enthält einen Zeilenumbruch.');
+          console.log('E-Mail-Format und Passwortwert ohne Zeilenumbruch bestätigt.');
+          const request=(url,options={})=>fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000),...options});
+          const base='https://firestore.googleapis.com/v1/projects/bergedorf-gemeinsam/databases/(default)/documents';
+          async function check(label,path,wanted,authenticated=false) {
+            const response=await request(base+path,{headers:authenticated?{authorization:'Bearer '+idToken}:{}});
+            await response.body?.cancel();
+            assert.ok(wanted.includes(response.status),label+' liefert HTTP '+response.status+'.');
+            console.log(label+' bestätigt (HTTP '+response.status+').');
+          }
+          await check('Öffentliches Register abrufbar','/notificationPublications?pageSize=1',[200]);
+          await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/regeltest-anonym',[403]);
+          await check('Anonymer Beteiligungszugriff gesperrt','/users/regeltest-anonym/interests/projekt-einsamkeitslotsen',[403]);
+          const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
+          auth.searchParams.set('key',key);
+          const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
+          if(!signIn.ok) {
+            const payload=await signIn.json().catch(()=>({}));
+            const safe=value=>typeof value==='string' && /^[A-Z0-9_]{3,80}$/.test(value)?value:null;
+            const reasons=[safe(payload.error?.status),safe(payload.error?.message),...(Array.isArray(payload.error?.details)?payload.error.details.map(x=>safe(x.reason)):[])].filter(Boolean);
+            throw Error('Firebase-Anmeldung fehlgeschlagen (HTTP '+signIn.status+'; '+reasons.join(', ')+').');
+          }
+          const {idToken,localId}=await signIn.json();
+          const claims=JSON.parse(Buffer.from(idToken.split('.')[1],'base64url'));
+          if (claims.aud!=='bergedorf-gemeinsam' || claims.sub!==localId || claims.email!==email ||
+              claims.email_verified!==true || claims.notificationPublicationWriter!==true) throw Error('Technisches Konto oder Claim weicht ab.');
+          console.log('Firebase-Anmeldung, E-Mail-Bestätigung und Writer-Claim bestätigt.');
+          await check('Eigener Kontopfad','/notificationAccounts/'+encodeURIComponent(localId),[200,404],true);
+          await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/'+encodeURIComponent(localId),[403]);
+          await check('Fremder Kontozugriff gesperrt','/notificationAccounts/regeltest-fremde-uid',[403],true);
+          await check('Auflistung privater Konten gesperrt','/notificationAccounts?pageSize=1',[403],true);
+          await check('Beteiligungspfad gesperrt','/users/'+encodeURIComponent(localId)+'/interests/projekt-einsamkeitslotsen',[403],true);
+          await check('Betreiberrollen privat','/platformStaff/'+encodeURIComponent(localId),[403],true);
+          NODE
+
+  proof:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (github.actor == 'MarkBergedorf' || github.actor == 'github-actions[bot]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: c5306dc0e185ffd83a90034ade90bedcab38f844
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.13.1
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Verify the publicly served Pension calculator candidate without writes
+        run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json
+        working-directory: frontend
+
+  write-readback:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (github.actor == 'MarkBergedorf' || github.actor == 'github-actions[bot]')
+    needs: [verify, proof]
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: c5306dc0e185ffd83a90034ade90bedcab38f844
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.13.1
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Insert the verified first candidate and verify public readback
+        working-directory: frontend
+        env:
+          PUBLICATION_FIREBASE_PROJECT: bergedorf-gemeinsam
+          PUBLICATION_FIREBASE_API_KEY: ${{ secrets.PUBLICATION_FIREBASE_API_KEY }}
+          PUBLICATION_FIREBASE_EMAIL: ${{ secrets.PUBLICATION_FIREBASE_EMAIL }}
+          PUBLICATION_FIREBASE_PASSWORD: ${{ secrets.PUBLICATION_FIREBASE_PASSWORD }}
+        run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json --apply
