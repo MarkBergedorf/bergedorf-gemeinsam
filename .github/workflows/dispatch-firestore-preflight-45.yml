@@ -1,0 +1,18 @@
+name: Dispatch one Firebase production preflight
+on:
+  push:
+    branches: [ops/auftrag45-dispatch-erster-lauf]
+    paths: [.github/workflows/dispatch-firestore-preflight-45.yml]
+permissions:
+  actions: write
+jobs:
+  dispatch:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Dispatch the reviewed preflight on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run firestore-production-preflight-45.yml --repo MarkBergedorf/bergedorf-gemeinsam --ref main
