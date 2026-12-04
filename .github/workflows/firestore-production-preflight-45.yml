@@ -2,13 +2,17 @@ name: Firestore production preflight 45
 on:
   push:
     branches: [ops/auftrag45-firestore-preflight]
-permissions: {}
+permissions:
+  contents: read
 jobs:
   verify:
     if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
       - name: Verify the technical account and read-only Firestore permissions
         env:
           FIREBASE_WEB_KEY: ${{ vars.PUBLICATION_FIREBASE_API_KEY }}
@@ -17,6 +21,7 @@ jobs:
         run: |
           node --input-type=module <<'NODE'
           import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
           const {FIREBASE_WEB_KEY:key,FIREBASE_WRITER_EMAIL:email,FIREBASE_WRITER_PASSWORD:password}=process.env;
           if (!key || !email || !password) throw Error('Firebase-Workflowkonfiguration unvollständig.');
           const request=(url,options={})=>fetch(url,{redirect:'error',signal:AbortSignal.timeout(15000),...options});
@@ -30,6 +35,8 @@ jobs:
           await check('Öffentliches Register abrufbar','/notificationPublications?pageSize=1',[200]);
           await check('Anonymer Kontozugriff gesperrt','/notificationAccounts/regeltest-anonym',[403]);
           await check('Anonymer Beteiligungszugriff gesperrt','/users/regeltest-anonym/interests/projekt-einsamkeitslotsen',[403]);
+          const configuredKey=readFileSync('frontend/.env.production','utf8').match(/^VITE_FIREBASE_API_KEY=(.+)$/m)?.[1]?.trim();
+          console.log('GitHub-Variable und veröffentlichte Webkonfiguration stimmen '+(key===configuredKey?'überein.':'nicht überein.'));
           const auth=new URL('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword');
           auth.searchParams.set('key',key);
           const signIn=await request(auth,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
@@ -51,3 +58,21 @@ jobs:
           await check('Beteiligungspfad gesperrt','/users/'+encodeURIComponent(localId)+'/interests/projekt-einsamkeitslotsen',[403],true);
           await check('Betreiberrollen privat','/platformStaff/'+encodeURIComponent(localId),[403],true);
           NODE
+
+  proof:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22.13.1
+      - run: npm install --global pnpm@11.25.0
+      - run: pnpm install --frozen-lockfile
+        working-directory: frontend
+      - name: Verify the publicly served Pension calculator candidate without writes
+        run: node scripts/verify-notification-publications.mjs lib/publication-candidates.json
+        working-directory: frontend
