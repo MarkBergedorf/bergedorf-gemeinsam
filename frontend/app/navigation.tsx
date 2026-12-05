@@ -1,5 +1,6 @@
 'use client';
 import {encounterNavigationTarget} from '../lib/encounter-navigation.mjs';
+import {legacyTourismHash} from '../lib/tourism-navigation.mjs';
 import {historyOrigin} from '../lib/history-navigation.mjs';
 import {historyAvailability} from '../lib/browser-history.mjs';
 import {createContext,useContext,useEffect,useState,useRef} from 'react';
@@ -32,7 +33,7 @@ export function initializeNavigation(){if(installed)return;installed=true;curren
  // Native hash assignment from retained information pages is adopted without adding a second entry.
  window.addEventListener('hashchange',()=>{if(restoring)return;if(location.hash===currentHash)return;if(!warn()){history.replaceState({...history.state,bgIndex:index,bgMaxIndex:maxIndex},'',currentHash);return}dirty.clear();currentHash=location.hash;index++;maxIndex=index;history.replaceState({...history.state,bgIndex:index,bgMaxIndex:maxIndex},'');notify()});
 }
-export function useRoute(){const override=useContext(RouteOverride);const [route,setRoute]=useState(()=>parseRoute(installed?currentHash:''));useEffect(()=>{initializeNavigation();const sync=()=>setRoute(parseRoute(location.hash));sync();window.addEventListener('bg-navigation',sync);return()=>window.removeEventListener('bg-navigation',sync)},[]);return override||route}
+export function useRoute(){const override=useContext(RouteOverride);const [route,setRoute]=useState(()=>parseRoute(legacyTourismHash(installed?currentHash:'')));useEffect(()=>{initializeNavigation();const sync=()=>setRoute(parseRoute(legacyTourismHash(location.hash)));sync();window.addEventListener('bg-navigation',sync);return()=>window.removeEventListener('bg-navigation',sync)},[]);return override||route}
 export function registerUnsaved(){const key=Symbol();dirty.add(key);return()=>{dirty.delete(key)}}
 export function useDirty(changed:boolean){useEffect(()=>changed?registerUnsaved():undefined,[changed]);}
 

@@ -1,20 +1,21 @@
 'use client';
 import {useEffect,useMemo,useRef,useState} from 'react';
-import {MapPin,Search,ExternalLink,ArrowUpRight} from 'lucide-react';
+import {MapPin,Search,ArrowUpRight} from 'lucide-react';
 import {tourismCategories,tourismItems,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
 import {getTourismRouteStationBounds,isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {useMapPrivacy} from './map-privacy-dialog';
 import {districtBounds} from '../lib/directory-map.mjs';
 import {districtOverview} from '../lib/map-constraints.mjs';
-import {useRoute} from './navigation';
+import {navigate,useRoute} from './navigation';
+import {additionalTourismSources, primaryTourismCategory, relatedTourismCategories, resolveTourismPage, tourismCategoryHref, tourismDisplayDescription, tourismItemHref, tourismMapReference, tourismPrimarySource, tourismSectionEntries} from '../lib/tourism-navigation.mjs';
 
 const categoryLabel=(id:string)=>tourismCategories.find(x=>x.id===id)?.label||id;
-const relatedIds=(item:any)=>[item.category,...(item.categoryLinks||[])];
+const relatedIds=(item:any)=>[primaryTourismCategory(item),...relatedTourismCategories(item)];
 const markerColor=(category:string)=>({sehenswuerdigkeiten:'#754c9b',natur:'#317554',rundgaenge:'#b17a24',kultur:'#315f96',unterkunft:'#9a5364',gastronomie:'#b05d27',rad:'#2d7a87',camping:'#6a7533',wasser:'#24759b',familie:'#b15378',mobilitaet:'#545d6d',praktisch:'#6b7040'}[category]||'#315f52');
-const visitorDescription=(item:any)=>item.natureTrail?item.description.replace(/\s*Die dargestellte Linie stammt aus der OpenStreetMap-Wanderwegrelation [^.]*\./g,'').replace(/\s*Die digitale Linienlänge weicht von der Flyerangabe ab; dies ist am Karteneintrag ausgewiesen\./g,''):item.description;
+const visitorDescription=(item:any)=>item.natureTrail?item.description.replace(/\s*Die dargestellte Linie stammt aus der OpenStreetMap-Wanderwegrelation [^.]*\./g,'').replace(/\s*Die digitale Linienlänge weicht von der Flyerangabe ab; dies ist am Karteneintrag ausgewiesen\./g,''):tourismDisplayDescription(item);
 
-function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<string>,focusId:string,onFocus:(id:string)=>void}){
+function TourismMap({items,selected,focusId,focusSequence,onClearFocus}:{items:any[],selected:Set<string>,focusId:string,focusSequence:number,onClearFocus:()=>void}){
  const root=useRef<HTMLDivElement>(null),map=useRef<any>(null),layer=useRef<any>(null),draw=useRef<()=>void>(()=>{}),itemsRef=useRef<any[]>(items),selectedRef=useRef<Set<string>>(selected),mapKindsRef=useRef<Set<string>>(new Set()),gopRouteLayers=useRef<Map<string,any>>(new Map()),railRouteLayers=useRef<Map<string,any>>(new Map()),mapRouteLayers=useRef<Map<string,any>>(new Map()),stationLayers=useRef<Map<string,any>>(new Map()),pendingFocus=useRef(''),visibleGopRoutesRef=useRef<Set<string>>(new Set()),visibleRailRoutesRef=useRef<Set<string>>(new Set()),visibleMapRoutesRef=useRef<Set<string>>(new Set());
  itemsRef.current=items;selectedRef.current=selected;
  const [consent,setConsent]=useState(false),[mapReady,setMapReady]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.map(x=>x.id)));
@@ -22,7 +23,6 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
  visibleRailRoutesRef.current=visibleRailRoutes;
  visibleMapRoutesRef.current=visibleMapRoutes;
  const privacy=useMapPrivacy('openfreemap',()=>setConsent(true));
- const points=items.filter(item=>Number.isFinite(item.lat)&&Number.isFinite(item.lon)&&item.coordinateSource&&relatedIds(item).some((id:string)=>selected.has(id))&&tourismMapKinds(item).some((id:string)=>mapKinds.has(id)));
  useEffect(()=>{let live=true;let instance:any,observer:any,trailGeoJSON:any=null,gopGeoJSON:any=null,railRoutesGeoJSON:any=null,additionalRoutesGeoJSON:any=null; if(!consent||!root.current)return;
   setError('');
   Promise.all([import('leaflet'),import('../lib/history-tiles.mjs')]).then(async ([L,tileModule])=>{
@@ -60,14 +60,14 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
      const first=group[0],node=document.createElement('div');
      for(const item of group){
       const article=document.createElement('article'),h=document.createElement('h3'),p=document.createElement('p'),a=document.createElement('a');
-      h.textContent=item.name;p.textContent=`${categoryLabel(item.category)} · ${item.place}${item.address?' · '+item.address:''}`;
+      h.textContent=item.name;p.textContent=`${categoryLabel(primaryTourismCategory(item))} · ${item.place}${item.address?' · '+item.address:''}`;
       a.href=item.coordinateSource;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Koordinatenquelle';
-      const detail=document.createElement('a');detail.href='#tourismus-results';detail.textContent='Zum Listeneintrag';detail.addEventListener('click',event=>{event.preventDefault();onFocus(item.id);document.querySelector(`[data-tourism-id=\"${item.id}\"]`)?.scrollIntoView({behavior:'smooth',block:'center'})});
+      const detail=document.createElement('a');detail.href=tourismItemHref(item.id);detail.textContent='Zum Listeneintrag';
       article.append(h,p,a,detail);
       if(item.highlight){const badge=document.createElement('p');badge.textContent='Eines der 10 Highlights von Bergedorf.de';article.appendChild(badge)}
       node.appendChild(article);
      }
-     const isHighlight=group.some(item=>item.highlight),marker=L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(first.category),fillOpacity:1}).addTo(markers);
+     const isHighlight=group.some(item=>item.highlight),marker=L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(primaryTourismCategory(first)),fillOpacity:1}).addTo(markers);
      marker.bindTooltip(group.length>1?`${group.length} Orte`:(first.shortName||first.name),{direction:'top'}).bindPopup(node,{maxWidth:330});
      
     }
@@ -81,7 +81,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
      coordinateLink.href=point.coordinateSource;coordinateLink.target='_blank';coordinateLink.rel='noopener noreferrer';coordinateLink.textContent='Position in OpenStreetMap ansehen';box.append(document.createElement('br'),coordinateLink);
      if(point.positionSourceUrl){const positionLink=document.createElement('a');positionLink.href=point.positionSourceUrl;positionLink.target='_blank';positionLink.rel='noopener noreferrer';positionLink.textContent='Offiziellen Lageplan der sieben Tafeln öffnen';box.append(document.createElement('br'),positionLink)}
      if(point.positionApproximate){const note=document.createElement('p');note.textContent='Position aus dem offiziellen schematischen Lageplan digitalisiert; keine GPS-Einmessung der Tafel.';box.append(note)}
-     for(const linkedItem of pointItems){const listLink=document.createElement('a');listLink.href='#tourismus-results';listLink.textContent=`Zum Eintrag „${linkedItem.name}“`;listLink.addEventListener('click',event=>{event.preventDefault();onFocus(linkedItem.id);document.querySelector(`[data-tourism-id="${linkedItem.id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})});box.append(document.createElement('br'),listLink)}
+     for(const linkedItem of pointItems){const listLink=document.createElement('a');listLink.href=tourismItemHref(linkedItem.id);listLink.textContent=`Zum Eintrag „${linkedItem.name}“`;box.append(document.createElement('br'),listLink)}
      marker.bindTooltip(heading.textContent,{direction:'top'}).bindPopup(box,{maxWidth:320});stationLayers.current.set(point.id,marker);
     }
     const showBobergTrail=itemsRef.current.some((item:any)=>item.id==='bodenlehrpfad-boberg'&&relatedIds(item).some((id:string)=>selectedRef.current.has(id)))&&mapKindsRef.current.has('trails');
@@ -106,7 +106,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
       if(p.name==='Moorweg')status.textContent='Im nördlichen Abschnitt zeigt das GÖP-Faltblatt eine Umleitung. Die aktuelle Zugangssperrung und die örtliche Beschilderung der BUKEA beachten.';
       osm.href=p.osmRelationUrl;osm.target='_blank';osm.rel='noopener noreferrer';osm.textContent='OpenStreetMap-Wanderwegrelation';
       flyer.href=item?.source?.url||'#';flyer.target='_blank';flyer.rel='noopener noreferrer';flyer.textContent='GÖP-Originalfaltblatt öffnen';
-      list.href='#tourismus-results';list.textContent='Zum Listeneintrag';list.addEventListener('click',event=>{event.preventDefault();if(item){onFocus(item.id);document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})}});
+      list.href=item?tourismItemHref(item.id):'#tourismus';list.textContent='Zum Listeneintrag';
       box.append(heading,facts,status,osm,flyer,list);routeLayer.bindPopup(box);
      }}).addTo(markers);
     }
@@ -122,7 +122,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
        official.href=routeInfo.officialUrl;official.target='_blank';official.rel='noopener noreferrer';official.textContent=routeInfo.officialLabel;
        osm.href=routeInfo.osmUrl;osm.target='_blank';osm.rel='noopener noreferrer';osm.textContent=routeInfo.osmLabel;
        box.append(heading,description,facts,status,official,document.createTextNode(' · '),osm);
-       if(item){list.href='#tourismus-results';list.textContent='Zum Listeneintrag';list.addEventListener('click',event=>{event.preventDefault();onFocus(item.id);document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})});box.append(document.createElement('br'),list)}
+       if(item){list.href=tourismItemHref(item.id);list.textContent='Zum Listeneintrag';box.append(document.createElement('br'),list)}
        routeLayer.bindPopup(box,{maxWidth:360});
       }}).addTo(railLines);railRouteLayers.current.set(routeId,route);
      }
@@ -138,7 +138,7 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
        official.href=routeInfo.officialUrl;official.target='_blank';official.rel='noopener noreferrer';official.textContent=routeInfo.officialLabel;
        osm.href=routeInfo.sourceUrl;osm.target='_blank';osm.rel='noopener noreferrer';osm.textContent=routeInfo.sourceLabel;
        box.append(heading,facts,official,document.createTextNode(' · '),osm);
-       if(item){list.href='#tourismus-results';list.textContent='Zum Listeneintrag';list.addEventListener('click',event=>{event.preventDefault();onFocus(item.id);document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})});box.append(document.createElement('br'),list)}
+       if(item){list.href=tourismItemHref(item.id);list.textContent='Zum Listeneintrag';box.append(document.createElement('br'),list)}
        routeLayer.bindPopup(box,{maxWidth:360});
       }}).addTo(additionalRouteLines);mapRouteLayers.current.set(routeInfo.id,route);
      }
@@ -152,14 +152,13 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
   return()=>{live=false;observer?.disconnect();setMapReady(false);if(map.current){map.current.remove();map.current=null;layer.current=null}draw.current=()=>{};mapRouteLayers.current=new Map()};
  },[consent]);
  useEffect(()=>{draw.current()},[selected,items,mapKinds,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes]);
- useEffect(()=>{if(!focusId)return;const item=items.find(x=>x.id===focusId),foundMap=map.current;if(!consent){pendingFocus.current=focusId;privacy.ask();return}if(!mapReady||!foundMap){pendingFocus.current=focusId;return}pendingFocus.current='';const nextKinds=new Set([...mapKindsRef.current,...tourismMapKinds(item||{})]);if(nextKinds.size!==mapKindsRef.current.size){mapKindsRef.current=nextKinds;setMapKinds(nextKinds);draw.current()}if(item?.mapRouteId){setVisibleMapRoutes(current=>current.has(item.mapRouteId)?current:new Set([...current,item.mapRouteId]));const route=mapRouteLayers.current.get(item.mapRouteId);if(route){foundMap.fitBounds(route.getBounds(),{padding:[32,32]});let opened=false;route.eachLayer((feature:any)=>{if(!opened&&feature.openPopup){feature.openPopup();opened=true}})}else{pendingFocus.current=focusId;return}}else if(item?.natureTrail){const route=gopRouteLayers.current.get(focusId);if(route){setVisibleGopRoutes(current=>current.has(focusId)?current:new Set([...current,focusId]));foundMap.fitBounds(route.getBounds(),{padding:[28,28]});route.openPopup()}}else if(item?.railRouteId){setVisibleRailRoutes(current=>current.has(item.railRouteId)?current:new Set([...current,item.railRouteId]));setMapKinds(current=>current.has('routes')?current:new Set([...current,'routes']));mapKindsRef.current=new Set([...mapKindsRef.current,'routes']);const route=railRouteLayers.current.get(item.railRouteId);if(route){foundMap.fitBounds(route.getBounds(),{padding:[32,32]});let opened=false;route.eachLayer((feature:any)=>{if(!opened&&feature.openPopup){feature.openPopup();opened=true}})}}else if(item?.coordinateSource&&Number.isFinite(item.lat)&&Number.isFinite(item.lon)){foundMap.setView([item.lat,item.lon],Math.max(16,foundMap.getZoom()));layer.current?.eachLayer((marker:any)=>{if(typeof marker.getLatLng!=='function')return;const p=marker.getLatLng();if(Math.abs(p.lat-item.lat)<.00001&&Math.abs(p.lng-item.lon)<.00001)marker.openPopup()})}},[focusId,items,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes,mapKinds,consent,mapReady]);
- useEffect(()=>{const point=tourismRouteMapPoints.find(entry=>entry.id===focusId),foundMap=map.current;if(!point||!consent||!mapReady||!foundMap)return;if(point.routeId&&!visibleMapRoutesRef.current.has(point.routeId)){setVisibleMapRoutes(current=>new Set([...current,point.routeId!]));return}const marker=stationLayers.current.get(point.id);if(marker){foundMap.setView([point.lat,point.lon],Math.max(16,foundMap.getZoom()));marker.openPopup()}},[focusId,consent,mapReady,visibleMapRoutes,items]);
+ useEffect(()=>{if(!focusId)return;const item=items.find(x=>x.id===focusId),foundMap=map.current;if(!consent){pendingFocus.current=focusId;privacy.ask();return}if(!mapReady||!foundMap){pendingFocus.current=focusId;return}pendingFocus.current='';const nextKinds=new Set([...mapKindsRef.current,...tourismMapKinds(item||{})]);if(nextKinds.size!==mapKindsRef.current.size){mapKindsRef.current=nextKinds;setMapKinds(nextKinds);draw.current()}if(item?.mapRouteId){setVisibleMapRoutes(current=>current.has(item.mapRouteId)?current:new Set([...current,item.mapRouteId]));const route=mapRouteLayers.current.get(item.mapRouteId);if(route){foundMap.fitBounds(route.getBounds(),{padding:[32,32]});let opened=false;route.eachLayer((feature:any)=>{if(!opened&&feature.openPopup){feature.openPopup();opened=true}})}else{pendingFocus.current=focusId;return}}else if(item?.natureTrail){setVisibleGopRoutes(current=>current.has(focusId)?current:new Set([...current,focusId]));const route=gopRouteLayers.current.get(focusId);if(route){foundMap.fitBounds(route.getBounds(),{padding:[28,28]});route.openPopup()}}else if(item?.railRouteId){setVisibleRailRoutes(current=>current.has(item.railRouteId)?current:new Set([...current,item.railRouteId]));setMapKinds(current=>current.has('routes')?current:new Set([...current,'routes']));mapKindsRef.current=new Set([...mapKindsRef.current,'routes']);const route=railRouteLayers.current.get(item.railRouteId);if(route){foundMap.fitBounds(route.getBounds(),{padding:[32,32]});let opened=false;route.eachLayer((feature:any)=>{if(!opened&&feature.openPopup){feature.openPopup();opened=true}})}}else if(item?.coordinateSource&&Number.isFinite(item.lat)&&Number.isFinite(item.lon)){foundMap.setView([item.lat,item.lon],Math.max(16,foundMap.getZoom()));layer.current?.eachLayer((marker:any)=>{if(typeof marker.getLatLng!=='function')return;const p=marker.getLatLng();if(Math.abs(p.lat-item.lat)<.00001&&Math.abs(p.lng-item.lon)<.00001)marker.openPopup()})}},[focusId,focusSequence,items,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes,mapKinds,consent,mapReady]);
+ useEffect(()=>{const point=tourismRouteMapPoints.find(entry=>entry.id===focusId),foundMap=map.current;if(!point||!consent||!mapReady||!foundMap)return;if(point.routeId&&!visibleMapRoutesRef.current.has(point.routeId)){setVisibleMapRoutes(current=>new Set([...current,point.routeId!]));return}const marker=stationLayers.current.get(point.id);if(marker){foundMap.setView([point.lat,point.lon],Math.max(16,foundMap.getZoom()));marker.openPopup()}},[focusId,focusSequence,consent,mapReady,visibleMapRoutes,items]);
  mapKindsRef.current=mapKinds;
- const markerCount=new Set(points.map(item=>`${item.lat.toFixed(5)}:${item.lon.toFixed(5)}`)).size;
  return <section className="tourism-map panel" aria-labelledby="tourism-map-title">
-  <div className="map-heading"><div><div className="eyebrow">GEOGRAFISCHE ORIENTIERUNG</div><h2 id="tourism-map-title">Touristische Orte im Bezirk</h2></div></div>
+  <div className="map-heading"><div><div className="eyebrow">GEOGRAFISCHE ORIENTIERUNG</div><h2 id="tourism-map-title">Touristenkarte</h2></div></div>
   <p className="tourism-map-legend"><span><i className="tourism-map-swatch" aria-hidden="true"/> Farbiger Punkt: primäre Themenkategorie</span><span><i className="tourism-map-swatch highlight" aria-hidden="true"/> Goldener Ring: eines der 10 Highlights</span></p>
-  {!consent?<div id="tourism-map-access" className="tourism-map-access"><button className="outline small" type="button" onClick={privacy.ask}>Touristenkarte laden</button></div>:<div id="tourism-map-access" className="tourism-map-access"><div className="map-toolbar"><button className="outline small" type="button" onClick={()=>{const v=districtOverview(districtBounds,root.current?.clientWidth||800,root.current?.clientHeight||420);map.current?.setView([v.lat,v.lon],v.zoom)}}>Bezirk Bergedorf anzeigen</button><button className="text-button" type="button" onClick={()=>{setConsent(false);setError('')}}>Karte entladen</button></div><div ref={root} className="private-map tourism-map-canvas" role="application" tabIndex={0} aria-label="Touristische Karte für Bergedorf mit ausgewählten Orten, Routen, Stadtteilgrenzen, Bodenlehrpfad und Natur-Infowegen"/>{error&&<p role="status">{error}</p>}</div>}
+  {!consent?<div id="tourism-map-access" className="tourism-map-access tourism-map-placeholder"><p>Sehenswürdigkeiten, Rundgänge und Routenstationen auf der Karte entdecken. Der Kartendienst wird nach Ihrer Zustimmung geladen.</p><button className="outline small" type="button" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button></div>:<div id="tourism-map-access" className="tourism-map-access"><div className="map-toolbar"><button className="outline small" type="button" onClick={()=>{const v=districtOverview(districtBounds,root.current?.clientWidth||800,root.current?.clientHeight||420);map.current?.setView([v.lat,v.lon],v.zoom)}}>Bezirk Bergedorf anzeigen</button><button className="text-button" type="button" onClick={()=>{onClearFocus();setConsent(false);setError('')}}>Karte entladen</button></div><div ref={root} className="private-map tourism-map-canvas" role="application" tabIndex={0} aria-label="Touristische Karte für Bergedorf mit ausgewählten Orten, Routen, Stadtteilgrenzen, Bodenlehrpfad und Natur-Infowegen"/>{error&&<p role="status">{error}</p>}</div>}
   <div className="tourism-route-selection" aria-label="Touren auf der Karte ein- oder ausblenden">
    <fieldset className="tourism-route-controls tourism-rail-route-controls"><legend>Touren einblenden</legend>
     {tourismMapRoutes.map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleMapRoutes.has(route.id)} onChange={event=>{const enabled=event.currentTarget.checked;setVisibleMapRoutes(current=>{const next=new Set(current);enabled?next.add(route.id):next.delete(route.id);return next});if(enabled&&route.id==='geschichtskontor-audiotour'){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16})}}}/><span>{route.name}</span></label>)}
@@ -172,39 +171,69 @@ function TourismMap({items,selected,focusId,onFocus}:{items:any[],selected:Set<s
  </section>;
 }
 
+const allCategoryIds = tourismCategories.map(category=>category.id);
+const allTourismCategories = new Set(allCategoryIds);
+
 export function TourismPage(){
- const route=useRoute();
- const [query,setQuery]=useState(''),[selected,setSelected]=useState<Set<string>>(()=>new Set(tourismCategories.map(c=>c.id))),[freeOnly,setFreeOnly]=useState(false),[bikeFriendlyOnly,setBikeFriendlyOnly]=useState(false),[focusId,setFocusId]=useState(''),[scrollTarget,setScrollTarget]=useState(''),[showBackToTopics,setShowBackToTopics]=useState(false);
- const visible=useMemo(()=>filterTourismItems({query,categoryIds:[...selected],freeOnly,bikeFriendlyOnly}),[query,selected,freeOnly,bikeFriendlyOnly]);
+ const route=useRoute(),{category,item}=resolveTourismPage(route.tab,route.id);
+ const [query,setQuery]=useState(''),[selected,setSelected]=useState<Set<string>>(()=>new Set(allCategoryIds));
+ const [freeOnly,setFreeOnly]=useState(false),[bikeFriendlyOnly,setBikeFriendlyOnly]=useState(false);
+ const [focusId,setFocusId]=useState(''),[focusSequence,setFocusSequence]=useState(0),[showBackToTopics,setShowBackToTopics]=useState(false);
+ const filtering=Boolean(query.trim()||freeOnly||bikeFriendlyOnly||selected.size!==allCategoryIds.length);
+ const matches=useMemo(()=>filterTourismItems({query,freeOnly,bikeFriendlyOnly}).filter(entry=>relatedIds(entry).some(id=>selected.has(id))),[query,selected,freeOnly,bikeFriendlyOnly]);
+ const mapItems=useMemo(()=>{
+  const station=tourismRouteMapPoints.find(point=>point.id===focusId);
+  const target=tourismMapReference(station?.itemId||focusId);
+  return target&&!matches.includes(target)?[...matches,target]:matches;
+ },[matches,focusId]);
+ const sections=category?tourismSectionEntries(matches,category.id):{entries:filtering?matches:[],related:[]};
+ if(item&&!sections.entries.includes(item))sections.entries=[item,...sections.entries];
  function toggle(id:string){setSelected(current=>{const next=new Set(current);next.has(id)?next.delete(id):next.add(id);return next})}
- // Internal section navigation must not change the application's hash-based page route.
- function jumpTo(e:React.MouseEvent<HTMLAnchorElement>,id:string){e.preventDefault();setQuery('');setFreeOnly(false);setBikeFriendlyOnly(false);setSelected(new Set(tourismCategories.map(c=>c.id)));setScrollTarget(id)}
- useEffect(()=>{if(route.page==='tourismus'&&tourismItems.some(item=>item.id===route.tab))setScrollTarget(route.tab)},[route.page,route.tab]);
- useEffect(()=>{if(route.page==='tourismus'&&route.tab==='karte')setScrollTarget('karte')},[route.page,route.tab]);
+ function focusMap(id:string){
+  setFocusId(id);setFocusSequence(previous=>previous+1);
+  document.getElementById('tourism-map-title')?.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ useEffect(()=>{
+  if(route.tab==='karte')document.getElementById('tourism-map-access')?.scrollIntoView({block:'start'});
+  else if(item)document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({block:'start'});
+ },[route.tab,route.id,item]);
  useEffect(()=>{const update=()=>{const page=document.querySelector('.tourism-page');if(!page){setShowBackToTopics(false);return}const rect=page.getBoundingClientRect(),top=rect.top+window.scrollY,bottom=top+rect.height;setShowBackToTopics(window.scrollY>top+420&&window.scrollY<bottom)};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{window.removeEventListener('scroll',update);window.removeEventListener('resize',update)}},[]);
- useEffect(()=>{if(!scrollTarget)return;const element=scrollTarget==='karte'?document.getElementById('tourism-map-access'):scrollTarget==='gedenkstaette'?document.querySelector('[data-tourism-id="gedenkstaette"]'):document.querySelector(`[data-tourism-id="${scrollTarget}"]`)||document.getElementById('tourismus-'+scrollTarget);if(element){element.scrollIntoView({behavior:'instant',block:'start'});setScrollTarget('')}},[scrollTarget,query,selected,freeOnly]);
+ const cards=(entries:any[])=>entries.map(entry=><TourismCard key={entry.id} item={entry} onFocus={(id=entry.id)=>focusMap(id)}/>);
  return <div className="tourism-page">
   <section id="tourismus-start" className="section page-content tourism-intro">
-   <div className="eyebrow">UNABHÄNGIGE ORIENTIERUNG FÜR GÄSTE</div>
-   <h1>Bergedorf entdecken – Gäste &amp; Tourismus</h1>
-   <p>Sehenswürdigkeiten, Natur, Kultur, Übernachtung, Essen und Wege durch alle Teile des Bezirks – vom Bergedorfer Zentrum und Lohbrügge bis Neuallermöhe und in die Vier- und Marschlande.</p>
-   <nav className="tourism-category-nav" aria-label="Themen im Bereich Gäste und Tourismus">{tourismCategories.map(c=><a key={c.id} href={`#tourismus-${c.id}`} onClick={e=>jumpTo(e,c.id)}>{c.short}</a>)}</nav>
+   {category&&<p><a href="#tourismus">Zurück zu Gäste &amp; Tourismus</a></p>}
+   <h1>{category?.label||'Bergedorf entdecken – Gäste & Tourismus'}</h1>
+   {!category&&<p>Sehenswürdigkeiten, Natur, Kultur, Übernachtung, Essen und Wege durch alle Teile des Bezirks – vom Bergedorfer Zentrum und Lohbrügge bis Neuallermöhe und in die Vier- und Marschlande.</p>}
+   {category?<p><a href="#tourismus/karte" onClick={event=>{if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;event.preventDefault();document.getElementById('tourism-map-title')?.scrollIntoView({block:'start'})}}>Zur Touristenkarte</a></p>:
+   <nav className="tourism-category-nav" aria-label="Tourismuskategorien">{tourismCategories.map(entry=><a key={entry.id} href={tourismCategoryHref(entry.id)}>{entry.label}</a>)}</nav>}
   </section>
   <section className="section tourism-content">
+   <TourismControls query={query} setQuery={setQuery} selected={selected} toggle={toggle} freeOnly={freeOnly} setFreeOnly={setFreeOnly} bikeFriendlyOnly={bikeFriendlyOnly} setBikeFriendlyOnly={setBikeFriendlyOnly} resultCount={category?sections.entries.length+sections.related.length:matches.length}/>
+   {(category||filtering)&&<p><button className="text-button" type="button" onClick={()=>document.getElementById('tourismus-results')?.focus()}>Zu den Angeboten</button></p>}
+   <TourismMap items={mapItems} selected={allTourismCategories} focusId={focusId} focusSequence={focusSequence} onClearFocus={()=>setFocusId('')}/>
+   {!category&&<>
    <div className="tourism-intro-grid">
-    <article className="panel"><h2>Für den ersten Besuch</h2><p>Für einen kompakten Rundgang nennt Bergedorf-Tourismus eine etwa 3 km lange Strecke mit 12 Stationen ab Serrahn: Altstadt, Kornwassermühle, St. Petri und Pauli, Schloss, Schlossgarten und Windmühle. Innenbesuche und Öffnungszeiten separat planen.</p><a href="#tourismus-rundgaenge" onClick={e=>jumpTo(e,'rundgaenge')}>Rundgänge und Routen ansehen →</a></article>
-    <article className="panel"><h2>Gedenk- und Bildungsort</h2><p>Die KZ-Gedenkstätte Neuengamme ist ein eigenständiger historischer Gedenk- und Bildungsort. Sie wird hier ausdrücklich nicht als Freizeitattraktion eingeordnet.</p><a href="#tourismus-sehenswuerdigkeiten" onClick={e=>jumpTo(e,'gedenkstaette')}>Informationen und offizielle Besuchsseite →</a></article>
+    <article className="panel"><h2>Für den ersten Besuch</h2><p>Für einen kompakten Rundgang nennt Bergedorf-Tourismus eine etwa 3 km lange Strecke mit 12 Stationen ab Serrahn: Altstadt, Kornwassermühle, St. Petri und Pauli, Schloss, Schlossgarten und Windmühle. Innenbesuche und Öffnungszeiten separat planen.</p><a href="#tourismus/rundgaenge">Rundgänge und Routen ansehen →</a></article>
+    <article className="panel"><h2>Gedenk- und Bildungsort</h2><p>Die KZ-Gedenkstätte Neuengamme ist ein eigenständiger historischer Gedenk- und Bildungsort. Sie wird hier ausdrücklich nicht als Freizeitattraktion eingeordnet.</p><a href={tourismItemHref('gedenkstaette')}>Informationen und offizielle Besuchsseite →</a></article>
     <article className="panel"><h2>Veranstaltungen</h2><p>Es gibt keinen zweiten Kalender: Für aktuelle Termine führt dieser Bereich zum bestehenden Veranstaltungskalender von Bergedorf gemeinsam.</p><a href="#veranstaltungen">Zum Veranstaltungskalender →</a></article>
    </div>
-   <section className="tourism-highlights panel" aria-labelledby="tourism-highlights-title"><div className="eyebrow">AUSWAHL VON BERGEDORF.DE</div><h2 id="tourism-highlights-title">10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href="#tourismus-results" onClick={e=>jumpTo(e,highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}</li>)}</ul><a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Auswahl auf Bergedorf.de öffnen →</a></section>
-   <TourismControls query={query} setQuery={setQuery} selected={selected} toggle={toggle} freeOnly={freeOnly} setFreeOnly={setFreeOnly} bikeFriendlyOnly={bikeFriendlyOnly} setBikeFriendlyOnly={setBikeFriendlyOnly} resultCount={visible.length}/>
-   <TourismMap items={visible} selected={selected} focusId={focusId} onFocus={setFocusId}/>
+   <section className="tourism-highlights panel" aria-labelledby="tourism-highlights-title"><div className="eyebrow">AUSWAHL VON BERGEDORF.DE</div><h2 id="tourism-highlights-title">10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href={tourismItemHref(highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}</li>)}</ul><a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Auswahl auf Bergedorf.de öffnen →</a></section>
+   </>}
+   {(category||filtering)&&<section id="tourismus-results" className="tourism-results" tabIndex={-1}>
+    <div className="tourism-results-heading"><h2>Orte und Angebote</h2><p aria-live="polite">{sections.entries.length+sections.related.length} passende Einträge</p></div>
+    {category?.id==='natur'&&<p className="tourism-caution">In Schutzgebieten nur ausgewiesene Wege nutzen und lokale Naturschutzregeln beachten. Badefreigaben, saisonale Öffnungen und aktuelle Warnungen können sich ändern.</p>}
+    {category?.id==='wasser'&&<p className="tourism-caution">Liegeplätze, Schleusen, Durchfahrtshöhen und Tiefgänge sind hier nicht als bestätigt eingetragen. Verbindliche nautische Angaben vor einer Fahrt beim zuständigen Betreiber oder der Schifffahrtsverwaltung einholen.</p>}
+    {category?.id==='sehenswuerdigkeiten'?<>
+      <section id="tourismus-geschichte" className="tourism-subsection"><h3>Geschichte</h3><div className="tourism-card-grid">{cards(sections.entries.filter(entry=>entry.tourismGroup==='geschichte'))}</div></section>
+      <section id="tourismus-orte" className="tourism-subsection"><h3>Sehenswürdigkeiten</h3><div className="tourism-card-grid">{cards(sections.entries.filter(entry=>entry.tourismGroup!=='geschichte'))}</div></section>
+    </>:<div className="tourism-card-grid">{cards(sections.entries)}</div>}
+    {sections.related.length>0&&<section className="panel tourism-related-offers"><h3>Verwandte Angebote</h3><ul>{sections.related.map(entry=><li key={entry.id}><a href={tourismItemHref(entry.id)}>{entry.name}</a> <span>· {categoryLabel(primaryTourismCategory(entry))}</span></li>)}</ul></section>}
+    {!sections.entries.length&&!sections.related.length&&<p className="tourism-empty panel" role="status">Keine passenden Einträge. Ändern Sie die Suche oder die Filter.</p>}
+   </section>}
    <div className="tourism-crosslinks"><a href="#geschichte">Geschichte und Erinnerungen</a><a href="#geschichte/orte">Orte und ihre Geschichte</a><a href="#verzeichnis">Bergedorfer Verzeichnis</a><a href="#organisation">Organisationen im Bezirk</a><a href="#veranstaltungen">Veranstaltungskalender</a></div>
-   <section id="tourismus-results" className="tourism-results"><div className="tourism-results-heading"><h2>Orte und Angebote</h2><p aria-live="polite">{visible.length} passende Einträge</p></div>{tourismCategories.filter(c=>selected.has(c.id)).map(category=>{const sectionItems=visible.filter(item=>relatedIds(item).includes(category.id));if(!sectionItems.length)return null;const cards=(list:any[])=>list.map(item=><TourismCard key={item.id+'-'+category.id} item={item} categoryId={category.id} onFocus={(focusId:string=item.id)=>{setFocusId(focusId);document.getElementById('tourism-map-title')?.scrollIntoView({behavior:'smooth',block:'center'})}}/>);return <section className="tourism-category-section" id={`tourismus-${category.id}`} key={category.id}>{category.id==='sehenswuerdigkeiten'?<><h2>Geschichte &amp; Sehenswürdigkeiten</h2><section className="tourism-subsection" id="tourismus-geschichte"><h3>Geschichte</h3><div className="tourism-card-grid">{cards(sectionItems.filter(item=>item.tourismGroup==='geschichte'))}</div></section><section className="tourism-subsection" id="tourismus-orte"><h3>Sehenswürdigkeiten</h3><div className="tourism-card-grid">{cards(sectionItems.filter(item=>item.tourismGroup!=='geschichte'))}</div></section></>:<><h2>{category.label}</h2>{category.id==='natur'&&<p className="tourism-caution">In Schutzgebieten nur ausgewiesene Wege nutzen und lokale Naturschutzregeln beachten. Badefreigaben, saisonale Öffnungen und aktuelle Warnungen können sich ändern.</p>}{category.id==='wasser'&&<p className="tourism-caution">Liegeplätze, Schleusen, Durchfahrtshöhen und Tiefgänge sind hier nicht als bestätigt eingetragen. Verbindliche nautische Angaben vor einer Fahrt beim zuständigen Betreiber oder der Schifffahrtsverwaltung einholen.</p>}<div className="tourism-card-grid">{cards(sectionItems)}</div></>}</section>})}</section>
-   {visible.length===0&&<div className="tourism-empty panel" role="status"><h2>Keine passenden Einträge</h2><p>Ändern Sie die Suche oder wählen Sie weitere Themen aus.</p></div>}
-   <p className="tourism-source-note">Quellenhinweise und Aktualitätsdatum stehen an jedem Eintrag. Für die geografische Orientierung werden nur kartierte Punkte mit Koordinatenherkunft angezeigt. OpenStreetMap-Daten: © OpenStreetMap-Mitwirkende, ODbL 1.0; amtliche Schutzgebiets- und Badehinweise: Freie und Hansestadt Hamburg.</p>
+   <p className="tourism-source-note">Quellen und Prüfdaten stehen an den Einträgen. Öffnungszeiten, Preise, Fahrpläne und Buchungen stehen auf den Seiten der Anbieter. OpenStreetMap-Daten: © OpenStreetMap-Mitwirkende, ODbL 1.0; amtliche Schutzgebiets- und Badehinweise: Freie und Hansestadt Hamburg.</p>
   </section>
-  {showBackToTopics&&<button type="button" className="tourism-back-to-top" aria-label="Zurück zur Themenübersicht" title="Zurück zur Themenübersicht" onClick={()=>document.getElementById('tourismus-start')?.scrollIntoView({behavior:'smooth',block:'start'})}>↑</button>}
+  {showBackToTopics&&<button type="button" className="tourism-back-to-top" aria-label="Zurück zur Themenübersicht" title="Zurück zur Themenübersicht" onClick={()=>{if(category)navigate('#tourismus');else document.getElementById('tourismus-start')?.scrollIntoView({behavior:'smooth',block:'start'})}}>↑</button>}
  </div>
 }
 
@@ -212,25 +241,37 @@ function TourismControls({query,setQuery,selected,toggle,freeOnly,setFreeOnly,bi
  return <section className="tourism-filters panel" aria-label="Tourismusangebote filtern"><div className="tourism-filter-search"><label htmlFor="tourism-search">Suche nach Ort, Angebot oder Stadtteil</label><div className="tourism-searchbox"><Search size={19}/><input id="tourism-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Zum Beispiel Vierlande, Schloss, Rad…"/></div></div><div className="tourism-filter-row"><label className="check"><input type="checkbox" checked={freeOnly} onChange={e=>setFreeOnly(e.target.checked)}/>Nur als kostenlos gekennzeichnete Angebote</label><label className="check"><input type="checkbox" checked={bikeFriendlyOnly} onChange={e=>setBikeFriendlyOnly(e.target.checked)}/>Fahrradfreundliche Unterkünfte (belegte Anbietermerkmale)</label><button className="text-button" type="button" onClick={()=>setQuery('')}>Suche leeren</button><button className="text-button" type="button" onClick={()=>{setQuery('');setFreeOnly(false);setBikeFriendlyOnly(false);tourismCategories.forEach(c=>{if(!selected.has(c.id))toggle(c.id)})}}>Alle Filter zurücksetzen</button><span>{resultCount} Treffer</span></div><details className="tourism-topic-filters"><summary>Themen auswählen ({selected.size} von {tourismCategories.length})</summary><fieldset><legend>Tourismusthemen</legend><div className="tourism-filter-chips">{tourismCategories.map(c=><label className="tourism-chip" key={c.id}><input type="checkbox" checked={selected.has(c.id)} onChange={()=>toggle(c.id)}/>{c.short}</label>)}</div></fieldset></details></section>
 }
 
-function TourismCard({item,categoryId,onFocus}:{item:any,categoryId:string,onFocus:(focusId?:string)=>void}){
- const categoryLinks=(item.categoryLinks||[]).filter((id:string)=>id!==item.category);
+function TourismCard({item,onFocus}:{item:any,onFocus:(focusId?:string)=>void}){
+ const categoryLinks=relatedTourismCategories(item);
+ const source=tourismPrimarySource(item);
+ const extraSources=additionalTourismSources(item);
+ const points=tourismRouteMapPoints.filter(point=>point.itemId===item.id||point.itemIds?.includes(item.id));
  return <article data-tourism-id={item.id} className={'tourism-card'+(item.tone==='gedenkort'?' memorial-card':'')}>
-  <div className="eyebrow">{item.tone==='gedenkort'?'GEDENK- UND BILDUNGSORT':item.commercial?'KOMMERZIELLER ANBIETER':categoryLabel(item.category)}</div>
+  <div className="eyebrow">{categoryLabel(primaryTourismCategory(item))}</div>{(item.commercial||item.tone==='gedenkort')&&<p className="tourism-caution">{item.tone==='gedenkort'?'Gedenk- und Bildungsort':'Kommerzieller Anbieter'}</p>}
   {item.highlight&&<p className="tourism-highlight-badge">Eines der 10 Highlights von <a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Bergedorf.de</a></p>}
   <h3>{item.name}</h3><p className="tourism-place"><MapPin size={15}/>{item.place}{item.address?' · '+item.address:''}</p>
   <p>{visitorDescription(item)}</p>
   {item.supplementalDescription&&<p className="tourism-supplemental">{item.supplementalDescription}</p>}
-  {item.routeStations?.length>0&&<details className="tourism-stations"><summary>{item.routeStations.length} Stationen der Route</summary><ol>{item.routeStations.map((station:any,index:number)=>{const name=typeof station==='string'?station:station.name;const place=station?.itemId?tourismItems.find(entry=>entry.id===station.itemId):null;const point=station?.mapPointId?tourismRouteMapPoints.find(entry=>entry.id===station.mapPointId):null;return <li key={station?.number||name}>{place?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(place.id);document.getElementById('tourism-map-title')?.scrollIntoView({behavior:'smooth',block:'center'})}}>{name}</a>:point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id);document.getElementById('tourism-map-title')?.scrollIntoView({behavior:'smooth',block:'center'})}}>{name}</a>:<span>{name}</span>}{station?.alternative&&<small>Alternativstrecke</small>}</li>})}</ol></details>}
-  {item.routePlaceIds?.length>0&&<p className="tourism-related"><strong>Kirchen entlang der Route:</strong> {item.routePlaceIds.map((id:string,index:number)=>{const place=tourismItems.find(entry=>entry.id===id);return place?<span key={id}>{index?', ':''}<a href="#tourismus-results" onClick={event=>{event.preventDefault();document.querySelector(`[data-tourism-id="${id}"]`)?.scrollIntoView({behavior:'smooth',block:'center'})}}>{place.name}</a></span>:null})}</p>}
+  {item.routeStations?.length>0&&<details className="tourism-stations"><summary>{item.routeStations.length} Stationen der Route</summary><ol>{item.routeStations.map((station:any)=>{const name=typeof station==='string'?station:station.name;const place=station?.itemId?tourismItems.find(entry=>entry.id===station.itemId):null;const point=station?.mapPointId?tourismRouteMapPoints.find(entry=>entry.id===station.mapPointId):null;return <li key={station?.number||name}>{place?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(place.id)}}>{name}</a>:point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:<span>{name}</span>}{station?.alternative&&<small>Alternativstrecke</small>}</li>})}</ol></details>}
+  {item.routePlaceIds?.length>0&&<p className="tourism-related"><strong>Kirchen entlang der Route:</strong> {item.routePlaceIds.map((id:string,index:number)=>{const place=tourismItems.find(entry=>entry.id===id);return place?<span key={id}>{index?', ':''}<a href={tourismItemHref(id)}>{place.name}</a></span>:null})}</p>}
   {item.bikeFriendly&&<p className="tourism-free"><strong>Fahrradangebot laut Betreiber:</strong> {item.bikeFeatures.join(', ')}.</p>}
   {item.free&&<p className="tourism-free"><strong>Einordnung:</strong> {item.free}</p>}
   {item.outside&&<p className="tourism-caution"><strong>Geografische Einordnung:</strong> {item.outside}</p>}
-  {item.routeGeometryStatus&&!item.natureTrail&&<p className="tourism-caution"><strong>Kartenlinie:</strong> {item.routeGeometryStatus}</p>}
+  {item.routeGeometryStatus&&!item.natureTrail&&<details className="tourism-stations"><summary>Hinweise zur Kartendarstellung</summary><p>{item.routeGeometryStatus}</p></details>}
   {item.barrier&&<p className="tourism-caution"><strong>Barrierefreiheit:</strong> {item.barrier}</p>}
-  {item.status&&item.status!=='Quelle am 21.11.2026 geprüft'&&<p className="tourism-caution"><strong>Aktualität:</strong> {item.status}</p>}
-  <p className="tourism-source"><small>Quelle: {item.source.label} · geprüft {item.checkedOn}</small></p>
-  {item.additionalSources?.map((entry:any)=><p className="tourism-source" key={entry.url}><small>Weitere Quelle: <a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.label}</a></small></p>)}
-  <div className="tourism-card-actions">{tourismRouteMapPoints.filter(point=>point.itemId===item.id||point.itemIds?.includes(item.id)).length>0?tourismRouteMapPoints.filter(point=>point.itemId===item.id||point.itemIds?.includes(item.id)).map(point=><button className="outline small" key={point.id} type="button" onClick={()=>onFocus(point.id)}>Karte: {point.name}</button>):item.natureTrail||item.railRouteId||item.mapRouteId?<button className="outline small" type="button" onClick={onFocus}>Weg auf der Karte zeigen</button>:Number.isFinite(item.lat)&&item.coordinateSource?<button className="outline small" type="button" onClick={onFocus}>Auf der Karte zeigen</button>:<span className="tourism-no-coordinate">{item.geometryType==='area'?'Flächengeometrie nicht verifiziert':'Kein belegter Kartenpunkt'}</span>}{item.linkOnlyRouteUrl?<a href={item.linkOnlyRouteUrl} target="_blank" rel="noopener noreferrer">Originalroute und GPX beim Herausgeber</a>:null}{item.href?<a href={item.href}>Zum bestehenden Bereich <ArrowUpRight size={15}/></a>:null}<a href={item.source.url} target="_blank" rel="noopener noreferrer">Originalquelle <ExternalLink size={14}/></a></div>
-  {categoryLinks.length>0&&<p className="tourism-related">Auch passend: {categoryLinks.map((id:string,index:number)=><span key={id}>{index?', ':''}{categoryLabel(id)}</span>)}</p>}
+  {item.status&&!/^Quellen? (geprüft am |am ).*[0-9]/u.test(item.status)&&<p className="tourism-caution"><strong>Aktualität:</strong> {item.status}</p>}
+  <p className="tourism-source"><small>Quelle: <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a> · geprüft {item.checkedOn}</small></p>
+  {extraSources.length>0&&<details className="tourism-stations"><summary>Weitere Quellen und Downloads</summary><ul>{extraSources.map((entry:any)=><li key={entry.url}><a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.label}</a></li>)}</ul></details>}
+  <div className="tourism-card-actions">
+   {(item.natureTrail||item.railRouteId||item.mapRouteId)&&<button className="outline small" type="button" onClick={()=>onFocus()}>Weg auf der Karte zeigen</button>}
+   {points.length===1&&<button className="outline small" type="button" onClick={()=>onFocus(points[0].id)}>Auf der Karte zeigen</button>}
+   {!points.length&&!item.natureTrail&&!item.railRouteId&&!item.mapRouteId&&
+    (Number.isFinite(item.lat)&&item.coordinateSource?<button className="outline small" type="button" onClick={()=>onFocus()}>Auf der Karte zeigen</button>:
+    <span className="tourism-no-coordinate">{item.geometryType==='area'?'Flächengeometrie nicht verifiziert':'Kein belegter Kartenpunkt'}</span>)}
+   {item.linkOnlyRouteUrl&&item.linkOnlyRouteUrl!==source.url&&!extraSources.some((entry:any)=>entry.url===item.linkOnlyRouteUrl)&&<a href={item.linkOnlyRouteUrl} target="_blank" rel="noopener noreferrer">Originalroute und GPX beim Herausgeber</a>}
+   {item.href&&<a href={item.href}>Zum bestehenden Bereich <ArrowUpRight size={15}/></a>}
+  </div>
+  {points.length>1&&<details className="tourism-stations"><summary>Kartenpunkte auswählen</summary><ul>{points.map(point=><li key={point.id}><button className="text-button" type="button" onClick={()=>onFocus(point.id)}>{point.number?`Station ${point.number}: ` : ''}{point.name}</button></li>)}</ul></details>}
+  {categoryLinks.length>0&&<p className="tourism-related">Auch passend: {categoryLinks.map((id:string,index:number)=><span key={id}>{index?', ':''}<a href={tourismCategoryHref(id)}>{categoryLabel(id)}</a></span>)}</p>}
  </article>
 }
