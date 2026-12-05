@@ -43,8 +43,7 @@ test('Alle fünf direkten Kartenrouten wählen die Kartenansicht und scrollen zu
  assert.ok(encounters.includes("route.params.ansicht==='karte'"));
  assert.ok(encounters.includes("getElementById('historical-encounters-map-direct-target')?.scrollIntoView"));
  assert.ok(encounters.includes('id="historical-encounters-map-direct-target"'));
- assert.ok(tourism.includes("route.tab==='karte')setScrollTarget('karte')"));
- assert.ok(tourism.includes("scrollTarget==='karte'?document.getElementById('tourism-map-access')"));
+ assert.ok(tourism.includes("route.tab==='karte')document.getElementById('tourism-map-access')?.scrollIntoView"));
  assert.ok(tourism.includes('id="tourism-map-access"'));
  assert.ok(directory.includes("route.tab!=='karte'"));
  assert.ok(directory.includes("getElementById('directory-map-direct-target')?.scrollIntoView"));
@@ -56,10 +55,10 @@ test('Direktnavigation erhält Einwilligungsschutz und löscht keine Filter oder
  const maps=[read('../app/history-map.tsx'),read('../app/historical-encounters-map.tsx'),read('../app/tourism.tsx'),read('../app/organisation-map.tsx')].join('\n');
  assert.ok(maps.includes('Geschichtskarte laden'));
  assert.ok(maps.includes('Historische Karte laden'));
- assert.ok(maps.includes('Touristenkarte laden'));
+ assert.ok(maps.includes('Datenschutz und Kartenfreigabe'));
  assert.ok(maps.includes('Bergedorf-Karte laden'));
  assert.ok(!maps.includes('history.pushState'));
- assert.ok(read('../app/tourism.tsx').includes('[scrollTarget,query,selected,freeOnly]'));
+ assert.ok(read('../app/tourism.tsx').includes('[route.tab,route.id,item]'));
  assert.ok(read('../app/directory.tsx').includes('filterDirectory(catalog,{query:values.q'));
 });
 

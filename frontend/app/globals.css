@@ -515,3 +515,31 @@
 .tourism-back-to-top:focus-visible{outline:3px solid #d49438;outline-offset:3px}
 @media(max-width:700px){.tourism-back-to-top{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));width:46px;height:46px}}
 #tourismus-start{scroll-margin-top:12px}
+
+/* Tourism navigation and persistent map access. */
+.site-header .tourism-nav-submenu {
+ position:absolute; z-index:12; inset:auto 0 auto auto; top:100%;
+ width:min(25rem,calc(100vw - 2rem)); max-height:60vh; overflow:auto;
+ padding:.35rem; margin:0; list-style:none; background:#fff;
+ border:1px solid #cbd7ce; border-radius:.5rem; box-shadow:0 .4rem 1rem #173d2c30;
+}
+.site-header .tourism-nav-submenu a {
+ display:flex; align-items:center; min-height:44px; padding:.45rem .7rem;
+ color:#214c3b; text-decoration:none; overflow-wrap:anywhere;
+}
+.site-header .tourism-nav-submenu a:hover,.site-header .tourism-nav-submenu a:focus-visible {
+ background:#eaf1eb; text-decoration:underline;
+}
+.site-header.navigation-compact nav .tourism-nav-slot {grid-column:1/-1}
+.site-header.navigation-compact nav .tourism-nav-submenu {
+ position:static; width:100%; max-height:none; box-shadow:none;
+}
+.tourism-map-placeholder {
+ display:grid; justify-items:start; align-content:center; min-height:12rem;
+ padding:1rem; border:1px dashed #91a597; border-radius:.5rem; background:#edf3ec;
+}
+.tourism-map-placeholder p {margin:0 0 .75rem; max-width:42rem}
+.tourism-related-offers {margin-top:1rem}
+.tourism-related-offers li {margin-block:.45rem}
+.tourism-card {scroll-margin-top:1rem}
+@media print {.site-header .tourism-nav-submenu {display:none!important}}
