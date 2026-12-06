@@ -1,0 +1,84 @@
+[
+  {
+    "id": "bahnhofsgaststaetten",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer Standort im Bereich des früheren Empfangsgebäudes. Das heutige McDonald’s-Umfeld dient als Orientierung. Der historische Grundriss und die einzelnen Räume bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "historicalSource": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19410329/PDF/PPN1012344304_19410329.pdf#page=8",
+    "radius": 125
+  },
+  {
+    "id": "holsten-kino",
+    "lat": 53.4934211,
+    "lon": 10.2073288,
+    "basis": "Die Kinodatenbank verortet die Kinophase im heutigen Bezug 17–19. Der amtliche Adresspunkt bezeichnet Nr. 17 innerhalb der Doppelanschrift.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BA1240%3B17",
+    "historicalSource": "https://filmmuseum-hamburg.de/kinos/kino-datenbank/kinos-von-a-z.html?ds_id=516",
+    "referenceAddress": "Alte Holstenstraße 17–19, 21031 Hamburg"
+  },
+  {
+    "id": "furtweg-kneipen",
+    "lat": 53.5029374,
+    "lon": 10.1890901,
+    "basis": "Die Nr. 12 gehört zum Fahrradgeschäft. Der Kreis zeigt nur das erinnerte Umfeld der Kneipen.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BL0050%3B12",
+    "historicalSource": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/10498973/",
+    "referenceAddress": "Ladenbeker Furtweg 12, 21033 Hamburg",
+    "radius": 90
+  },
+  {
+    "id": "nikos-treff-historischer-hinweis",
+    "lat": 53.49076,
+    "lon": 10.2092931,
+    "basis": "Nachgewiesener Betrieb Niko’s Treff. Die Zuordnung zur früheren Erinnerung ist offen.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR0920%3B9",
+    "historicalSource": "https://www.nikos-treff.de/impressum",
+    "referenceAddress": "Reetwerder 9, 21029 Hamburg"
+  },
+  {
+    "id": "radio-sorg",
+    "lat": 53.4855597,
+    "lon": 10.2168892,
+    "basis": "Das Branchenverzeichnis nennt Radio Sorg an dieser Anschrift. Der mögliche ältere Standort bleibt offen.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BA2040%3B5%3Ba",
+    "historicalSource": "https://www.tellows.de/firmen/Hamburg/040/Fernseher/728",
+    "referenceAddress": "Am Brink 5a, 21029 Hamburg"
+  },
+  {
+    "id": "restaurant-billthal",
+    "lat": 53.4953887,
+    "lon": 10.2267273,
+    "basis": "Die SKV-Chronik verortet das Restaurant an dieser Straßenecke. Der Marker bezeichnet den gemeinsamen OSM-Straßenknoten; Gebäudefläche und Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/node/1668407776",
+    "historicalSource": "https://www.skv-bergedorf.de/100-jahre-skv-bergedorf/",
+    "radius": 35
+  },
+  {
+    "id": "vierlaender-hof",
+    "lat": 53.4860162,
+    "lon": 10.2166578,
+    "basis": "Die Anzeige von 1910 verbindet den Vierländer Hof und den Namen Kulmbacher Bierhaus. Die Nr. 2 ist in der Vereinschronik für das Kulmbacher Bierhaus 1921 überliefert. Die durchgehende Parzellenidentität ist offen.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BA2040%3B2",
+    "historicalSource": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19100515/PDF/PPN1012344304_19100515.pdf#page=9",
+    "referenceAddress": "Am Brink 2, 21029 Hamburg",
+    "radius": 35
+  },
+  {
+    "id": "kulmbacher",
+    "lat": 53.4860162,
+    "lon": 10.2166578,
+    "basis": "Die Vereinschronik nennt diese historische Anschrift für die Vereinsgründung von 1921. Der amtliche heutige Adresspunkt verortet die Anschrift. Die später erinnerten Krombacher Bierstuben bleiben eine eigene Standortfrage.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BA2040%3B2",
+    "historicalSource": "https://www.skv-bergedorf.de/100-jahre-skv-bergedorf/",
+    "referenceAddress": "Am Brink 2, 21029 Hamburg"
+  }
+]

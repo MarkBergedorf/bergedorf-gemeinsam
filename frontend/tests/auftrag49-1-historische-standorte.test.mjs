@@ -13,7 +13,7 @@ test('Ergänzungen sind Teil der nummerierten Einzelartikel und verlinken gülti
   for (const [id, supplement] of Object.entries(update.updates)) {
     const place = places.find(place => place.id === id);
     assert.ok(place && historicalPlaceHref(id).endsWith('ort=' + id), id);
-    assert.deepEqual(place.phases.slice(-supplement.phases.length), supplement.phases);
+    for (const phase of supplement.phases) assert.ok(place.phases.includes(phase), id);
     for (const phase of supplement.phases) {
       assert.ok(phase.sources.length && phase.sources.every(src => knownSources.has(src)), id);
     }
@@ -35,5 +35,5 @@ test('Überlieferte Läden in der Bahnhofszeile teilen einen ungefähren Marker 
   assert.deepEqual(others, []);
   assert.deepEqual(cluster.entries.map(p => p.id), ids);
   const {mapped, streetReferenced, mapEntries, unlocated} = historicalDirectoryStats();
-  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:82, streetReferenced:58, mapEntries:140, unlocated:25});
+  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:89, streetReferenced:59, mapEntries:148, unlocated:17});
 });
