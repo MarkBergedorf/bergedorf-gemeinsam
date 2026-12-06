@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {tourismCategories,tourismItems,filterTourismItems} from '../lib/tourism-data.mjs';
-import {legacyTourismHash,primaryTourismCategory,resolveTourismPage,tourismCategoryHref,tourismItemHref,tourismSectionEntries,additionalTourismSources} from '../lib/tourism-navigation.mjs';
+import {legacyTourismHash,primaryTourismCategory,resolveTourismPage,tourismCategoryHref,tourismItemHref,tourismSectionEntries,additionalTourismSources,tourismCategoryItems,tourismRailRoutesForItems} from '../lib/tourism-navigation.mjs';
 import {parseRoute} from '../lib/navigation.mjs';
 
 test('all twelve categories resolve to distinct links with complete cards or related offers',()=>{
@@ -68,4 +68,19 @@ test('tourism return control targets the topic overview without changing filters
  assert.ok(page.includes("window.addEventListener('scroll',update,{passive:true})"));
  assert.ok(css.includes('env(safe-area-inset-bottom,0px)'));
  assert.ok(css.includes('.tourism-back-to-top:focus-visible'));
+});
+
+test('map scope follows full entries and cross-references, including route-only geometry',()=>{
+  const visible=filterTourismItems();
+  for(const category of tourismCategories){
+    const {entries,related}=tourismSectionEntries(visible,category.id);
+    assert.deepEqual(tourismCategoryItems(visible,category.id).map(item=>item.id).sort(),[...entries,...related].map(item=>item.id).sort(),category.id);
+  }
+  assert.equal(tourismCategoryItems(visible,''),visible);
+  for(const id of ['','rad','natur','familie','gastronomie']){
+    const items=tourismCategoryItems(visible,id);
+    const routes=tourismRailRoutesForItems(items,id).map(route=>route.id);
+    const expected=id===''||id==='rad'?['marschbahndamm','vierlaender-bahndamm']:id==='gastronomie'?[]:['marschbahndamm'];
+    assert.deepEqual(routes,expected,id);
+  }
 });

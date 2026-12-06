@@ -336,6 +336,7 @@
 .tourism-route-selection .tourism-route-option{min-height:42px;padding:4px 8px;margin:0}
 .tourism-route-selection .tourism-route-option span{line-height:1.35}
 .tourism-station-marker{border:0!important;background:transparent!important}
+.tourism-station-marker--highlight span{outline:2px solid #f5c84b}
 .tourism-station-marker span{display:grid;place-items:center;width:30px;height:30px;border:2px solid #fff;border-radius:50%;background:#a92832;color:#fff;font-size:13px;font-weight:800;box-shadow:0 1px 5px #0008}
 .tourism-route-key--kirchentour{background:#c72a35;border-color:#9c1722}
 .tourism-route-key--marschbahndamm{background:#8a3f08;border-color:#713304}
