@@ -4,6 +4,7 @@ import baselineSources from './historical-sources-4.json' with {type:'json'};
 import editorial from './historical-auftrag48.json' with {type:'json'};
 
 import followup from './historical-auftrag49-1.json' with {type:'json'};
+import latest from './historical-auftrag49-2.json' with {type:'json'};
 
 const unique = values => [...new Set(values)];
 
@@ -23,8 +24,8 @@ const originalPlaces = [
   }),
   ...editorial.places,
 ];
-export const places = originalPlaces.map(place => {
-  const update = followup.updates[place.id];
+function applyFollowup(place, updates) {
+  const update = updates[place.id];
   if (!update) return place;
   return {
     ...place,
@@ -33,14 +34,19 @@ export const places = originalPlaces.map(place => {
     sources: unique([...place.sources, ...update.sources]),
     related: [...place.related, ...(update.related ?? [])],
     ...(update.address && update.address !== place.address
-      ? {priorAddresses: unique([place.priorAddress, place.address].filter(Boolean))}
+      ? {priorAddresses: unique([...(place.priorAddresses ?? [place.priorAddress].filter(Boolean)), place.address])}
       : {}),
     editorialUpdate: '2026-12-06',
   };
-});
+}
+
+export const places = [followup, latest].reduce(
+  (places, revision) => places.map(place => applyFollowup(place, revision.updates)),
+  originalPlaces,
+);
 
 export const directoryNumbers = {
   ...baselineNumbers,
   ...Object.fromEntries(editorial.places.map(place => [place.id, place.number])),
 };
-export const sources = [...baselineSources, ...editorial.sources, ...followup.sources];
+export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources];

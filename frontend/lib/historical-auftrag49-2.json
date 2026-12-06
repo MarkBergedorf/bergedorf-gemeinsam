@@ -1,0 +1,928 @@
+{
+  "updates": {
+    "bahnhofsgaststaetten": {
+      "phases": [
+        {
+          "name": "Bahnhofsgaststätte und erinnerte Raumfolge",
+          "period": "1941 und undatierte persönliche Erinnerung",
+          "statement": "Eine Ausgabe der Bergedorfer Zeitung vom März 1941 nennt ausdrücklich die Bahnhofsgaststätte im Bahnhof Bergedorf. Eine weitere Nennung aus dem Februar ist überliefert; Ausgabe und Seite bleiben zu identifizieren. Mark Petersen erinnert im ehemaligen Empfangsgebäude rechts vom Eingang nacheinander eine Spielothek beziehungsweise Spielhalle, eine Bahnhofskneipe und die öffentlichen Bahnhofstoiletten. Das heutige McDonald’s-Umfeld am Weidenbaumsweg 14 dient zur Orientierung. Der historische Gebäudegrundriss, der Zeitraum der Raumfolge und der individuelle Name der Kneipe bleiben offen. Mark unterscheidet sie von der Bahnhofsklause an der Straße Am Bahnhof.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-bahnhof1941",
+            "a492-bahnhof-erinnerung"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-bahnhof1941",
+        "a492-bahnhof-erinnerung"
+      ],
+      "address": "Ehemaliges Empfangsgebäude; heutiger Orientierungsbereich Weidenbaumsweg 14",
+      "related": [
+        {
+          "id": "bahnhofsklause",
+          "relation": "Separat erinnerte Bahnhofsklause, Am Bahnhof 1."
+        }
+      ]
+    },
+    "bahnhofsklause": {
+      "phases": [
+        {
+          "name": "Eigenständiger Betrieb Am Bahnhof 1",
+          "period": "Gastronomieeintrag 2018",
+          "statement": "Die Bahnhofs-Klause wird im Gastronomieeintrag mit Am Bahnhof 1 geführt. Mark Petersen unterscheidet sie von der Bahnhofskneipe im damaligen Empfangsgebäude. Der Eintrag belegt die geführte Anschrift; die genaue Fläche der historischen Ladenräume bleibt offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-klause",
+            "a492-bahnhof-erinnerung"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-klause",
+        "a492-bahnhof-erinnerung"
+      ],
+      "address": "Am Bahnhof 1 laut Gastronomieeintrag; frühere Bahnhofszeile",
+      "related": [
+        {
+          "id": "bahnhofsgaststaetten",
+          "relation": "Separat erinnerte Kneipe im ehemaligen Empfangsgebäude."
+        }
+      ]
+    },
+    "bei-franz": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die Eckkneipen-Hypothese zwischen Bergedorf und Lohbrügge und der geschätzte Zeitraum von den 1970er- bis in die 1990er-Jahre sind unbestätigt. Für einen Standort fehlen ein datierter Verzeichniseintrag oder örtlich konkretisierende Erinnerungen.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "capeletti": {
+      "phases": [
+        {
+          "name": "Vom Fährhaus zur Diskothek",
+          "period": "1920er-Jahre bis Juli 2002",
+          "statement": "Die Chronik berichtet, dass die Familie Capeletti seit den 1920er-Jahren in Kirchwerder die Gaststätte Zum Fährhaus Heinrich Timmann führte. Am 15. Oktober 1955 eröffnete dort das Tanzlokal, aus dem sich die Diskothek Capeletti entwickelte. Im Juli 2002 wurde das Gebäude laut Chronik abgerissen. Nach dem Zeitzeugeninterview übernahm Petra Capeletti 1987 nach dem Tod ihres Vaters die Leitung. Das Interview nennt auch die DJs Tom K und Oliver Lahn. Eine Anzeige von 1900 nennt Heinrich Timmann in Kirchwerder-Hope 216. Ob dieselbe historische Parzelle gemeint ist, muss über Adress- und Flurkarten geklärt werden.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-capeletti",
+            "a492-capeletti-interview",
+            "a492-timmann"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-capeletti",
+        "a492-capeletti-interview",
+        "a492-timmann"
+      ],
+      "address": "Kirchwerder, historisches Fährhaus; Kirchwerder-Hope 216 als ungeprüfter Grundstücksbezug"
+    },
+    "sahlmann": {
+      "phases": [
+        {
+          "name": "Zwei historische Geschäftsanschriften",
+          "period": "1925, 1929 und 1936",
+          "statement": "Die Anzeige von 1925 nennt E. Sahlmann, Neue Straße 38 am heutigen Neuen Weg. Im Februar 1929 warb E. Sahlmann dort für Nähmaschinen, Fahrräder und Reparaturen. Eine Anzeige vom September 1936 nennt das Fahrrad- und Nähmaschinenhaus von J. Sahlmann in Lohbrügge, Hermann-Göring-Straße 42. Die Straße heißt wieder Alte Holstenstraße. Ob beide Namen zu demselben Familienbetrieb gehören und welche heutigen Grundstücke den historischen Hausnummern entsprechen, bleibt offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-sahlmann1925",
+            "a492-holsten",
+            "a491-karten",
+            "a492-sahlmann1929",
+            "a492-sahlmann1936"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-sahlmann1925",
+        "a492-holsten",
+        "a491-karten",
+        "a492-sahlmann1929",
+        "a492-sahlmann1936"
+      ],
+      "address": "Historisch Neue Straße 38, heute Neuer Weg. 1936 Hermann-Göring-Straße 42 (heute Alte Holstenstraße), Betriebszusammenhang offen"
+    },
+    "stadt-petersburg": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Der 1889 belegte Name des Vereinslokals St. Petersburg ist ein Suchansatz für Anzeigen und Adressbücher. Eine Zuordnung zu einer konkreten Parzelle im Bergedorfer Stadtkern bleibt offen.",
+          "status": "hinweis",
+          "sources": []
+        },
+        {
+          "name": "Weitere Anzeige zu St. Petersburg",
+          "period": "29. April 1900",
+          "statement": "Die Bergedorfer Zeitung nennt Tanzmusik zu den Markttagen im St. Petersburg und zeichnet mit C. Wandke Wwe. Eine Straßenanschrift enthält die Anzeige nicht. Ob der damals beworbene Betrieb dem als Stadt Petersburg erinnerten Namen entspricht, bleibt offen.",
+          "sources": [
+            "a492-pilz1900"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a492-pilz1900"
+      ]
+    },
+    "hansa-saal": {
+      "phases": [
+        {
+          "name": "Hansa-Kino am Brink als Rechercheansatz",
+          "period": "1918 bis frühe 1940er-Jahre",
+          "statement": "Ein Hansa-Kino am Brink ist bereits 1918 dokumentiert. Die übermittelten Anzeigenhinweise der 1930er- und frühen 1940er-Jahre nennen die Hansa-Lichtspiel-Bühne Am Brink 13. Ob der auf der beschriebenen Ansichtskarte genannte Hansa-Saal dieselbe Einrichtung war, bleibt offen. Das Hansa-Filmstudio an der Alten Holstenstraße ist separat zu betrachten.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "sub-filmeck",
+            "a492-kino"
+          ]
+        },
+        {
+          "name": "Abgrenzung zum späteren Hansa-Filmstudio",
+          "period": "Historischer Standortvergleich",
+          "statement": "Für die Einordnung des Saals und des Kinos in der Alten Holstenstraße bestehen getrennte Verzeichnisartikel.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-kino"
+          ]
+        }
+      ],
+      "sources": [
+        "sub-filmeck",
+        "a492-kino"
+      ],
+      "related": [
+        {
+          "id": "holsten-kino",
+          "relation": "Eigener Kinostandort Alte Holstenstraße 17–19."
+        }
+      ]
+    },
+    "holsten-kino": {
+      "phases": [
+        {
+          "name": "Kinogeschichte an der Alten Holstenstraße",
+          "period": "Historische Kinonamen und Hansa-Filmstudio ab 1989",
+          "statement": "Die Kinodatenbank führt Holsten-Lichtspiele, Kinoburg beziehungsweise Filmburg und Weltspiegel im Zusammenhang mit dem Hansa-Studio Bergedorf an der Alten Holstenstraße 17–19. Der Studiobetrieb wird ab 1989 geführt. Die genauen Übergänge der älteren Kinophasen und die erinnerte Schreibweise Holsten-Lichtspielbühne bleiben Gegenstand der Prüfung.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-kino"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-kino"
+      ],
+      "address": "Alte Holstenstraße 17–19, Lohbrügge"
+    },
+    "kaffee-keks": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die überlieferte direkte Nachbarschaft zu Budnikowsky ist der Ausgangspunkt für den Abgleich historischer Filiallisten und Geschäftsverzeichnisse in der Alten Holstenstraße und im Zentrum. Das Sachsentor ist als Standort unbestätigt.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "kaisergarten": {
+      "phases": [
+        {
+          "name": "Paul Pilz und das Vereinsleben im Jahr 1900",
+          "period": "29. April 1900",
+          "statement": "Die Ausgabe vom 29. April 1900 belegt Paul Pilz auch für dieses Jahr. Er empfahl den Kaisergarten zu den Markttagen. Die Vereine Alemannia und Hulda kündigten dort Tanzkränzchen für den 29. und 30. April an. Große Straße 16 und Sachsentor 13 bleiben getrennte, bislang unbelegte Anschriften.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-pilz1900"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-pilz1900"
+      ]
+    },
+    "klatsch": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die Erinnerung nennt Klatsch als spätere Bezeichnung oder als Nachfolgebetrieb von Klein Kleckersdorf im Bahnhofsbereich. Eine allgemeine Zuordnung als Szenekneipe der 1980er- und 1990er-Jahre im Zentrum ist bislang unbelegt. Gesucht werden datierte Veranstaltungsanzeigen und eine auf den Betrieb lautende Anschrift.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "steiner-kneipe": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die Schule nennt heute Am Brink 7. Das ist ein Anhaltspunkt für die Suche nach der damaligen Turnhalle. Deren damaliger Standort und der Eingang der erinnerten Kneipe sind noch zu bestimmen.",
+          "status": "hinweis",
+          "sources": [
+            "a492-schule"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-schule"
+      ]
+    },
+    "furtweg-kneipen": {
+      "phases": [
+        {
+          "name": "Umfeld des Fahrradgeschäfts Meier",
+          "period": "Zeitzeugenerinnerung und heutiger Adressbezug",
+          "statement": "Die Erinnerung ordnet die Kneipen den Hochhäusern nahe dem Fahrradgeschäft zu. Das Geschäft wird unter Ladenbeker Furtweg 12 geführt. Der Punkt bezeichnet dieses Umfeld. Namen, Eingänge und Hausnummern der Kneipen bleiben offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-meier"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-meier"
+      ],
+      "address": "Umfeld des Fahrradgeschäfts, Ladenbeker Furtweg; Hausnummern der Kneipen offen"
+    },
+    "bohlens": {
+      "phases": [
+        {
+          "name": "Namensfunde in historischen Anzeigen",
+          "period": "1878 und 1898",
+          "statement": "1878 wird Hermann Bohlens als Fleischhändler im Zusammenhang mit Hinterm Graben 27 genannt. Ein weiterer überlieferter Anzeigenhinweis von 1898 nennt Bohlens im Schweinehandel unter Pool 8. Die Fundstelle von 1898, das Verwandtschaftsverhältnis und der Zusammenhang mit dem erinnerten Krämerladen sind noch zu klären.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-bohlens"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-bohlens"
+      ]
+    },
+    "nikos-treff-historischer-hinweis": {
+      "phases": [
+        {
+          "name": "Dokumentierter gleichnamiger Betrieb am Reetwerder",
+          "period": "Etwa 2008 und später",
+          "statement": "Niko’s Treff ist am Reetwerder 9 dokumentiert. Die Zeit berichtete am 6. Mai 2014 über den Kneipenwirt Nikolaos Tsampikos Sisalouis. Der Bericht blickt auf etwa sechs Jahre Betrieb zurück. Die Identität mit dem von Sonja Wendt erinnerten Betrieb bleibt offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-nikos",
+            "a492-nikos-zeit"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-nikos",
+        "a492-nikos-zeit"
+      ],
+      "address": "Belegter gleichnamiger Betrieb: Reetwerder 9, Hamburg-Bergedorf; Erinnerungszuordnung offen"
+    },
+    "penny-lane": {
+      "phases": [
+        {
+          "name": "Zeitgenössisches Ereignis im Rückblick der Feuerwehr",
+          "period": "12. Februar 1987",
+          "statement": "Die Freiwillige Feuerwehr Kirchdorf dokumentiert eine Gasexplosion und den anschließenden Brand bei der Diskothek Penny Lane. Der Einsatzbericht enthält keine Straßenanschrift. Die Beteiligung einer Kirchdorfer Wehr und der überlieferte Hinweis Kirchwerder reichen jeweils nicht zur Ortsbestimmung. Kirchdorf und Kirchwerder sind getrennt zu behandeln.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-penny"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-penny"
+      ]
+    },
+    "radio-sorg": {
+      "phases": [
+        {
+          "name": "Branchenverzeichniseintrag am Brink",
+          "period": "Verzeichnishinweis von 2013",
+          "statement": "Radio Sorg, Heinz Müller, wird mit Am Brink 5a geführt. Die Erinnerung an eine Nachbarschaft zu Fahrrad Sahlmann und Elektro Mai bleibt als möglicher früherer Standortbezug erhalten. Für diese Phase fehlen Datierung und Adresse.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-sorg"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-sorg"
+      ],
+      "address": "Am Brink 5a, Bergedorf; frühere Anschrift offen"
+    },
+    "rainbow": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die Erinnerung an die ehemalige Aldi-Filiale und den Eingang zur Bahnseite bleibt Ausgangspunkt der Suche. Friedrich-Frank-Bogen ist ein ungeprüfter Recherchehinweis. Gesucht werden datierte Filialadressen und Baupläne der Eingänge.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "restaurant-billthal": {
+      "phases": [
+        {
+          "name": "Ausflugslokal an der Ecke Möörkenweg und Daniel-Hinsche-Straße",
+          "period": "1906 bis 1925",
+          "statement": "Die Vereinschronik dokumentiert die Bannerweihe 1925 im Restaurant Billtal an der Ecke Möörkenweg und Daniel-Hinsche-Straße. Die Postkarte nennt L. Biervert. Historische Zeitungshinweise nennen das Lokal bereits 1906 und Biervert 1911 sowie L. Biervert und A. Contzen 1913. Garten- und Tanzbetrieb, Ausflugsgastronomie und Treffen von Arbeiterorganisationen und Gewerkschaften gehören zu den überlieferten Nutzungen. Die genaue Betreiberfolge und die historische Gebäudefläche bleiben offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-skv",
+            "a492-billthal1913"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-skv",
+        "a492-billthal1913"
+      ],
+      "address": "Ecke Möörkenweg / Daniel-Hinsche-Straße, Bergedorf"
+    },
+    "marienburg": {
+      "phases": [
+        {
+          "name": "Ausflugsgastronomie an der Bille",
+          "period": "Um 1900 bis mindestens 1911 in den Recherchehinweisen",
+          "statement": "Die Postkarte zeigt das Restaurant Marienburg am Bergedorfer Gehölz mit Booten. Die übermittelten Hinweise verorten das Ausflugslokal mit Bootsvermietung im Wentorfer Billebereich, nennen 1905 A. Pichinot junior und beschreiben Veranden, einen Pavillon und zwei Kioske in einer Versteigerungsanzeige von 1911. Die Anzeigenfundstellen und die Parzelle sind noch mit Flurkarten abzugleichen. Die Zuschreibungen Marienburgstraße und C. Witt bleiben unbelegt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-marienburg"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-marienburg"
+      ],
+      "address": "Wentorf, Billebereich; historische Parzelle offen"
+    },
+    "tasso": {
+      "phases": [
+        {
+          "name": "Akropolis Grill bei Tasso und Akropolis Restaurant",
+          "period": "1991 und 1. April 2017",
+          "statement": "Anastasios Kothroulas eröffnete 1991 den Akropolis Grill bei Tasso am Edith-Stein-Platz 3 im Nettelnburger Umfeld. Sein Sohn Theodoros, seit 2007 im Familienbetrieb tätig, eröffnete am 1. April 2017 das Akropolis Restaurant im Obergeschoss des EKZ Dorfanger Boberg, Heidhorst 4. Die Betriebe haben getrennte Anschriften. Der Gastronomieeintrag führt weiterhin den Grill am Edith-Stein-Platz. Die Identität mit der früheren Zeitzeugenerinnerung bleibt offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-tasso",
+            "a492-tasso-hh"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-tasso",
+        "a492-tasso-hh"
+      ],
+      "address": "Dokumentierter Grill: Edith-Stein-Platz 3. Zweiter Familienbetrieb: Heidhorst 4. Erinnerungszuordnung offen."
+    },
+    "neuspar-kneipe": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Gesucht werden die zeitgleichen Anschriften des ehemaligen Neuspar-Marktes und der früheren Bücherhalle Lohbrügge, um die erinnerte Nachbarschaft zur Kneipe räumlich einzugrenzen.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "roehmer": {
+      "phases": [
+        {
+          "name": "Römer und Herzberg als Nachbarschaftshinweis",
+          "period": "Historischer Bild- und Geschäftshinweis",
+          "statement": "Die Archivfindliste nennt die alten Häuser Römer und Herzberg. Überliefert ist außerdem die Konditorei Herzberg in der Alten Holstenstraße 82 bis 1959. Ob dieses Nachbarhaus genau der Erinnerung an die Weinhandlung links neben Herzberg entspricht und ob Römer und Röhmer denselben Betrieb bezeichnen, bleibt offen. Das Sachsentor ist dafür unbelegt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-uphoff"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-uphoff"
+      ]
+    },
+    "weisser-schwan": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Für Weißer Schwan und Zum weißen Schwan werden eine datierte Adresse, Betreibername oder Schankkonzession gesucht. Die Namensüberlieferung allein trägt noch keinen Kartenbezug.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "alter-schuetzengrund": {
+      "phases": [
+        {
+          "name": "Gartenwirtschaft und Tanz in der Brunnenstraße",
+          "period": "1905 bis 1930",
+          "statement": "Die Ansichtskartenüberlieferung von 1905 und Anzeigenhinweise von 1910 verbinden E. Kiehn mit dem Schützengrund. Überliefert sind Gartenwirtschaft, Kegelbahn, Vereinsräume und Unterhaltung. Für 1928 wird ein Tanz unter J. Kratzmann berichtet; Anzeigen von 1929 und 1930 belegen Tanz bei Kratzmann und die historische Anschrift Brunnenstraße 154. Die Brunnenstraße heißt heute Holtenklinker Straße. Die historische Nr. 154 ist noch keiner heutigen Parzelle zugeordnet.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-schuetz1929",
+            "a492-schuetz1930",
+            "a492-kiehn",
+            "a491-brunnen"
+          ]
+        },
+        {
+          "name": "Adressbuchbeleg für Ernst H. Kiehn",
+          "period": "1915",
+          "statement": "Das Bergedorfer Adressbuch von 1915 führt Ernst H. Kiehn als Gastwirt in der Brunnenstraße 154. Damit liegt neben den Zeitungsanzeigen ein eigenständiger Nachweis für Betreiber und historische Anschrift vor.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-adressbuch1915-39"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-schuetz1929",
+        "a492-schuetz1930",
+        "a492-kiehn",
+        "a491-brunnen",
+        "a492-adressbuch1915-39"
+      ],
+      "address": "Historisch Brunnenstraße 154; heute Holtenklinker Straße, heutige Hausnummer offen"
+    },
+    "moonlight": {
+      "phases": [
+        {
+          "name": "Offene Standortrecherche",
+          "period": "Stand Dezember 2026",
+          "statement": "Die beschriftete Streichholzschachtel aus Sonja Wendts Überlieferung ist ein Namensbeleg. Zeitgenössische Branchenbuch- oder Anzeigenfunde für Anschrift und Betriebszeit stehen aus. Die Bildfreigabe ist weiterhin gesondert zu klären.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "vierlaender-hof": {
+      "phases": [
+        {
+          "name": "Vierländer Hof und Kulmbacher Bierhaus in historischen Quellen",
+          "period": "1910 und 1921",
+          "statement": "Eine Anzeige von 1910 verbindet den Vierländer Hof unter L. Recoschewitz mit dem Namen Kulmbacher Bierhaus. Laut Vereinschronik fand am 19. September 1921 die Gründung des Bergedorfer Keglerverbands im Kulmbacher Bierhaus, Am Brink 2, statt. Die beiden Belege sind zeitlich getrennt. Die spätere Erinnerung von Uta Geisler an die Krombacher Bierstuben und das ungarische Betreiberehepaar bleibt eigenständig; die durchgehende Standort- und Betriebsidentität ist offen. Das Adressbuch von 1915 führt Gerhard Graf als Restaurateur des Kulmbacher Bierhauses, Brink 2.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-vier1910",
+            "a492-skv",
+            "a492-adressbuch1915-27"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-vier1910",
+        "a492-skv",
+        "a492-adressbuch1915-27"
+      ],
+      "related": [
+        {
+          "id": "kulmbacher",
+          "relation": "Zeitgenössische Verbindung der historischen Namen in einer Anzeige von 1910."
+        }
+      ]
+    },
+    "kulmbacher": {
+      "phases": [
+        {
+          "name": "Vierländer Hof und Kulmbacher Bierhaus in historischen Quellen",
+          "period": "1910 und 1921",
+          "statement": "Eine Anzeige von 1910 verbindet den Vierländer Hof unter L. Recoschewitz mit dem Namen Kulmbacher Bierhaus. Laut Vereinschronik fand am 19. September 1921 die Gründung des Bergedorfer Keglerverbands im Kulmbacher Bierhaus, Am Brink 2, statt. Die beiden Belege sind zeitlich getrennt. Die spätere Erinnerung von Uta Geisler an die Krombacher Bierstuben und das ungarische Betreiberehepaar bleibt eigenständig; die durchgehende Standort- und Betriebsidentität ist offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-vier1910",
+            "a492-skv"
+          ]
+        },
+        {
+          "name": "Gerhard Graf und das Kulmbacher Bierhaus",
+          "period": "1915",
+          "statement": "Das Bergedorfer Adressbuch von 1915 führt den Restaurateur Gerhard Graf im Kulmbacher Bierhaus, Brink 2. Die historische Anschrift ist damit zwischen der Anzeige von 1910 und der Vereinsgründung von 1921 belegt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-adressbuch1915-27"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-vier1910",
+        "a492-skv",
+        "a492-adressbuch1915-27"
+      ],
+      "related": [
+        {
+          "id": "vierlaender-hof",
+          "relation": "Zeitgenössische Verbindung der historischen Namen in einer Anzeige von 1910."
+        }
+      ]
+    },
+    "portici": {
+      "sources": [
+        "a492-pilz1900"
+      ],
+      "phases": [
+        {
+          "name": "Post- und Telegraphenverein im Portici",
+          "period": "Mai 1900",
+          "statement": "In der Bergedorfer Zeitung vom 29. April 1900 kündigte der Post- und Telegraphen-Unterbeamten-Verein für den 13. Mai einen Ball im Portici bei L. Krause an.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-pilz1900"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "a492-bahnhof-erinnerung",
+      "title": "Mark Petersen – Erinnerung an das ehemalige Empfangsgebäude",
+      "url": null,
+      "publisher": "Mark Petersen",
+      "locator": "Übermittelt in Ergänzungsauftrag 49.2",
+      "type": "Zeitzeugenaussage",
+      "checked": "2026-12-06",
+      "verificationStatus": "Persönliche Erinnerung",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-bahnhof1941",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 29.03.1941",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19410329/PDF/PPN1012344304_19410329.pdf#page=8",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Hinweis auf eine Bahnhofsgaststätte; kein Nachweis der später erinnerten Raumfolge",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-klause",
+      "title": "Bahnhofs-Klause – Gastronomieeintrag",
+      "url": "https://www.hamburg-magazin.net/bahnhofs-klause/",
+      "publisher": "Bahnhofs-Klause – Gastronomieeintrag",
+      "locator": "Eintrag mit Am Bahnhof 1",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-capeletti",
+      "title": "Bergedorfer Chronik – Die 1950er Jahre",
+      "url": "https://bergedorf-chronik.de/1950.html",
+      "publisher": "Bergedorfer Chronik – Die 1950er Jahre",
+      "locator": "15. Oktober 1955",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-capeletti-interview",
+      "title": "Heidi vom Lande – Musik ist ihre Leidenschaft",
+      "url": "https://heidivomlande.de/2018/02/28/musik-ist-ihre-leidenschaft-2-2/",
+      "publisher": "Heidi vom Lande – Musik ist ihre Leidenschaft",
+      "locator": "Zeitzeugeninterview zur Diskothek",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-timmann",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 23.12.1900",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19001223/PDF/PPN1012344304_19001223.pdf#page=4",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Gastwirt Heinrich Timmann, Kirchwerder-Hope 216; Bezug zum späteren Tanzlokal offen",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-sahlmann1925",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 11.07.1925",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19250711/PDF/PPN1012344304_19250711.pdf#page=5",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "E. Sahlmann, Neue Straße 38",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-holsten",
+      "title": "Bergedorf-Blog – Sander und Lohbrügger Straßengeschichte",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=5437",
+      "publisher": "Bergedorf-Blog – Sander und Lohbrügger Straßengeschichte",
+      "locator": "Historische Benennung der Alten Holstenstraße",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-kino",
+      "title": "Film- und Fernsehmuseum Hamburg – Hansa-Studio Bergedorf",
+      "url": "https://filmmuseum-hamburg.de/kinos/kino-datenbank/kinos-von-a-z.html?ds_id=516",
+      "publisher": "Film- und Fernsehmuseum Hamburg – Hansa-Studio Bergedorf",
+      "locator": "Anschrift, verwandte Kinos und dokumentierter Betrieb ab 1989",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-pilz1900",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 29.04.1900",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19000429.pdf#page=9",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Anzeige zu Paul Pilz, Alemannia und Hulda im Kaisergarten",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-schule",
+      "title": "Rudolf Steiner Schule Bergedorf – Kontakt",
+      "url": "https://www.waldorfschule-bergedorf.de/kontakt/",
+      "publisher": "Rudolf Steiner Schule Bergedorf – Kontakt",
+      "locator": "Heutige Schulanschrift Am Brink 7",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-meier",
+      "title": "Hamburg.de – Fahrrad Meier",
+      "url": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/10498973/",
+      "publisher": "Hamburg.de – Fahrrad Meier",
+      "locator": "Geschäftsanschrift Ladenbeker Furtweg 12",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-bohlens",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 11.01.1878",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012343960_18780111/PDF/PPN1012343960_18780111.pdf#page=5",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Hermann Bohlens, Hinterm Graben 27",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-nikos",
+      "title": "Niko’s Treff – Impressum",
+      "url": "https://www.nikos-treff.de/impressum",
+      "publisher": "Niko’s Treff – Impressum",
+      "locator": "Betrieb am Reetwerder 9",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-penny",
+      "title": "Freiwillige Feuerwehr Kirchdorf – Historische Einsätze",
+      "url": "https://feuerwehr-kirchdorf.de/einsatze-2012/historische-einsatze",
+      "publisher": "Freiwillige Feuerwehr Kirchdorf – Historische Einsätze",
+      "locator": "Eintrag 12. Februar 1987",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-sorg",
+      "title": "tellows – Branchenverzeichnis Fernseher Hamburg",
+      "url": "https://www.tellows.de/firmen/Hamburg/040/Fernseher/728",
+      "publisher": "tellows – Branchenverzeichnis Fernseher Hamburg",
+      "locator": "Radio Sorg, Heinz Müller, Am Brink 5a",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-skv",
+      "title": "SKV Bergedorf – 100 Jahre SKV-Bergedorf",
+      "url": "https://www.skv-bergedorf.de/100-jahre-skv-bergedorf/",
+      "publisher": "SKV Bergedorf – 100 Jahre SKV-Bergedorf",
+      "locator": "Gründung 1921 und Bannerweihe 1925",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-billthal1913",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 23.02.1913",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1754726119_19130223/PDF/PPN1754726119_19130223.pdf#page=13",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Billthal in historischen Anzeigen",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-marienburg",
+      "title": "Museumsverein Reinbek – Durch die Loddenallee",
+      "url": "https://www.museumsverein-reinbek.de/wp-content/uploads/2018/06/02-Durch-die-Loddenallee-01.pdf#page=2",
+      "publisher": "Museumsverein Reinbek – Durch die Loddenallee",
+      "locator": "Lokalhistorischer Kontext des Billeraums",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-tasso",
+      "title": "Akropolis Restaurant Boberg – Über uns",
+      "url": "https://www.akropolis-boberg.de/%C3%BCber-uns.html",
+      "publisher": "Akropolis Restaurant Boberg – Über uns",
+      "locator": "Unternehmensgeschichte mit beiden Eröffnungen",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-tasso-hh",
+      "title": "Hamburg.de – Akropolis Grill bei Tasso",
+      "url": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/10217054/",
+      "publisher": "Hamburg.de – Akropolis Grill bei Tasso",
+      "locator": "Edith-Stein-Platz 3, Neuallermöhe",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-uphoff",
+      "title": "Archiv Ludwig Uphoff – Findliste",
+      "url": "https://doczz.net/doc/6191982/pdf-date---archiv-ludwig-uphoff",
+      "publisher": "Archiv Ludwig Uphoff – Findliste",
+      "locator": "Hinweis auf die alten Häuser Römer und Herzberg",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-schuetz1929",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 30.11.1929",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19291130/PDF/PPN1012344304_19291130.pdf#page=17",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Tanzanzeige bei Kratzmann, Brunnenstraße 154",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-schuetz1930",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 25.01.1930",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19300125/PDF/PPN1012344304_19300125.pdf#page=9",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Tanzanzeige bei Kratzmann, Brunnenstraße 154",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-kiehn",
+      "title": "Historische Ansichtskarte – Zum alten Schützengrund",
+      "url": "https://www.abebooks.com/paper-collectibles/Ansichtskarte-Postkarte-Hamburg-Bergedorf-Gastwirtschaft-alten/32414513652/bd",
+      "publisher": "Historische Ansichtskarte – Zum alten Schützengrund",
+      "locator": "Kartenbeschreibung mit E. Kiehn und historischer Anschrift",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-vier1910",
+      "title": "Zeitungsdigitalisat der SUB Hamburg, 15.05.1910",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19100515/PDF/PPN1012344304_19100515.pdf#page=9",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Vierländer Hof unter L. Recoschewitz und Bezeichnung Kulmbacher Bierhaus",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-sahlmann1929",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorf-Sander Volksblatt, 13. Februar 1929",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012343685_19290213/PDF/PPN1012343685_19290213.pdf#page=9",
+      "locator": "Anzeige E. Sahlmann",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Keine Bildfreigabe."
+    },
+    {
+      "id": "a492-sahlmann1936",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung, 17. September 1936",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19360917.pdf#page=5",
+      "locator": "Anzeige J. Sahlmann, Hermann-Göring-Straße 42",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Keine Bildfreigabe."
+    },
+    {
+      "id": "a492-nikos-zeit",
+      "publisher": "Die Zeit – Bericht über Niko’s Treff, 6. Mai 2014",
+      "title": "Die Zeit – Bericht über Niko’s Treff, 6. Mai 2014",
+      "url": "https://www.zeit.de/hamburg/2014-04/nikos-treff-hamburg",
+      "locator": "Bericht über Betreiber und Betriebsbeginn",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Keine Bildfreigabe."
+    },
+    {
+      "id": "a492-adressbuch1915-27",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=27",
+      "locator": "Scanseite 27, Eintrag Graf, Gerhard",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Historische Anschrift und Beruf zum Stand des Adressbuchs.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-adressbuch1915-39",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=39",
+      "locator": "Scanseite 39, Eintrag Kiehn, Ernst H.",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Historische Anschrift und Beruf zum Stand des Adressbuchs.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    }
+  ]
+}

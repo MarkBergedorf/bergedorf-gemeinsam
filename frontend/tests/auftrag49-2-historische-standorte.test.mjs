@@ -1,0 +1,30 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import update from '../lib/historical-auftrag49-2.json' with {type:'json'};
+import {places, directoryNumbers, sources} from '../lib/historical-register.mjs';
+import {historicalMapPoint, historicalStreet} from '../lib/historical-directory.mjs';
+import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
+
+test('Neue Befunde ergänzen bestehende Nummern, Phasen und Quellen', () => {
+  assert.equal(places.length, 165);
+  assert.equal(new Set(Object.values(directoryNumbers)).size, 165);
+  const knownSources = new Set(sources.map(source => source.id));
+  for (const [id, supplement] of Object.entries(update.updates)) {
+    const place = places.find(place => place.id === id);
+    assert.ok(place && place.phases.length > supplement.phases.length, id);
+    assert.deepEqual(place.phases.slice(-supplement.phases.length), supplement.phases);
+    for (const source of supplement.sources) assert.ok(knownSources.has(source), source);
+  }
+  assert.equal(directoryNumbers.bahnhofsgaststaetten, '005');
+  assert.equal(directoryNumbers.bahnhofsklause, '006');
+  assert.equal(historicalMapPoint('bahnhofsgaststaetten').precision, 'approximate');
+  assert.equal(historicalMapPoint('furtweg-kneipen').precision, 'approximate');
+  assert.match(historicalMapPoint('radio-sorg').referenceAddress, /Am Brink 5a/);
+  assert.match(historicalMapPoint('restaurant-billthal').source, /node\/1668407776/);
+  assert.equal(historicalMapPoint('hansa-saal'), null);
+  assert.equal(historicalMapPoint('moonlight'), null);
+  assert.equal(historicalMapPoint('alter-schuetzengrund'), null);
+  assert.equal(historicalStreet(places.find(place => place.id === 'alter-schuetzengrund')), 'Holtenklinker Straße');
+  assert.equal(historicalStreet(places.find(place => place.id === 'sahlmann')), 'Neuer Weg');
+  assert.equal(historicalMapPointsFor('kulmbacher').length, 2);
+});
