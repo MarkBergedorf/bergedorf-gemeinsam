@@ -1,0 +1,32 @@
+[
+  {
+    "id": "capeletti",
+    "lat": 53.4073572,
+    "lon": 10.1610614,
+    "radius": 325,
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B06%3B607%3B0607%3BK1990%3B216",
+    "basis": "Orientierung im historischen Suchbereich Howe anhand der heutigen Adresse Nr. 216. Der Punkt bezeichnet weder eine gesicherte historische Parzelle noch den nachgewiesenen Gebäudegrundriss der Diskothek.",
+    "historicalSource": "https://img.sub.uni-hamburg.de/kitodo/PPN1824380488_1913/PDF/PPN1824380488_1913.pdf#page=24",
+    "precision": "approximate"
+  },
+  {
+    "id": "klatsch",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "radius": 125,
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "basis": "Erinnerter räumlicher Zusammenhang mit Klein Kleckersdorf und der Bahnhofsklause. Der heutige Bahnhof dient als Orientierung; die Standortidentität bleibt offen.",
+    "historicalSource": "https://www.hamburg-magazin.net/bahnhofs-klause/",
+    "precision": "approximate"
+  },
+  {
+    "id": "marienburg",
+    "lat": 53.4967045,
+    "lon": 10.2359921,
+    "radius": 155,
+    "source": "https://www.openstreetmap.org/way/154189045",
+    "basis": "Orientierung an der Holz- bzw. Pionierbrücke im Billeabschnitt Marienburg. Der Punkt und der Radius bezeichnen das Umfeld; das historische Gebäude und die alten Parzellengrenzen sind noch nicht abgemarkt.",
+    "historicalSource": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19110525.pdf#page=4",
+    "precision": "approximate"
+  }
+]

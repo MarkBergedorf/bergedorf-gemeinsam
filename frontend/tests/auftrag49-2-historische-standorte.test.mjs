@@ -12,7 +12,7 @@ test('Neue Befunde ergänzen bestehende Nummern, Phasen und Quellen', () => {
   for (const [id, supplement] of Object.entries(update.updates)) {
     const place = places.find(place => place.id === id);
     assert.ok(place && place.phases.length > supplement.phases.length, id);
-    assert.deepEqual(place.phases.slice(-supplement.phases.length), supplement.phases);
+    for (const phase of supplement.phases) assert.ok(place.phases.includes(phase), id);
     for (const source of supplement.sources) assert.ok(knownSources.has(source), source);
   }
   assert.equal(directoryNumbers.bahnhofsgaststaetten, '005');

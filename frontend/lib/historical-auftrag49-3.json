@@ -1,0 +1,552 @@
+{
+  "updates": {
+    "capeletti": {
+      "phases": [
+        {
+          "name": "Kirchwerder-Howe im Straßenverzeichnis",
+          "period": "1900 und 1913",
+          "statement": "Die Versteigerungsanzeige von 1900 nennt die Gastwirtschaft von Hein Timmann in Kirchwärder-Howe Nr. 216. Das amtliche Verzeichnis von 1913 führt Howe mit den damaligen Nummern 143 bis 235 am Kirchwerder Elbdeich sowie Teilen des Duerwegs. Das grenzt die historische Umfeldsuche ein. Eine heutige Nr. 216 existiert ebenfalls. Erst eine historische Nummernkonkordanz, ein Bauplan oder ein eindeutig zuzuordnendes Luftbild kann klären, ob es dieselbe Parzelle und zugleich der spätere Capeletti-Standort war. Die Chronik verwendet auch die Lesart Caprletti; Capelletti und Cappeletti wurden als Suchvarianten behandelt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-howe1913",
+            "a492-timmann",
+            "a492-capeletti"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-howe1913",
+        "a492-timmann",
+        "a492-capeletti"
+      ],
+      "address": "Historischer Hinweis: Kirchwerder-Howe 216 am Kirchwerder Elbdeich. Heutige Parzelle des Fährhauses offen."
+    },
+    "stadt-petersburg": {
+      "phases": [
+        {
+          "name": "Otto Wandke und die Große Straße 43",
+          "period": "1906, 1915 und 1921",
+          "statement": "Eine Anzeige von 1906 nennt Otto Wandke als Inhaber von St. Petersburg. Das Adressbuch von 1915 führt Otto A. H. C. Wandke als Schankwirt in der Bergedorfer Großen Straße 43. Eine Anzeige von 1921 nennt Wandkes Vereinslokal an derselben Anschrift. Der Straßenname entspricht in diesem Teil Bergedorfs dem heutigen Sachsentor. Damit ist Wandkes Standort belegt; wann er ihn übernahm und wie die historische Nr. 43 zur heutigen Nummerierung steht, bleibt zu klären. Der ältere Hinweis auf C. Wandkes Witwe wird als eigene Quellenangabe erhalten.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz19060909",
+            "a493-adressbuch80",
+            "a493-bz19210118",
+            "a493-sachsentor"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-bz19060909",
+        "a493-adressbuch80",
+        "a493-bz19210118",
+        "a493-sachsentor"
+      ],
+      "address": "Historisch Große Straße 43 (Bergedorf), heute Straßenbezug Sachsentor.",
+      "mapStreet": "Sachsentor"
+    },
+    "hansa-saal": {
+      "phases": [
+        {
+          "name": "Kinoprogramm am Brink",
+          "period": "23. September 1938",
+          "statement": "Die Originalanzeige nennt die Hansa-Lichtspiel-Bühne ausdrücklich am Brink 13. Zusammen mit der überlieferten Ansichtskartenbeschreibung zum Brink und zur Brunnenstraße trägt dies einen Straßenbezug für die weitere Suche nach dem Hansa-Saal. Die Identität zwischen Saal und Kino und die heutige Lage der historischen Nr. 13 bleiben offen. Die Kinobetriebe in der Alten Holstenstraße werden separat geführt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz19380923",
+            "auftrag40-bildhinweise"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-bz19380923",
+        "auftrag40-bildhinweise"
+      ],
+      "address": "Überlieferter Bereich Am Brink / Brunnenstraße; historische Am Brink 13 für die Lichtspiel-Bühne belegt, Saalidentität offen.",
+      "mapStreet": "Am Brink",
+      "geolocationStatus": "area_only"
+    },
+    "kaisergarten": {
+      "phases": [
+        {
+          "name": "Später Veranstaltungsbeleg",
+          "period": "März 1902",
+          "statement": "Die Bergedorfer Zeitung führt den Kaisergarten in den Veranstaltungshinweisen vom 9. März 1902. Die Anzeige erweitert die nachgewiesene Zeitspanne über 1900 hinaus. Ein Beleg für die Anschrift Große Straße 16, die mögliche heutige Nummer oder eine Errichtung 1895 ergibt sich daraus nicht.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz19020309"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-bz19020309"
+      ]
+    },
+    "bei-franz": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Der Namensabgleich der im Register dokumentierten Erinnerungen und der online auffindbaren Gaststättenhinweise ergab keinen datierten Ortsbeleg. Aus der persönlichen Erinnerung um 1968 folgt kein Betriebsjahr. Benötigt werden örtliche Gaststättenregister und datierte Hamburger Branchenbücher der einschlägigen Jahrzehnte.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "kaffee-keks": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Die Nachbarschaft zu einer Budnikowsky-Filiale bleibt nach Sichtung der schriftlichen Überlieferung das belastbare Suchkriterium. Eine zeitgleiche Hausnummer oder ein Fassadenbild mit beiden Aufschriften fehlt. Das Adressbuch von 1915 nennt andere Kaffee- und Konfitürenhändler, die ohne Zeit- und Filialbezug keine Zuordnung des erinnerten Geschäfts erlauben.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "klatsch": {
+      "phases": [
+        {
+          "name": "Erinnerter Bereich am damaligen Bahnhof",
+          "period": "Betriebsphase und Nachfolge offen",
+          "statement": "Die Zeitzeugenaussage verortet Klein Kleckersdorf gegenüber der Bahnhofsklause und verbindet Klatsch mit diesem Lokal als spätere Bezeichnung oder als Nachfolgebetrieb. Die chronologische und räumliche Verbindung bleibt eine Erinnerung. Der Kartenkreis zeigt das Bahnhofsviertel als Suchbereich; er identifiziert weder eine Hausnummer noch den Eingang.",
+          "status": "erinnerung",
+          "sources": [
+            "a492-klause"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-klause"
+      ],
+      "address": "Erinnerungsbezug zum früheren Bahnhofsbereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "steiner-kneipe": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Die Schulchronik erläutert die historischen Schulbauten, darunter die Erweiterung von 1874. Sie identifiziert die in der Erinnerung gemeinte Turnhalle und einen benachbarten Kneipeneingang nicht. Für die damalige Turnhalle und die Nutzungen in den Nachbarhäusern fehlen datierte Bauzeichnungen.",
+          "status": "hinweis",
+          "sources": [
+            "a493-schulchronik"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-schulchronik"
+      ]
+    },
+    "bohlens": {
+      "phases": [
+        {
+          "name": "Originalanzeige von 1898 und Namensabgleich",
+          "period": "27. November 1898 und Adressbuch 1915",
+          "statement": "Die Anzeige vom 27. November 1898 nennt Bohlens, Pool 8, als Anbieter einer Partie Schweine. Der Fund bestätigt den Verkaufsort in der Anzeige. Die 1915 eingetragenen Namensträger sind ohne weitere Angaben nicht dem erinnerten Krämerladen zuzuordnen. Dessen Geschäftsanschrift, Betreiber und Zeit bleiben offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz18981127"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-bz18981127"
+      ]
+    },
+    "penny-lane": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Der Feuerwehrbericht benennt das Brandobjekt, den Einsatztag und die beteiligten Kräfte; es fehlt die Einsatzanschrift. Auch mit der Schilderung des Verlusts eines Tanzlokals für den Stadtteil kann die Identität mit der in Bergedorf erinnerten Einrichtung nicht festgestellt werden. Gesucht werden insbesondere der ursprüngliche Einsatzbericht und lokale Tagespresse aus der Woche des 12. Februar 1987.",
+          "status": "hinweis",
+          "sources": [
+            "a492-penny"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-penny"
+      ]
+    },
+    "rainbow": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Die Suche nach Betreibername, Lokalname und Aldi-Nachbarschaft lieferte keinen datierten Treffer, der die Filiale, den Tanzbetrieb und den bahnseitigen Eingang miteinander verbindet. Für den Friedrich-Frank-Bogen sind zur Zeit der Erinnerung datierte Geschäftsunterlagen und ein Gebäude- oder Eingangsplan erforderlich.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "marienburg": {
+      "phases": [
+        {
+          "name": "Anzeige zur Gastwirtschaft und Angaben zur historischen Parzelle",
+          "period": "April und Mai 1911",
+          "statement": "Im April warb Otto Pichinot für das Café Marienburg mit eigener Konditorei, Osterkonzerten und Mittagsmenü. Die Versteigerungsanzeige vom 25. Mai führt das Grundstück im Grundbuch von Wentorf, Band IX, Blatt 210, auf den Namen des Musiklehrers Ernst Alexander Pichinot. Die Neuanbauerstelle umfasste laut Anzeige 36 Ar und 76 Quadratmeter, ein Wohnhaus mit Veranden, einen Musikpavillon und zwei Schankhäuschen. Genannt sind Kartenblatt 5 sowie die Parzellen 154/7 und 155/9 und weitere Flächen. Otto in der Geschäftsannonce und Ernst Alexander im Grundbuch sind getrennt zu lesen. Die Pionierbrücke am Länderdreieck dient als heutige Orientierung am Billeufer. Die Übertragung der alten Parzellen auf das heutige Kataster bleibt offen.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz19110525",
+            "a493-bz19110414",
+            "a493-laenderdreieck",
+            "a493-marienburg-bruecke"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-bz19110525",
+        "a493-bz19110414",
+        "a493-laenderdreieck",
+        "a493-marienburg-bruecke"
+      ],
+      "address": "Wentorf an der Bille; historisch Kartenblatt 5, Parzellen 154/7 und 155/9 unter anderem. Heutige Parzelle offen."
+    },
+    "tasso": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Der Abgleich der Namen bestätigt den öffentlich geführten Namen Akropolis Grill bei Tasso für Edith-Stein-Platz 3 und den eigenen Namen Akropolis Restaurant für Heidhorst 4. Die historische Erinnerung enthält keinen eindeutigen Betreiber oder Straßenbezug. Beide belegten Betriebe bleiben im Artikel beschrieben; der Kartenstand des Erinnerungsdatensatzes bleibt offen.",
+          "status": "hinweis",
+          "sources": [
+            "a492-tasso",
+            "a492-tasso-hh"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-tasso",
+        "a492-tasso-hh"
+      ]
+    },
+    "neuspar-kneipe": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Die Chronik der Hamburger Bücherhallen nennt eine Wiedereröffnung der Bücherhalle Lohbrügge in einem Pavillon-Anbau eines Wohnblocks. Die Stelle liefert keine Hausnummer und keine Verbindung zu Neuspar. Der Pavillon-Anbau ist ein konkreter Suchbegriff für Lagepläne, alte Filialverzeichnisse und datierte Ansichten.",
+          "status": "hinweis",
+          "sources": [
+            "a493-buecherhallen"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-buecherhallen"
+      ]
+    },
+    "roehmer": {
+      "phases": [
+        {
+          "name": "Historische Nachbarschaft Herzberg und Röhmer",
+          "period": "Adressbuch 1915",
+          "statement": "Das Straßenregister führt Heinrich Herzberg, Bäckermeister, an Nr. 23 und F. C. Röhmer, Bierbrauerei, an Nr. 25. Das Personenregister bestätigt für Röhmer Holstenstraße 25. Damit sind die beiden Familiennamen an benachbarten historischen Anschriften belegt. Der Adressbuchfund betrifft eine Bierbrauerei. Ob die erinnerte Weinhandlung dieselbe Geschäftsstelle oder eine spätere Nutzung war und wie die genannten Hausnummern zur Alten Holstenstraße 82 stehen, bleibt offen. Die Kartenlinie zeigt den Straßenzusammenhang.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-adressbuch129",
+            "a493-adressbuch63",
+            "a492-uphoff"
+          ]
+        }
+      ],
+      "sources": [
+        "a493-adressbuch129",
+        "a493-adressbuch63",
+        "a492-uphoff"
+      ],
+      "address": "Historischer Nachbarschaftsbezug: Holstenstraße 23 und 25. Heutiger Bezug Alte Holstenstraße; Weinhandlung und Parzelle offen.",
+      "mapStreet": "Alte Holstenstraße"
+    },
+    "weisser-schwan": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Für die Namensformen Weißer Schwan, Zum weißen Schwan und Gasthof Weißer Schwan ergab der Abgleich der digital auffindbaren Bergedorfer Hinweise keine eindeutige Anschrift. Gesucht werden ein datiertes Gaststättenverzeichnis oder eine Schankkonzession mit Betreiber und Straße.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "moonlight": {
+      "phases": [
+        {
+          "name": "Vertiefter Standortabgleich",
+          "period": "Dezember 2026",
+          "statement": "Die schriftliche Überlieferung der Streichholzschachtel liefert den Namen Moonlight. Der Suchabgleich der Varianten Moonlight, Moon Light und Moon-Light ergibt bislang keinen zeitlich und örtlich passenden Nachweis. Die hochaufgelöste Originaldatei bzw. Rückseite steht hier für die Prüfung weiterer Aufdrucke nicht zur Verfügung. Die Veröffentlichung des Fotos benötigt weiterhin eine gesonderte Freigabe.",
+          "status": "hinweis",
+          "sources": []
+        }
+      ],
+      "sources": []
+    },
+    "kulmbacher": {
+      "phases": [
+        {
+          "name": "Betrieb bei Gerhard Graf und die spätere Vereinsgründung",
+          "period": "1915 und 1921",
+          "statement": "Die Adressbucheintragung von 1915 verbindet Gerhard Graf mit der Anschrift Brink 2 und dem Kulmbacher Bierhaus. Die Gründungsversammlung der späteren SKV fand laut Vereinschronik 1921 an derselben Anschrift statt. Die Quellen belegen den Standort zu getrennten Zeiten. Die erinnerte Krombacher Phase des 20. Jahrhunderts bleibt als eigene Zuordnungsfrage sichtbar.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-adressbuch1915-27",
+            "a492-skv"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-adressbuch1915-27",
+        "a492-skv"
+      ]
+    },
+    "vierlaender-hof": {
+      "phases": [
+        {
+          "name": "Zeitlicher Abgleich der historischen Namensbelege",
+          "period": "1910, 1915 und 1921",
+          "statement": "1910 verbindet eine Anzeige den Vierländer Hof und den Namen Kulmbacher Bierhaus. 1915 und 1921 ist Brink 2 für das Kulmbacher Bierhaus belegt. Für 1910 nennt die Anzeige keine eigenständige Hausnummer. Bis zum Abgleich mit dem originalen Bild und dem Kataster bleibt die Verbindung geografisch als ungefähre Einordnung kenntlich.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-vier1910",
+            "a492-adressbuch1915-27",
+            "a492-skv"
+          ]
+        }
+      ],
+      "sources": [
+        "a492-vier1910",
+        "a492-adressbuch1915-27",
+        "a492-skv"
+      ]
+    },
+    "bahnhofsgaststaetten": {
+      "sources": [
+        "a493-bz19410215",
+        "a492-bahnhof1941"
+      ],
+      "phases": [
+        {
+          "name": "Zweite Originalanzeige zur Bahnhofsgaststätte",
+          "period": "15. Februar 1941",
+          "statement": "Die zweite Anzeige nennt die Bahnhofsgaststätte im Bahnhof Bergedorf. Sie belegt neben der Märzausgabe das Angebot im Empfangsgebäude und nennt mehrere Fassbiere. Ein von Bahnhofsgaststätte abweichender Lokalname und Marks später erinnerte Raumaufteilung lassen sich aus dieser Anzeige noch nicht ableiten.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a493-bz19410215",
+            "a492-bahnhof1941"
+          ]
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "a493-howe1913",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Straßen- und Ortschaftsverzeichnis des hamburgischen Staatsgebietes, 1913",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1824380488_1913/PDF/PPN1824380488_1913.pdf#page=24",
+      "locator": "Stichwort Howe, historischer Nummernbereich 143 bis 235 am Elbdeich",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19060909",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 09.09.1906",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19060909.pdf#page=9",
+      "locator": "Anzeigen des St. Petersburg, Inhaber Otto Wandke",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-adressbuch80",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=80",
+      "locator": "Personenteil, Otto A. H. C. Wandke, Schankwirt, Große Straße 43, Telefon 81",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19210118",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 18.01.1921",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19210118.pdf#page=5",
+      "locator": "Vereinslokal Otto Wandke an der Großen Straße 43",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-sachsentor",
+      "publisher": "Jahrbuch Wir sind Bergedorf",
+      "title": "Wir sind Bergedorf 2013 – Das Sachsentor",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2014/27218/pdf/bergedorf_2013.pdf#page=33",
+      "locator": "Große Straße im westlichen Teil des heutigen Sachsentors",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19380923",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 23.09.1938",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19380923.pdf#page=13",
+      "locator": "Kinoprogramm der Hansa-Lichtspiel-Bühne, ausdrücklich Bergedorf, Am Brink 13",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19020309",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 09.03.1902",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19020309.pdf#page=5",
+      "locator": "Veranstaltungshinweis mit Kaisergarten",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-schulchronik",
+      "publisher": "Rudolf-Steiner-Schule Bergedorf",
+      "title": "Rudolf-Steiner-Schule Bergedorf – Schulgeschichte",
+      "url": "https://www.waldorfschule-bergedorf.de/schulleben/schulgeschichte/",
+      "locator": "Historisches Schulensemble und zweiter Schulbau 1874",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz18981127",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 27.11.1898",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_18981127.pdf#page=4",
+      "locator": "Anzeige zum Verkauf von Schweinen, Bohlens, Pool 8",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19110525",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 25.05.1911",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19110525.pdf#page=4",
+      "locator": "Zwangsversteigerung Marienburg, Grundbuch Wentorf Band IX Blatt 210, Kartenblatt 5",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19110414",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 14.04.1911",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19110414.pdf#page=9",
+      "locator": "Osteranzeige des Café Marienburg, gezeichnet Otto Pichinot",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-laenderdreieck",
+      "publisher": "Forum Kultur und Umwelt Herzogtum Lauenburg",
+      "title": "Grenzen in der Linse – Grenzwanderung an der Bille",
+      "url": "https://www.eva-ammermann.de/files/uploads/GrenzeninderLinse_Programm.pdf#page=14",
+      "locator": "Pionierbrücke am Länderdreieck",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-marienburg-bruecke",
+      "publisher": "Bergedorfer Anglerverein",
+      "title": "Gewässerbuch – Bille und Brauereiteiche",
+      "url": "https://www.bergedorfer-anglerverein.de/bestimmg/BAV_Gewaesserbuch_2022_print.pdf#page=46",
+      "locator": "Landesgrenze/Marienburg an der Holzbrücke",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-buecherhallen",
+      "publisher": "Hamburger Bücherhallen",
+      "title": "100 Jahre Hamburger Bücherhallen – Chronik",
+      "url": "https://www.buecherhallen.de/files/downloads/pdf/rubrik-ueber-uns/geschichte/100-jahre-buecherhallen.pdf#page=161",
+      "locator": "Chronikeintrag zur Wiedereröffnung der Bücherhalle Lohbrügge im Pavillon-Anbau",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-adressbuch129",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=129",
+      "locator": "Straßenregister: Nr. 23 mit Heinrich Herzberg, Bäckermeister; Nr. 25 mit F. C. Röhmer, Bierbrauerei",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-adressbuch63",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=63",
+      "locator": "Personenregister: F. C. Röhmer, Bierbrauerei, Holstenstraße 25",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Der Beleg gilt für die im Artikel bezeichnete Aussage.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a493-bz19410215",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 15. Februar 1941",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19410215.pdf#page=9",
+      "locator": "Anzeige der Bahnhofsgaststätte im Bahnhof Bergedorf",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für Anzeigenname und Standort im Bahnhof.",
+      "imageRights": "Aus diesem Verweis folgt keine Bildfreigabe."
+    }
+  ]
+}

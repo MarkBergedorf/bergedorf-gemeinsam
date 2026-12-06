@@ -35,5 +35,5 @@ test('Überlieferte Läden in der Bahnhofszeile teilen einen ungefähren Marker 
   assert.deepEqual(others, []);
   assert.deepEqual(cluster.entries.map(p => p.id), ids);
   const {mapped, streetReferenced, mapEntries, unlocated} = historicalDirectoryStats();
-  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:89, streetReferenced:59, mapEntries:148, unlocated:17});
+  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:92, streetReferenced:62, mapEntries:154, unlocated:11});
 });

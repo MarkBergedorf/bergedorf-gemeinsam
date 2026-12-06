@@ -13,7 +13,7 @@ const knownStreetNames=[
  'August-Bebel-Straße','Serrahnstraße','Reinbeker Weg','Möörkenweg','Bergedorfer Straße','Hassestraße',
  'Binnenfeldredder','Ladenbeker Furtweg','Chrysanderstraße','Sander Straße','Köhnckeweg','Wiebekingweg',
  'Leuschnerstraße','Stuhlrohrstraße','Kurt-A.-Körber-Chaussee','Krusestraße','Ernst-Mantius-Straße',
- 'Arnoldistieg','Am Bahnhof','Hinterm Graben','Am Brink','Weberade','Kirchwerder Landweg',
+ 'Arnoldistieg','Am Bahnhof','Hinterm Graben','Am Brink','Weberade','Kirchwerder Landweg','Kirchwerder Elbdeich',
  'Grandkoppel','Höperfeld','Höperstieg','Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
  'Boberger Furtweg','Serrahn','Frascatiplatz','Reetwerder','Holtenklinker Straße','Lohbrügger Markt'
 ].sort((a,b)=>b.length-a.length);
@@ -31,6 +31,7 @@ export const locationCategoryLabels={
 };
 
 export function historicalStreet(place){
+ if(place.mapStreet)return place.mapStreet;
  const text=String(place.address||'');
  if(/Neue Straße[\s\S]*heute (?:Umfeld )?Neuer Weg/i.test(text))return 'Neuer Weg';
  if(/(?:frühere|ehemalige) Große Straße[\s\S]*heutige Alte Holstenstraße/i.test(text))return 'Alte Holstenstraße';
