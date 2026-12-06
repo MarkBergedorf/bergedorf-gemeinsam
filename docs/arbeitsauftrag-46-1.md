@@ -1,0 +1,14 @@
+# Arbeitsauftrag 46.1 · Kategoriebezogene Touristenkarte
+
+Die Tourismusübersicht und die zwölf Direktadressen verwenden dieselbe Karte. Auf einer Kategorieansicht zeigt die Karte belegte Standorte, Stationen und Strecken der dort einsortierten oder querverwiesenen Angebote. Die Gesamtübersicht enthält sämtliche belegten Karteninhalte. Suche, Themenfilter und die vorhandenen Kartenschalter können die Auswahl weiter einschränken.
+
+- Der Kartenausschnitt richtet sich beim Kategorienwechsel an den eingeblendeten Punkten und Strecken aus. Ein Eintrag oder eine Station kann anschließend gezielt auf der Karte geöffnet werden. Für eine Auswahl ohne belegte geografische Inhalte erscheint ein Hinweis.
+- Gemeinsame Standorte zeigen einen Marker mit den jeweils zutreffenden Angeboten und Stationsinformationen. Nummern, Koordinatenquellen, verlinkte Listeneinträge und Highlight-Kennzeichnung bleiben zugänglich. Die Vierländer Kirchentour wird beispielsweise in „Geschichte & Sehenswürdigkeiten“ und „Radfahren, Wandern & Mobilität“ angezeigt. Der Marschbahndamm folgt seinen vorhandenen Mehrfachzuordnungen. Der eigenständige Vierländer Bahndamm ohne Verzeichniseintrag steht in der Gesamtkarte und unter „Radfahren, Wandern & Mobilität“.
+- Die sieben Serrahn-Audiostationen liegen unverändert vor. Der Spaziergang behält seine zwölf dokumentierten Stationen und die vorhandenen Quellenlinks. Die Vierländer Kirchentour behält alle 13 Entdeckerpunkte. Punkt 2 bleibt als Listeneintrag mit dokumentierter geografischer Einschränkung erhalten. Es wurden keine neuen Koordinaten oder Linien angenommen.
+- Die Kartenfreigabe gilt im selben Tab für dessen Sitzung und greift dort auch bei einem erneuten Aufruf einer Direktadresse. „Karte entladen“ widerruft sie und beendet die Kartenanfragen. Eine neue Sitzung lädt die Karte erst nach Zustimmung.
+
+## Reproduzierbare Prüfung
+
+- `pnpm test` im Verzeichnis `frontend` prüft unter anderem die 145 Bestandsdatensätze, alle zwölf Kategorien und ihre Zuordnungen sowie die unveränderten Routenquellen.
+- `pnpm build` erstellt den Produktionsstand und vergleicht die Pages-Dateien mit dem Build.
+- `node scripts/test-tourism-browser.mjs` im Verzeichnis `frontend` prüft Chromium bei 390, 768 und 1440 Pixeln. Der Test gleicht Kartenangebote, Stationskennungen und Routen jeder Kategorie bei Hash-Wechsel und Direktaufruf nach Reload ab. Er prüft die sieben schaltbaren Serrahn-Stationen, die Kirchentour mit Weg und Stationen, den Standortaufruf, zusammengefasste Marker, erfolgreiche OpenFreeMap-Vektorkacheln, die sichtbare Straßenkartendarstellung sowie das Ausbleiben externer Kartenanfragen vor Zustimmung, nach Ablehnung und nach Widerruf. Die Basisadresse ist mit `TOURISM_TEST_URL` einstellbar. In einer eingeschränkten Testumgebung ruft `TOURISM_TEST_BRIDGE=1` die tatsächlichen HTTP-Antworten über curl ab und reicht sie an Chromium weiter.

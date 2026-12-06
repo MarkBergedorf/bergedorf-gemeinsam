@@ -37,7 +37,7 @@ test('tourism feature is linked into navigation and preserves map consent and ex
   assert.match(platform,/page==='tourismus'\?<TourismPage\/>/);
   assert.match(navigation,/\{id:'tourismus',label:'Gäste und Tourismus',lines:\['Gäste und','Tourismus'\],target:'#tourismus'\}/);
   assert.match(page,/useMapPrivacy\('openfreemap'/);
-  assert.match(page,/Promise\.all\(\[import\('leaflet'\),import\('\.\.\/lib\/history-tiles\.mjs'\)\]\)/);
+  assert.match(page,/if\(!consent\|\|!root\.current\)return;[\s\S]*import\('leaflet'\),import\('\.\.\/lib\/history-tiles\.mjs'\)/);
   assert.doesNotMatch(page,/Erst nach Ihrer Zustimmung/);
   assert.match(page,/privacy\.ask/);
   assert.match(page,/Koordinatenquelle/);
@@ -150,7 +150,7 @@ test('separately sourced GÖP hiking relations have full multi-line geometry, ro
   const moor=geo.features.find(x=>x.properties.id==='moorweg-boberg');
   assert.equal(moor.properties.osmUpdated,'2025-07-14T11:25:08Z');
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
-  assert.match(page,/assets\/goep-naturwege-boberg\.geojson/);
+  assert.match(page,/geoJson\('goep-naturwege-boberg'\)/);
   assert.match(page,/label\.className=`tourism-route-label__text tourism-route-label__text--\$\{p\.id\.replace/);
   assert.match(page,/className:'tourism-route-label',opacity:1/);
   const styles=await readFile(new URL('../app/globals.css',import.meta.url),'utf8');
@@ -189,9 +189,9 @@ test('Marschbahndamm and Vierländer Eisenbahndamm are separate, sourced map lin
   assert.equal(tourismItems.find(item=>item.id==='marschbahndamm').routeGeometryStatus.includes('keine ergänzten Verbindungslinien'),true);
   assert.match(tourismRailRoutes.find(route=>route.id==='vierlaender-bahndamm').status,/Der übrige historische Streckenverlauf bis Zollenspieker wird hier nicht eingezeichnet/i);
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
-  assert.match(page,/marschbahndamm-route\.geojson/);assert.match(page,/vierlaender-bahndamm-route\.geojson/);
+  assert.match(page,/geoJson\('marschbahndamm-route'\)/);assert.match(page,/geoJson\('vierlaender-bahndamm-route'\)/);
   assert.match(page,/tourism-rail-route-controls/);assert.match(page,/railRouteLayers/);assert.match(page,/feature\?\.properties\?\.routeId===routeId/);
-  assert.match(page,/route\.directoryItemId/);assert.match(page,/Weg auf der Karte zeigen/);
+  assert.match(page,/tourismRailRoutesForItems/);assert.match(page,/Weg auf der Karte zeigen/);
   assert.doesNotMatch(page,/Die Linien zeigen zwei getrennte/);
   const original=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   for(const item of original)assert.ok(tourismItems.some(current=>current.id===item.id),`missing pre-existing tourism item ${item.id}`);
@@ -271,7 +271,8 @@ test('official Boberg soil trail data is bundled locally with its verified geome
   assert.ok(course.status.includes('14.04.2015'));
   assert.equal(tourismMapCategories.find(x=>x.id==='trails').label,'Themenwege und Lehrpfade');
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
-  assert.match(page,/fetch\(`\$\{import\.meta\.env\.BASE_URL\}assets\/bodenlehrpfad-boberg\.geojson`\)/);
+  assert.match(page,/geoJson\('bodenlehrpfad-boberg'\)/);
+  assert.match(page,/fetch\(`\$\{import\.meta\.env\.BASE_URL\}assets\/\$\{name\}\.geojson`,\{signal:controller\.signal\}\)/);
   assert.match(page,/historyTiles\(L,[^;]*\{baseUrl:import\.meta\.env\.BASE_URL\}\)/);
   assert.match(page,/L\.geoJSON\(trailGeoJSON/);
   assert.match(page,/Station \$\{p\.punkt_bez\}: \$\{p\.titel\}/);
@@ -342,7 +343,7 @@ test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and 
   assert.equal(byId.get('kirchentour').additionalSources.some(source=>source.url==='https://www.openstreetmap.org/relation/7398284'),true);
   assert.match(page,/tourismus-geschichte/);
   assert.match(page,/tourismus-orte/);
-  assert.match(page,/pendingFocus\.current=focusId/);
+  assert.match(page,/if\(!foundMap\|\|!mapReady\)return/);
   assert.match(page,/mapRouteLayers\.current\.get\(item\.mapRouteId\)/);
 });
 

@@ -1,3 +1,4 @@
+import {tourismRailRoutes} from './tourism-rail-routes.mjs';
 import {tourismById, tourismCategories, tourismItems} from './tourism-data.mjs';
 
 export const tourismCategoryHref = id => '#tourismus/' + id;
@@ -23,6 +24,18 @@ export function resolveTourismPage(tab, id) {
 export function relatedTourismCategories(item) {
   const primary = primaryTourismCategory(item);
   return [...new Set([item.category, ...(item.categoryLinks ?? [])])].filter(id => id !== primary);
+}
+
+export function tourismCategoryItems(items, categoryId) {
+  if (!categoryId) return items;
+  return items.filter(item => primaryTourismCategory(item) === categoryId || relatedTourismCategories(item).includes(categoryId));
+}
+
+export function tourismRailRoutesForItems(items, categoryId) {
+  const itemIds = new Set(items.map(item => item.id));
+  return tourismRailRoutes.filter(route => route.directoryItemId
+    ? itemIds.has(route.directoryItemId)
+    : !categoryId || categoryId === 'rad');
 }
 
 export function tourismSectionEntries(items, id) {

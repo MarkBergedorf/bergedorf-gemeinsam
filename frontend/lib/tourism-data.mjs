@@ -42,7 +42,10 @@ export const tourismMapCategories=[
  {id:'nature',label:'Natur- und Schutzgebiete'},
  {id:'green',label:'Parks, Gehölze und Friedhöfe'},
  {id:'markets',label:'Wochenmärkte und Einkaufsbereiche'},
- {id:'trails',label:'Themenwege und Lehrpfade'}
+ {id:'trails',label:'Themenwege und Lehrpfade'},
+ {id:'dining',label:'Gastronomie'},
+ {id:'mobility',label:'Mobilitätsangebote'},
+ {id:'visitor-services',label:'Praktische Angebote'}
 ];
 
 const osm=(type,id)=>`https://www.openstreetmap.org/${type}/${id}`;
@@ -355,6 +358,9 @@ export function tourismMapKinds(item){
  if(ids.includes('wasser'))kinds.push('water');
  if(ids.includes('natur'))kinds.push('nature');
  if(item.geometryType==='area'||item.greenSpace)kinds.push('green');
+ if(ids.includes('gastronomie'))kinds.push('dining');
+ if(ids.includes('mobilitaet'))kinds.push('mobility');
+ if(ids.includes('praktisch'))kinds.push('visitor-services');
  if(item.market)kinds.push('markets');
  if(item.mapKinds?.length)kinds.push(...item.mapKinds);
  return [...new Set(kinds)];
