@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import update from '../lib/historical-auftrag49-1.json' with {type:'json'};
 import {places, directoryNumbers, sources} from '../lib/historical-register.mjs';
-import {historicalDirectoryStats, historicalMapPoint} from '../lib/historical-directory.mjs';
+import {historicalDirectoryStats, historicalMapPoint, historicalStreet} from '../lib/historical-directory.mjs';
 import {historicalPlaceHref} from '../lib/loneliness-local.mjs';
 import {clusterPoints} from '../lib/map-clusters.mjs';
 
@@ -20,6 +20,9 @@ test('Ergänzungen sind Teil der nummerierten Einzelartikel und verlinken gülti
   }
   assert.match(places.find(place => place.id === 'stadt-schleswig').address, /Alte Holstenstraße 18.*Große Straße 27/);
   assert.equal(historicalMapPoint('kaisergarten'), null);
+  for (const id of ['colosseum', 'hitschers-gesellschaftshaus', 'portici']) {
+    assert.equal(historicalStreet(places.find(place => place.id === id)), 'Neuer Weg');
+  }
   assert.equal(historicalMapPoint('schlosscafe').precision, 'documented');
 });
 
@@ -32,5 +35,5 @@ test('Überlieferte Läden in der Bahnhofszeile teilen einen ungefähren Marker 
   assert.deepEqual(others, []);
   assert.deepEqual(cluster.entries.map(p => p.id), ids);
   const {mapped, streetReferenced, mapEntries, unlocated} = historicalDirectoryStats();
-  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:82, streetReferenced:55, mapEntries:137, unlocated:28});
+  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:82, streetReferenced:58, mapEntries:140, unlocated:25});
 });

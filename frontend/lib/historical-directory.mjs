@@ -32,6 +32,7 @@ export const locationCategoryLabels={
 
 export function historicalStreet(place){
  const text=String(place.address||'');
+ if(/Neue Straße[\s\S]*heute (?:Umfeld )?Neuer Weg/i.test(text))return 'Neuer Weg';
  if(/(?:frühere|ehemalige) Große Straße[\s\S]*heutige Alte Holstenstraße/i.test(text))return 'Alte Holstenstraße';
  return knownStreetNames.find(name=>new RegExp(name.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'i').test(text))||'';
 }

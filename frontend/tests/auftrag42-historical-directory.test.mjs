@@ -17,7 +17,7 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 });
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
- const stats=historicalDirectoryStats();assert.equal(stats.total,165);assert.equal(stats.mapped,82);assert.equal(stats.mapEntries,137);assert.equal(stats.streetReferenced,55);assert.equal(stats.unlocated,28);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),165);
+ const stats=historicalDirectoryStats();assert.equal(stats.total,165);assert.equal(stats.mapped,82);assert.equal(stats.mapEntries,140);assert.equal(stats.streetReferenced,58);assert.equal(stats.unlocated,25);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),165);
  assert.deepEqual(stats.counts,{documented:2,address:41,street:55,approximate:36,conflicting:8,unknown:23});
  assert.deepEqual(stats.pointCounts,{documented:2,address:41,approximate:34,conflicting:5});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
