@@ -1,8 +1,10 @@
+import {withoutTopicNavigation} from './topic-navigation.mjs';
 import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {withoutPr68CopyCleanup} from './pr68-copy-cleanup.mjs';
 const changes=JSON.parse(readFileSync(new URL('./auftrag22-authorized-changes.json',import.meta.url),'utf8'));
 export function withoutAuftrag22(path,value){
+ value=withoutTopicNavigation(path,value);
  const relative=path.replace(/^frontend\//,'');
  if(relative==='app/platform.tsx')value=value.replace("import {ParticipantAccess} from './firebase-account';","import {ParticipantAccess} from './participant-access';").replace("['anmelden','registrieren','konto'].includes(page)?<ParticipantAccess/>","page==='anmelden'?<ParticipantAccess/>");
  if(relative==='app/platform.tsx'){
