@@ -1,6 +1,5 @@
-import places from './historical-places-4.json' with {type:'json'};
+import {places,sources as sourceRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
-import sourceRows from './historical-sources-4.json' with {type:'json'};
 import districts from './loneliness-districts-4.json' with {type:'json'};
 import mapPoints from './historical-map-points-1.json' with {type:'json'};
 const sources=Array.isArray(sourceRows)?Object.fromEntries(sourceRows.map(s=>[s.id,s])):sourceRows;
