@@ -1,0 +1,162 @@
+[
+  {
+    "id": "bahnhofsklause",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "buch-bahnhof",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-friseur",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-drogerie",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-hydro",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-lebensmittel",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-schlachter",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "hosen-hans",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-spielwaren",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-spielsalon",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-angeln",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "vitrine",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "bahnhof-weitere-eisdiele",
+    "lat": 53.48969,
+    "lon": 10.20646,
+    "basis": "Ungefährer gemeinsamer Bezug der überlieferten Geschäftszeile im Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Der heutige Bahnhof dient als Orientierung. Der historische Ladenraum und sein Eingang bleiben offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/130537805",
+    "radius": 125,
+    "historicalSource": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47"
+  },
+  {
+    "id": "stadt-schleswig",
+    "lat": 53.4932562,
+    "lon": 10.2070957,
+    "basis": "Schütze verortet den Gasthof in diesem Haus. Die BZ nennt 1930 die historische Große Straße 27 in Lohbrügge. Amtlicher heutiger Adressbezug Alte Holstenstraße 18, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BA1240%3B18",
+    "referenceAddress": "Alte Holstenstraße 18, 21031 Hamburg",
+    "historicalSource": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=5"
+  },
+  {
+    "id": "burgdorf-alt",
+    "lat": 53.4912121,
+    "lon": 10.2078315,
+    "basis": "Schütze ordnet das Spielwarengeschäft der Familie Burgdorf diesem Haus zu. Amtlicher heutiger Adressbezug Alte Holstenstraße 49, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BA1240%3B49",
+    "referenceAddress": "Alte Holstenstraße 49, 21031 Hamburg",
+    "historicalSource": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=4"
+  },
+  {
+    "id": "schlosscafe",
+    "lat": 53.4896553,
+    "lon": 10.2126303,
+    "basis": "Das Bezirksamt bestätigt den Cafébetrieb im Bergedorfer Schloss. Der Marker bezeichnet das Schlossgebäude und keine bestimmte Tür oder Caféräume.",
+    "precision": "documented",
+    "source": "https://www.openstreetmap.org/relation/2201357",
+    "referenceAddress": "Bergedorfer Schloßstraße 4, 21029 Hamburg",
+    "historicalSource": "https://bv-hh.de/bergedorf/documents/sanierung-der-raeume-fuer-ein-cafe-im-bergedorfer-schloss-27236"
+  }
+]
