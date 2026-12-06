@@ -6,8 +6,8 @@ import {historicalMapPoint, historicalStreet} from '../lib/historical-directory.
 import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
 
 test('Neue Befunde ergänzen bestehende Nummern, Phasen und Quellen', () => {
-  assert.equal(places.length, 165);
-  assert.equal(new Set(Object.values(directoryNumbers)).size, 165);
+  assert.equal(places.length, 169);
+  assert.equal(new Set(Object.values(directoryNumbers)).size, 169);
   const knownSources = new Set(sources.map(source => source.id));
   for (const [id, supplement] of Object.entries(update.updates)) {
     const place = places.find(place => place.id === id);

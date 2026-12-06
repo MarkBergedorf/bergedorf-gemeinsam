@@ -1,0 +1,32 @@
+[
+  {
+    "id": "forsthaus-bergedorf",
+    "lat": 53.4924987,
+    "lon": 10.2264961,
+    "precision": "documented",
+    "basis": "Bebauungsplan und Hamburger Adressdaten bestätigen das Forsthaus am Reinbeker Weg 77, Flurstück 3793.",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR1280%3B77",
+    "referenceAddress": "Reinbeker Weg 77, 21029 Hamburg",
+    "historicalSource": "https://archiv.transparenz.hamburg.de/hmbtgarchive/HMDK/bergedorf116_25466_snap_1.PDF#page=10"
+  },
+  {
+    "id": "bergedorfer-hoehe",
+    "lat": 53.4921008,
+    "lon": 10.2244821,
+    "precision": "documented",
+    "basis": "Denkmalliste und Hamburger Adressdaten bestätigen das historische Gasthaus am Reinbeker Weg 59.",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR1280%3B59",
+    "referenceAddress": "Reinbeker Weg 59, 21029 Hamburg",
+    "historicalSource": "https://www.hamburg.de/resource/blob/104684/2cd45477b7d7970ece55a401fd400735/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=136"
+  },
+  {
+    "id": "zum-goldenen-kringel",
+    "lat": 53.4783991,
+    "lon": 10.0630053,
+    "precision": "documented",
+    "basis": "Regionalmagazin, Nachfolgebetrieb und amtlicher Adresspunkt verorten die Gaststätte am Spadenländer Elbdeich 40.",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B13%3B614%3B0614%3BS5190%3B40",
+    "referenceAddress": "Spadenländer Elbdeich 40, 21037 Hamburg",
+    "historicalSource": "https://vum-magazin.de/2018/04/30/eroeffnung_elblounge/"
+  }
+]

@@ -7,8 +7,8 @@ import {historicalPlaceHref} from '../lib/loneliness-local.mjs';
 import {clusterPoints} from '../lib/map-clusters.mjs';
 
 test('Ergänzungen sind Teil der nummerierten Einzelartikel und verlinken gültige Quellen', () => {
-  assert.equal(places.length, 165);
-  assert.equal(new Set(Object.values(directoryNumbers)).size, 165);
+  assert.equal(places.length, 169);
+  assert.equal(new Set(Object.values(directoryNumbers)).size, 169);
   const knownSources = new Set(sources.map(source => source.id));
   for (const [id, supplement] of Object.entries(update.updates)) {
     const place = places.find(place => place.id === id);
@@ -35,5 +35,5 @@ test('Überlieferte Läden in der Bahnhofszeile teilen einen ungefähren Marker 
   assert.deepEqual(others, []);
   assert.deepEqual(cluster.entries.map(p => p.id), ids);
   const {mapped, streetReferenced, mapEntries, unlocated} = historicalDirectoryStats();
-  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:92, streetReferenced:62, mapEntries:154, unlocated:11});
+  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:95, streetReferenced:62, mapEntries:157, unlocated:12});
 });
