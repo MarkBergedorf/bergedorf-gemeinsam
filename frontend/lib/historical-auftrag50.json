@@ -1,0 +1,466 @@
+{
+  "places": [
+    {
+      "id": "forsthaus-bergedorf",
+      "number": "166",
+      "name": "Forsthaus Bergedorf",
+      "aliases": [],
+      "address": "Reinbeker Weg 77, 21029 Hamburg-Bergedorf",
+      "district": "Bergedorf",
+      "kind": "Forsthaus, Hotel und Restaurant",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Forsthaus am Bergedorfer Gehölz",
+          "period": "1848",
+          "statement": "Das 1848 errichtete Forsthaus liegt am Rand des Bergedorfer Gehölzes im Villenviertel. Die Planbegründung weist das überlieferte Gebäude dem Flurstück 3793 zu. Das zweigeschossige Haus hatte zum Zeitpunkt der Bestandsaufnahme ein ausgebautes Dachgeschoss sowie einen Wintergarten mit Terrasse. Wann die ursprüngliche Forsthausnutzung endete und der Beherbergungsbetrieb begann, bleibt offen.",
+          "sources": [
+            "a50-plan116"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Hotel und Restaurant der Familie Fraass",
+          "period": "2003 und Planung im Jahr 2017",
+          "statement": "Das DEHOGA-Verzeichnis führt Stefan Fraass als Inhaber. Es beschreibt 17 Gästezimmer, norddeutsche Küche und Angebote für Familienfeiern. Die amtliche Planbegründung zählt 17 Übernachtungszimmer und rund 100 Sitzplätze. Die Lage am Gehölz machte den Familienbetrieb auch für Tagesausflüge attraktiv. Das VCH-Magazin bestätigt den Betrieb durch die Eltern des späteren Küchenchefs Max Fraaß.",
+          "sources": [
+            "a50-dehoga",
+            "a50-plan116",
+            "a50-vch",
+            "a50-projekt"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Betriebsende und Umbau zu Wohnungen",
+          "period": "Änderungsbescheid veröffentlicht 2021",
+          "statement": "Die Betreiberfamilie stellte den Hotel- und Restaurantbetrieb ein. Das überlieferte Schließungsjahr 2019 ließ sich in den geprüften Unterlagen nicht unabhängig bestätigen. Das Bezirksamt dokumentiert das Genehmigungsverfahren für den Umbau zu sechs Wohnungen. Der Projektträger berichtet über den vollzogenen Umbau des erhaltenen Gebäudes.",
+          "sources": [
+            "a50-umbau",
+            "a50-projekt"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Das Haus verband Übernachtungen, Ausflugsgastronomie und Familienfeiern am Gehölz.",
+      "transition": "Auf die gastronomische Nutzung folgte der Umbau zu Wohnungen.",
+      "currentUse": "Das Gebäude ist erhalten und wird nach der Projektdokumentation zum Wohnen genutzt.",
+      "images": [],
+      "sources": [
+        "a50-plan116",
+        "a50-dehoga",
+        "a50-vch",
+        "a50-projekt",
+        "a50-umbau"
+      ],
+      "openQuestions": [
+        "Wann begannen Hotel und Restaurant und an welchem Datum endeten die beiden Betriebe?",
+        "Welche Einzelheiten zur ursprünglichen Forsthausnutzung lassen sich aus Forst- oder Bauakten erschließen?"
+      ],
+      "related": [],
+      "checked": "2026-12-06",
+      "reportRefs": []
+    },
+    {
+      "id": "bergedorfer-hoehe",
+      "number": "167",
+      "name": "Bergedorfer Höhe",
+      "aliases": [],
+      "address": "Reinbeker Weg 59, 21029 Hamburg-Bergedorf",
+      "district": "Bergedorf",
+      "kind": "Hotel und Restaurant",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Historisches Gasthaus an der Von-Anckeln-Straße",
+          "period": "Um 1870 beziehungsweise vor 1875",
+          "statement": "Das Gasthaus steht an der Ecke Reinbeker Weg und Von-Anckeln-Straße. Die aktuelle Denkmalliste datiert es auf 1870. Das ältere Verzeichnis nennt als zeitliche Einordnung vor 1875. Beide Angaben bleiben im Artikel nachvollziehbar.",
+          "sources": [
+            "a50-denkmal-alt",
+            "a50-denkmal"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Hotel, Restaurant und Tourismusarbeit",
+          "period": "2003 bis mindestens April 2019",
+          "statement": "Das DEHOGA-Verzeichnis nennt Sylvia Bartels, elf Hotelzimmer, 30 Restaurantplätze, ein warmes Buffet und eine Sommerterrasse. 2012 wurde Sylvia Bartels-Strangmann als Leiterin der Arbeitsgemeinschaft Bergedorf-Tourismus bestätigt. Der Bericht nennt auch die Zusammenarbeit beim Messestand zur 850-Jahrfeier Bergedorfs. Ein Ruderverein dokumentiert Übernachtungen im April 2019 und nennt Sylvia Bartels-Strangmann und Jürgen Strangmann als Betreiber des Familienhotels.",
+          "sources": [
+            "a50-dehoga",
+            "a50-tourismus",
+            "a50-ruder"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Spätes Betriebsende und heutiger Kenntnisstand",
+          "period": "Nach dem belegten Betrieb im April 2019",
+          "statement": "Das überlieferte Schließungsdatum 31. Dezember 2019 ließ sich mit den geprüften Quellen nicht bestätigen. Die Denkmalliste dokumentiert den Bau als historisches Gasthaus. Daraus geht die heutige tatsächliche Nutzung nicht hervor.",
+          "sources": [
+            "a50-ruder",
+            "a50-denkmal"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Das kleine Hotel diente unter anderem auswärtigen Sportgästen. Die Betreiberin wirkte zugleich an der touristischen Vermarktung Bergedorfs und der Vier- und Marschlande mit.",
+      "transition": "Der Hotelbetrieb ist im April 2019 belegt. Ein belastbarer Nachweis des letzten Betriebstags fehlt.",
+      "currentUse": "Das Gebäude steht in der heutigen Denkmalliste. Die aktuelle Nutzung ist offen.",
+      "images": [],
+      "sources": [
+        "a50-denkmal-alt",
+        "a50-denkmal",
+        "a50-dehoga",
+        "a50-tourismus",
+        "a50-ruder"
+      ],
+      "openQuestions": [
+        "Wann endeten Hotel- und Restaurantbetrieb genau?",
+        "Welche Nutzung folgte im historischen Gebäude?"
+      ],
+      "related": [
+        {
+          "id": "boberger-hoehe",
+          "relation": "Eigenständiges, ähnlich benanntes Hotel an der Lohbrügger Landstraße."
+        }
+      ],
+      "checked": "2026-12-06",
+      "reportRefs": []
+    },
+    {
+      "id": "stimmanns-gasthof",
+      "number": "168",
+      "name": "Stimmanns Gasthof",
+      "aliases": [
+        "Stimmans Gasthof",
+        "Stimmann’s Gasthof"
+      ],
+      "address": "Spadenland; historische Spadenland Nr. 47 als Standortbezug, heutige Parzelle offen",
+      "district": "Spadenland",
+      "kind": "Ausflugslokal und Pension",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "unknown",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Ausflugsgasthof und Anlegestelle",
+          "period": "Spätestens 3. Mai 1930",
+          "statement": "Eine Anzeige im Hamburger Echo führt den Betrieb unter der Schreibweise Stimmans Gasthof. Sie wirbt um Ausflügler und Vereine, nennt sonntägliche Unterhaltungs- und Tanzmusik, Fremdenzimmer und Pension für täglich 4,50 Mark sowie eine Anlegestelle für Dampfer und Barkassen. Damit ist der Gasthof als Ziel der Ausflugsschifffahrt und als Treffpunkt am Elbufer belegt.",
+          "sources": [
+            "a50-echo1930"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Historischer Adresshinweis Nr. 47",
+          "period": "Historisches Wahlstellenverzeichnis und Januar 1936",
+          "statement": "Ein Hamburger Wahlstellenverzeichnis nennt für den zweiten Wahlgang die Wahlstelle bei Stimmann unter Spadenland Nr. 47. Eine Anzeige von 1936 nennt denselben Namen und dieselbe historische Nummer. Der Namens- und Ortsbezug ist ein konkreter Ausgangspunkt. Die Gleichsetzung mit einer heutigen Hausnummer, die Lage des Gasthausgrundstücks und die genaue Lage des Anlegers bleiben offen.",
+          "sources": [
+            "a50-wahl",
+            "a50-stimmann1936"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Deichverlegung und Abbruch",
+          "period": "Maßnahmen um 1999/2000; Abrissjahr offen",
+          "statement": "Das Hamburger Stadtteilporträt nennt den Gasthof unter den Häusern, die bei der Deichverlegung abgebrochen wurden. Die Rückverlegung der Deichlinie gab der Spadenländer Spitze wieder Raum als Elbauenlandschaft. Sie gehört heute zum Naturschutzgebiet Auenlandschaft Norderelbe. Das Porträt datiert das konkrete Abrissdatum des Gasthofs nicht.",
+          "sources": [
+            "a50-spadenland"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Der Betrieb bot Vereinen und Ausflüglern einen Treffpunkt mit Musik, Übernachtung und Anschluss an die Elbschifffahrt.",
+      "transition": "Das Haus wurde im Zusammenhang mit der Deichverlegung abgebrochen.",
+      "currentUse": "Der historische Gasthof ist abgerissen. Die genaue Parzelle ist noch offen.",
+      "images": [],
+      "sources": [
+        "a50-echo1930",
+        "a50-wahl",
+        "a50-stimmann1936",
+        "a50-spadenland"
+      ],
+      "openQuestions": [
+        "Wo lagen das Grundstück und die Anlegestelle auf der alten Deichlinie?",
+        "Wann eröffneten Gaststätte und Pension, und wann genau wurde das Haus abgerissen?"
+      ],
+      "related": [],
+      "checked": "2026-12-06",
+      "reportRefs": []
+    },
+    {
+      "id": "zum-goldenen-kringel",
+      "number": "169",
+      "name": "Zum Goldenen Kringel",
+      "aliases": [
+        "Goldener Kringel",
+        "Marschländer Elblounge"
+      ],
+      "address": "Spadenländer Elbdeich 40, 21037 Hamburg-Spadenland",
+      "district": "Spadenland",
+      "kind": "Ausflugslokal und Restaurant",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Ausflugslokal mit Blick auf die Norderelbe",
+          "period": "Vor der Übernahme im November 2017",
+          "statement": "Das Hamburger Stadtteilporträt führt den Namen auf eine ehemalige Bäckerei gegenüber zurück. Dort war am Haus ein goldener Kringel zu sehen. Die Gaststätte am Deich bot durch ihre Glasfront Aussicht auf die Norderelbe. Der Recherchehinweis auf einen Betrieb bereits 1935 ließ sich anhand der gefundenen Originalquellen nicht bestätigen. Die frühere Betreiberfolge bleibt offen.",
+          "sources": [
+            "a50-spadenland"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Gesellschaft und Geschäftsanschrift",
+          "period": "Registereintrag ab 2012",
+          "statement": "Die Wiedergabe des Handelsregisters führt die Restaurant Zum goldenen Kringel GmbH unter HRB 125220. Daniela Hoheisel ist dort ab November 2012 als Geschäftsführerin eingetragen. Als Geschäftsanschrift ist Spadenländer Elbdeich 41 verzeichnet. Der belegte Standort des Restaurants und seiner gastronomischen Nachfolge liegt an der Nr. 40. Aus der Geschäftsanschrift folgt daher kein zweiter Gaststättenstandort.",
+          "sources": [
+            "a50-kringel-register"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Übernahme und Umbau",
+          "period": "November 2017 bis Frühjahr 2018",
+          "statement": "Nach eigener Darstellung übernahm Familie Meyer im November 2017 den ehemaligen Goldenen Kringel. Die Räume wurden über mehrere Monate entkernt und neu ausgebaut. Die Lage am Spadenländer Elbdeich 40 ist beim Nachfolgebetrieb dokumentiert.",
+          "sources": [
+            "a50-elblounge"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Gastronomischer Nachfolgebetrieb",
+          "period": "10. Mai 2018",
+          "statement": "Das Regionalmagazin kündigte die Eröffnung der Marschländer Elblounge unter Arne Meyer für den 10. Mai 2018 an. Die Betreiberseite bestätigt den neuen Betrieb am selben Standort. Zur Nutzung gehören Gastronomie, Terrasse sowie Familienfeiern und Veranstaltungen.",
+          "sources": [
+            "a50-elblounge2018",
+            "a50-elblounge"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Die Gaststätte war ein Ausflugsziel am Elbdeich. Die Aussicht auf die Norderelbe prägt auch das Angebot des Nachfolgebetriebs.",
+      "transition": "Der Umbau ab November 2017 führte zum Nachfolgebetrieb Marschländer Elblounge.",
+      "currentUse": "Die Anschrift wird in der Betreiberinformation für die Marschländer Elblounge geführt.",
+      "images": [],
+      "sources": [
+        "a50-spadenland",
+        "a50-elblounge",
+        "a50-elblounge2018",
+        "a50-kringel-register"
+      ],
+      "openQuestions": [
+        "Wann wurde der Goldene Kringel eröffnet, und welche Betreiberphasen sind vor oder neben der registrierten Gesellschaft nachweisbar?",
+        "Gibt es einen datierten Originalbeleg für den Recherchehinweis von 1935?"
+      ],
+      "related": [],
+      "checked": "2026-12-06",
+      "reportRefs": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "a50-dehoga",
+      "publisher": "DEHOGA / digitalisierte Verzeichnisabschrift",
+      "title": "Gastliches in Bergedorf",
+      "url": "https://doczz.net/doc/6069106/gastliches-in-bergedorf",
+      "locator": "Einträge Forsthaus Bergedorf und Bergedorfer Höhe, Branchenverzeichnis 2003",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-plan116",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Begründung zum Bebauungsplan Bergedorf 116",
+      "url": "https://archiv.transparenz.hamburg.de/hmbtgarchive/HMDK/bergedorf116_25466_snap_1.PDF#page=10",
+      "locator": "Reinbeker Weg 77, Flurstück 3793",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-umbau",
+      "publisher": "Bezirksamt Bergedorf",
+      "title": "Umbau Forsthaus Bergedorf zu sechs Wohnungen",
+      "url": "https://suche.transparenz.hamburg.de/dataset/umbau-forsthaus-bergedorf-zu-6-wohnungen3",
+      "locator": "Änderungsbescheid, veröffentlicht am 27. Juli 2021",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-projekt",
+      "publisher": "Scholz Grundbesitz",
+      "title": "Das Forsthaus",
+      "url": "https://www.scholz-grundbesitz.com/forsthaus",
+      "locator": "Dokumentation des Wohnungsumbaus und Rückblick auf den Familienbetrieb",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-vch",
+      "publisher": "Verband Christlicher Hoteliers",
+      "title": "VCH-Magazin 01/2020",
+      "url": "https://magazin.vch.de/01-2020/vch_01_2020_epaper_2.pdf#page=21",
+      "locator": "Porträt über Max Fraaß und den Familienbetrieb",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-denkmal-alt",
+      "publisher": "Denkmalschutzamt Hamburg",
+      "title": "Historisches Denkmalverzeichnis Bergedorf",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2009/2589/pdf/denkmalverzeichnis_bergedorf.pdf#page=35",
+      "locator": "Reinbeker Weg 59, Gasthaus vor 1875",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-denkmal",
+      "publisher": "Denkmalschutzamt Hamburg",
+      "title": "Denkmalliste Bergedorf",
+      "url": "https://www.hamburg.de/resource/blob/104684/2cd45477b7d7970ece55a401fd400735/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=136",
+      "locator": "Objekt 27795, Reinbeker Weg 59, Gasthaus, Datierung 1870",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-tourismus",
+      "publisher": "vierlaender.de",
+      "title": "Bergedorf-Tourismus behält bewährte Chefin",
+      "url": "https://vierlaender.de/archives/275-Bergedorf-Tourismus-behaelt-bewaehrte-Chefin.html",
+      "locator": "Bericht vom 13. Juni 2012",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-ruder",
+      "publisher": "Potsdamer Ruder-Club Germania",
+      "title": "Vereinszeitschrift des Potsdamer Ruder-Clubs Germania, 2019/2",
+      "url": "https://prcg.de/wp-content/uploads/ZeitschriftPRCG_2019_02-1.pdf#page=25",
+      "locator": "Übernachtung in der Bergedorfer Höhe im April 2019",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-spadenland",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Spadenland – Stadtteilporträt",
+      "url": "https://www.hamburg.de/leben-in-hamburg/bezirke-hamburg/stadtteile-bezirk-bergedorf/spadenland-371988",
+      "locator": "Abschnitt Weiter Blick: Ausflugslokale, Deichverlegung und Spadenländer Spitze",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-echo1930",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Hamburger Echo vom 3. Mai 1930, Ausgabe 121",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1754726119_19300503/PDF/PPN1754726119_19300503.pdf#page=21",
+      "locator": "Ausflugsanzeigen: Stimmans Gasthof in Spadenland",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-wahl",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Die Einteilung des hamburgischen Staates in Wahlbezirke",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN728604477_0028/PDF/00000042.pdf",
+      "locator": "Seite 42, Landgemeinde Spadenland: Wahlstelle bei Stimmann, Nr. 47",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-stimmann1936",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Bergedorfer Zeitung vom 25. Januar 1936",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19360125.pdf#page=13",
+      "locator": "Anzeige mit Stimmann und Spadenland 47",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-elblounge",
+      "publisher": "Wein- & Friesenstube / Familie Meyer",
+      "title": "Die Marschländer Elblounge – Geschichte des Betriebs",
+      "url": "https://friesenstube.hamburg/elblounge/",
+      "locator": "Übernahme im November 2017, Umbau und Anschrift",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-elblounge2018",
+      "publisher": "Vier- & Marschlande Regionalmagazin",
+      "title": "Eröffnung der Marschländer Elblounge am 10. Mai",
+      "url": "https://vum-magazin.de/2018/04/30/eroeffnung_elblounge/",
+      "locator": "Artikel vom 30. April 2018 mit Eröffnungstermin und Betreiber Arne Meyer",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Beleg für die im Einzelartikel bezeichnete Aussage.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a50-kringel-register",
+      "publisher": "Registercheck / Wiedergabe öffentlicher Registerangaben",
+      "title": "Restaurant Zum goldenen Kringel GmbH, Amtsgericht Hamburg HRB 125220",
+      "url": "https://www.registercheck.de/companies/restaurant-zum-goldenen-kringel-gmbh",
+      "locator": "Geschäftsanschrift, Geschäftsführung und Registerstand",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Sekundäre Registerwiedergabe. Geschäftsanschrift ist vom belegten Restaurantstandort zu unterscheiden.",
+      "imageRights": "Aus dem Verweis folgt keine Bildfreigabe."
+    }
+  ]
+}

@@ -12,7 +12,7 @@ try{
   await page.route('https://tiles.openfreemap.org/**',route=>route.abort());
   await page.goto(base+'#einsamkeit/stadtteile/t10-6?ansicht=karte&ort=bla-bla');
   const shell=page.locator('.historic-map-shell');
-  await expect(shell.getByText('165 historische Ortsdatensätze insgesamt')).toBeVisible();
+  await expect(shell.getByText('169 historische Ortsdatensätze insgesamt')).toBeVisible();
   const load=shell.getByRole('button',{name:'Historische Karte laden'});
   await load.click();
   await page.getByRole('button',{name:'Ablehnen',exact:true}).click();

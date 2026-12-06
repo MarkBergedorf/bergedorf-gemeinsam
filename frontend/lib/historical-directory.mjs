@@ -14,7 +14,7 @@ const knownStreetNames=[
  'Binnenfeldredder','Ladenbeker Furtweg','Chrysanderstraße','Sander Straße','Köhnckeweg','Wiebekingweg',
  'Leuschnerstraße','Stuhlrohrstraße','Kurt-A.-Körber-Chaussee','Krusestraße','Ernst-Mantius-Straße',
  'Arnoldistieg','Am Bahnhof','Hinterm Graben','Am Brink','Weberade','Kirchwerder Landweg','Kirchwerder Elbdeich',
- 'Grandkoppel','Höperfeld','Höperstieg','Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
+ 'Grandkoppel','Höperfeld','Höperstieg','Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Spadenländer Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
  'Boberger Furtweg','Serrahn','Frascatiplatz','Reetwerder','Holtenklinker Straße','Lohbrügger Markt'
 ].sort((a,b)=>b.length-a.length);
 const addressConflict=/widersprüch|umstritten|abweichend|unvereinbar|oder\s+(?:heute|laut|die|dem)|(?:zwischen|gegenüber)\s+.*\s+oder\s+/i;
