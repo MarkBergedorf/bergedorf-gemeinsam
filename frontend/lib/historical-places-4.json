@@ -781,21 +781,23 @@
       {
         "name": "Die 13 / Billard-Treff 13",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Zeitungsartikel 2013 über Schließung nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis. Mathias Kähler bestätigt ergänzend aus Erinnerung die Lage im Köhnckeweg; Hausnummer und Betriebsdetails stützt der Branchenflyer 2003.",
+        "statement": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Die Überschrift des Hamburger Abendblatts vom 20. April 2013 nennt 38 Jahre Betriebsdauer. Der Volltext war laut Quellenregister nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis. Mathias Kähler bestätigt ergänzend aus Erinnerung die Lage im Köhnckeweg; Hausnummer und Betriebsdetails stützt der Branchenflyer 2003.",
         "status": "teilweise_belegt",
         "sources": [
           "dehoga2003",
-          "zeitzeuge-mathias-kaehler-auftrag41"
+          "zeitzeuge-mathias-kaehler-auftrag41",
+        "abendblatt13"
         ]
       }
     ],
-    "socialFunction": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Zeitungsartikel 2013 über Schließung nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis.",
+    "socialFunction": "DEHOGA-Branchenflyer 2003 nennt Lohbrügger Stuben Die 13 am Köhnckeweg 13 und bewirbt Tanz, Familienfeiern, Chor, Dart/Billard. Die Überschrift des Hamburger Abendblatts vom 20. April 2013 nennt 38 Jahre Betriebsdauer. Der Volltext war laut Quellenregister nicht vollständig abrufbar; 30. April 2013 bleibt berichtetes, nicht unabhängig vollständig geprüftes Datum. Frühere Abrisspläne sind kein Abbruchnachweis.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],
     "sources": [
       "dehoga2003",
-      "zeitzeuge-mathias-kaehler-auftrag41"
+      "zeitzeuge-mathias-kaehler-auftrag41",
+      "abendblatt13"
     ],
     "openQuestions": [
       "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
