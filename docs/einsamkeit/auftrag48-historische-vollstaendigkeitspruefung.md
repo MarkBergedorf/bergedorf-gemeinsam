@@ -32,9 +32,13 @@
 | 26 | Nr. 077 und 076 Klein Kleckersdorf und Klatsch | Getrennte Datensätze erhalten. Namens- und Standortbeziehungen gegen Einzelbelege prüfen. |
 | 27 | Nr. 092 Luitbräu | Auswertung der Werbung vom 23. August 1989, historische Adresse Serrahnstraße 3–5 und Bezug zu Prinz Luitpold von Bayern am Original prüfen. |
 | 28 | Nr. 083 Kogge / Hiev-In | Einsatznachweis Serrahnstraße 2, Listenangabe Nr. 9, Liegeplatz, Bauform und Namensbeziehung getrennt prüfen. Der Novemberbericht § 3.12 nennt 2002 als erinnerte Untergangsangabe. Diese ist vom im Auftrag genannten Feuerwehreinsatz im Februar 2004 zu unterscheiden. |
-| 29 | Nr. 127 Time | Der Novemberbericht § 3.25 nennt Mendelstraße 26 ohne Suffix. Historische Listenabbildung B002 für die abweichende Angabe 26g erneut lesen. Bisherige Betreiber- und Nutzungserinnerungen erhalten. |
+| 29 | Nr. 127 Time | Der Novemberbericht § 3.25 nennt Mendelstraße 26 ohne Suffix. Die Sichtprüfung von B002 bestätigt 26g, siehe unten. Bisherige Betreiber- und Nutzungserinnerungen erhalten. |
 | 30 | Nr. 027 Dow Jones | Vorhandene Darstellung zum börsenähnlichen Preissystem und Standort erhalten. Kurze Betriebsdauer als überlieferten Hinweis anhand der Novemberunterlagen nachverfolgen. |
 | 31 | Nr. 026 Die 13 | In der Arbeitsfassung ist die vorhandene Registerquelle `abendblatt13` wieder mit Artikel und Nutzungsphase verknüpft. 38 Jahre sind die Angabe der Artikelüberschrift. Der Volltext und ein genaues Schließdatum bleiben ungeprüft. |
+
+## Sichtprüfung der historischen Bildquelle B002
+
+Die bereits veröffentlichte Abbildung B002 wurde im Vollbild ausgewertet. Unter „Disco“ sind **Time, Mendelstr. 26g** und **Kogge, Serrahnstr. 9** auf derselben Seite lesbar. Damit ist das bei Time im Novemberbericht fehlende Suffix in der sichtbaren Bildquelle bestätigt. Bei der Kogge belegt die Liste die Adressangabe, ohne einen Liegeplatz oder die Adresse des Feuerwehreinsatzes festzulegen. Auf der anderen Seite der Abbildung stehen **La Casa, Neuer Weg 19** und **Gewerkschaftshaus, Am Pool 41**. Diese Zeilen belegen die Adressangaben der Liste. Für La Casa bleiben Postanschrift, Eingang und Nutzung je nach Zeitraum gesondert abzugleichen. Die historische Zuordnung Am Pool 11 zu 41 benötigt einen eigenen Beleg. Die Eintragung in die öffentlichen Artikel bleibt Teil der redaktionellen Bearbeitung. [Bildquelle B002](https://markbergedorf.github.io/bergedorf-gemeinsam/assets/historical/b002-smartphonefoto-zweier-gedruckter-seiten-eines-gaststatten-und-freizeitverzeichnisses.jpg)
 
 ## Benötigte Originalunterlagen und Rechte
 
