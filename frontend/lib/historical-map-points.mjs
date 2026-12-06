@@ -1,0 +1,18 @@
+import legacyPoints from './historical-map-points-1.json' with {type:'json'};
+import additions from './historical-map-auftrag49.json' with {type:'json'};
+
+// The modern location of Mendelstraße 26g replaces the previous general house reference.
+export const historicalLocationPoints = [
+  ...legacyPoints.filter(point => point.id !== 'time').map(point =>
+    point.landmark || point.precision ? point : {...point, precision:'address'}),
+  ...additions,
+];
+const byPlace = new Map();
+for (const point of historicalLocationPoints) {
+  if (point.landmark) continue;
+  const points = byPlace.get(point.id) ?? [];
+  points.push(point);
+  byPlace.set(point.id, points);
+}
+
+export const historicalMapPointsFor = id => byPlace.get(id) ?? [];

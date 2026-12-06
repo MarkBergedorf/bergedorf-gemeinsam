@@ -73,3 +73,6 @@
 .loneliness-page .historic-locator-cluster{background:#fff!important;font-size:14px!important}
 .loneliness-page .historic-map-shell .historic-map-base-note{background:#edf2ed;border-left-color:#3c5441}
 @media(max-width:640px){.loneliness-page .historic-directory-heading{display:block}.loneliness-page .historic-directory-heading>a{margin-top:.7rem}.loneliness-page .historic-numbered-list{padding-left:2.5rem}.loneliness-page .historic-index-card{padding:.8rem}.loneliness-page .historic-location-legend ul{grid-template-columns:1fr}}
+
+.loneliness-page .historic-locator-approximate{background:#a94a0f;color:#fff}
+.loneliness-page .historic-locator-conflicting{background:#a51616;color:#fff}

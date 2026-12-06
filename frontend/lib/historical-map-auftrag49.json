@@ -1,0 +1,419 @@
+[
+  {
+    "id": "rastro",
+    "lat": 53.4914611,
+    "lon": 10.2077894,
+    "basis": "Zeitungsbeleg und Bild B057. Überliefert ist die Doppelanschrift 45/47. Amtlicher heutiger Adressbezug Alte Holstenstraße 45, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BA1240%3B45",
+    "referenceAddress": "Alte Holstenstraße 45, 21031 Hamburg"
+  },
+  {
+    "id": "rastro",
+    "lat": 53.4913681,
+    "lon": 10.2078039,
+    "basis": "Zweiter Adresspunkt der dokumentierten Doppelanschrift 45/47. Amtlicher heutiger Adressbezug Alte Holstenstraße 47, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BA1240%3B47",
+    "referenceAddress": "Alte Holstenstraße 47, 21031 Hamburg"
+  },
+  {
+    "id": "belami",
+    "lat": 53.4847134,
+    "lon": 10.2186859,
+    "basis": "Im Bericht zur Geschichte des Hauses genannte Anschrift. Amtlicher heutiger Adressbezug Holtenklinker Straße 26, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BH5950%3B26",
+    "referenceAddress": "Holtenklinker Straße 26, 21029 Hamburg"
+  },
+  {
+    "id": "holsteneck",
+    "lat": 53.4899195,
+    "lon": 10.2079511,
+    "basis": "Historische Verzeichnisangabe Am Bahnhof 18. Amtlicher heutiger Adressbezug Am Bahnhof 18, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B18",
+    "referenceAddress": "Am Bahnhof 18, 21029 Hamburg"
+  },
+  {
+    "id": "hanne-beck",
+    "lat": 53.4848337,
+    "lon": 10.2184604,
+    "basis": "Anschrift in B002. Amtlicher heutiger Adressbezug Holtenklinker Straße 22, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BH5950%3B22",
+    "referenceAddress": "Holtenklinker Straße 22, 21029 Hamburg"
+  },
+  {
+    "id": "exclusiv",
+    "lat": 53.5087012,
+    "lon": 10.1846686,
+    "basis": "Anschrift in B002. Amtlicher heutiger Adressbezug Weberade 21, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BW0960%3B21",
+    "referenceAddress": "Weberade 21, 21031 Hamburg"
+  },
+  {
+    "id": "luitbraeu",
+    "lat": 53.4889333,
+    "lon": 10.2083326,
+    "basis": "Erhaltene Adresse Nr. 3 innerhalb der historischen Werbeadresse 3–5. Heutiger Bezug für Nr. 5 nicht separat bestätigt. Amtlicher heutiger Adressbezug Serrahnstraße 3, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BS4090%3B3",
+    "referenceAddress": "Serrahnstraße 3, 21029 Hamburg"
+  },
+  {
+    "id": "mendel-stube",
+    "lat": 53.5088148,
+    "lon": 10.1859988,
+    "basis": "Anschrift mit Suffix in B002. Amtlicher heutiger Adressbezug Mendelstraße 26a, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BM1490%3B26%3Ba",
+    "referenceAddress": "Mendelstraße 26a, 21031 Hamburg"
+  },
+  {
+    "id": "gewerkschaftshaus",
+    "lat": 53.4864917,
+    "lon": 10.2105727,
+    "basis": "Historische Nr. 11 laut SUB-Auswertung, heute Nr. 41. B002 nennt das Gewerkschaftshaus unter Nr. 41. Amtlicher heutiger Adressbezug Am Pool 41, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA3110%3B41",
+    "referenceAddress": "Am Pool 41, 21029 Hamburg"
+  },
+  {
+    "id": "stadt-hamburg",
+    "lat": 53.4884953,
+    "lon": 10.2113418,
+    "basis": "Historische Anschrift und heutiger, 1959 leicht versetzter Wiederaufbau. Amtlicher heutiger Adressbezug Sachsentor 2, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BS0090%3B2",
+    "referenceAddress": "Sachsentor 2, 21029 Hamburg"
+  },
+  {
+    "id": "indianapolis-roller-park",
+    "lat": 53.5110294,
+    "lon": 10.1794216,
+    "basis": "Historische Anschrift laut Vereinschronik. Amtlicher heutiger Adressbezug Osterrade 53, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BO1800%3B53",
+    "referenceAddress": "Osterrade 53, 21031 Hamburg"
+  },
+  {
+    "id": "zur-alten-post",
+    "lat": 53.489659,
+    "lon": 10.208729,
+    "basis": "SUB-Darstellung ordnet die historische Kampstraße dieser heutigen Anschrift zu. Amtlicher heutiger Adressbezug Weidenbaumsweg 3, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW1310%3B3",
+    "referenceAddress": "Weidenbaumsweg 3, 21029 Hamburg"
+  },
+  {
+    "id": "rieges-gasthof",
+    "lat": 53.4764282,
+    "lon": 10.0843258,
+    "basis": "Historischer Gasthof laut Ochsenwerder Ortsübersicht. Amtlicher heutiger Adressbezug Ochsenwerder Kirchendeich 1, 21037 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B07%3B608%3B0608%3BO0160%3B1",
+    "referenceAddress": "Ochsenwerder Kirchendeich 1, 21037 Hamburg"
+  },
+  {
+    "id": "eckermann",
+    "lat": 53.4948247,
+    "lon": 10.2044681,
+    "basis": "Wahllokalverzeichnis 1954 nennt Eckermann am Höperfeld 10. Amtlicher heutiger Adressbezug Höperfeld 10, 21033 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BH5070%3B10",
+    "referenceAddress": "Höperfeld 10, 21033 Hamburg"
+  },
+  {
+    "id": "suhrhof13",
+    "lat": 53.4893984,
+    "lon": 10.2078794,
+    "basis": "In B002 dokumentiert. Amtlicher heutiger Adressbezug Weidenbaumsweg 13, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW1310%3B13",
+    "referenceAddress": "Weidenbaumsweg 13, 21029 Hamburg"
+  },
+  {
+    "id": "kogge",
+    "lat": 53.4888054,
+    "lon": 10.2081612,
+    "basis": "Historische Verzeichnisanschrift in B002. Der erhaltene Punkt bei Nr. 2 bezeichnet die Feuerwehr-Einsatzanschrift. Beide Adressen belegen keinen Liegeplatz. Amtlicher heutiger Adressbezug Serrahnstraße 9, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BS4090%3B9",
+    "referenceAddress": "Serrahnstraße 9, 21029 Hamburg"
+  },
+  {
+    "id": "time",
+    "lat": 53.508811,
+    "lon": 10.1866136,
+    "basis": "B002 nennt ausdrücklich 26g. Die ältere OSM-Markierung bei Haus Nr. 26 wird auf diesen präziseren aktuellen Adressbezug gesetzt. Amtlicher heutiger Adressbezug Mendelstraße 26g, 21031 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BM1490%3B26%3Bg",
+    "referenceAddress": "Mendelstraße 26g, 21031 Hamburg"
+  },
+  {
+    "id": "napoli-sachsentor",
+    "lat": 53.4879842,
+    "lon": 10.2129999,
+    "basis": "Teil des dokumentierten Gebäudekomplexes 29/31. Zuordnung zum Eingang oder zur exakten Ladenhälfte offen. Amtlicher heutiger Adressbezug Sachsentor 29, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BS0090%3B29",
+    "referenceAddress": "Sachsentor 29, 21029 Hamburg"
+  },
+  {
+    "id": "napoli-sachsentor",
+    "lat": 53.4879586,
+    "lon": 10.2131729,
+    "basis": "Zweiter Bezug des Gebäudekomplexes 29/31. Historische Ladenhälfte offen. Amtlicher heutiger Adressbezug Sachsentor 31, 21029 Hamburg.",
+    "precision": "address",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BS0090%3B31",
+    "referenceAddress": "Sachsentor 31, 21029 Hamburg"
+  },
+  {
+    "id": "la-casa",
+    "lat": 53.4859618,
+    "lon": 10.2134038,
+    "basis": "B002 nennt Nr. 19; erinnertes Neuer Weg 2 und Eingangsecke bleiben offen. Kein heutiger eindeutiger amtlicher Punkt Nr. 2 im Abgleich. Amtlicher heutiger Adressbezug Neuer Weg 19, 21029 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BN0660%3B19",
+    "referenceAddress": "Neuer Weg 19, 21029 Hamburg"
+  },
+  {
+    "id": "bla-bla",
+    "lat": 53.48492,
+    "lon": 10.218289,
+    "basis": "Abweichende Hausnummer einer Kartenquelle laut Arbeitsauftrag 48. Amtlicher heutiger Adressbezug Holtenklinker Straße 20, 21029 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BH5950%3B20",
+    "referenceAddress": "Holtenklinker Straße 20, 21029 Hamburg"
+  },
+  {
+    "id": "bla-bla",
+    "lat": 53.4848337,
+    "lon": 10.2184604,
+    "basis": "Adresse im Gastronomieverzeichnis; B002 nennt an Nr. 22 die Hanne-Beck-Stube. Eine Nachfolge bleibt offen. Amtlicher heutiger Adressbezug Holtenklinker Straße 22, 21029 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BH5950%3B22",
+    "referenceAddress": "Holtenklinker Straße 22, 21029 Hamburg"
+  },
+  {
+    "id": "zum-ortkathen",
+    "lat": 53.4498068,
+    "lon": 10.0938918,
+    "basis": "Abweichende Adresse im Gastronomieverzeichnis. Historische Ortsübersicht nennt 145; dafür kein heutiges eindeutiges amtliches Adressobjekt im Abgleich. Amtlicher heutiger Adressbezug Ochsenwerder Elbdeich 161, 21037 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B07%3B608%3B0608%3BO0150%3B161",
+    "referenceAddress": "Ochsenwerder Elbdeich 161, 21037 Hamburg"
+  },
+  {
+    "id": "eichen",
+    "lat": 53.4851095,
+    "lon": 10.2208871,
+    "basis": "B002 nennt August-Bebel-Straße 20. Historische Anzeige nennt dagegen Ecke Bergstraße/Gojenbergsweg. Die Zuordnung beider Hinweise ist offen. Amtlicher heutiger Adressbezug August-Bebel-Straße 20, 21029 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B603%3B0603%3BA5150%3B20",
+    "referenceAddress": "August-Bebel-Straße 20, 21029 Hamburg"
+  },
+  {
+    "id": "korfu",
+    "lat": 53.5013095,
+    "lon": 10.1976117,
+    "basis": "B002 nennt Nr. 90. Eine abweichende Zeitzeugenaussage stellt die Zuordnung infrage. Gleichzeitige Zuordnung zum Bacchus ist kein Identitätsbeleg. Amtlicher heutiger Adressbezug Lohbrügger Landstraße 90, 21031 Hamburg.",
+    "precision": "conflicting",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BL2160%3B90",
+    "referenceAddress": "Lohbrügger Landstraße 90, 21031 Hamburg"
+  },
+  {
+    "id": "parlament",
+    "lat": 53.4884106,
+    "lon": 10.2134914,
+    "basis": "Zeitzeugenangabe; historische Räume und Eingang bleiben offen. Amtlicher heutiger Adressbezug Bergedorfer Schloßstraße 15, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BB2530%3B15",
+    "referenceAddress": "Bergedorfer Schloßstraße 15, 21029 Hamburg"
+  },
+  {
+    "id": "parkcafe-napoli",
+    "lat": 53.4882049,
+    "lon": 10.2140609,
+    "basis": "Unbestätigte Rechercheadresse; Betrieb, Phase und frühere Räume am Standort offen. Amtlicher heutiger Adressbezug Bergedorfer Schloßstraße 10, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BB2530%3B10",
+    "referenceAddress": "Bergedorfer Schloßstraße 10, 21029 Hamburg"
+  },
+  {
+    "id": "barcks-weinstuben",
+    "lat": 53.4962852,
+    "lon": 10.2209675,
+    "basis": "Überlieferter Recherchehinweis; historische Raumlage und Verbindung zum Keller nicht abschließend belegt. Amtlicher heutiger Adressbezug Chrysanderstraße 142, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BC0310%3B142",
+    "referenceAddress": "Chrysanderstraße 142, 21029 Hamburg"
+  },
+  {
+    "id": "bremer-hof",
+    "lat": 53.4878514,
+    "lon": 10.2114881,
+    "basis": "Verzeichnisangabe B002; historischer Gebäudebezug offen. Amtlicher heutiger Adressbezug Wiebekingweg 2a, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2240%3B2%3Ba",
+    "referenceAddress": "Wiebekingweg 2a, 21029 Hamburg"
+  },
+  {
+    "id": "bei-alex",
+    "lat": 53.49076,
+    "lon": 10.2092931,
+    "basis": "Rechercheadresse aus Verzeichnisfundstelle; historische Identität nicht bestätigt. Amtlicher heutiger Adressbezug Reetwerder 9, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR0920%3B9",
+    "referenceAddress": "Reetwerder 9, 21029 Hamburg"
+  },
+  {
+    "id": "bierboerse",
+    "lat": 53.4892476,
+    "lon": 10.2098666,
+    "basis": "Erinnerte, ungeprüfte Hausnummer. Amtlicher heutiger Adressbezug Alte Holstenstraße 72, 21029 Hamburg.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1240%3B72",
+    "referenceAddress": "Alte Holstenstraße 72, 21029 Hamburg"
+  },
+  {
+    "id": "sander-dickkopp",
+    "lat": 53.499609,
+    "lon": 10.1920821,
+    "basis": "Historischer und heute erhaltener Wasserturm. Denkmalliste Hamburg Nr. 26245 und heutiger Veranstalter bestätigen Anschrift und Gebäudebezug. Amtlicher heutiger Adressbezug Richard-Linde-Weg 21f, 21033 Hamburg.",
+    "precision": "documented",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B01%3B601%3B0601%3BR1780%3B21%3Bf",
+    "referenceAddress": "Richard-Linde-Weg 21f, 21033 Hamburg",
+    "historicalSource": "https://www.hamburg.de/resource/blob/104684/2cd45477b7d7970ece55a401fd400735/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=138"
+  },
+  {
+    "id": "meta-otto",
+    "lat": 53.4877294,
+    "lon": 10.2116844,
+    "basis": "Erinnertes Kreuzungsumfeld Wiebekingweg/Hinterm Graben. Gemeinsamer Geometrieknoten der OSM-Wege 1076363552 und 508274551. Der Kreis dient nur zur räumlichen Orientierung.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/1076363552",
+    "radius": 35
+  },
+  {
+    "id": "tante-emma-nagel",
+    "lat": 53.4829168,
+    "lon": 10.2221686,
+    "basis": "Erinnerte Ecke Arnoldistieg/Holtenklinker Straße. Gemeinsamer Geometrieknoten der OSM-Wege 37255928 und 152467070. Der Kreis dient nur zur räumlichen Orientierung.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/152467070",
+    "radius": 35
+  },
+  {
+    "id": "stadt-luebeck",
+    "lat": 53.48867,
+    "lon": 10.21092,
+    "basis": "Annäherung an die Einmündung anhand der benachbarten OSM-Straßenabschnitte 527930990 und 446139466. Die historische Parzelle bleibt offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/446139466",
+    "radius": 35
+  },
+  {
+    "id": "eldorado",
+    "lat": 53.48756,
+    "lon": 10.20329,
+    "basis": "Erinnerter Bereich gegenüber Stuhlrohrstraße. Annäherung anhand der OSM-Abschnitte 265305017 und 152462757. Hausnummer und Räume offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/152462757",
+    "radius": 45
+  },
+  {
+    "id": "mulzer-voelkel",
+    "lat": 53.49041,
+    "lon": 10.20847,
+    "basis": "Erinnertes Umfeld Reetwerder/Alte Holstenstraße. Bezug über benachbarte OSM-Abschnitte 35342284 und 154188996; keine historische Gebäudefläche.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/154188996",
+    "radius": 35
+  },
+  {
+    "id": "gaststaette-ebert",
+    "lat": 53.4861959,
+    "lon": 10.21618,
+    "basis": "Die Bergedorfer Chronik nennt die Gaststätte am Mohnhof. Der amtliche Straßenbezugspunkt markiert das Platzumfeld; die historische Hausnummer und Gebäudefläche sind offen.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/strassen/items/M2330",
+    "radius": 50
+  },
+  {
+    "id": "ballerbude-ewald",
+    "lat": 53.4857136,
+    "lon": 10.217487,
+    "basis": "Überlieferter Standortbereich am Brink: Zeitzeugenaussage verbindet Kiosk und Gaststätte als direkte Nachbarn. Der amtliche Punkt dient zur Orientierung im Platzumfeld, ohne eine Hausnummer zu belegen.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/strassen/items/A2040",
+    "radius": 65
+  },
+  {
+    "id": "kulmbacher",
+    "lat": 53.4857136,
+    "lon": 10.217487,
+    "basis": "Überlieferter Standortbereich am Brink: Zeitzeugenaussage verbindet Kiosk und Gaststätte als direkte Nachbarn. Der amtliche Punkt dient zur Orientierung im Platzumfeld, ohne eine Hausnummer zu belegen.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/strassen/items/A2040",
+    "radius": 65
+  },
+  {
+    "id": "sonne",
+    "lat": 53.4897618,
+    "lon": 10.2091661,
+    "basis": "Bergedorfer Chronik nennt Weidenbaumsweg / Alte Holstenstraße. Orientierung im Kreuzungsbereich über den heutigen Referenzpunkt Alte Holstenstraße 62 nahe der Ernst-Mantius-Straße. Daraus folgt keine historische Hausnummer 62.",
+    "precision": "approximate",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1240%3B62",
+    "radius": 55,
+    "historicalSource": "https://bergedorf-chronik.de/1950.html"
+  },
+  {
+    "id": "holsteinischer-hof",
+    "lat": 53.4908644,
+    "lon": 10.2078192,
+    "basis": "Die SUB-Auswertung verortet das Lichtspielhaus im Holsteinischen Hof unmittelbar hinter den damaligen Bahnschranken aus Richtung Bergedorf nach Sande. Der Bezugsbereich orientiert sich an der heutigen Bahnquerung der Alten Holstenstraße. Lage der früheren Parzelle und des Saals offen.",
+    "precision": "approximate",
+    "source": "https://www.openstreetmap.org/way/35342284",
+    "radius": 55,
+    "historicalSource": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=5615"
+  },
+  {
+    "id": "makullas-ballhaus",
+    "lat": 53.49425,
+    "lon": 10.20671,
+    "basis": "Erinnerte Alte Holstenstraße 4 gegenüber dem Haspa-Hochhaus. Die Hausnummer 4 ist heute im Adressbestand nicht eindeutig zuordenbar. Der Bezugsbereich liegt zwischen den amtlichen Adresspunkten Alte Holstenstraße 1 und 2.",
+    "precision": "approximate",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/planen-bauen-wohnen/stadtplanung/projekte/lohbruegger-markt-ueberblick-57786",
+    "radius": 55
+  },
+  {
+    "id": "eisladen-aultz",
+    "lat": 53.49425,
+    "lon": 10.20671,
+    "basis": "Erinnerte Nachbarschaft zu Makullas Ballhaus gegenüber dem Haspa-Hochhaus. Die Lage des Geschäftsraums bleibt offen. Der Bezugsbereich liegt zwischen den amtlichen Adresspunkten Alte Holstenstraße 1 und 2.",
+    "precision": "approximate",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/planen-bauen-wohnen/stadtplanung/projekte/lohbruegger-markt-ueberblick-57786",
+    "radius": 55
+  },
+  {
+    "id": "napoli-lohbruegge",
+    "lat": 53.49425,
+    "lon": 10.20671,
+    "basis": "Erinnertes Umfeld am Haspa-Hochhaus beziehungsweise Ärztezentrum. Der Vermerk belegt keine konkrete ehemalige Eiscafé-Adresse. Der Bezugsbereich liegt zwischen den amtlichen Adresspunkten Alte Holstenstraße 1 und 2.",
+    "precision": "approximate",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/planen-bauen-wohnen/stadtplanung/projekte/lohbruegger-markt-ueberblick-57786",
+    "radius": 55
+  },
+  {
+    "id": "goldener-anker",
+    "lat": 53.48916,
+    "lon": 10.20868,
+    "basis": "Nach der Hausgeschichte lag die Gastwirtschaft im historischen Bereich des Lösch- und Ladekais. Der Punkt zeigt das Hafenumfeld am Serrahn. Historische Hausnummer und Identität mit dem Konzerthaus bleiben offen.",
+    "precision": "approximate",
+    "source": "https://serrahneins.de/das-haus/",
+    "radius": 75
+  }
+]

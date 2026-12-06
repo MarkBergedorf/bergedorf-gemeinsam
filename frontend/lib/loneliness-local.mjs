@@ -1,7 +1,7 @@
 import {places,sources as sourceRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
 import districts from './loneliness-districts-4.json' with {type:'json'};
-import mapPoints from './historical-map-points-1.json' with {type:'json'};
+import {historicalLocationPoints as mapPoints} from './historical-map-points.mjs';
 const sources=Array.isArray(sourceRows)?Object.fromEntries(sourceRows.map(s=>[s.id,s])):sourceRows;
 export {places as historicalPlaces,media as historicalMedia,sources as historicalSources,districts as lonelinessDistricts,mapPoints as historicalMapPoints};
 export const historicalBase='#einsamkeit/stadtteile/t10-6';
