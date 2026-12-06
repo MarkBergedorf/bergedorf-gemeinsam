@@ -549,7 +549,7 @@
 .site-header .topic-nav-slot--open{z-index:20}
 .site-header .topic-nav-slot:nth-child(-n+6) .topic-nav-submenu{left:0;right:auto}
 .site-header .topic-nav-submenu[hidden]{display:none}
-.topic-links{padding-block:.8rem;margin-block:0}
+.topic-links{display:block;padding-block:.8rem;margin-block:0}
 .topic-links summary{font-weight:700;cursor:pointer;padding:.6rem 0}
 .topic-links ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.5rem}
 .topic-links li a{display:flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid #cbd7ce;border-radius:.4rem;background:#fff;color:#214c3b}

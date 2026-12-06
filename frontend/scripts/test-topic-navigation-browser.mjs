@@ -10,15 +10,14 @@ try{
   const page=await browser.newPage({viewport:{width,height:900},hasTouch:width<1000});
   const errors=[];
   page.on('pageerror',error=>errors.push(error.message));
+  if(width===768)await page.addInitScript(()=>Object.defineProperty(navigator,'standalone',{value:true}));
   await page.goto(base);
   if(width===768){
    const manifestLink=await page.locator('link[rel="manifest"]').getAttribute('href');
    const manifest=await page.request.get(new URL(manifestLink,base).href);
    assert.equal(manifest.ok(),true);
    assert.equal((await manifest.json()).display,'standalone');
-   const cdp=await page.context().newCDPSession(page);
-   await cdp.send('Emulation.setEmulatedMedia',{features:[{name:'display-mode',value:'standalone'}]});
-   assert.equal(await page.evaluate(()=>matchMedia('(display-mode: standalone)').matches),true);
+   await expect(page.getByText('Als Web-App geöffnet',{exact:true})).toBeVisible();
   }
 
   const nav=page.getByRole('navigation',{name:'Hauptnavigation'});

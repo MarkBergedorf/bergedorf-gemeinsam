@@ -160,5 +160,5 @@ Die 13 Hauptreiter verwenden ein gemeinsames Untermenü mit insgesamt 90 Einträ
 ## Prüfverfahren
 
 - `pnpm test` und `pnpm build` im Verzeichnis `frontend`.
-- `node scripts/test-topic-navigation-browser.mjs` prüft die Hauptreiter mit Maus, Touch und Tastatur, die Direktadressen und Navigation bei 390, 768 und 1440 Pixeln, den Standalone-Anzeigemodus, den Rentenrechner, die historischen Galerien und alle 51 Mietkapitel.
+- `node scripts/test-topic-navigation-browser.mjs` prüft die Hauptreiter mit Maus, Touch und Tastatur, die Direktadressen und Navigation bei 390, 768 und 1440 Pixeln, den Installationsstatus bei emulierter iOS-Standalone-Umgebung, den Rentenrechner, die historischen Galerien und alle 51 Mietkapitel.
 - `node scripts/test-tourism-browser.mjs` prüft die Kategoriezuordnungen und Kartenfreigabe.
