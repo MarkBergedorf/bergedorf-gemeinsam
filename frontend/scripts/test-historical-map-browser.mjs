@@ -30,6 +30,14 @@ try{
   await shell.getByRole('button',{name:'Karte entladen'}).click();
   await expect(load).toBeVisible();
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),width+' px');
+  await page.goto(base+'#einsamkeit/stadtteile/t10-6?ansicht=karte&ort=bahnhofsklause');
+  await page.reload();
+  await load.click();
+  await page.getByRole('button',{name:'Zustimmen',exact:true}).click();
+  const popup=shell.locator('.leaflet-popup');
+  await expect(popup).toHaveCount(1);
+  await expect(popup.getByText('Nr. 006 · Bahnhofsklause',{exact:true})).toBeVisible();
+  await expect(shell.getByText('Die historische Karte konnte nicht geladen werden. Die nummerierte Ortsliste bleibt verfügbar.',{exact:true})).toHaveCount(0);
   await page.close();
  }
  console.log('Historische Karte, Nummernsuche, Zustimmung und Widerruf · 390/768/1440 px');
