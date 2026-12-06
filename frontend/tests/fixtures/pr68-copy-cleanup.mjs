@@ -1,3 +1,4 @@
+import {withoutTopicNavigation} from './topic-navigation.mjs';
 const directoryCopy='Redaktionell zusammengestellte Profile sind keine bestätigten Selbstdarstellungen oder Kooperationen. Der gemeinsame Recherchebestand wird ergänzt; Vollständigkeit ist noch nicht geprüft.';
 const historyCopy='Die Ortsseiten ergänzen die Artikel um die Geschichte einzelner Orte und Gebiete. Historische Darstellungen und persönliche Erinnerungen bleiben voneinander unterscheidbar. Auch einschneidende und belastende Ereignisse gehören zur belegten Geschichte.';
 const lonelinessIntro='Informationen verstehen, Orientierung finden und Begegnung mitgestalten: Hier entsteht der Themenbereich zu Einsamkeit und Gemeinschaft im Bezirk Bergedorf. Wählen Sie ein Thema oder suchen Sie gezielt nach einem Begriff.';
@@ -6,6 +7,7 @@ const newsCopy='<p className="news-external-note">Alle Medienlinks öffnen nach 
 
 /** Restores only PR #68's six approved copy removals for older byte-preservation comparisons. */
 export function withoutPr68CopyCleanup(file,value){
+ value=withoutTopicNavigation(file,value);
  const wasBuffer=Buffer.isBuffer(value);let source=wasBuffer?value.toString('utf8'):String(value);
  const path=file.replaceAll('\\','/');
  if((path.endsWith('/app/directory.tsx')||path==='app/directory.tsx')&&!source.includes(directoryCopy))source=source.replace("</p>{values.category==='wheelchair-toilets'",`</p><p>${directoryCopy}</p>{values.category==='wheelchair-toilets'`);

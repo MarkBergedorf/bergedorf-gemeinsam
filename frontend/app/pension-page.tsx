@@ -1,3 +1,4 @@
+import {pensionTopics as topics} from '../lib/topic-navigation.mjs';
 import {useEffect, useState, type ReactNode} from 'react';
 import {Bar, BarChart, CartesianGrid, Legend, Line, LineChart, ReferenceLine, ResponsiveContainer, Tooltip, XAxis, YAxis} from 'recharts';
 import {useRoute} from './navigation';
@@ -25,22 +26,6 @@ const sources = {
   bundestag: ['Deutscher Bundestag · Antwort zur einmaligen Vermögensabgabe · 03.12.2026', 'https://www.bundestag.de/presse/hib/kurzmeldungen-1243046'],
 } as const;
 
-const topics = [
-  ['historie', 'Historische Entwicklung seit 1957'],
-  ['leistungen', 'Was sind versicherungsfremde Leistungen?'],
-  ['drv', 'Was sagt die Deutsche Rentenversicherung?'],
-  ['system', 'Wie funktioniert unsere Rentenversicherung?'],
-  ['demografie', 'Babyboomer und demografische Entwicklung'],
-  ['modell', 'Modellrechnung über 1,11 Billionen Euro'],
-  ['rechner', 'Interaktiver Finanzierungsrechner'],
-  ['recht', 'Rechtliche Grundlagen'],
-  ['vermoegen', 'Vermögensverteilung in Deutschland'],
-  ['abgabe', 'Finanzierung durch eine Vermögensabgabe'],
-  ['stellungnahme', 'Persönliche politische Stellungnahme'],
-  ['forderungen', 'Politische Forderungen'],
-  ['quellen', 'Quellen und weiterführende Informationen'],
-] as const;
-
 type Topic = typeof topics[number][0];
 type SourceKey = keyof typeof sources;
 type Point = Record<string, number>;
@@ -55,7 +40,8 @@ function Source({names}: {names: SourceKey[]}) {
     <li key={name}><a href={sources[name][1]}>{sources[name][0]}</a></li>)}</ul>;
 }
 
-function Section({id, children}: {id: Topic; children: ReactNode}) {
+function Section({id, tab, children}: {id: Topic; tab:string; children: ReactNode}) {
+  if(tab!=='gesamt'&&tab!==id)return null;
   return <section className="pension-section" id={'rente-' + id} tabIndex={-1}>
     <h2>{topics.find(topic => topic[0] === id)?.[1]}</h2>{children}
   </section>;
@@ -135,11 +121,11 @@ export function PensionPage() {
       <p>Die ADG addiert nominale Beträge ohne Inflationsbereinigung. Die Tabelle kombiniert Statistik, Berechnungen, Schätzungen und Hochrechnungen. Der Betrag bezeichnet weder vorhandenes Kapital noch eine Kapitalrücklage oder einen gerichtlich festgestellten Zahlungsanspruch gegenüber dem Bund.</p>
       <Source names={['adg', 'adgPdf']}/>
     </header>
-    <nav className="pension-toc" aria-label="Inhaltsverzeichnis"><ol>
+    {(!tab||tab==='gesamt')&&<nav className="pension-toc" aria-label="Inhaltsverzeichnis"><ol>
       {topics.map(([id, title]) => <li key={id}><a href={'#rente/' + id}>{title}</a></li>)}
-    </ol></nav>
+    </ol><a href="#rente/gesamt">Gesamte Ausarbeitung lesen</a></nav>}
 
-    <Section id="historie">
+    <Section tab={tab} id="historie">
       <p className="pension-callout">2023 überschritt die kumulierte ADG-Rechnung erstmals eine Billion Euro. Die Tabelle weist für dieses Jahr 1.021,458 Milliarden Euro aus.</p>
       <p>Die Grafik verwendet alle im PDF veröffentlichten Jahreszeilen. Frühere Zwischenjahre ohne eigene Tabellenzeile erscheinen ohne Einzelwerte. In der Vergleichsgrafik sind Transferleistungen und der ausgewiesene Hinterbliebenenrentenanteil in der Summe der versicherungsfremden Leistungen enthalten.</p>
       <Chart title="Kumulierter Fehlbetrag seit 1957" unit="Mrd. € nominal" points={totals} keys={['Kumulierter Fehlbetrag']}/>
@@ -148,14 +134,14 @@ export function PensionPage() {
         keys={['Rentenausgaben', 'Versicherungsfremde Leistungen', 'Bundesmittel']} bars/>
     </Section>
 
-    <Section id="leistungen">
+    <Section tab={tab} id="leistungen">
       <p>Beiträge begründen Rentenansprüche. Der Gesetzgeber überträgt der Rentenversicherung daneben Aufgaben des sozialen Ausgleichs. Die DRV hält eine Finanzierung gesamtgesellschaftlicher Aufgaben aus Steuern für sachgerecht, weil deren Last von der gesamten Gesellschaft getragen werden soll.</p>
       <p>Zur engen Abgrenzung zählen unter anderem rentenrechtliche Anerkennungen von Kindererziehung einschließlich der durch die Mütterrente verbesserten Anerkennung älterer Geburtsjahrgänge, bestimmte Anrechnungszeiten, sozialpolitisch begründete Leistungen und bestimmte einigungsbedingte Leistungen. Der Grundrentenzuschlag ist eine gesetzliche Aufwertung unter besonderen Voraussetzungen. Bei der Finanzierung sind die jeweils zugeordneten Bundesmittel zu beachten, insbesondere die Beiträge des Bundes für Kindererziehungszeiten.</p>
       <p>Die erweiterte DRV-Abgrenzung erfasst zusätzlich die Höherwertung ostdeutscher Entgelte, den Anteil der Witwen- und Witwerrenten oberhalb des Rentensplittings und die Waisenrenten. Unterschiedliche Leistungsgrenzen und die Zuordnung von Bundesmitteln erklären, warum Berechnungen zu verschiedenen Ergebnissen kommen.</p>
       <Source names={['drv', 'drvFunding', 'drvPosition']}/>
     </Section>
 
-    <Section id="drv">
+    <Section tab={tab} id="drv">
       <Table title="Allgemeine Rentenversicherung 2023 · DRV" headers={['Position', 'Betrag']} rows={[
         ['Rentenausgaben', '325,0 Mrd. €'], ['Nicht beitragsgedeckte Leistungen · eng', '68,2 Mrd. €'],
         ['Zusätzliche Leistungen · erweitert', '55,9 Mrd. €'], ['Nicht beitragsgedeckte Leistungen · erweitert', '124,1 Mrd. €'],
@@ -182,7 +168,7 @@ export function PensionPage() {
       <Source names={['drv', 'drvPosition', 'drvFunding', 'sgb', 'adgPdf']}/>
     </Section>
 
-    <Section id="system">
+    <Section tab={tab} id="system">
       <p>Im Umlageverfahren finanzieren laufende Beiträge von Arbeitnehmern und Arbeitgebern zusammen mit Bundesmitteln die laufenden Rentenzahlungen. Die Nachhaltigkeitsrücklage überbrückt Schwankungen der Einnahmen und Ausgaben. Der Generationenvertrag beschreibt, wie die heute Erwerbstätigen die laufenden Renten finanzieren und dabei eigene Ansprüche für die Zukunft erwerben.</p>
       <Table title="Rentenversicherungsbericht 2026 · Eckwerte" headers={['Kennzahl', 'Wert']} rows={[
         ['Beitragssatz 2027', '18,6 %'], ['Geschätzte Nachhaltigkeitsrücklage Ende 2026', 'rund 31 Mrd. €'],
@@ -193,7 +179,7 @@ export function PensionPage() {
       <Source names={['bmas']}/>
     </Section>
 
-    <Section id="demografie">
+    <Section tab={tab} id="demografie">
       <p>2024 lebten 16,7 Millionen Menschen ab 67 Jahren in Deutschland. Gegen Ende der 2030er-Jahre rechnet Destatis mit mindestens 20,5 Millionen. Die Zahl der 67- bis 79-Jährigen steigt bis 2037 auf rund 14 Millionen und sinkt bis 2050 auf 11 bis 12 Millionen, während die geburtenstarken Jahrgänge in höhere Altersgruppen wechseln.</p>
       <p>Für 2050 ergeben sich 8,5 bis 9,8 Millionen Menschen ab 80 Jahren. Zwischen 2050 und 2060 sinkt ihre Zahl in den Vorausberechnungen durch die Sterblichkeit der geburtenstarken Jahrgänge um bis zu 1,1 Millionen. Danach kann sie wieder steigen. Die zeitweilige Mehrbelastung durch den Übergang der Babyboomer in den Ruhestand ist von der langfristigen Alterung zu unterscheiden.</p>
       <p>Geburtenhäufigkeit, Lebenserwartung und Migration bestimmen die Bevölkerungsstruktur. Erwerbsbeteiligung und Versicherungspflicht bestimmen mit, wie viele Menschen tatsächlich Beiträge zahlen. Altersgruppen zählen Einwohnerinnen und Einwohner. Der Altenquotient setzt die Menschen ab 67 Jahren zu den Menschen von 20 bis 66 Jahren ins Verhältnis.</p>
@@ -210,7 +196,7 @@ export function PensionPage() {
       </ol>
     </Section>
 
-    <Section id="modell">
+    <Section tab={tab} id="modell">
       <p>Die Modellrechnung verteilt den vollständigen ADG-Betrag von {format(pensionCapital, 0)} € gleichmäßig. Sie berücksichtigt weder Verzinsung, Inflation, Verwaltungskosten noch künftige Änderungen der Rentenausgaben.</p>
       <Table title="Mathematische Modellrechnung" headers={['Verteilungszeitraum', 'Jährlich verfügbar']} rows={distributionYears.map(period =>
         period === 20 ? [<strong>20 Jahre</strong>, <strong>{billion(pensionDistribution(period).annual)}</strong>] :
@@ -219,7 +205,7 @@ export function PensionPage() {
       <Source names={['adgPdf', 'drv']}/>
     </Section>
 
-    <Section id="rechner">
+    <Section tab={tab} id="rechner">
       <label htmlFor="pension-period">Verteilungszeitraum</label>{' '}
       <select id="pension-period" value={years} onChange={event => setYears(Number(event.target.value))}>
         {distributionYears.map(period => <option key={period} value={period}>{period} Jahre</option>)}
@@ -232,12 +218,12 @@ export function PensionPage() {
       </dl>
     </Section>
 
-    <Section id="recht">
+    <Section tab={tab} id="recht">
       <p>§ 213 SGB VI regelt den allgemeinen und den zusätzlichen Bundeszuschuss zur allgemeinen Rentenversicherung sowie den Erhöhungsbetrag. Der zusätzliche Zuschuss gilt nicht beitragsgedeckte Leistungen pauschal ab. Die gesetzliche Berechnung der Zuschüsse und die nachträgliche Gegenüberstellung von Leistungen und Zuschüssen verfolgen unterschiedliche Zwecke. Aus § 213 ergibt sich kein unmittelbarer Zahlungsanspruch in Höhe der historischen ADG-Summe. Die Forderung nach einem rückwirkenden Ausgleich ist eine politische Forderung.</p>
       <Source names={['sgb', 'drvFunding']}/>
     </Section>
 
-    <Section id="vermoegen">
+    <Section tab={tab} id="vermoegen">
       <p>Nettovermögen ist der Wert von Immobilien, Finanz- und Betriebsvermögen sowie weiteren erfassten Vermögenswerten abzüglich der Schulden. Die Bundesbank erhebt Haushaltsvermögen, das DIW untersucht auch das individuelle Vermögen. Deshalb hängen Vergleiche von Bezugsgröße, Erhebungsjahr und erfassten Vermögensarten ab.</p>
       <Table title="Vermögensverteilung in Deutschland" headers={['Kennzahl', 'Ergebnis und Bezugsgröße']} rows={[
         ['Reinvermögen laut Volkswirtschaftlicher Gesamtrechnung', '21,12 Billionen € Ende 2025 · private Haushalte und private Organisationen ohne Erwerbszweck'],
@@ -252,7 +238,7 @@ export function PensionPage() {
       <Source names={['wealthAccounts', 'bundesbank', 'diwDistribution', 'diwModels']}/>
     </Section>
 
-    <Section id="abgabe">
+    <Section tab={tab} id="abgabe">
       <p>Eine einmalige Abgabe knüpft an einen Vermögensbestand zu einem Stichtag an. Die Zahlung kann über mehrere Jahre verteilt werden. Eine laufende Vermögensteuer würde wiederkehrend erhoben. Art. 106 Abs. 1 Nr. 5 GG ordnet das Aufkommen einmaliger Vermögensabgaben dem Bund zu. Die verfassungsrechtliche Zulässigkeit hängt von der konkreten gesetzlichen Ausgestaltung ab.</p>
       <p>Das Lastenausgleichsgesetz von 1952 sah grundsätzlich eine Abgabeschuld in Höhe von 50 % des abgabepflichtigen Vermögens und eine langfristige Entrichtung in Vierteljahresbeträgen vor. Für eine Zuführung an die Rentenversicherung müssten Zweckbindung, Mitteltransfer, Abgabebasis und Zahlungsregeln gesetzlich bestimmt werden. Laut Antwort vom Dezember 2026 plant die Bundesregierung keine neue einmalige Vermögensabgabe.</p>
       <p>Ein persönlicher Freibetrag lässt einen Teil des individuellen Nettovermögens abgabenfrei. Besondere Betriebsfreibeträge reduzieren die Bemessungsgrundlage zusätzlich. Progressive Sätze belasten höhere Vermögensteile stärker. Verbindlichkeiten, Unternehmensbewertung und die Möglichkeit, in Raten zu zahlen, beeinflussen Aufkommen und Liquiditätsbelastung.</p>
@@ -268,17 +254,17 @@ export function PensionPage() {
       <Source names={['diwModels', 'gg', 'lag', 'bundestag']}/>
     </Section>
 
-    <Section id="stellungnahme">
+    <Section tab={tab} id="stellungnahme">
       <blockquote>
         <h3>Die Rente ist sicher – wenn der Staat seiner Finanzierungsverantwortung gerecht wird</h3>
         {data.statement.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
         <footer>Mark Petersen – Bergedorf gemeinsam</footer>
       </blockquote>
     </Section>
-    <Section id="forderungen">
+    <Section tab={tab} id="forderungen">
       <p>Politische Positionen von Mark Petersen</p>
       <ol>{data.demands.map(demand => <li key={demand}>{demand}</li>)}</ol>
     </Section>
-    <Section id="quellen"><Source names={Object.keys(sources) as SourceKey[]}/></Section>
+    <Section tab={tab} id="quellen"><Source names={Object.keys(sources) as SourceKey[]}/></Section>
   </article>;
 }

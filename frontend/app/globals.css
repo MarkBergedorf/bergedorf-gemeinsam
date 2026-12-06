@@ -517,22 +517,22 @@
 @media(max-width:700px){.tourism-back-to-top{right:calc(12px + env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));width:46px;height:46px}}
 #tourismus-start{scroll-margin-top:12px}
 
-/* Tourism navigation and persistent map access. */
-.site-header .tourism-nav-submenu {
+/* Topic navigation and tourism map access. */
+.site-header .topic-nav-submenu {
  position:absolute; z-index:12; inset:auto 0 auto auto; top:100%;
  width:min(25rem,calc(100vw - 2rem)); max-height:60vh; overflow:auto;
  padding:.35rem; margin:0; list-style:none; background:#fff;
  border:1px solid #cbd7ce; border-radius:.5rem; box-shadow:0 .4rem 1rem #173d2c30;
 }
-.site-header .tourism-nav-submenu a {
+.site-header .topic-nav-submenu a {
  display:flex; align-items:center; min-height:44px; padding:.45rem .7rem;
  color:#214c3b; text-decoration:none; overflow-wrap:anywhere;
 }
-.site-header .tourism-nav-submenu a:hover,.site-header .tourism-nav-submenu a:focus-visible {
+.site-header .topic-nav-submenu a:hover,.site-header .topic-nav-submenu a:focus-visible {
  background:#eaf1eb; text-decoration:underline;
 }
-.site-header.navigation-compact nav .tourism-nav-slot {grid-column:1/-1}
-.site-header.navigation-compact nav .tourism-nav-submenu {
+.site-header.navigation-compact nav .topic-nav-slot--open {grid-column:1/-1}
+.site-header.navigation-compact nav .topic-nav-submenu {
  position:static; width:100%; max-height:none; box-shadow:none;
 }
 .tourism-map-placeholder {
@@ -543,4 +543,15 @@
 .tourism-related-offers {margin-top:1rem}
 .tourism-related-offers li {margin-block:.45rem}
 .tourism-card {scroll-margin-top:1rem}
-@media print {.site-header .tourism-nav-submenu {display:none!important}}
+@media print {.site-header .topic-nav-submenu {display:none!important}}
+
+.site-header .topic-nav-slot{position:relative}
+.site-header .topic-nav-slot--open{z-index:20}
+.site-header .topic-nav-slot:nth-child(-n+6) .topic-nav-submenu{left:0;right:auto}
+.site-header .topic-nav-submenu[hidden]{display:none}
+.topic-links{padding-block:.8rem;margin-block:0}
+.topic-links summary{font-weight:700;cursor:pointer;padding:.6rem 0}
+.topic-links ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.5rem}
+.topic-links li a{display:flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid #cbd7ce;border-radius:.4rem;background:#fff;color:#214c3b}
+.topic-links a[aria-current=page]{font-weight:700;background:#eaf1eb}
+@media print{.topic-links{display:none}}

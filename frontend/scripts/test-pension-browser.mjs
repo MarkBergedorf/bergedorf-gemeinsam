@@ -17,7 +17,8 @@ try {
     await page.reload();
     await expect(page.locator('#rente-rechner')).toBeFocused();
     assert.equal(await page.getByRole('button', {name: 'Zur vorherigen Seite', exact: true}).isDisabled(), true);
-    await page.getByRole('link', {name: 'Historische Entwicklung seit 1957', exact: true}).click();
+    await page.locator('.topic-links summary').click();
+    await page.locator('.topic-links').getByRole('link', {name: 'Historische Entwicklung seit 1957', exact: true}).click();
     await expect(page).toHaveURL(/#rente\/historie$/);
     await page.getByRole('button', {name: 'Zur vorherigen Seite', exact: true}).click();
     await expect(page).toHaveURL(/#rente\/rechner$/);
@@ -27,6 +28,8 @@ try {
     await expect(page).toHaveURL(/#rente\/rechner$/);
     await page.goForward();
     await expect(page).toHaveURL(/#rente\/historie$/);
+    await expect(page.locator('.pension-section')).toHaveCount(1);
+    await page.goto(base+'#rente/gesamt');
     await expect(page.locator('#rente-stellungnahme blockquote p')).toHaveCount(8);
     await expect(page.locator('.pension-chart .recharts-wrapper > svg.recharts-surface')).toHaveCount(8);
     await expect(page.locator('#rente-drv')).toContainText('39,903 Mrd. €');
@@ -36,6 +39,7 @@ try {
     if (!(await topic.isVisible()) && await menu.isVisible()) await menu.click();
     await expect(topic).toBeVisible();
     await topic.click();
+    await page.locator('.topic-nav-submenu:visible').getByRole('link',{name:'Themenübersicht',exact:true}).click();
     await expect(page).toHaveURL(/#rente$/);
     assert.deepEqual(errors, [], width + ' px');
     if (process.env.PENSION_SCREENSHOT_DIR) {

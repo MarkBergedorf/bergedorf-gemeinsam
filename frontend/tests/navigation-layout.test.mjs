@@ -17,7 +17,7 @@ test('Desktop-Hauptnavigation zeigt alle zwölf unveränderten Ziele in einer ge
  for(const label of extraLabels)assert.ok(topics.includes(label),label);
  assert.ok(topics.includes("sections.filter(s=>s.id!=='ueber'&&s.short!=='Über uns')"));
  assert.ok(component.includes('aria-current={page===item.id?\'page\':undefined}'));
- assert.ok(component.includes('className="nav-tab-slot"'));
+ assert.ok(component.includes("'nav-tab-slot topic-nav-slot'"));
  assert.ok(component.includes('navigationTabLayout(widths,width)'));
  assert.ok(topics.includes("lines:['Mietkosten bei','Grundsicherung']"));
  assert.ok(topics.includes("lines:['Gäste und','Tourismus']"));

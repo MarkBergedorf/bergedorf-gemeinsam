@@ -10,10 +10,10 @@ test('Auftrag 30 zeigt fünf native, anfangs geschlossene und unabhängig bedien
  assert.equal(homepageTopics.length,4);
  assert.equal(homepageMaps.length,5);
  assert.ok(platform.includes('homepageTopics.map(topic=><details className="homepage-disclosure homepage-topic-disclosure"'));
- assert.ok(platform.includes('<details className="homepage-map-directory homepage-disclosure"'));
+ assert.ok(platform.includes('className="homepage-map-directory homepage-disclosure"'));
  assert.ok(platform.includes('<summary><h3>{topic.title}</h3><ChevronDown aria-hidden="true" size={20}/></summary>'));
  assert.ok(platform.includes('<summary><span className="homepage-map-summary"'));
- assert.ok(!/<details[^>]*\sopen(?:[\s=>])/i.test(platform),'keine der fünf Details ist mit open voreingestellt');
+ assert.ok(platform.includes("open={tab==='karten'||undefined}"),'nur die Kartenunterseite öffnet ihr Akkordeon direkt');
  assert.ok(platform.includes('homepageTopics.map(topic=>'));
  assert.ok(platform.includes('homepageMaps.map(map=>'));
 });
