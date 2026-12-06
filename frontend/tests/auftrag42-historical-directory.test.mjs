@@ -17,9 +17,9 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 });
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
- const stats=historicalDirectoryStats();assert.equal(stats.total,165);assert.equal(stats.mapped,66);assert.equal(stats.mapEntries,119);assert.equal(stats.streetReferenced,53);assert.equal(stats.unlocated,46);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),165);
- assert.deepEqual(stats.counts,{documented:1,address:39,street:57,approximate:26,conflicting:8,unknown:34});
- assert.deepEqual(stats.pointCounts,{documented:1,address:39,approximate:21,conflicting:5});
+ const stats=historicalDirectoryStats();assert.equal(stats.total,165);assert.equal(stats.mapped,82);assert.equal(stats.mapEntries,137);assert.equal(stats.streetReferenced,55);assert.equal(stats.unlocated,28);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),165);
+ assert.deepEqual(stats.counts,{documented:2,address:41,street:55,approximate:36,conflicting:8,unknown:23});
+ assert.deepEqual(stats.pointCounts,{documented:2,address:41,approximate:34,conflicting:5});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='destille')),'street');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='hansa-saal')),'unknown');

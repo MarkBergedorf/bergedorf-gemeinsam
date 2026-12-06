@@ -374,20 +374,21 @@
     "id": "holsteinischer-hof",
     "lat": 53.4908644,
     "lon": 10.2078192,
-    "basis": "Die SUB-Auswertung verortet das Lichtspielhaus im Holsteinischen Hof unmittelbar hinter den damaligen Bahnschranken aus Richtung Bergedorf nach Sande. Der Bezugsbereich orientiert sich an der heutigen Bahnquerung der Alten Holstenstraße. Lage der früheren Parzelle und des Saals offen.",
+    "basis": "Die Stadtteilzeitung ordnet den historischen Betrieb dem Gebäudekomplex Alte Holstenstraße 46 zu. Der Kartenpunkt orientiert an der heutigen Bahnquerung. Lage der früheren Parzelle und des Saals offen.",
     "precision": "approximate",
     "source": "https://www.openstreetmap.org/way/35342284",
     "radius": 55,
-    "historicalSource": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=5615"
+    "historicalSource": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=4"
   },
   {
     "id": "makullas-ballhaus",
     "lat": 53.49425,
     "lon": 10.20671,
-    "basis": "Erinnerte Alte Holstenstraße 4 gegenüber dem Haspa-Hochhaus. Die Hausnummer 4 ist heute im Adressbestand nicht eindeutig zuordenbar. Der Bezugsbereich liegt zwischen den amtlichen Adresspunkten Alte Holstenstraße 1 und 2.",
+    "basis": "Schütze und Huber nennen Alte Holstenstraße 4. Schütze beschreibt den Standort des späteren Medical-Centers. Der Kartenpunkt zeigt dessen ungefähres Umfeld. Die historische Parzelle und der Eingang bleiben offen.",
     "precision": "approximate",
     "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/planen-bauen-wohnen/stadtplanung/projekte/lohbruegger-markt-ueberblick-57786",
-    "radius": 55
+    "radius": 55,
+    "historicalSource": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=5"
   },
   {
     "id": "eisladen-aultz",

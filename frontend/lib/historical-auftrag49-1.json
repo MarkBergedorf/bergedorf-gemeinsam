@@ -1,0 +1,835 @@
+{
+  "updates": {
+    "stadt-schleswig": {
+      "phases": [
+        {
+          "name": "Große Straße in Sande und der heutige Standort",
+          "period": "1930 und Rückblick von 2012",
+          "statement": "Die Bergedorfer Zeitung nennt 1930 Wilhelm Stock und die damalige Lohbrügger Anschrift Große Straße 27. Michael Schütze verortet den Gasthof im Lohbrügger Haus Alte Holstenstraße 18. Auf die Gastwirtschaft folgten dort eine Sparkasse und eine Filiale des Schuhhauses Schüttfort. Bei Erscheinen des Rückblicks im Jahr 2012 war dort Bon Prix. Wie die damalige Nr. 27 in die heutige Nummerierung überging, bleibt anhand älterer Verzeichnisse zu klären. Der Bezug auf das Bergedorfer Sachsentor ist damit für diesen Gasthof zu korrigieren.",
+          "sources": [
+            "bz-stadt-schleswig-1930",
+            "a491-szl5"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "bz-stadt-schleswig-1930",
+        "a491-szl5"
+      ],
+      "address": "Heutiger Bezug: Alte Holstenstraße 18, Lohbrügge. Historisch: Große Straße 27 (1930)."
+    },
+    "burgdorf-alt": {
+      "phases": [
+        {
+          "name": "Spielwaren und andere Nutzungen im Haus Nr. 49",
+          "period": "Ab 1911 bis zum Rückblick von 2012",
+          "statement": "Im Wohn- und Geschäftshaus aus der Bebauungsphase gegen Ende des 19. Jahrhunderts eröffnete Friedrich Schüttfort 1911 sein erstes Schuhgeschäft. Später folgte das bei Kindern beliebte Spielwarengeschäft der Familie Burgdorf. Der Rückblick von 2012 nennt zu diesem Zeitpunkt das Eiscafé Brazil. Die Zeitpunkte des Geschäftswechsels und des berichteten Umzugs ins Sachsentor bleiben offen.",
+          "sources": [
+            "a491-szl4"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-szl4"
+      ],
+      "address": "Alte Holstenstraße 49, Lohbrügge"
+    },
+    "holsteinischer-hof": {
+      "phases": [
+        {
+          "name": "Zoll und Schankwirtschaft an der Grenze zu Sande",
+          "period": "Ab 1658 bis in die 1970er-Jahre",
+          "statement": "Das erste Sander Zollhaus entstand 1658 an der Grenze zu Bergedorf. Hermann Schröder erhielt die Zusage für ein Wohnhaus mit Schankwirtschaft. Der Standort ist im Rückblick dem heutigen Gebäudekomplex Alte Holstenstraße 46 zugeordnet. Die Standortgeschichte erstreckt sich über mehr als 300 Jahre. Das Filmeck wurde in den 1950er-Jahren angebaut. Das Ende wird mit 1978 überliefert. Die Stadtteilzeitung bestätigt den Bestand bis in die 1970er-Jahre, während ein datierter Originalbeleg für das Jahr 1978 noch fehlt.",
+          "sources": [
+            "a491-szl4",
+            "a491-szl8",
+            "sub-filmeck"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-szl4",
+        "a491-szl8",
+        "sub-filmeck"
+      ],
+      "address": "Heutiger Bezug: Gebäudekomplex Alte Holstenstraße 46, Lohbrügge"
+    },
+    "makullas-ballhaus": {
+      "phases": [
+        {
+          "name": "Vom Sander Gasthof zum Ballhaus Makulla",
+          "period": "Seit der Jahrhundertwende, Ende widersprüchlich",
+          "statement": "Michael Schütze beschreibt den Sander Gasthof in der Alten Holstenstraße 4 als beliebten Treffpunkt am Standort des späteren Medical-Centers. Der Gasthof wurde als Ballhaus Makulla weitergeführt. Schütze nennt noch die 1970er-Jahre. Jacky Huber erinnert den Abriss dagegen um 1966/67. Beide Angaben bleiben mit ihrer jeweiligen Herkunft erhalten. Das genaue Betriebsende und das Abrissjahr sind weiter zu prüfen.",
+          "sources": [
+            "a491-szl5",
+            "a48-huber"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-szl5",
+        "a48-huber"
+      ]
+    },
+    "colosseum": {
+      "phases": [
+        {
+          "name": "Veranstaltungssaal und Kino im Italienischen Viertel",
+          "period": "1842 bis zum Abriss in den 1970er-Jahren",
+          "statement": "Das Colosseum wurde 1842 unmittelbar nördlich des Portici errichtet. Der große Saal diente Theater, Tanz, Vereinsversammlungen und politischen Veranstaltungen. Für 1917 ist die historische Neue Straße 21 belegt, Anzeigen von 1909 und 1921 nennen abweichend Nr. 23. Die Neue Straße entspricht dem heutigen Neuen Weg. 1953 wurde der Saal für das Kino Kurbel umgebaut. Das Gebäude wurde in den 1970er-Jahren abgerissen. Ob die historische Parzelle heute von einem Parkhaus überbaut ist, bleibt anhand der Grundstückspläne offen.",
+          "sources": [
+            "sub-colosseum",
+            "sub-neue-1917",
+            "sub-neue",
+            "a491-bz19090903",
+            "a491-bz19210712",
+            "a491-karten"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "sub-colosseum",
+        "sub-neue-1917",
+        "sub-neue",
+        "a491-bz19090903",
+        "a491-bz19210712",
+        "a491-karten"
+      ],
+      "address": "Historisch Neue Straße 21 (1917), abweichend Nr. 23 (1909); heute Neuer Weg",
+      "related": [
+        {
+          "id": "portici",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        },
+        {
+          "id": "hitschers-gesellschaftshaus",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        }
+      ]
+    },
+    "hitschers-gesellschaftshaus": {
+      "phases": [
+        {
+          "name": "Baumanns Gesellschaftshaus in der Neuen Straße",
+          "period": "25. November 1917",
+          "statement": "Die Bunte Bühne Bergedorf trat mit einem Kölner Burlesken-Ensemble in Baumanns Gesellschaftshaus, Neue Straße 19, auf. Die historische Straße heißt heute Neuer Weg. Der Veranstaltungsort lag im Umfeld des Italienischen Viertels. Ob und wann Hitschers und Baumann dasselbe Haus führten und wo die damalige Parzelle genau lag, bleibt zu klären.",
+          "sources": [
+            "sub-neue-1917",
+            "sub-neue",
+            "a491-karten"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "sub-neue-1917",
+        "sub-neue",
+        "a491-karten"
+      ],
+      "address": "Historisch Neue Straße 19 (Baumanns Gesellschaftshaus, 1917); heute Neuer Weg",
+      "related": [
+        {
+          "id": "colosseum",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        },
+        {
+          "id": "portici",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        }
+      ]
+    },
+    "portici": {
+      "phases": [
+        {
+          "name": "Saalbau, Liedertafel und frühe Museumsgeschichte",
+          "period": "1842 bis zum Rückblick von 2013",
+          "statement": "Der Saalbau von 1842 lag südlich des Colosseums. 1917 ist für das Portici Neue Straße 25 belegt. Es war über lange Zeit Vereinslokal der 1838 gegründeten Bergedorfer Liedertafel. Im März 1893 zeigte der Bürgerverein hier eine kulturhistorische Ausstellung, aus deren Sammlung sich später das Bergedorfer Museum entwickelte. Ein vermutlich um 1910 als Lager errichteter Nebenbau war 2012 noch vorhanden. Der Zugang in den Innenhof liegt an der Ecke Neuer Weg und Rektor-Ritter-Straße. Die Lage des Nebenbaus belegt für sich keine genaue Fläche des historischen Hauptsaals.",
+          "sources": [
+            "sub-portici",
+            "sub-colosseum",
+            "sub-neue-1917",
+            "a491-karten"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "sub-portici",
+        "sub-colosseum",
+        "sub-neue-1917",
+        "a491-karten"
+      ],
+      "address": "Historisch Neue Straße 25 (1917); heute Umfeld Neuer Weg / Rektor-Ritter-Straße",
+      "related": [
+        {
+          "id": "colosseum",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        },
+        {
+          "id": "hitschers-gesellschaftshaus",
+          "relation": "Benachbarter Veranstaltungsort in der historischen Neuen Straße."
+        }
+      ]
+    },
+    "stadt-schwerin": {
+      "phases": [
+        {
+          "name": "Preisschießen und Versammlungen",
+          "period": "1897–1898",
+          "statement": "Die Zeitung vom 21. November 1897 kündigte ein Preisschießen des Bergedorfer Schießklubs Tell im Gasthof an. Im April 1898 meldete sie dort eine Versammlung des Gewerkschaftskartells. Die übermittelte Bildbeschreibung verortet den Gasthof im Bereich Am Brink / Brunnenstraße. Die heutige Holtenklinker Straße entspricht der damaligen Brunnenstraße. Die Anzeige nennt keine Hausnummer.",
+          "sources": [
+            "a491-bz18971121",
+            "a491-bz18980417",
+            "auftrag40-bildhinweise",
+            "a491-brunnen"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-bz18971121",
+        "a491-bz18980417",
+        "auftrag40-bildhinweise",
+        "a491-brunnen"
+      ],
+      "address": "Überliefert: Am Brink / Brunnenstraße (heute Holtenklinker Straße); Hausnummer offen"
+    },
+    "vierlaender-hof": {
+      "phases": [
+        {
+          "name": "Überlieferter Bezug zum ehemaligen Marktplatz",
+          "period": "Datierung offen",
+          "statement": "Die übermittelte Beschreibung der Ansichtskarte stellt den Vierländer Hof in das Umfeld des früheren Marktplatzes Am Brink und der Brunnenstraße, heute Holtenklinker Straße. Die Originalansicht und die genaue Hausnummer fehlen im geprüften Bestand. Der Straßenbezug bleibt als überlieferter Hinweis gekennzeichnet.",
+          "sources": [
+            "auftrag40-bildhinweise",
+            "a491-brunnen"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "auftrag40-bildhinweise",
+        "a491-brunnen"
+      ],
+      "address": "Überliefert: Am Brink / Brunnenstraße (heute Holtenklinker Straße); Hausnummer offen"
+    },
+    "kaisergarten": {
+      "phases": [
+        {
+          "name": "Veranstaltungen, Restaurant und Gastwirteverein",
+          "period": "1895–1898 belegt",
+          "statement": "Im November 1895 kündigte die Bergedorfer Zeitung im Kaisergarten eine Rezitation von E. Baldinger an. Eine Anzeige vom November 1897 nennt Paul Pilz und bietet unter anderem Karpfen, Hasen- und Gänsebraten an. Im April 1898 kündigte der Verein der Bergedorfer Gastwirte seine Monatsversammlung im Kaisergarten bei ihrem Kollegen P. Pilz an. Eine Tätigkeit von Pilz bis mindestens 1900 und weitere Theateraufführungen sind überliefert und bedürfen weiterer datierter Belege. Die Angaben Große Straße 16 und Sachsentor 13 sowie das Baujahr bleiben offen.",
+          "sources": [
+            "a491-bz18951115",
+            "a491-bz18971121",
+            "a491-bz18980417"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-bz18951115",
+        "a491-bz18971121",
+        "a491-bz18980417"
+      ],
+      "address": "Anschrift offen. Recherchehinweise: Große Straße 16 und Sachsentor 13, beide ungeprüft."
+    },
+    "schlosscafe": {
+      "phases": [
+        {
+          "name": "Cafébetrieb im Schloss und Mobiliar des Café Möller",
+          "period": "April 2018",
+          "statement": "Im April 2018 nahm das Café nach der Sanierung der Räume im Bergedorfer Schloss den Betrieb auf. Für die Ausstattung wurden Tische und historische Sitzmöbel des alten Café Möller restauriert. Die Verbindung betrifft das Mobiliar. Eine durchgehende Betriebsgeschichte geht aus der Bezirksamtsauskunft nicht hervor.",
+          "sources": [
+            "a491-schloss",
+            "a491-moeller"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-schloss",
+        "a491-moeller"
+      ],
+      "address": "Bergedorfer Schloss, Bergedorfer Schloßstraße 4, Bergedorf",
+      "related": [
+        {
+          "id": "moeller",
+          "relation": "Restaurierte historische Möbel des Café Möller wurden im Schlosscafé verwendet."
+        }
+      ]
+    },
+    "moeller": {
+      "phases": [
+        {
+          "name": "Historische Ausstattung im Schlosscafé",
+          "period": "April 2018",
+          "statement": "Tische und historische Sitzmöbel des Café Möller wurden für das Café im Bergedorfer Schloss restauriert. Die Bezirksamtsauskunft belegt die Verwendung der Einrichtung am anderen Standort.",
+          "sources": [
+            "a491-moeller"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-moeller"
+      ],
+      "related": [
+        {
+          "id": "schlosscafe",
+          "relation": "Weiterverwendung restaurierter Möbel im Bergedorfer Schloss."
+        }
+      ]
+    },
+    "bahnhofsklause": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhofsklause-1",
+            "a48-alt-bahnhofsklause-2",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhofsklause-1",
+        "a48-alt-bahnhofsklause-2",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "buch-bahnhof": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-buch-bahnhof-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-buch-bahnhof-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-friseur": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-friseur-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-friseur-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-drogerie": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-drogerie-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-drogerie-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-hydro": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-hydro-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-hydro-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-lebensmittel": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-lebensmittel-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-lebensmittel-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-schlachter": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-schlachter-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-schlachter-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "hosen-hans": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-hosen-hans-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-hosen-hans-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-spielwaren": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-spielwaren-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-spielwaren-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-spielsalon": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-spielsalon-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-spielsalon-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-angeln": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-angeln-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-angeln-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "vitrine": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-vitrine-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-vitrine-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhof-weitere-eisdiele": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Überlieferung ordnet den Eintrag der früheren Geschäftszeile zu. Die Karte zeigt den gemeinsamen Bahnhofsbereich Am Bahnhof / Weidenbaumsweg. Die heutige Bahnhofsanschrift Weidenbaumsweg 14 dient der Orientierung. Die Lage der einzelnen Ladenräume bleibt offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhof-weitere-eisdiele-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhof-weitere-eisdiele-1",
+        "a491-jahrbuch"
+      ],
+      "address": "Frühere Bergedorfer Bahnhofszeile, Bereich Am Bahnhof / Weidenbaumsweg"
+    },
+    "bahnhofsgaststaetten": {
+      "phases": [
+        {
+          "name": "Einordnung der Bergedorfer Bahnhofsstandorte",
+          "period": "Bahnhofsverlegung 1846 und Neubau 1937",
+          "statement": "Die Aufnahme B086 zeigt die Fassadenbeschriftung der Bahnhofsgaststätten. Aufnahmedatum, Eingang und räumliche Verbindung zur späteren Ladenzeile bleiben offen. Der erste Bahnhof von 1842 lag am Frascatiplatz (heute Neuer Weg 54). Für die Strecke nach Berlin wurde der Bahnhof 1846 in den heutigen Bahnhofsbereich verlegt, in dem 1937 ein Neubau entstand. Bergedorf-Süd am Neuen Weg 39d gehört zur Bergedorf-Geesthachter Eisenbahn und ist ein weiterer Standort. 2008 wurden der bisherige Bahnhof, der ZOB und Häuser am Bahndamm zum Abriss freigegeben. Der anschließende Umbau dauerte laut Jahrbuch rund vier Jahre.",
+          "sources": [
+            "a491-db",
+            "a491-bahnhof",
+            "a491-denkmal",
+            "a48-alt-bahnhofsgaststaetten-1",
+            "a491-jahrbuch"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a491-db",
+        "a491-bahnhof",
+        "a491-denkmal",
+        "a48-alt-bahnhofsgaststaetten-1",
+        "a491-jahrbuch"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "a491-szl4",
+      "publisher": "Michael Schütze / Stadtteilzeitung Lohbrügge",
+      "title": "Ein Streifzug durch die Alte Holstenstraße, Nr. 14, Juni/Juli 2012",
+      "url": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=4",
+      "locator": "S. 4, Spielwarengeschäft und Holsteinischer Hof",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-szl5",
+      "publisher": "Michael Schütze / Stadtteilzeitung Lohbrügge",
+      "title": "Ein Streifzug durch die Alte Holstenstraße, Nr. 14, Juni/Juli 2012",
+      "url": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=5",
+      "locator": "S. 5, Stadt Schleswig und Sander Gasthof",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-szl8",
+      "publisher": "Dieter Delvos / Stadtteilzeitung Lohbrügge",
+      "title": "Holsteinische Zollstation, Nr. 14, Juni/Juli 2012",
+      "url": "https://lohbruegge.de/wp-content/uploads/2019/05/szl-14.pdf#page=8",
+      "locator": "S. 8, erstes Zollhaus und Schankwirtschaft",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-schloss",
+      "publisher": "Bergedorfer Museumslandschaft",
+      "title": "Das Bergedorf Museum im Schloss",
+      "url": "https://www.bergedorfer-museumslandschaft.de/ueber-uns/schloss",
+      "locator": "Offizielle Anschrift und Gebäude",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-moeller",
+      "publisher": "Bezirksamt Bergedorf",
+      "title": "Sanierung der Räume für ein Café im Bergedorfer Schloss",
+      "url": "https://bv-hh.de/bergedorf/documents/sanierung-der-raeume-fuer-ein-cafe-im-bergedorfer-schloss-27236",
+      "locator": "Drucksache 20-1710.01, Sachverhalt und Antwort 2",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-brunnen",
+      "publisher": "Bernd Reinert / SUB Hamburg",
+      "title": "Bergedorfer Wohnungsbau 1925",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=15143",
+      "locator": "Heutiger Name der Brunnenstraße",
+      "limitations": "Der Artikel belegt die Straßenumbenennung, keine Gaststättenparzelle.",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-db",
+      "publisher": "DB InfraGO",
+      "title": "Station Hamburg-Bergedorf",
+      "url": "https://www.dbinfrago.com/web/bahnhoefe/leistungen/stationsnutzung/stationshalt/stationsausstattung/Hamburg-Bergedorf-12672146",
+      "locator": "Heutige Bahnhofsanschrift",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bahnhof",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Städtebauliches Gutachten zur Erhaltungsverordnung Serrahn",
+      "url": "https://www.hamburg.de/resource/blob/946730/573bfff205ba1300e3aa17a8aa4481ad/staedtebauliches-gutachten-data.pdf#page=13",
+      "locator": "S. 13, Frascatiplatz, Verlegung 1846 und Neubau 1937",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-denkmal",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Denkmalliste Bergedorf",
+      "url": "https://www.hamburg.de/resource/blob/104684/6c9d6b70f6f8a6fb7069a8b3c11527b8/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=128",
+      "locator": "Objekte 25151 und 28120, Alter Bahnhof und Bergedorf-Süd",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bz18951115",
+      "publisher": "Bergedorfer Zeitung / Digitalisat SUB Hamburg",
+      "title": "Bergedorfer Zeitung vom 15. November 1895",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18951115/PDF/PPN1012344304_18951115.pdf",
+      "locator": "Lokalnachrichten zur Rezitation E. Baldingers",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bz18971121",
+      "publisher": "Bergedorfer Zeitung / Digitalisat SUB Hamburg",
+      "title": "Bergedorfer Zeitung vom 21. November 1897",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18971121/PDF/PPN1012344304_18971121.pdf",
+      "locator": "Anzeige des Restaurants Kaisergarten und Anzeige des Preisschießens im Gasthof Stadt Schwerin",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bz18980417",
+      "publisher": "Bergedorfer Zeitung / Digitalisat SUB Hamburg",
+      "title": "Bergedorfer Zeitung vom 17. April 1898",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_18980417/PDF/PPN1012344304_18980417.pdf",
+      "locator": "Anzeige des Vereins Bergedorfer Gastwirte und Lokalnachricht zum Gewerkschaftskartell",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bz19090903",
+      "publisher": "Bergedorfer Zeitung / Digitalisat SUB Hamburg",
+      "title": "Bergedorfer Zeitung, 03.09.1909",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19090903/PDF/PPN1012344304_19090903.pdf#page=5",
+      "locator": "Anzeige mit Neue Straße 23",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-bz19210712",
+      "publisher": "Bergedorfer Zeitung / Digitalisat SUB Hamburg",
+      "title": "Bergedorfer Zeitung, 12.07.1921",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19210712/PDF/PPN1012344304_19210712.pdf#page=5",
+      "locator": "Anzeige mit Neue Straße 23",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-karten",
+      "publisher": "Bernd Reinert / SUB Hamburg",
+      "title": "Das Italienische Viertel und Alexis de Chateauneuf",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=196",
+      "locator": "Vergleich der Karten von 1875 und 1904, Abschnitte Italienisches Viertel und ehemaliger Bahnhof",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    },
+    {
+      "id": "a491-jahrbuch",
+      "publisher": "Alexandra Petersen / Wir sind Bergedorf",
+      "title": "Bergedorfer Jahrbuch 2012",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19977/pdf/wir_sind_bergedorf_2012.pdf#page=47",
+      "locator": "S. 47, Bahnhofsphasen und Neubau ab 2008",
+      "limitations": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "imageRights": "Textbeleg. Keine Bildfreigabe."
+    }
+  ]
+}
