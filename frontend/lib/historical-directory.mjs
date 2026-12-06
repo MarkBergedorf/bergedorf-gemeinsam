@@ -1,7 +1,6 @@
-import places from './historical-places-4.json' with {type:'json'};
+import {places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
 import pointRows from './historical-map-points-1.json' with {type:'json'};
-import directoryNumberRows from './historical-directory-numbers.json' with {type:'json'};
 import streetReferenceRows from './historical-street-reference-data.json' with {type:'json'};
 
 const collator=new Intl.Collator('de',{sensitivity:'base',numeric:true});
@@ -15,6 +14,7 @@ const knownStreetNames=[
  'Binnenfeldredder','Ladenbeker Furtweg','Chrysanderstraße','Sander Straße','Köhnckeweg','Wiebekingweg',
  'Leuschnerstraße','Stuhlrohrstraße','Kurt-A.-Körber-Chaussee','Krusestraße','Ernst-Mantius-Straße',
  'Arnoldistieg','Am Bahnhof','Hinterm Graben','Am Brink','Weberade','Kirchwerder Landweg',
+ 'Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
  'Boberger Furtweg','Serrahn','Frascatiplatz','Reetwerder','Holtenklinker Straße','Lohbrügger Markt'
 ].sort((a,b)=>b.length-a.length);
 const addressConflict=/widersprüch|umstritten|abweichend|unvereinbar|oder\s+(?:heute|laut|die|dem)|(?:zwischen|gegenüber)\s+.*\s+oder\s+/i;

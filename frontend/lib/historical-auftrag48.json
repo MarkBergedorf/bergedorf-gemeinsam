@@ -1,0 +1,3467 @@
+{
+  "places": [
+    {
+      "id": "makullas-ballhaus",
+      "number": "150",
+      "name": "Makullas Ballhaus",
+      "aliases": [
+        "Makulla’s Ballhaus",
+        "Herbert Makulla"
+      ],
+      "address": "Alte Holstenstraße 4 laut Zeitzeugenerinnerung",
+      "district": "Lohbrügge",
+      "kind": "Ballhaus und Veranstaltungslokal",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Ballhaus von Herbert Makulla",
+          "period": "Erinnerter Abriss um 1966 oder 1967",
+          "statement": "Jacky Huber erinnert Herbert Makulla als Inhaber. Das Ballhaus lag nach seiner Aussage in der Alten Holstenstraße 4 gegenüber dem Haspa-Hochhaus. Daneben betrieb Aultz einen Eisladen.",
+          "sources": [
+            "a48-huber"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Ein Tanz- und Veranstaltungslokal an der Alten Holstenstraße.",
+      "transition": "Der erinnerte Abriss um 1966/67 lässt das genaue Ende des Betriebs offen.",
+      "currentUse": "Historische Gebäudefläche und heutige Nutzung noch unbestimmt.",
+      "images": [],
+      "sources": [
+        "a48-huber"
+      ],
+      "openQuestions": [
+        "Historische Hausnummer und Gebäude belegen.",
+        "Betriebszeit und Abrissdatum getrennt prüfen."
+      ],
+      "related": [
+        {
+          "id": "eisladen-aultz",
+          "relation": "Als benachbarter Laden erinnert."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "eisladen-aultz",
+      "number": "151",
+      "name": "Eisladen Aultz",
+      "aliases": [
+        "Eis Aultz",
+        "Eisgeschäft Aultz"
+      ],
+      "address": "Alte Holstenstraße, neben Makullas Ballhaus laut Erinnerung",
+      "district": "Lohbrügge",
+      "kind": "Eisladen",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Eisgeschäft neben dem Ballhaus",
+          "period": "Umfeld des bis Mitte der 1960er-Jahre erinnerten Ballhauses",
+          "statement": "Jacky Huber nennt einen benachbarten Eisladen von Aultz. Die Erinnerung belegt die Nachbarschaft als Aussage. Hausnummer, Inhabername und Betriebszeit des Ladens sind daraus nicht abzuleiten.",
+          "sources": [
+            "a48-huber"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Zeitzeugenhinweis auf ein Eisgeschäft im Umfeld des Ballhauses.",
+      "transition": "Ein Wechsel oder eine Schließung ist bislang undatiert.",
+      "currentUse": "Heutige Nutzung offen.",
+      "images": [],
+      "sources": [
+        "a48-huber"
+      ],
+      "openQuestions": [
+        "Existenz und Anschrift in Adressbüchern oder Anzeigen überprüfen.",
+        "Namensgleichheit mit einem vorhandenen Eisgeschäft prüfen."
+      ],
+      "related": [
+        {
+          "id": "makullas-ballhaus",
+          "relation": "Benachbartes Ballhaus laut derselben Erinnerung."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "zur-eule",
+      "number": "152",
+      "name": "Zur Eule",
+      "aliases": [
+        "Eule",
+        "Kneipe Eule"
+      ],
+      "address": "Lohbrügger Landstraße, neben Aldo laut Erinnerung",
+      "district": "Lohbrügge",
+      "kind": "Kneipe und Ausgehlokal",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Kneipe neben Aldo",
+          "period": "Betriebszeit offen",
+          "statement": "Ivan Ivanovic erinnert die Eule neben Aldo und einen Tequilapreis von 1 DM. Nebenan erinnert er eine Videothek, deren Filmangebote nach Stockwerken und Altersgruppen gegliedert waren. Auch die Novemberrecherche führt die Namensformen Eule und Zur Eule.",
+          "sources": [
+            "a48-eule",
+            "a48-abschnitt-3"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Überlieferter Ausgehort an der Lohbrügger Landstraße.",
+      "transition": "Eröffnung, Betreiberfolge und Schließung sind offen.",
+      "currentUse": "Kein gesicherter heutiger Standort.",
+      "images": [],
+      "sources": [
+        "a48-eule",
+        "a48-abschnitt-3"
+      ],
+      "openQuestions": [
+        "Adresse von Aldo und Hausnummer der Eule prüfen.",
+        "Betriebszeit und Name der Videothek abgleichen."
+      ],
+      "related": [
+        {
+          "id": "videothek-neben-eule",
+          "relation": "Benachbarte Videothek aus derselben Erinnerung."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "videothek-neben-eule",
+      "number": "153",
+      "name": "Videothek neben der Eule",
+      "aliases": [
+        "Videothek neben Aldo"
+      ],
+      "address": "Lohbrügger Landstraße, im Umfeld von Aldo und Zur Eule",
+      "district": "Lohbrügge",
+      "kind": "Videothek",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Videothek in der Nachbarschaft",
+          "period": "Betriebszeit offen",
+          "statement": "Ivan Ivanovic beschreibt eine Videothek mit Angeboten, die nach Stockwerken und Altersgruppen unterteilt gewesen seien. Ein Geschäftsname oder eine Hausnummer wurde bislang nicht überliefert.",
+          "sources": [
+            "a48-eule"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Eigenständiger Geschäftshinweis aus der Erinnerung an die Eule.",
+      "transition": "Schließungs- und Nachnutzungsdaten sind offen.",
+      "currentUse": "Heutige Nutzung offen.",
+      "images": [],
+      "sources": [
+        "a48-eule"
+      ],
+      "openQuestions": [
+        "Geschäftsname, Hausnummer, Angebotsaufteilung und Zeitraum überprüfen."
+      ],
+      "related": [
+        {
+          "id": "zur-eule",
+          "relation": "Nachbarschaft aus derselben Erinnerung."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "moonlight",
+      "number": "154",
+      "name": "Moonlight",
+      "aliases": [
+        "Moonlight Streichhölzer"
+      ],
+      "address": "Standort unbekannt",
+      "district": "Bezirk Bergedorf",
+      "kind": "Historischer Ausgehort, nähere Einordnung offen",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "archive",
+      "geolocationStatus": "unknown",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Streichholzschachtel",
+          "period": "Datierung offen",
+          "statement": "Sonja Wendt übermittelte den Hinweis und ein Foto einer roten Streichholzschachtel mit weißem Namensaufdruck in Frakturschrift. Die Aufschrift stützt die Suche nach der Einrichtung. Das Foto bleibt bis zur Klärung seiner Veröffentlichungsrechte außerhalb der Galerie.",
+          "sources": [
+            "a48-wendt",
+            "a48-abschnitt-4"
+          ],
+          "status": "historisches_bildmaterial"
+        }
+      ],
+      "socialFunction": "Ein überliefertes Werbeobjekt liefert den Namen Moonlight.",
+      "transition": "Betriebsgeschichte offen.",
+      "currentUse": "Heutige Nutzung offen.",
+      "images": [],
+      "sources": [
+        "a48-wendt",
+        "a48-abschnitt-4"
+      ],
+      "openQuestions": [
+        "Standort, Betreiber, Betriebszeit und Nutzungsrechte klären."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "indianapolis-roller-park",
+      "number": "155",
+      "name": "Indianapolis / Roller Park",
+      "aliases": [
+        "Indi",
+        "Indianapolis",
+        "Rollerpark",
+        "Rollerdisco"
+      ],
+      "address": "Osterrade 53, 21031 Hamburg",
+      "district": "Lohbrügge",
+      "kind": "Rollschuhhalle, Rollerdisco und Musikveranstaltungsort",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Roller Park / Indianapolis",
+          "period": "Frühjahr 1984 bis 4. April 1992",
+          "statement": "Die Halle in der Osterrade 53 umfasste laut Vereinsdokumentation rund 3.600 m². Der Rundkurs nahm etwa 1.400 m² ein, war acht bis zehn Meter breit und 132,50 Meter lang. Hinzu kamen Tanzflächen. Die zunächst rote Bande wurde später hellblau. Der Verein beschreibt den Betrieb in seiner Hochphase als größte Rollschuhbahn Europas.",
+          "sources": [
+            "a48-indy",
+            "a48-indy-chronik"
+          ],
+          "status": "oeffentlich_belegt"
+        },
+        {
+          "name": "Betreiber und Musik",
+          "period": "1980er- und frühe 1990er-Jahre",
+          "statement": "Als Verantwortliche nennt die Recherche Karl-Norbert Pirsch-Steigerwald und Winfried „Winny“ Achtznich. Zu den DJs zählten Heiko Schmitt, Winni Achtznich und René Kostbahn. Das Programm umfasste unter anderem Funk, Disco und frühen House.",
+          "sources": [
+            "a48-indy-chronik",
+            "a48-abschnitt-5"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Das Indi verband Rollschuhlaufen, Musik und Tanz. In den 1980er- und frühen 1990er-Jahren war es ein Treffpunkt besonders für Jugendliche und junge Erwachsene.",
+      "transition": "Als Schließdatum führt die Vereinschronik den 4. April 1992 an.",
+      "currentUse": "Die Quelle verlinkt historische Aufnahmen und den Grundriss. Der heutige Gebäudebezug ist noch gesondert zu prüfen.",
+      "images": [],
+      "sources": [
+        "a48-indy",
+        "a48-indy-chronik",
+        "a48-abschnitt-5"
+      ],
+      "openQuestions": [
+        "Den historischen Halleneingang und die spätere Nutzung prüfen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "ballerbude-ewald",
+      "number": "156",
+      "name": "Ballerbude – Kiosk von Ewald",
+      "aliases": [
+        "Ballerbude",
+        "Ewalds Kiosk"
+      ],
+      "address": "Am Brink, erinnert neben der Gaststätte aus Nr. 086",
+      "district": "Bergedorf",
+      "kind": "Kiosk und alltäglicher Treffpunkt",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Kiosk von Ewald",
+          "period": "Im Umfeld der bis Juli 1986 erinnerten Betreiberphase der Nachbargaststätte",
+          "statement": "Uta Geisler erinnert den Kiosk neben der von ihr beschriebenen Gaststätte. Der Kiosk wurde Ballerbude genannt, den Betreiber kennt sie als Ewald. Welche historische Bezeichnung die benachbarte Gaststätte trug, bleibt offen.",
+          "sources": [
+            "a48-uta-brink"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Die Ballerbude ist als alltäglicher Begegnungsort am Brink überliefert.",
+      "transition": "Das Betriebsende ist offen.",
+      "currentUse": "Heutige Nutzung offen.",
+      "images": [],
+      "sources": [
+        "a48-uta-brink"
+      ],
+      "openQuestions": [
+        "Hausnummer, Nachname und Betriebszeit prüfen."
+      ],
+      "related": [
+        {
+          "id": "kulmbacher",
+          "relation": "Erinnerte Nachbargaststätte. Ihre Namensidentität bleibt offen."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "easy-brookdeich",
+      "number": "157",
+      "name": "EASY am Brookdeich",
+      "aliases": [
+        "EASY",
+        "The Feels"
+      ],
+      "address": "Brookdeich, genaue Hausnummer offen",
+      "district": "Bergedorf-Süd",
+      "kind": "Musikclub und Ausgehlokal",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Musikclub und The Feels",
+          "period": "Historische Betriebszeit offen",
+          "statement": "Der Club am Brookdeich ist aus früheren Recherchen bekannt. Die lokale Aufarbeitung verbindet seine Geschichte mit der Bergedorfer Band The Feels.",
+          "sources": [
+            "a48-kultlokale",
+            "a48-abschnitt-7"
+          ],
+          "status": "oeffentlich_belegt"
+        },
+        {
+          "name": "Erinnerungsabend im BeLaMi",
+          "period": "25. November 2015",
+          "statement": "Die Geschichts- und Kultur-AG Bergedorf-Süd stellte im BeLaMi frühere Kultlokale vor. Ehemalige Betreiber, Pächter und Gäste steuerten Erinnerungen, Plakate oder Fotos bei. Im Bericht erscheinen Mike Weil, Carsten Schniedewind, Duddi und Renate Rohde sowie Joern Moeller im Gesamtzusammenhang des Abends. Ihre Rollen sind nicht pauschal dem EASY zuzuordnen. Thomas Schramm verwies ergänzend auf die Lichtwarkhefte 2019 und 2020.",
+          "sources": [
+            "a48-kultlokale-vorschau",
+            "a48-kultlokale",
+            "a48-lichtwark",
+            "a48-abschnitt-7"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Bergedorfer Clubgeschichte im Umfeld von The Feels.",
+      "transition": "Die spätere Nutzung des Clubstandorts ist ungeklärt.",
+      "currentUse": "Konkrete Anschrift und heutige Nutzung offen.",
+      "images": [],
+      "sources": [
+        "a48-kultlokale",
+        "a48-abschnitt-7",
+        "a48-kultlokale-vorschau",
+        "a48-lichtwark"
+      ],
+      "openQuestions": [
+        "Hausnummer, Betriebsjahre, Betreiberzuordnung und öffentliche Musikbelege ermitteln.",
+        "EASY-Fundstellen in den Lichtwarkheften prüfen."
+      ],
+      "related": [
+        {
+          "id": "belami",
+          "relation": "Ort des historischen Rückblicks im Jahr 2015."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "meta-otto",
+      "number": "158",
+      "name": "Gaststätte Meta Otto",
+      "aliases": [
+        "Meta Otto",
+        "Meta Ottos Kneipe"
+      ],
+      "address": "Erinnertes Umfeld Wiebekingweg/Hinterm Graben",
+      "district": "Bergedorf",
+      "kind": "Kneipe und politischer Treffpunkt",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Linker Bergedorfer Stammtisch",
+          "period": "Ende der 1960er-Jahre laut historischem Rückblick",
+          "statement": "Der Rückblick beschreibt Treffen nach 21 Uhr, Gespräche, Geselligkeit und die Planung gemeinsamer Aktivitäten. Hausgemachte Frikadellen kosteten der Erinnerung zufolge 0,75 DM und 0,2 Liter Astra 0,80 DM. Die Ecke Wiebekingweg/Hinterm Graben ist ein gesonderter Standortvermerk.",
+          "sources": [
+            "a48-meta-apo",
+            "a48-abschnitt-8"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Die Bergedorfer APO-Dokumentation schildert das Lokal als Treffpunkt der außerparlamentarischen Opposition.",
+      "transition": "Eröffnung, Schließung und Betreiberfolge sind offen.",
+      "currentUse": "Heutige Nutzung am erinnerten Standort nicht festgestellt.",
+      "images": [],
+      "sources": [
+        "a48-meta-apo",
+        "a48-abschnitt-8"
+      ],
+      "openQuestions": [
+        "Das Eckgebäude, die Hausnummer und Betriebszeiten belegen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "gaststaette-ebert",
+      "number": "159",
+      "name": "Gaststätte Ebert",
+      "aliases": [
+        "Ebert",
+        "Vereinslokal SuS"
+      ],
+      "address": "Mohnhof, historische Hausnummer offen",
+      "district": "Bergedorf",
+      "kind": "Gaststätte und Vereinslokal",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Vereinslokal und Gründung des Anglervereins",
+          "period": "10. Februar 1954",
+          "statement": "Die Bergedorfer Chronik nennt rund 100 Angler, die der Einladung zur Gründungsveranstaltung in die Gaststätte folgten. 70 gründeten den Verein und Helmut Scherf wurde erster Vorsitzender. Die Gaststätte war außerdem Vereinslokal von Spiel und Sport Bergedorf (SuS).",
+          "sources": [
+            "a48-ebert-chronik"
+          ],
+          "status": "oeffentlich_belegt"
+        }
+      ],
+      "socialFunction": "Der Mohnhof-Standort ist als Treffpunkt des Bergedorfer Vereinslebens dokumentiert.",
+      "transition": "Weitere Betriebsjahre und das Ende der Gaststätte sind bislang offen.",
+      "currentUse": "Heutiger Gebäudebezug offen.",
+      "images": [],
+      "sources": [
+        "a48-ebert-chronik"
+      ],
+      "openQuestions": [
+        "Hausnummer, Betreiberfolge und Betriebszeit recherchieren."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "zur-alten-post",
+      "number": "160",
+      "name": "Zur alten Post",
+      "aliases": [
+        "Gasthaus Zur Alten Post",
+        "Gaststätte Kampstraße"
+      ],
+      "address": "Historische Kampstraße, heute Weidenbaumsweg 3",
+      "district": "Bergedorf",
+      "kind": "Gaststätte in einem früheren Postgebäude",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Lübeck-Hamburgisches Postamt",
+          "period": "1850 bis 1867",
+          "statement": "1850 wechselte das Postamt in das Haus an der Kampstraße. Die heutige Adresszuordnung lautet Weidenbaumsweg 3.",
+          "sources": [
+            "a48-post-sub"
+          ],
+          "status": "oeffentlich_belegt"
+        },
+        {
+          "name": "Gaststätte Zur alten Post und erneute Postnutzung",
+          "period": "Nach 1867 und nochmals 1891 als Postquartier",
+          "statement": "Nach dem Postbetrieb folgte die Gaststätte. 1891 nutzte die Post das frühere Haus erneut vorübergehend. Der neu errichtete Postbau nahm am 2. April 1892 seine Arbeit auf.",
+          "sources": [
+            "a48-post-sub"
+          ],
+          "status": "oeffentlich_belegt"
+        }
+      ],
+      "socialFunction": "Die Gaststätte ging aus der Nutzung des früheren Lübeck-Hamburgischen Postamts hervor.",
+      "transition": "Die genaue Betriebszeit der Gaststätte ist unbekannt. Der später als Alte Post bezeichnete Komplex samt Apotheke lag am Standort des Postneubaus.",
+      "currentUse": "Die spätere Gaststättenfolge Post/Luftpost, Café Kabuff und Eldorado bleibt eigenständig dokumentiert.",
+      "images": [],
+      "sources": [
+        "a48-post-sub"
+      ],
+      "openQuestions": [
+        "Gebäudeposition und Betriebsjahre der Gaststätte anhand von Primärunterlagen prüfen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "sander-dickkopp",
+      "number": "161",
+      "name": "Sander Dickkopp – Wasserturm Lohbrügge",
+      "aliases": [
+        "Sander Dickkopp",
+        "Wasserturm Lohbrügge"
+      ],
+      "address": "Richard-Linde-Weg 21f, 21033 Hamburg",
+      "district": "Lohbrügge",
+      "kind": "Ausflugslokal, Wasserturm und Veranstaltungsort",
+      "recordType": "physical_site",
+      "evidenceLevel": "archive",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Wasserturm und Ausflugsgaststätte",
+          "period": "1906/07 bis in die 1970er-Jahre",
+          "statement": "Der Turm entstand 1906/07. In den 1950er-Jahren wurde er erneut zum Ausflugsziel. Im Mai 1961 übernahm der frühere Zirkusartist und Schausteller Willy Schmidt die Gaststätte als Pächter. Er bewirtete unter anderem Schulklassen und bot Ponyreiten an. Zum Tierbestand gehörten später auch Zwergziegen, Esel, Hühner und ein Papagei. Nach Schmidt wechselten die Betreiber; zeitweise gab es eine Diskothek und Spielautomaten. 1978 zog der damalige letzte Gastwirt aus.",
+          "sources": [
+            "a48-dickkopp-2008",
+            "a48-dickkopp-denkmal",
+            "a48-abschnitt-11"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Erhalt, Wiedereröffnung und Kultur",
+          "period": "1984 bis nach 1995",
+          "statement": "1984 begann das Engagement für den Erhalt. Die Kulturgenossenschaft Wasserturm begann zum 1. Januar 1985 mit der Renovierung. Im selben Jahr eröffnete wieder eine Gaststätte. Hinzu kamen Ausstellungen und Konzerte, darunter laut Rückblick ein Auftritt der Edgar Broughton Band. 1994 übernahm Peter Schwalm den Turm, 1995 folgte laut Recherche der Denkmalschutz. Später kam ein Biergarten hinzu.",
+          "sources": [
+            "a48-dickkopp-2008",
+            "a48-dickkopp-denkmal",
+            "a48-abschnitt-11"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Der Wasserturm entwickelte sich vom technischen Bauwerk zum Ausflugsziel und Veranstaltungsort.",
+      "transition": "Der übermittelte Rückblick nennt 1972 als technische Stilllegung, andere Übersichten führen 1973. Das technische Datum ist vom Gastronomiebetrieb zu unterscheiden.",
+      "currentUse": "Der Turm wird öffentlich für private Feiern und weitere Veranstaltungen angeboten.",
+      "images": [],
+      "sources": [
+        "a48-dickkopp-2008",
+        "a48-dickkopp-denkmal",
+        "a48-abschnitt-11",
+        "a48-dickkopp-veranstalter"
+      ],
+      "openQuestions": [
+        "Stilllegungsjahr und einzelne Betreiberwechsel weiter anhand zeitgenössischer Belege prüfen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "zum-ortkathen",
+      "number": "162",
+      "name": "Gasthaus Zum Ortkathen",
+      "aliases": [
+        "Zum Ortkaaten",
+        "Ortkathen",
+        "Ortkaaten"
+      ],
+      "address": "Ochsenwerder Elbdeich 145; abweichend 161 in einem Gastronomieverzeichnis",
+      "district": "Ochsenwerder",
+      "kind": "Gasthaus und Ausflugsgaststätte",
+      "recordType": "physical_site",
+      "evidenceLevel": "archive",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Ausflugsgasthaus und Hochwasserschutz",
+          "period": "Ende 2015 dokumentiert",
+          "statement": "Die historische Ortsübersicht nennt Ochsenwerder Elbdeich 145. In einem weiteren Verzeichnis steht Hausnummer 161. Der SUB-Blog verweist für das Ende im Zusammenhang mit Hochwasserschutzmaßnahmen auf die Bergedorfer Zeitung vom 14. September 2015.",
+          "sources": [
+            "a48-ortkathen-sub",
+            "a48-ortkathen-ortskarte",
+            "a48-abschnitt-12"
+          ],
+          "status": "widerspruechliche_angaben"
+        }
+      ],
+      "socialFunction": "Ausflugsgaststätte im Umfeld des Ochsenwerder Elbdeichs.",
+      "transition": "Die Berichterstattung verbindet das Ende mit dem Hochwasserschutz. Der genaue letzte Betriebstag bleibt offen.",
+      "currentUse": "Heutige Grundstückszuordnung wegen der Adressabweichung offen.",
+      "images": [],
+      "sources": [
+        "a48-ortkathen-sub",
+        "a48-ortkathen-ortskarte",
+        "a48-abschnitt-12"
+      ],
+      "openQuestions": [
+        "145 und 161 mit Ortsübersicht, Grundstück und Zeitungsoriginal abgleichen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "rieges-gasthof",
+      "number": "163",
+      "name": "Rieges Gasthof",
+      "aliases": [
+        "Riege’s Etablissement",
+        "Rieges 2.0",
+        "Stadt.Land.Fluss"
+      ],
+      "address": "Ochsenwerder Kirchendeich 1, 21037 Hamburg",
+      "district": "Ochsenwerder",
+      "kind": "Gasthof, Veranstaltungssaal und dörflicher Begegnungsort",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Früher Hinweis und Vereinsnutzung",
+          "period": "1902 und spätere Jahrzehnte",
+          "statement": "Das Hamburger Echo vom 18. Oktober 1902 nennt laut Recherche Riege’s Etablissement in Ochsenwärder. Die Kontinuität zum späteren Gasthof ist zu prüfen. Der Gasthof diente später dem örtlichen Vereinsleben und Schützenfesten.",
+          "sources": [
+            "a48-riege-kultur",
+            "a48-abschnitt-13"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Erhaltungsinitiative und Leerstand",
+          "period": "1991 bis 1999",
+          "statement": "Am 7. Juni 1991 entstand der Verein Unser Dorf erhalten mit dem Ziel, den Gasthof als Bürgerhaus zu sichern. Im November zählte er 130 Mitglieder. Hamburg erwarb das Haus 1993, 1994 wurde ein Pächter gefunden und 1996 begann die Renovierung. Im Juni 1997 wurden Bürgerräume im Keller eingerichtet. Laut Vereinschronik stand der eigentliche Gasthof seit 1999 wieder leer.",
+          "sources": [
+            "a48-riege-ude"
+          ],
+          "status": "oeffentlich_belegt"
+        },
+        {
+          "name": "Neue gemeinschaftliche Nutzung",
+          "period": "2010er-Jahre",
+          "statement": "Auch während des Leerstands fanden einzelne Veranstaltungen am Standort statt. 2016 wurde das Schützenfest unter der Bezeichnung Rieges 2.0 erstmals im großen Zelt veranstaltet. Im Zuge des Wohnprojekts Stadt.Land.Fluss wurden 2017 Wohnungen bezogen. Gemeinschaftsräume und Kulturveranstaltungen knüpften an die frühere dörfliche Funktion an.",
+          "sources": [
+            "a48-riege-wohnprojekt",
+            "a48-riege-kultur",
+            "a48-abschnitt-13"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Rieges Gasthof war Schauplatz von Vereinsveranstaltungen und Schützenfesten. Sein Erhalt beschäftigte die Dorfgemeinschaft über Jahrzehnte.",
+      "transition": "Die Gastwirtschaft und der später weiter genutzte Standort haben unterschiedliche Zeitverläufe.",
+      "currentUse": "Wohnprojekt mit gemeinschaftlicher Nutzung von Teilen des Ensembles.",
+      "images": [],
+      "sources": [
+        "a48-riege-kultur",
+        "a48-abschnitt-13",
+        "a48-riege-ude",
+        "a48-riege-wohnprojekt"
+      ],
+      "openQuestions": [
+        "Zeitungshinweis von 1902 und Kontinuität der Gebäude und Gaststätte überprüfen."
+      ],
+      "related": [],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "bla-bla",
+      "number": "164",
+      "name": "Bla Bla",
+      "aliases": [
+        "Bla Bla Gaststätte"
+      ],
+      "address": "Holtenklinker Straße 22; abweichend 20",
+      "district": "Bergedorf",
+      "kind": "Gaststätte oder Kneipe",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "archive",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Historische Verzeichnisangaben",
+          "period": "Betriebszeit offen",
+          "statement": "Gastronomieverzeichnisse führen Bla Bla unter Hausnummer 22. Eine im Auftrag erwähnte Kartenquelle nennt 20. Der benachbarte BeLaMi-Standort an Nr. 26 ist gesondert dokumentiert. B002 nennt an Nr. 22 die Hanne-Beck-Stube. Eine Betriebsfolge ist daraus bisher nicht nachgewiesen.",
+          "sources": [
+            "a48-bla-verzeichnis",
+            "a48-abschnitt-14",
+            "a48-b002"
+          ],
+          "status": "widerspruechliche_angaben"
+        }
+      ],
+      "socialFunction": "Eigenständiger Rechercheeintrag zu einem Lokal in der Holtenklinker Straße.",
+      "transition": "Betreiberfolge und Schließung sind offen.",
+      "currentUse": "Der Verzeichniseintrag lässt den heutigen Betrieb offen.",
+      "images": [],
+      "sources": [
+        "a48-bla-verzeichnis",
+        "a48-abschnitt-14",
+        "a48-b002"
+      ],
+      "openQuestions": [
+        "Hausnummer 20/22 und mögliche Namensfolge am Standort prüfen."
+      ],
+      "related": [
+        {
+          "id": "belami",
+          "relation": "Getrennter benachbarter Standort, Holtenklinker Straße 26."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    },
+    {
+      "id": "goldener-anker",
+      "number": "165",
+      "name": "Goldener Anker / Zum Goldenen Anker",
+      "aliases": [
+        "Goldener Anker",
+        "Zum Goldenen Anker"
+      ],
+      "address": "Serrahnstraße, historisches Hafenumfeld",
+      "district": "Bergedorf",
+      "kind": "Gaststätte, Standortidentität offen",
+      "recordType": "unlocalized_lead",
+      "evidenceLevel": "archive",
+      "geolocationStatus": "area_only",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Gastwirtschaft im Hafenumfeld",
+          "period": "Hinweise um 1900 und 1964",
+          "statement": "Die Hausgeschichte von SerrahnEINS unterscheidet den Goldenen Anker vom Fachwerkhaus Serrahnstraße 1. Die frühere Recherche nennt den Betrieb um 1900 und im Zusammenhang mit dem früheren Lösch- und Ladekai 1964. Ob der Goldene Anker und das Konzerthaus an Nr. 9 denselben Betrieb oder Standort bezeichneten, bleibt zu klären.",
+          "sources": [
+            "a48-goldener-anker",
+            "a48-abschnitt-15"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Rechercheeintrag zum historischen Namen am Serrahn. Die Beziehung zum Konzerthaus Zum Anker bleibt offen.",
+      "transition": "Eine dokumentierte Betriebs- oder Standortfolge steht aus.",
+      "currentUse": "Keine Zählung als zusätzlich gesicherter Standort.",
+      "images": [],
+      "sources": [
+        "a48-goldener-anker",
+        "a48-abschnitt-15"
+      ],
+      "openQuestions": [
+        "Historische Adressbücher und Fotos für die Beziehung zur Serrahnstraße 9 abgleichen."
+      ],
+      "related": [
+        {
+          "id": "anker",
+          "relation": "Möglicher Bezug zum Konzerthaus, Identität unbestätigt."
+        }
+      ],
+      "reportRefs": [],
+      "editorialUpdate": "2026-12-06"
+    }
+  ],
+  "updates": {
+    "la-casa": {
+      "phases": [
+        {
+          "name": "Spanisches Restaurant und gehobene Diskothek",
+          "period": "Erinnerungen an die 1980er-Jahre",
+          "statement": "Heike Karrenbrock erinnert Franco, einen Spanier aus Geesthacht, als Betreiber. Links lag nach ihrer Erinnerung die kleinere Diskothek, rechts das spanische Restaurant; sie erinnert zwei Zugänge bzw. getrennte Bereiche. Der Eingang am Neuen Weg führte über mehrere Stufen in den Keller des Eckgebäudes bei der Bergedorfer Straße, im heute mit NKD verbundenen Gebäudebereich. Uta Geisler erinnert die Kurve und eine blaue Überdachung; den früheren Zugang erkennt sie heute nicht mehr in seiner alten Form. Andreas Hohmann erinnert einen zunächst gehobenen Club mit Guckloch in der Eingangstür, selektivem Einlass, höheren Preisen und einem von ihm als gepflegt empfundenen Publikum. Harley Los Einschätzung, heute fehle ein vergleichbares Lokal, ist eine persönliche Bewertung. Die erinnerte Postanschrift Neuer Weg 2 und die Listenanschrift Neuer Weg 19 in B002 bleiben getrennt.",
+          "sources": [
+            "a48-abschnitt-16",
+            "a48-b002"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-16",
+        "a48-b002",
+        "a48-alt-la-casa-3",
+        "a48-alt-la-casa-4"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "kind": "Spanisches Restaurant und Diskothek"
+    },
+    "belami": {
+      "phases": [
+        {
+          "name": "Ausspannstation, Fahrradgeschäft und frühe Lokale",
+          "period": "Bis Anfang der 1990er-Jahre",
+          "statement": "In der damaligen Bierstraße diente das Gebäude zunächst als Ausspannstation für Bauern und Pferdegespanne. In den 1950er-Jahren folgte das Fahrradgeschäft Marcks. Als frühe Lokalphasen sind Virus, Bastion und La Mirage überliefert. Die genaue Abfolge und Abgrenzung bleibt offen. La Mirage wird ungefähr von 1989/90 bis 1992 erinnert. Die Tochter der als Marry bekannten Marita nennt ihre Mutter als Betreiberin. Sie erinnert hölzerne Einrichtung und Theke, vorne Bar und Tanzfläche, hinten Billardtische und Toiletten. Die erwähnten Fotos sind noch zu beschaffen und freizugeben.",
+          "sources": [
+            "a48-belami-lokal",
+            "a48-kultlokale",
+            "a48-abschnitt-17"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Schniedewind und Kulturkneipe BeLaMi",
+          "period": "1. April 1994 bis Ende 2024",
+          "statement": "Carsten Schniedewind, DJ Hase, eröffnete das Schniedewind am 1. April 1994. Lokale Berichte schreiben Carsten; in Erinnerungen findet sich auch Karsten. Wochenendtanz und stark besuchte Diskothekenabende ergänzten Musik und Gastronomie unter der Woche, Konzerte und Kleinkunst. In den 2000er-Jahren entstand die Kulturkneipe BeLaMi. Lars Jacobsen und Mike Weil werden mit ihrem Beginn verbunden. 2006 übernahm Mike Weil die Immobilie ganz. Zum Programm gehörten Lesungen, Konzerte, Rockmusik, Tanz, Fußballübertragungen, gemeinsame Silvesterveranstaltungen, Brunch und Biergarten. Unter den auftretenden Musikern und Bands werden Vanesa Harbek, Lord Bishop, Abdou Day und Modern Earl genannt. Der letzte Silvesterfrühschoppen war Ende 2024, danach endete der Gastronomiebetrieb. 2026 wurde über Verkauf und mögliche Neubebauung berichtet.",
+          "sources": [
+            "a48-belami-lokal",
+            "a48-kultlokale",
+            "a48-kultlokale-vorschau",
+            "a48-abschnitt-17"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a48-belami-lokal",
+        "a48-kultlokale",
+        "a48-abschnitt-17",
+        "a48-belami-lokal",
+        "a48-kultlokale",
+        "a48-kultlokale-vorschau",
+        "a48-abschnitt-17"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "address": "Holtenklinker Straße 26, 21029 Hamburg-Bergedorf",
+      "geolocationStatus": "address_documented",
+      "aliases": [
+        "Virus",
+        "Bastion",
+        "La Mirage",
+        "Schniedewind",
+        "DJ Hase",
+        "BeLaMi",
+        "Marry",
+        "Fahrradgeschäft Marcks"
+      ]
+    },
+    "kulmbacher": {
+      "phases": [
+        {
+          "name": "Krombacher Bierstuben als möglicher Name",
+          "period": "Erinnerte Betreiberphase bis Juli 1986",
+          "statement": "Uta Geisler hält Krombacher Bierstuben für einen möglichen Namen der als Kulmbacher Bierhaus erinnerten Gaststätte. Sie erinnert ein ungarisches Ehepaar als Betreiber; die Namen sind ihr unbekannt. Ihr späterer Ehemann arbeitete dort bis Juli 1986. Nach ihrer Erinnerung verließ das Ehepaar im selben Monat Deutschland. Neben der Gaststätte befand sich die Ballerbude, ein Kiosk von Ewald. Die Namensidentität und eine mögliche spätere Nutzung als Marks bleiben offen.",
+          "sources": [
+            "a48-uta-brink",
+            "a48-abschnitt-18"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-uta-brink",
+        "a48-abschnitt-18",
+        "a48-alt-kulmbacher-3"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "aliases": [
+        "Krombacher Bierstuben",
+        "Krombacher Bierstube"
+      ],
+      "related": [
+        {
+          "id": "ballerbude-ewald",
+          "relation": "Erinnerter benachbarter Kiosk."
+        }
+      ]
+    },
+    "napoli-sachsentor": {
+      "phases": [
+        {
+          "name": "Blumenhandlung, Eiscafé Napoli und Sachsentor-Passage",
+          "period": "1938 bis 1985",
+          "statement": "Geerd Dahms nennt für den Gebäudekomplex Sachsentor 29/31 von 1938 bis 1951 die Blumenhandlung J. H. F. Höge und von 1952 bis 1982 das beliebte Eiscafé Napoli. Nach dem Leerstand verkaufte die Erbengemeinschaft den Komplex. Der Umbau 1984/85 führte zur Sachsentor-Passage, deren erste Geschäfte im November 1985 eröffneten. Die Raumnummer innerhalb von 29/31 bleibt zu klären.",
+          "sources": [
+            "a48-napoli-dahms",
+            "a48-abschnitt-19"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Fotohinweis zum Sachsentor",
+          "period": "Datierung 1983 laut übermittelter Bildbeschreibung",
+          "statement": "Der Beitrag von Zeitreise einer Bergedorfer Familie vom 4. Dezember 2026 ordnet Außengastronomie auf einem für 1983 datierten Foto Napoli zu. Die Beschreibung nennt vorspringende Schaukästen, Fernseher, Radios, Radio Warmer, Tische, Stühle und Schirme. Mark Petersen erinnert das Eiscafé weiter links im weißen Gebäude mit Apotheke. Daher ist die Zuordnung der Tische offen. Der Bildhinweis steht neben der bei Dahms dokumentierten Betriebszeit bis 1982. Die Standorte Sachsentor, Lohbrügge und Parkcafé bleiben getrennt. Das Foto erfordert eine Freigabe.",
+          "sources": [
+            "a48-napoli-dahms",
+            "a48-abschnitt-19"
+          ],
+          "status": "widerspruechliche_angaben"
+        }
+      ],
+      "sources": [
+        "a48-napoli-dahms",
+        "a48-abschnitt-19",
+        "a48-napoli-dahms",
+        "a48-abschnitt-19",
+        "a48-alt-napoli-sachsentor-5"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "radio-warmer",
+          "relation": "Beim selben historischen Straßenfoto erwähnt."
+        }
+      ]
+    },
+    "radio-warmer": {
+      "phases": [
+        {
+          "name": "Fotohinweis zur Sachsentor-Auslage",
+          "period": "1983 laut übermittelter Bilddatierung",
+          "statement": "Der Fotohinweis vom Dezember 2026 nennt Radio Warmer und eine Auslage mit Radio- und Fernsehgeräten. Die benachbarte Außengastronomie lässt sich aus dieser Beschreibung keinem Betrieb eindeutig zuordnen.",
+          "sources": [
+            "a48-abschnitt-19"
+          ],
+          "status": "historisches_bildmaterial"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-19",
+        "a48-alt-radio-warmer-2"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "napoli-sachsentor",
+          "relation": "Der Fotohinweis wird auch beim Eiscafé Napoli eingeordnet."
+        }
+      ]
+    },
+    "toepferkrug": {
+      "phases": [
+        {
+          "name": "Betreibererinnerungen und Branchenangabe",
+          "period": "Ende der 1980er- oder Anfang der 1990er-Jahre bis zur Recherche 2026",
+          "statement": "Uta Geisler erinnerte zunächst Angeliki als Wirtin. In der späteren Präzisierung wird Angelika als Tochter von Spiros beschrieben. Daneben wird Hilde als Wirtin genannt, die zuvor am Brink tätig gewesen sein soll. Rollen und Zeiträume bleiben zu trennen. Mark Petersen beschrieb den Töpferkrug im November 2026 als weiterhin bestehend. Das Branchenverzeichnis führt Bergedorfer Straße 150. Eine aktuelle Vor-Ort-Prüfung liegt nicht vor.",
+          "sources": [
+            "a48-b002",
+            "a48-toepferkrug",
+            "a48-abschnitt-20"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a48-b002",
+        "a48-toepferkrug",
+        "a48-abschnitt-20",
+        "a48-alt-toepferkrug-4",
+        "a48-alt-toepferkrug-5"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "address": "Bergedorfer Straße 150, 21029 Hamburg",
+      "geolocationStatus": "address_documented"
+    },
+    "anker": {
+      "phases": [
+        {
+          "name": "Besitzerangabe in der historischen Werbung",
+          "period": "Anzeige B082, ergänzt zu den bekannten Nachweisen 1908 bis um 1915",
+          "statement": "Abbildung B082 nennt R. Störmer als Besitzer des Konzerthauses Zum Anker an der Serrahnstraße 9. Die vorhandenen Nachweise zu Witthoefft, den Konzerten und der späteren Dokumentation bleiben davon getrennt. Ob Zum Anker und Goldener Anker dieselbe Einrichtung bezeichneten, ist offen.",
+          "sources": [
+            "a48-abschnitt-21",
+            "a48-goldener-anker"
+          ],
+          "status": "historisches_bildmaterial"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-21",
+        "a48-goldener-anker"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "goldener-anker",
+          "relation": "Möglicher historischer Namens- oder Standortbezug, Identität nicht bestätigt."
+        }
+      ]
+    },
+    "sander-krug": {
+      "phases": [
+        {
+          "name": "Übernahmedatum und Bergedorfer Stadtleben",
+          "period": "3. November 1971 laut früherer Recherche, abweichend 1974",
+          "statement": "Als genaues Übernahme- oder Anfangsdatum wurde der 3. November 1971 überliefert. Die schriftliche Einleitung des Geschichtskontors nennt 1974. Das genaue Datum braucht den Abgleich mit dem Interview. Die Dokumentation unterscheidet den Sander Krug, die Fledermaus bzw. den Holsteinischen Hof, Sander Treff bzw. Weißer Rabe/Kegler-Treff und Loma. Sie nennt Roland Sander auch im Zusammenhang mit Zelt- und Freiluftveranstaltungen sowie als einen Ideengeber des ersten Bergedorfer Stadtfestes.",
+          "sources": [
+            "kontor-sander",
+            "a48-abschnitt-22"
+          ],
+          "status": "widerspruechliche_angaben"
+        }
+      ],
+      "sources": [
+        "kontor-sander",
+        "a48-abschnitt-22"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "sander-treff": {
+      "phases": [
+        {
+          "name": "Roland Sander im Bergedorfer Stadtleben",
+          "period": "Übergreifender Zusammenhang",
+          "statement": "Das Geschichtskontor behandelt diesen Betrieb neben den weiteren Lokalen Roland Sanders. Seine Mitwirkung an Zelt- und Freiluftveranstaltungen und an der Idee zum ersten Bergedorfer Stadtfest wird im Artikel zum Sander Krug eingeordnet.",
+          "sources": [
+            "kontor-sander"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "kontor-sander"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "sander-krug",
+          "relation": "Weitere Betriebe und gesellschaftliches Engagement Roland Sanders."
+        }
+      ]
+    },
+    "loma": {
+      "phases": [
+        {
+          "name": "Roland Sander im Bergedorfer Stadtleben",
+          "period": "Übergreifender Zusammenhang",
+          "statement": "Das Geschichtskontor behandelt diesen Betrieb neben den weiteren Lokalen Roland Sanders. Seine Mitwirkung an Zelt- und Freiluftveranstaltungen und an der Idee zum ersten Bergedorfer Stadtfest wird im Artikel zum Sander Krug eingeordnet.",
+          "sources": [
+            "kontor-sander"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "kontor-sander"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "sander-krug",
+          "relation": "Weitere Betriebe und gesellschaftliches Engagement Roland Sanders."
+        }
+      ]
+    },
+    "holsteinischer-hof": {
+      "phases": [
+        {
+          "name": "Roland Sander im Bergedorfer Stadtleben",
+          "period": "Übergreifender Zusammenhang",
+          "statement": "Das Geschichtskontor behandelt diesen Betrieb neben den weiteren Lokalen Roland Sanders. Seine Mitwirkung an Zelt- und Freiluftveranstaltungen und an der Idee zum ersten Bergedorfer Stadtfest wird im Artikel zum Sander Krug eingeordnet.",
+          "sources": [
+            "kontor-sander"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "kontor-sander"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "sander-krug",
+          "relation": "Weitere Betriebe und gesellschaftliches Engagement Roland Sanders."
+        }
+      ]
+    },
+    "weinstube-90-bacchus": {
+      "phases": [
+        {
+          "name": "Erinnerung an das Stammlokal Bacchus",
+          "period": "Berichteter Abschiedsabend am 20. September, Jahr offen",
+          "statement": "Birger Wolter beschreibt in einer übermittelten Rezension Bacchus als langjähriges Stammlokal, in dem Gäste und Gastgeber einander kannten. Er nennt Lammfilet, Lammsouvlaki und Garnelen. Nach einem Abschiedsabend am 20. September hoffte er auf einen Neustart der Gastgeber nach einer Pause. Das Jahr, eine endgültige Aufgabe und ein neuer Standort sind daraus nicht abzuleiten. Der erinnerte Wintergarten und die ungeklärte Zuordnung der Taverna Korfu bleiben gesondert.",
+          "sources": [
+            "a48-abschnitt-23"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-23",
+        "a48-alt-weinstube-90-bacchus-2"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "nyx": {
+      "phases": [
+        {
+          "name": "Galerie, Betreiberchronologie und Quellenlage",
+          "period": "Erinnerte Eröffnung um 1977/78, Neuer Weg ab den 1980er-Jahren",
+          "statement": "Für den frühen Standort in Brauereigewölben am Ende der Sander Straße wird Michael Striewe, Englischlehrer an der Schule Spieringstraße, als Gründer oder früherer Inhaber erinnert. Später folgte Neuer Weg 43a. Thomas Schramm war laut dokumentierter Hochschulangabe von 1983 bis 1988 Mitgastronom. Als Gruppe ab 1. Januar 1983 werden Hannelore Matscheck, Thomas Schramm, Ulf Borgeest und Rainer bzw. Reiner Scholz genannt. Ein Erwerb etwa ein Jahr später und die Übergabe nach ungefähr sechs Jahren an Harald Niekrenz sind früher ausgewertet worden und weiter am Original zu prüfen. Kunst, Weinstube, Konzerte und Biergarten verbanden Gastronomie und Kultur. Schramm verwies ergänzend auf die Lichtwarkhefte 2019 und 2020 und auf das EASY. Die Freigabe seiner Texte und eigenen unteren Farbfotos mit Namensnennung erfasst keine fremden Zeitungsausschnitte oder Grafiken. Der Urheber der Grafik auf Visitenkarte und Streichholzbriefchen ist offen. Der Ortsname lautet Reinbek.",
+          "sources": [
+            "nyx-historische-homepage-schramm",
+            "a48-lichtwark",
+            "a48-abschnitt-24"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "nyx-historische-homepage-schramm",
+        "a48-lichtwark",
+        "a48-abschnitt-24"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "nyx-sander-strasse": {
+      "phases": [
+        {
+          "name": "Galerie, Betreiberchronologie und Quellenlage",
+          "period": "Erinnerte Eröffnung um 1977/78, Neuer Weg ab den 1980er-Jahren",
+          "statement": "Für den frühen Standort in Brauereigewölben am Ende der Sander Straße wird Michael Striewe, Englischlehrer an der Schule Spieringstraße, als Gründer oder früherer Inhaber erinnert. Später folgte Neuer Weg 43a. Thomas Schramm war laut dokumentierter Hochschulangabe von 1983 bis 1988 Mitgastronom. Als Gruppe ab 1. Januar 1983 werden Hannelore Matscheck, Thomas Schramm, Ulf Borgeest und Rainer bzw. Reiner Scholz genannt. Ein Erwerb etwa ein Jahr später und die Übergabe nach ungefähr sechs Jahren an Harald Niekrenz sind früher ausgewertet worden und weiter am Original zu prüfen. Kunst, Weinstube, Konzerte und Biergarten verbanden Gastronomie und Kultur. Schramm verwies ergänzend auf die Lichtwarkhefte 2019 und 2020 und auf das EASY. Die Freigabe seiner Texte und eigenen unteren Farbfotos mit Namensnennung erfasst keine fremden Zeitungsausschnitte oder Grafiken. Der Urheber der Grafik auf Visitenkarte und Streichholzbriefchen ist offen. Der Ortsname lautet Reinbek.",
+          "sources": [
+            "nyx-historische-homepage-schramm",
+            "a48-lichtwark",
+            "a48-abschnitt-24"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "nyx-historische-homepage-schramm",
+        "a48-lichtwark",
+        "a48-abschnitt-24"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "gewerkschaftshaus": {
+      "phases": [
+        {
+          "name": "Gaststätte Christian Piel und Bergedorfer Arbeiterrat",
+          "period": "1918 bis zur späteren Nutzung durch Gewerkschaften",
+          "statement": "1918 befand sich das Büro des Bergedorfer Arbeiterrats in der Gaststätte des SPD-Stadtvertreters Christian Piel. Die historische Anschrift war Am Pool 11, die retrospektive Zuordnung lautet heute Am Pool 41. B002 nennt das Gewerkschaftshaus unter Nr. 41. In der Weimarer Republik war der Standort ein Zentrum von SPD und Gewerkschaften. Die Gewerkschaften zogen 2017 zum Serrahn. Der Bericht von 2018 beschreibt die Gastwirtschaft als bereits geschlossen. Die Zuordnung späterer Gastronomiephasen bleibt gesondert zu prüfen.",
+          "sources": [
+            "a48-revo",
+            "a48-b002",
+            "a48-abschnitt-25"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a48-revo",
+        "a48-b002",
+        "a48-abschnitt-25"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "address": "Historisch Am Pool 11, heute Am Pool 41",
+      "geolocationStatus": "address_documented",
+      "aliases": [
+        "Gaststätte Christian Piel"
+      ],
+      "related": [
+        {
+          "id": "portici",
+          "relation": "Historischer Vergleich der getrennten Ratsbüros 1918."
+        }
+      ]
+    },
+    "portici": {
+      "phases": [
+        {
+          "name": "Büro des Bergedorfer Soldatenrats",
+          "period": "1918",
+          "statement": "Der historische Rückblick verortet das Büro des Bergedorfer Soldatenrats im Portici. Das Büro des Arbeiterrats befand sich am anderen Standort bei Christian Piel.",
+          "sources": [
+            "a48-revo",
+            "a48-abschnitt-25"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a48-revo",
+        "a48-abschnitt-25"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "gewerkschaftshaus",
+          "relation": "Getrennter Standort des Arbeiterrats."
+        }
+      ]
+    },
+    "kleckersdorf": {
+      "phases": [
+        {
+          "name": "Erinnerte Abfolge Klein Kleckersdorf und Klatsch",
+          "period": "Übermittelte Präzisierung vom 29. November 2026",
+          "statement": "Die Erinnerung ordnet Klein Kleckersdorf dem früheren Bahnhofsbereich gegenüber der Bahnhofsklause zu und nennt Klatsch als spätere Bezeichnung oder als Nachfolgebetrieb. Datierung und eindeutige Standortidentität sind offen. Dow Jones wird als eigenständiges Lokal an der Alten Holstenstraße erinnert.",
+          "sources": [
+            "a48-abschnitt-26"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-26",
+        "a48-alt-kleckersdorf-2",
+        "a48-alt-kleckersdorf-3"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "klatsch",
+          "relation": "Erinnerte Nutzungsfolge, beide historischen Einträge bleiben erreichbar."
+        },
+        {
+          "id": "dow-jones",
+          "relation": "Getrennt erinnerter Standort."
+        }
+      ]
+    },
+    "klatsch": {
+      "phases": [
+        {
+          "name": "Erinnerte Abfolge Klein Kleckersdorf und Klatsch",
+          "period": "Übermittelte Präzisierung vom 29. November 2026",
+          "statement": "Die Erinnerung ordnet Klein Kleckersdorf dem früheren Bahnhofsbereich gegenüber der Bahnhofsklause zu und nennt Klatsch als spätere Bezeichnung oder als Nachfolgebetrieb. Datierung und eindeutige Standortidentität sind offen. Dow Jones wird als eigenständiges Lokal an der Alten Holstenstraße erinnert.",
+          "sources": [
+            "a48-abschnitt-26"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-26",
+        "a48-alt-klatsch-2"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "related": [
+        {
+          "id": "kleckersdorf",
+          "relation": "Erinnerte Nutzungsfolge, beide historischen Einträge bleiben erreichbar."
+        },
+        {
+          "id": "dow-jones",
+          "relation": "Getrennt erinnerter Standort."
+        }
+      ]
+    },
+    "luitbraeu": {
+      "phases": [
+        {
+          "name": "Historische Eröffnungswerbung",
+          "period": "23. August 1989",
+          "statement": "Die überlieferte Werbung kündigte Luitbräu an der Serrahnstraße 3–5 an. Das Datum bezeichnet die Eröffnungsankündigung. Die frühere Auswertung nennt eine Verbindung zu Prinz Luitpold von Bayern und einem entsprechenden gastronomischen Konzept, die am Werbematerial weiter zu prüfen ist. Das Schließungsdatum bleibt unbekannt.",
+          "sources": [
+            "a48-abschnitt-27"
+          ],
+          "status": "historisches_bildmaterial"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-27",
+        "a48-alt-luitbraeu-2"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "address": "Serrahnstraße 3–5 laut historischer Werbung",
+      "geolocationStatus": "address_documented"
+    },
+    "kogge": {
+      "phases": [
+        {
+          "name": "Historische Listenanschrift und Feuerwehreinsatz",
+          "period": "Historische Liste und 1. Februar 2004",
+          "statement": "B002 führt Kogge unter Serrahnstraße 9. Der Feuerwehreinsatzbericht nennt Serrahnstraße 2 für den Wassereinbruch am 1. Februar 2004 um 13:32 Uhr. Die Angaben bezeichnen unterschiedliche Quellenbezüge; die Listenanschrift legt keinen Liegeplatz fest. Frühere Recherchen beschreiben das Restaurantschiff als Nachbau einer Hansekogge und berichten von späterer Abwrackung. Der im Novemberbericht erinnerte Untergang 2002 bleibt neben dem dokumentierten Einsatz 2004 als widersprüchlicher Hinweis bestehen. Das Namens- und Betreiberverhältnis zu Hiev-In ist ungeklärt.",
+          "sources": [
+            "a48-b002",
+            "feuerwehr2004",
+            "a48-abschnitt-28"
+          ],
+          "status": "widerspruechliche_angaben"
+        }
+      ],
+      "sources": [
+        "a48-b002",
+        "feuerwehr2004",
+        "a48-abschnitt-28"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "time": {
+      "phases": [
+        {
+          "name": "Historische Anschrift aus B002",
+          "period": "Zeitgenössische Verzeichnisangabe, genaue Datierung offen",
+          "statement": "In der Rubrik Disco steht Time, Mendelstraße 26g. Die ältere Übertragung ohne das Suffix bezeichnet dieselbe Fundstelle verkürzt. Die bestehende Erinnerung an Heinz Gauger, Karaoke, Mister X und den Einkaufszentrumsparkplatz bleibt erhalten.",
+          "sources": [
+            "a48-b002",
+            "a48-abschnitt-29"
+          ],
+          "status": "historisches_bildmaterial"
+        }
+      ],
+      "sources": [
+        "a48-b002",
+        "a48-abschnitt-29"
+      ],
+      "editorialUpdate": "2026-12-06",
+      "address": "Mendelstraße 26g laut historischem Gaststätten- und Freizeitverzeichnis",
+      "geolocationStatus": "address_documented"
+    },
+    "dow-jones": {
+      "phases": [
+        {
+          "name": "Erinnerte kurze Betriebszeit",
+          "period": "Datierung offen",
+          "statement": "Frühere Recherchen vermerken als Erinnerung eine vergleichsweise kurze Betriebsdauer. Dow Jones bleibt als eigener Standort in der Alten Holstenstraße beim früheren Taxistand dokumentiert. Die schwankenden Bierpreise wurden der Erinnerung nach auf Bildschirmen angezeigt. Eine Gleichsetzung mit Bierbörse, Klein Kleckersdorf oder Klatsch ist aus dieser Erinnerung nicht abzuleiten.",
+          "sources": [
+            "a48-abschnitt-30"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-30",
+        "a48-alt-dow-jones-2"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "barcks-weinstuben": {
+      "phases": [
+        {
+          "name": "Alte Adresse, Betriebszeit und Brauereiumfeld",
+          "period": "1950–1981 laut früherer Recherche",
+          "statement": "Der frühere Recherchehinweis nennt Chrysanderstraße 142 und das Umfeld eines ehemaligen Brauerei- bzw. Eiskellers. Die Jahresangaben, die genaue Raumzuordnung und das Verhältnis zum Keller sind mit den Originalunterlagen abzugleichen.",
+          "sources": [
+            "a48-abschnitt-33"
+          ],
+          "status": "recherchehinweis"
+        }
+      ],
+      "sources": [
+        "a48-abschnitt-33"
+      ],
+      "editorialUpdate": "2026-12-06"
+    },
+    "sonne": {
+      "phases": [],
+      "sources": [
+        "a48-alt-sonne-1"
+      ]
+    },
+    "engel-alt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-engel-alt-1"
+      ]
+    },
+    "engel-neu": {
+      "phases": [],
+      "sources": [
+        "a48-alt-engel-neu-1"
+      ]
+    },
+    "bahnhofsklause": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhofsklause-1",
+        "a48-alt-bahnhofsklause-2"
+      ]
+    },
+    "bahnhofsgaststaetten": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhofsgaststaetten-1"
+      ]
+    },
+    "danziger": {
+      "phases": [],
+      "sources": [
+        "a48-alt-danziger-1"
+      ]
+    },
+    "grandkoppel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-1"
+      ]
+    },
+    "ali-alt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-ali-alt-1"
+      ]
+    },
+    "ali-neu": {
+      "phases": [],
+      "sources": [
+        "a48-alt-ali-neu-1"
+      ]
+    },
+    "suhrhof13": {
+      "phases": [],
+      "sources": [
+        "a48-alt-suhrhof13-1"
+      ]
+    },
+    "bierboerse": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bierboerse-1"
+      ]
+    },
+    "bei-franz": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bei-franz-1"
+      ]
+    },
+    "capeletti": {
+      "phases": [],
+      "sources": [
+        "a48-alt-capeletti-1"
+      ]
+    },
+    "penny-lane": {
+      "phases": [],
+      "sources": [
+        "a48-alt-penny-lane-1"
+      ]
+    },
+    "baobab": {
+      "phases": [],
+      "sources": [
+        "a48-alt-baobab-1"
+      ]
+    },
+    "neuspar-kneipe": {
+      "phases": [],
+      "sources": [
+        "a48-alt-neuspar-kneipe-1"
+      ]
+    },
+    "holsteneck": {
+      "phases": [],
+      "sources": [
+        "a48-alt-holsteneck-1"
+      ]
+    },
+    "hanne-beck": {
+      "phases": [],
+      "sources": [
+        "a48-alt-hanne-beck-1"
+      ]
+    },
+    "korfu": {
+      "phases": [],
+      "sources": [
+        "a48-alt-korfu-1",
+        "a48-alt-korfu-2"
+      ]
+    },
+    "lenz": {
+      "phases": [],
+      "sources": [
+        "a48-alt-lenz-1"
+      ]
+    },
+    "exclusiv": {
+      "phases": [],
+      "sources": [
+        "a48-alt-exclusiv-1"
+      ]
+    },
+    "weisser-schwan": {
+      "phases": [],
+      "sources": [
+        "a48-alt-weisser-schwan-1"
+      ]
+    },
+    "mulzer-voelkel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-mulzer-voelkel-1"
+      ]
+    },
+    "hotel-haase": {
+      "phases": [],
+      "sources": [
+        "a48-alt-hotel-haase-1"
+      ]
+    },
+    "sachsentor-gast": {
+      "phases": [],
+      "sources": [
+        "a48-alt-sachsentor-gast-1"
+      ]
+    },
+    "waldhaus-honig": {
+      "phases": [],
+      "sources": [
+        "a48-alt-waldhaus-honig-1"
+      ]
+    },
+    "steiner-kneipe": {
+      "phases": [],
+      "sources": [
+        "a48-alt-steiner-kneipe-1"
+      ]
+    },
+    "furtweg-kneipen": {
+      "phases": [],
+      "sources": [
+        "a48-alt-furtweg-kneipen-1"
+      ]
+    },
+    "waldschloss": {
+      "phases": [],
+      "sources": [
+        "a48-alt-waldschloss-1"
+      ]
+    },
+    "holsten-kino": {
+      "phases": [],
+      "sources": [
+        "a48-alt-holsten-kino-1"
+      ]
+    },
+    "kalle": {
+      "phases": [],
+      "sources": [
+        "a48-alt-kalle-1"
+      ]
+    },
+    "blockhaus": {
+      "phases": [],
+      "sources": [
+        "a48-alt-blockhaus-1"
+      ]
+    },
+    "jever": {
+      "phases": [],
+      "sources": [
+        "a48-alt-jever-1"
+      ]
+    },
+    "mendel-stube": {
+      "phases": [],
+      "sources": [
+        "a48-alt-mendel-stube-1"
+      ]
+    },
+    "buch-alt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-buch-alt-1"
+      ]
+    },
+    "buch-bahnhof": {
+      "phases": [],
+      "sources": [
+        "a48-alt-buch-bahnhof-1"
+      ]
+    },
+    "florida": {
+      "phases": [],
+      "sources": [
+        "a48-alt-florida-1"
+      ]
+    },
+    "bahnhof-friseur": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-friseur-1"
+      ]
+    },
+    "bahnhof-drogerie": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-drogerie-1"
+      ]
+    },
+    "bahnhof-hydro": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-hydro-1"
+      ]
+    },
+    "bahnhof-lebensmittel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-lebensmittel-1"
+      ]
+    },
+    "bahnhof-schlachter": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-schlachter-1"
+      ]
+    },
+    "hosen-hans": {
+      "phases": [],
+      "sources": [
+        "a48-alt-hosen-hans-1"
+      ]
+    },
+    "bahnhof-spielwaren": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-spielwaren-1"
+      ]
+    },
+    "bahnhof-spielsalon": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-spielsalon-1"
+      ]
+    },
+    "bahnhof-angeln": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-angeln-1"
+      ]
+    },
+    "vitrine": {
+      "phases": [],
+      "sources": [
+        "a48-alt-vitrine-1"
+      ]
+    },
+    "sonnenberg": {
+      "phases": [],
+      "sources": [
+        "a48-alt-sonnenberg-1"
+      ]
+    },
+    "herzberg": {
+      "phases": [],
+      "sources": [
+        "a48-alt-herzberg-1"
+      ]
+    },
+    "roehmer": {
+      "phases": [],
+      "sources": [
+        "a48-alt-roehmer-1"
+      ]
+    },
+    "burgdorf-alt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-burgdorf-alt-1"
+      ]
+    },
+    "burgdorf-neu": {
+      "phases": [],
+      "sources": [
+        "a48-alt-burgdorf-neu-1"
+      ]
+    },
+    "sahlmann": {
+      "phases": [],
+      "sources": [
+        "a48-alt-sahlmann-1"
+      ]
+    },
+    "mai": {
+      "phases": [],
+      "sources": [
+        "a48-alt-mai-1"
+      ]
+    },
+    "radio-sorg": {
+      "phases": [],
+      "sources": [
+        "a48-alt-radio-sorg-1"
+      ]
+    },
+    "zieske": {
+      "phases": [],
+      "sources": [
+        "a48-alt-zieske-1"
+      ]
+    },
+    "henningsen": {
+      "phases": [],
+      "sources": [
+        "a48-alt-henningsen-1"
+      ]
+    },
+    "budni-alt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-budni-alt-1"
+      ]
+    },
+    "kaffee-keks": {
+      "phases": [],
+      "sources": [
+        "a48-alt-kaffee-keks-1"
+      ]
+    },
+    "uhrmacher": {
+      "phases": [],
+      "sources": [
+        "a48-alt-uhrmacher-1"
+      ]
+    },
+    "nordmann": {
+      "phases": [],
+      "sources": [
+        "a48-alt-nordmann-1"
+      ]
+    },
+    "bohlens": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bohlens-1"
+      ]
+    },
+    "farben-schmidt": {
+      "phases": [],
+      "sources": [
+        "a48-alt-farben-schmidt-1"
+      ]
+    },
+    "grandkoppel-laeden": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-laeden-1"
+      ]
+    },
+    "rappolt-laeden": {
+      "phases": [],
+      "sources": [
+        "a48-alt-rappolt-laeden-1"
+      ]
+    },
+    "binnenfeldredder": {
+      "phases": [],
+      "sources": [
+        "a48-alt-binnenfeldredder-1"
+      ]
+    },
+    "fahrrad-meyer": {
+      "phases": [],
+      "sources": [
+        "a48-alt-fahrrad-meyer-1"
+      ]
+    },
+    "grandkoppel-kuehlhorn": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-kuehlhorn-1"
+      ]
+    },
+    "grandkoppel-reinigung": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-reinigung-1"
+      ]
+    },
+    "grandkoppel-goebel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-goebel-1"
+      ]
+    },
+    "grandkoppel-myrau": {
+      "phases": [],
+      "sources": [
+        "a48-alt-grandkoppel-myrau-1"
+      ]
+    },
+    "rappolt-zweite-kneipe": {
+      "phases": [],
+      "sources": [
+        "a48-alt-rappolt-zweite-kneipe-1"
+      ]
+    },
+    "bahnhof-weitere-eisdiele": {
+      "phases": [],
+      "sources": [
+        "a48-alt-bahnhof-weitere-eisdiele-1"
+      ]
+    },
+    "napoli-lohbruegge": {
+      "phases": [],
+      "sources": [
+        "a48-alt-napoli-lohbruegge-1"
+      ]
+    },
+    "parkcafe-napoli": {
+      "phases": [],
+      "sources": [
+        "a48-alt-parkcafe-napoli-1"
+      ]
+    },
+    "marienburg": {
+      "phases": [],
+      "sources": [
+        "a48-alt-marienburg-1"
+      ]
+    },
+    "restaurant-billthal": {
+      "phases": [],
+      "sources": [
+        "a48-alt-restaurant-billthal-1"
+      ]
+    },
+    "alter-schuetzengrund": {
+      "phases": [],
+      "sources": [
+        "a48-alt-alter-schuetzengrund-1"
+      ]
+    },
+    "kaisergarten": {
+      "phases": [],
+      "sources": [
+        "a48-alt-kaisergarten-1"
+      ]
+    },
+    "schlosscafe": {
+      "phases": [],
+      "sources": [
+        "a48-alt-schlosscafe-1"
+      ]
+    },
+    "gaststaette-wrobel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-gaststaette-wrobel-1",
+        "a48-alt-gaststaette-wrobel-2"
+      ]
+    },
+    "tasso": {
+      "phases": [],
+      "sources": [
+        "a48-alt-tasso-1"
+      ]
+    },
+    "tankklause": {
+      "phases": [],
+      "sources": [
+        "a48-alt-tankklause-1"
+      ]
+    },
+    "buddys-bierothek": {
+      "phases": [],
+      "sources": [
+        "a48-alt-buddys-bierothek-1"
+      ]
+    },
+    "nikos-treff-historischer-hinweis": {
+      "phases": [],
+      "sources": [
+        "a48-alt-nikos-treff-historischer-hinweis-1"
+      ]
+    },
+    "zum-briefkasten-rappoltweg": {
+      "phases": [],
+      "sources": [
+        "a48-alt-zum-briefkasten-rappoltweg-1"
+      ]
+    },
+    "tante-emma-nagel": {
+      "phases": [],
+      "sources": [
+        "a48-alt-tante-emma-nagel-1"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "a48-huber",
+      "title": "Jacky Huber – Erinnerung an Ballhaus und Eisladen",
+      "publisher": "Übermittelte Zeitzeugenaussage",
+      "locator": "Übermittelter Facebook-Kommentar vom 2. Dezember 2026, 23:17 Uhr",
+      "limitations": "Redaktionell überlieferte Erinnerung. Keine unabhängige Bestätigung sämtlicher Einzelangaben.",
+      "type": "eyewitness",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-eule",
+      "title": "Ivan Ivanovic – Erinnerung an Zur Eule und die Videothek",
+      "publisher": "Übermittelte Zeitzeugenaussage",
+      "locator": "Übermittelter Facebook-Kommentar vom 3. Dezember 2026, 19:34 Uhr",
+      "limitations": "Redaktionell überlieferte Erinnerung. Keine unabhängige Bestätigung sämtlicher Einzelangaben.",
+      "type": "eyewitness",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-uta-brink",
+      "title": "Uta Geisler – Erinnerung an die Gaststätte am Brink und die Ballerbude",
+      "publisher": "Übermittelte Zeitzeugenaussage",
+      "locator": "Übermittelte Facebook-Kommentare vom 3. Dezember 2026, 22:11 und 22:13 Uhr",
+      "limitations": "Redaktionell überlieferte Erinnerung. Keine unabhängige Bestätigung sämtlicher Einzelangaben.",
+      "type": "eyewitness",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-indy",
+      "title": "Indianapolis – Halle, Grundriss und Geschichte",
+      "publisher": "Rollerskating Hamburg e. V.",
+      "locator": "Vereinsdokumentation mit Bildern und Grundriss",
+      "limitations": "Größenrang nach Vereinsdarstellung. Bilder bleiben beim Anbieter.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.rollerskating-hamburg-ev.de/historie/indianapolis/"
+    },
+    {
+      "id": "a48-indy-chronik",
+      "title": "Historie der Hamburger Rollschuhbahnen",
+      "publisher": "Rollerskating Hamburg e. V.",
+      "locator": "Abschnitt Indianapolis",
+      "limitations": "Vereinsdarstellung zur Betriebszeit und den Beteiligten.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.rollerskating-hamburg-ev.de/historie/"
+    },
+    {
+      "id": "a48-kultlokale",
+      "title": "Geschichtsträchtige Kultlokale",
+      "publisher": "Heidi vom Lande",
+      "locator": "Rückblick vom 29. November 2015",
+      "limitations": "Beteiligte werden teils für mehrere Lokale gemeinsam genannt.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://heidivomlande.de/2015/11/29/geschichtstraechtige-kultlokale/"
+    },
+    {
+      "id": "a48-kultlokale-vorschau",
+      "title": "Kultkneipen-Revival",
+      "publisher": "Heidi vom Lande",
+      "locator": "Ankündigung vom 22. November 2015",
+      "limitations": "Ankündigung und Erinnerungen, keine abschließende Betreiberchronik.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://heidivomlande.de/2015/11/22/kultkneipen-revival/"
+    },
+    {
+      "id": "a48-lichtwark",
+      "title": "Lichtwarkhefte des Kultur- und Geschichtskontors",
+      "publisher": "Kultur- und Geschichtskontor",
+      "locator": "Jahrgänge 2019 und 2020 laut übermittelter Korrespondenz",
+      "limitations": "EASY-Fundstellen in den Heften weiter prüfen.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://geschichts-kontor.de/lichtwark/"
+    },
+    {
+      "id": "a48-meta-apo",
+      "title": "Historische Broschüre zur APO in Bergedorf",
+      "publisher": "Dokumentation zur Bergedorfer APO",
+      "locator": "Seite 17",
+      "limitations": "Rückblick einer beteiligten Person. Die Straßenlage ergibt sich aus dem gesonderten Standortvermerk.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://sds-apo68hh.de/bergedorf/1.%20APO%20Bergedorf/1.3.%20Brosch%C3%BCre/APO%20Bergedorf%20Broschu%CC%88re%20klein.pdf#page=17"
+    },
+    {
+      "id": "a48-ebert-chronik",
+      "title": "Bergedorf in den 1950er Jahren",
+      "publisher": "Bergedorfer Chronik",
+      "locator": "Eintrag zur Gründung des Bergedorfer Anglervereins",
+      "limitations": "Chronikbeleg für Veranstaltung, Besucherzahlen und Vereinslokal.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://bergedorf-chronik.de/1950.html"
+    },
+    {
+      "id": "a48-post-sub",
+      "title": "Bergedorf postalisch 2 – Auch postalisch Kondominium und die Alte Post",
+      "publisher": "Bernd Reinert, Staats- und Universitätsbibliothek Hamburg",
+      "locator": "7. März 2022, Kampstraße und Postneubau",
+      "limitations": "Gebäudenutzungen belegt. Beginn und Ende des Gaststättenbetriebs unbekannt.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=10795"
+    },
+    {
+      "id": "a48-dickkopp-2008",
+      "title": "Wir sind Bergedorf 2008",
+      "publisher": "Historische Darstellung im Dokumentenserver der SUB Hamburg",
+      "locator": "Seite 13",
+      "limitations": "Historischer Rückblick. Technische Stilllegungsdaten weichen in verschiedenen Darstellungen ab.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://epub.sub.uni-hamburg.de/epub/volltexte/2013/19973/pdf/wir_sind_bergedorf_2008.pdf#page=13"
+    },
+    {
+      "id": "a48-dickkopp-veranstalter",
+      "title": "Sander Dickkopp – Anschrift und Veranstaltungsort",
+      "publisher": "Anbieter des Veranstaltungsorts",
+      "locator": "Kontakt und Veranstaltungsangebot",
+      "limitations": "Belegt das öffentlich beworbene Angebot.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.sander-dickkopp.de/kontakt/"
+    },
+    {
+      "id": "a48-dickkopp-denkmal",
+      "title": "Hamburger Denkmalliste, Bezirk Bergedorf",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "locator": "Wasserturm im Richard-Linde-Weg",
+      "limitations": "Denkmaldokumentation.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.hamburg.de/resource/blob/104684/2cd45477b7d7970ece55a401fd400735/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=138"
+    },
+    {
+      "id": "a48-ortkathen-sub",
+      "title": "Bergedorf Blog – Ortkathen",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "locator": "Hinweis auf Bergedorfer Zeitung vom 14. September 2015",
+      "limitations": "Das Zeitungsoriginal wurde gesondert nicht geprüft.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=14225"
+    },
+    {
+      "id": "a48-ortkathen-ortskarte",
+      "title": "Historische Ortsübersicht Ochsenwerder",
+      "publisher": "Ochsenwerder",
+      "locator": "Ortsmappe",
+      "limitations": "Adressvergleich mit Gastronomieverzeichnis ausstehend.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.ochsenwerder.de/daten/owmappe11.pdf"
+    },
+    {
+      "id": "a48-riege-ude",
+      "title": "Unser Dorf erhalten e. V.",
+      "publisher": "Ortsportal Ochsenwerder",
+      "locator": "Vereinsgeschichte und Gasthof",
+      "limitations": "Chronik für die Entwicklung in den 1990er-Jahren.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.ochsenwerder.de/ude.html"
+    },
+    {
+      "id": "a48-riege-kultur",
+      "title": "Kulturleben in Ochsenwerder",
+      "publisher": "Ortsportal Ochsenwerder",
+      "locator": "Ortsliste, Rieges Gasthof",
+      "limitations": "Adresse und örtliches Vereinsleben.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.ochsenwerder.de/kultur-ow.html"
+    },
+    {
+      "id": "a48-riege-wohnprojekt",
+      "title": "Chronik des Wohnprojekts Stadt.Land.Fluss",
+      "publisher": "Wohnprojekt Stadt.Land.Fluss",
+      "locator": "Projektchronik",
+      "limitations": "Darstellung des Wohnprojekts zur späteren Umnutzung.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.wohnprojekt-slf.de/chronik/"
+    },
+    {
+      "id": "a48-goldener-anker",
+      "title": "Das Haus",
+      "publisher": "SerrahnEINS e. V.",
+      "locator": "Haus- und Hafengeschichte",
+      "limitations": "Unterscheidet das Fachwerkhaus Nr. 1 und die Gaststätte. Identität mit dem Konzerthaus bleibt offen.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://serrahneins.de/das-haus/"
+    },
+    {
+      "id": "a48-b002",
+      "title": "B002 – zwei Seiten eines historischen Gaststätten- und Freizeitverzeichnisses",
+      "publisher": "Historische Sammlung Ronald Hartmann",
+      "locator": "Bild B002, Rubriken Restaurants und Gaststätten sowie Disco",
+      "limitations": "Die Lesung belegt den Listeneintrag. Gebäudeeingänge, Liegeplätze und Betriebszeiten gehen daraus nicht hervor.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/assets/historical/b002-smartphonefoto-zweier-gedruckter-seiten-eines-gaststatten-und-freizeitverzeichnisses.jpg"
+    },
+    {
+      "id": "a48-abschnitt-3",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 3",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 3",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-wendt",
+      "title": "Sonja Wendt – Streichholzschachtel Moonlight",
+      "publisher": "Übermittelte Zeitzeugenaussage",
+      "locator": "Übermittelter Hinweis auf das Sachzeugnis und das Foto",
+      "limitations": "Redaktionell überlieferte Erinnerung. Keine unabhängige Bestätigung sämtlicher Einzelangaben.",
+      "type": "eyewitness",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-4",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 4",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 4",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-5",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 5",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 5",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-7",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 7",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 7",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-8",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 8",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 8",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-11",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 11",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 11",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-12",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 12",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 12",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-13",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 13",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 13",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-bla-verzeichnis",
+      "title": "Bla Bla Gaststätte",
+      "publisher": "Öffentliches Gastronomieverzeichnis",
+      "locator": "Holtenklinker Straße 22",
+      "limitations": "Eintrag belegt die Verzeichnisangabe, keine aktuelle Vor-Ort-Feststellung.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://beergarden24.com/de/bars/hamburg/bergedorf/bla-bla-gaststatte-holtenklinker-str-22"
+    },
+    {
+      "id": "a48-abschnitt-14",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 14",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 14",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-15",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 15",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 15",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-belami-lokal",
+      "title": "Kulturkneipe BeLaMi steht zum Verkauf",
+      "publisher": "Heidi vom Lande",
+      "locator": "24. März 2026, Gebäudegeschichte und Betrieb",
+      "limitations": "Bericht über den Verkauf und eine mögliche Entwicklung, kein Abrissnachweis.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://heidivomlande.de/2026/03/24/kulturkneipe-belami-steht-als-investment-chance-im-internet-zum-verkauf/"
+    },
+    {
+      "id": "a48-napoli-dahms",
+      "title": "Sachsentor 29 – Eine Hausgeschichte aus fünf Jahrhunderten",
+      "publisher": "Geerd Dahms, Lichtwarkheft 2019",
+      "locator": "Seite 93, Haus- und Geschäftsgeschichte",
+      "limitations": "Historische Betriebszeit und Entwicklung der Passage.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://denkmal-gutachter.de/wp-content/uploads/2019/04/Lichtwark-2019_SaTo.pdf#page=12"
+    },
+    {
+      "id": "a48-revo",
+      "title": "Die Revolution erreicht Bergedorf",
+      "publisher": "Bernd Reinert, Staats- und Universitätsbibliothek Hamburg",
+      "locator": "12. November 2018, lokale Arbeiter- und Soldatenräte",
+      "limitations": "Standortzuordnungen für 1918 im historischen Rückblick.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=5669"
+    },
+    {
+      "id": "a48-toepferkrug",
+      "title": "Töpferkrug im Hamburger Branchenbuch",
+      "publisher": "hamburg.de",
+      "locator": "Bergedorfer Straße 150",
+      "limitations": "Verzeichnisangabe, kein aktueller Vor-Ort-Nachweis.",
+      "type": "historical-or-official-source",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet.",
+      "url": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/1059555/"
+    },
+    {
+      "id": "a48-abschnitt-16",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 16",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 16",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-17",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 17",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 17",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-18",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 18",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 18",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-19",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 19",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 19",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-20",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 20",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 20",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-21",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 21",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 21",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-22",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 22",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 22",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-23",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 23",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 23",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-24",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 24",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 24",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-25",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 25",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 25",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-26",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 26",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 26",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-27",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 27",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 27",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-28",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 28",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 28",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-29",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 29",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 29",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-30",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 30",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 30",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-abschnitt-33",
+      "title": "Überlieferte Angaben in Arbeitsauftrag 48, Abschnitt 33",
+      "publisher": "Bergedorf gemeinsam",
+      "locator": "Redaktionell übermittelter Abschnitt 33",
+      "limitations": "Sekundäre Arbeitsunterlage. Der jeweilige historische Prüfstand steht an der Aussage.",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-sonne-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 41, 95, 263, 318, 357",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-engel-alt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 171, 173, 176",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-engel-neu-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 171, 174, 176",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhofsklause-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 47, 175, 178, 183, 189, 191, 278",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhofsklause-2",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 72",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhofsgaststaetten-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 47, 184, 186, 191",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-danziger-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 50, 193, 196, 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 200, 203, 305, 397",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-ali-alt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 219, 221, 223",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-ali-neu-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 219, 221, 223, 400",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-la-casa-3",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 225, 227, 362",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-la-casa-4",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 24",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-suhrhof13-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 233, 235, 254, 263",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kleckersdorf-2",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 229, 233",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kleckersdorf-3",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 72",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bierboerse-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 229, 233, 234",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-dow-jones-2",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 237, 239, 240",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-klatsch-2",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 237, 240",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bei-franz-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 246, 322, 362",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-capeletti-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 248",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-penny-lane-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 249",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-baobab-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 250",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-neuspar-kneipe-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 254",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-holsteneck-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 255",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-hanne-beck-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 254",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-korfu-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 255",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-korfu-2",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 42",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-lenz-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 255",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-exclusiv-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 255",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-weisser-schwan-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-luitbraeu-2",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-mulzer-voelkel-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-hotel-haase-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-sachsentor-gast-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kulmbacher-3",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-waldhaus-honig-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-steiner-kneipe-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 256",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-furtweg-kneipen-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 255, 308",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-waldschloss-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 261",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-holsten-kino-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 264",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kalle-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 268",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-toepferkrug-4",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 268",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-toepferkrug-5",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 33",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-blockhaus-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 268",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-jever-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 268",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-mendel-stube-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 268",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-buch-alt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 279",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-buch-bahnhof-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 279",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-florida-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 280",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-friseur-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 281",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-drogerie-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 280, 281, 282",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-hydro-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 282",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-lebensmittel-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 283",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-schlachter-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 284",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-hosen-hans-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-spielwaren-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-spielsalon-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-angeln-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-vitrine-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-sonnenberg-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 291",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-herzberg-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 292",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-roehmer-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 292",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-burgdorf-alt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 293",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-burgdorf-neu-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 293",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-sahlmann-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 294",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-mai-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 294, 299, 398",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-radio-sorg-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 294",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-radio-warmer-2",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 295",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-zieske-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 296",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-henningsen-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 297",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-budni-alt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 298",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kaffee-keks-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 298",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-uhrmacher-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 299",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-nordmann-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 299, 398",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bohlens-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 300",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-farben-schmidt-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 301",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-laeden-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 305",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-rappolt-laeden-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 306",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-binnenfeldredder-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 307",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-fahrrad-meyer-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 308",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-kuehlhorn-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 305",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-reinigung-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 305",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-goebel-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 305",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-grandkoppel-myrau-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 305",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-rappolt-zweite-kneipe-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 306",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-bahnhof-weitere-eisdiele-1",
+      "title": "Eingefügtes Markdown(8).md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 285",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Ergänzungsbericht; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-napoli-sachsentor-5",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 13",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-napoli-lohbruegge-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 14",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-parkcafe-napoli-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 15",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-marienburg-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 16",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-restaurant-billthal-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 17",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-alter-schuetzengrund-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 18",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-kaisergarten-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 19",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-schlosscafe-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 26",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-gaststaette-wrobel-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 33",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-gaststaette-wrobel-2",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 63",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-tasso-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 35",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-tankklause-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 43",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-buddys-bierothek-1",
+      "title": "docs/einsamkeit/auftrag37-rekonstruktion.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 45",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Rekonstruktion aus Arbeitsaufträgen 34/35 und Nachträgen; kein unabhängiger Beleg",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-nikos-treff-historischer-hinweis-1",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 18",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-weinstube-90-bacchus-2",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 42",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-zum-briefkasten-rappoltweg-1",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 51",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a48-alt-tante-emma-nagel-1",
+      "title": "docs/einsamkeit/auftrag38-facebook-abgleich.md",
+      "publisher": "Frühere Recherche von Bergedorf gemeinsam",
+      "locator": "Zeilen 57",
+      "limitations": "Sekundäre Arbeitsunterlage zum Eintrag. Keine eigenständige historische Bestätigung. Arbeitsauftrag 38; vom Betreiber übermittelte Zeitzeugenaussage ohne Facebook-Originalbeitrag/Permalink; nicht unabhängig verifiziert",
+      "type": "research-note",
+      "verificationStatus": "source_identified",
+      "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    }
+  ]
+}
