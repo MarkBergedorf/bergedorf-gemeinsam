@@ -155,6 +155,8 @@ try {
   await expect(page.locator('[data-tourism-map-stations*="kirchentour-"]')).toHaveCount(0);
   await page.getByRole('checkbox',{name:'Vierländer Kirchentour',exact:true}).check();
   await assertMapCategory(page,'rad');
+  await page.goto(base+tourismCategoryHref('gastronomie'));
+  await assertMapCategory(page,'gastronomie');
   await page.getByRole('searchbox').fill('zz kein passender Tourismusort zz');
   await expect(page.locator('[data-tourism-map-items],[data-tourism-map-stations],[data-tourism-map-route]')).toHaveCount(0);
   await expect(page.getByText('Für diese Auswahl sind keine belegten Karteninhalte eingeblendet.')).toBeVisible();
