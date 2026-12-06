@@ -1,10 +1,10 @@
 import {places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
-import pointRows from './historical-map-points-1.json' with {type:'json'};
-import streetReferenceRows from './historical-street-reference-data.json' with {type:'json'};
+import {historicalLocationPoints as pointRows} from './historical-map-points.mjs';
+import {historicalStreets as streetReferenceRows} from './historical-streets.mjs';
 
 const collator=new Intl.Collator('de',{sensitivity:'base',numeric:true});
-const exactPointById=new Map(pointRows.filter(p=>!p.landmark).map(p=>[p.id,p]));
+const exactPointById=new Map(pointRows.filter(p=>!p.landmark).toReversed().map(p=>[p.id,p]));
 const mappedIds=new Set(exactPointById.keys());
 const knownStreetNames=[
  'Alte Holstenstraße','Lohbrügger Landstraße','Sachsentor','Mendelstraße','Weidenbaumsweg','Neuer Weg',
@@ -14,7 +14,7 @@ const knownStreetNames=[
  'Binnenfeldredder','Ladenbeker Furtweg','Chrysanderstraße','Sander Straße','Köhnckeweg','Wiebekingweg',
  'Leuschnerstraße','Stuhlrohrstraße','Kurt-A.-Körber-Chaussee','Krusestraße','Ernst-Mantius-Straße',
  'Arnoldistieg','Am Bahnhof','Hinterm Graben','Am Brink','Weberade','Kirchwerder Landweg',
- 'Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
+ 'Grandkoppel','Höperfeld','Höperstieg','Richard-Linde-Weg','Osterrade','Ochsenwerder Elbdeich','Ochsenwerder Kirchendeich','Brookdeich','Mohnhof',
  'Boberger Furtweg','Serrahn','Frascatiplatz','Reetwerder','Holtenklinker Straße','Lohbrügger Markt'
 ].sort((a,b)=>b.length-a.length);
 const addressConflict=/widersprüch|umstritten|abweichend|unvereinbar|oder\s+(?:heute|laut|die|dem)|(?:zwischen|gegenüber)\s+.*\s+oder\s+/i;
@@ -44,9 +44,11 @@ export function historicalHouseNumberKnown(place){
 }
 export function historicalLocationCategory(place){
  const address=String(place.address||'');
+ const point=exactPointById.get(place.id);
+ if(point?.referenceAddress||point?.radius)return point.precision;
+ if(historicalStreet(place)==='Grandkoppel'&&!point)return 'street';
  if(place.geolocationStatus==='unknown'||/^(?:standort|anschrift|genaue (?:anschrift|lage)|adresse) (?:offen|unbekannt|nicht geklärt)/i.test(address))return 'unknown';
  if(addressConflict.test(address))return 'conflicting';
- const point=exactPointById.get(place.id);
  if(point?.precision==='address')return 'address';
  if(point?.precision==='approximate')return 'approximate';
  if(point?.precision==='conflicting')return 'conflicting';
@@ -88,20 +90,21 @@ export const historicalDirectoryStreets=[...new Set(places.map(p=>historicalStre
 export const historicalDirectoryNumberById=new Map(Object.entries(directoryNumberRows));
 export const historicalDirectoryNumber=id=>historicalDirectoryNumberById.get(id)||'—';
 export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false}={}){
+ const number=String(query).trim().match(/^(?:Nr\.?\s*)?(\d{3})$/i)?.[1];
  const q=String(query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de').trim();
  return historicalDirectoryEntries.filter(p=>{
   const placeStreet=historicalStreet(p),category=historicalLocationCategory(p),placeNeeds=historicalResearchNeeds(p);
   const hay=[p.name,...(p.aliases||[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
-  return (!q||q.split(/\s+/).every(word=>hay.includes(word)))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
+  return (!q||(number?historicalDirectoryNumber(p.id)===number:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
  });
 }
 export function historicalDirectoryStats(){
  const counts={documented:0,address:0,street:0,approximate:0,conflicting:0,unknown:0};
  for(const p of places)counts[historicalLocationCategory(p)]++;
  const pointCounts={documented:0,address:0,approximate:0,conflicting:0};
- for(const point of pointRows.filter(p=>!p.landmark)){const category=point.precision==='address'?'address':point.precision==='approximate'?'approximate':point.precision==='conflicting'?'conflicting':'documented';pointCounts[category]++}
+ for(const place of places.filter(p=>exactPointById.has(p.id))){const point=exactPointById.get(place.id);pointCounts[point.precision||'documented']++}
  const roads=new Set(streetReferenceRows.filter(s=>(s.results||[]).length).map(s=>s.name));
  const streetReferenced=places.filter(p=>!exactPointById.has(p.id)&&roads.has(historicalStreetReferenceName(historicalStreet(p)))&&['street','address','conflicting','approximate'].includes(historicalLocationCategory(p)));
- return {total:places.length,mapped:exactPointById.size,streetReferenced:streetReferenced.length,mapEntries:exactPointById.size+streetReferenced.length,counts,pointCounts,unlocated:places.length-exactPointById.size-streetReferenced.length};
+ return {total:places.length,mapped:exactPointById.size,streetReferenced:streetReferenced.length,mapEntries:exactPointById.size+streetReferenced.length,counts,pointCounts,landmarks:pointRows.filter(p=>p.landmark).length,unlocated:places.length-exactPointById.size-streetReferenced.length};
 }
 export function historicalMapPoint(id){return exactPointById.get(id)||null}

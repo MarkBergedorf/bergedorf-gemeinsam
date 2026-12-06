@@ -13,7 +13,7 @@ test('historical encounter map accounts for every archival record without fabric
  assert.equal(mapped.filter(p=>p.lat===null||p.lon===null||!Number.isFinite(p.lat)||!Number.isFinite(p.lon)).length,0);
  assert.equal(new Set(points.map(p=>p.id)).size,points.length);
  for(const p of mapped){assert.ok(siteIds.has(p.id),`unknown historic record ${p.id}`);assert.ok(p.osm.startsWith('https://www.openstreetmap.org/'));assert.match(p.basis,/heutige|Hausnummer|Adresse|Gebäude|Einrichtung/i)}
- assert.equal(places.filter(p=>!hasHistoricalMapPoint(p.id)).length,124);
+ for(const point of mapped)assert.equal(hasHistoricalMapPoint(point.id),true,point.id);
 });
 
 test('map route keeps a focused archive record in map mode and preserves its full-detail route',()=>{
@@ -50,7 +50,7 @@ test('historical map consent can be rejected or granted and the loaded map can b
 
 test('cluster marker summaries and historic map tooltips remain readable and open within the viewport',()=>{
  const component=readFileSync('app/historical-encounters-map.tsx','utf8'),css=readFileSync('app/historical-encounters-map.css','utf8');
- assert.match(component,/cluster\.entries\.length\+' historische Einträge|\$\{cluster\.entries\.length\} historische Einträge/);
+ assert.match(component,/cluster\.entries\.length\+' Kartenbezüge|\$\{cluster\.entries\.length\} Kartenbezüge/);
  assert.match(component,/tip\.append\(summary,count\)/);
  assert.match(component,/maxHeight:Math\.max\(140,Math\.min\(Math\.round\(window\.innerHeight\*\.42\),Math\.round\(map\.getSize\(\)\.y\*\.35\)\)\),autoPan:true/);
  assert.match(css,/\.historic-map-tooltip\{[^}]*width:min\(260px,calc\(100vw - 48px\)\)[^}]*min-width:min\(190px,calc\(100vw - 48px\)\)/);

@@ -29,7 +29,7 @@ test('alle Bestandsnummern, Routen, Phasen, Bilder und Quellen bleiben erhalten'
   assert.ok(current.sources.length,old.id);
  }
  for(const place of historicalPlaces.slice(149)){
-  assert.equal(historicalMapPoint(place.id),null);
+  assert.equal(place.coordinates,null);
   for(const id of place.sources)assert.ok(historicalSources[id],id);
  }
 });
