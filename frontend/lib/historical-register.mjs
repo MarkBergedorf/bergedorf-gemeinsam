@@ -5,6 +5,7 @@ import editorial from './historical-auftrag48.json' with {type:'json'};
 
 import followup from './historical-auftrag49-1.json' with {type:'json'};
 import latest from './historical-auftrag49-2.json' with {type:'json'};
+import research from './historical-auftrag49-3.json' with {type:'json'};
 
 const unique = values => [...new Set(values)];
 
@@ -40,7 +41,7 @@ function applyFollowup(place, updates) {
   };
 }
 
-export const places = [followup, latest].reduce(
+export const places = [followup, latest, research].reduce(
   (places, revision) => places.map(place => applyFollowup(place, revision.updates)),
   originalPlaces,
 );
@@ -49,4 +50,4 @@ export const directoryNumbers = {
   ...baselineNumbers,
   ...Object.fromEntries(editorial.places.map(place => [place.id, place.number])),
 };
-export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources];
+export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources, ...research.sources];
