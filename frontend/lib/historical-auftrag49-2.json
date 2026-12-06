@@ -442,13 +442,23 @@
             "a492-kiehn",
             "a491-brunnen"
           ]
+        },
+        {
+          "name": "Adressbuchbeleg für Ernst H. Kiehn",
+          "period": "1915",
+          "statement": "Das Bergedorfer Adressbuch von 1915 führt Ernst H. Kiehn als Gastwirt in der Brunnenstraße 154. Damit liegt neben den Zeitungsanzeigen ein eigenständiger Nachweis für Betreiber und historische Anschrift vor.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-adressbuch1915-39"
+          ]
         }
       ],
       "sources": [
         "a492-schuetz1929",
         "a492-schuetz1930",
         "a492-kiehn",
-        "a491-brunnen"
+        "a491-brunnen",
+        "a492-adressbuch1915-39"
       ],
       "address": "Historisch Brunnenstraße 154; heute Holtenklinker Straße, heutige Hausnummer offen"
     },
@@ -469,17 +479,19 @@
         {
           "name": "Vierländer Hof und Kulmbacher Bierhaus in historischen Quellen",
           "period": "1910 und 1921",
-          "statement": "Eine Anzeige von 1910 verbindet den Vierländer Hof unter L. Recoschewitz mit dem Namen Kulmbacher Bierhaus. Laut Vereinschronik fand am 19. September 1921 die Gründung des Bergedorfer Keglerverbands im Kulmbacher Bierhaus, Am Brink 2, statt. Die beiden Belege sind zeitlich getrennt. Die spätere Erinnerung von Uta Geisler an die Krombacher Bierstuben und das ungarische Betreiberehepaar bleibt eigenständig; die durchgehende Standort- und Betriebsidentität ist offen.",
+          "statement": "Eine Anzeige von 1910 verbindet den Vierländer Hof unter L. Recoschewitz mit dem Namen Kulmbacher Bierhaus. Laut Vereinschronik fand am 19. September 1921 die Gründung des Bergedorfer Keglerverbands im Kulmbacher Bierhaus, Am Brink 2, statt. Die beiden Belege sind zeitlich getrennt. Die spätere Erinnerung von Uta Geisler an die Krombacher Bierstuben und das ungarische Betreiberehepaar bleibt eigenständig; die durchgehende Standort- und Betriebsidentität ist offen. Das Adressbuch von 1915 führt Gerhard Graf als Restaurateur des Kulmbacher Bierhauses, Brink 2.",
           "status": "teilweise_belegt",
           "sources": [
             "a492-vier1910",
-            "a492-skv"
+            "a492-skv",
+            "a492-adressbuch1915-27"
           ]
         }
       ],
       "sources": [
         "a492-vier1910",
-        "a492-skv"
+        "a492-skv",
+        "a492-adressbuch1915-27"
       ],
       "related": [
         {
@@ -499,11 +511,21 @@
             "a492-vier1910",
             "a492-skv"
           ]
+        },
+        {
+          "name": "Gerhard Graf und das Kulmbacher Bierhaus",
+          "period": "1915",
+          "statement": "Das Bergedorfer Adressbuch von 1915 führt den Restaurateur Gerhard Graf im Kulmbacher Bierhaus, Brink 2. Die historische Anschrift ist damit zwischen der Anzeige von 1910 und der Vereinsgründung von 1921 belegt.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-adressbuch1915-27"
+          ]
         }
       ],
       "sources": [
         "a492-vier1910",
-        "a492-skv"
+        "a492-skv",
+        "a492-adressbuch1915-27"
       ],
       "related": [
         {
@@ -877,6 +899,30 @@
       "verificationStatus": "researched",
       "limitations": "Beleg für die im Artikel bezeichnete Aussage.",
       "imageRights": "Keine Bildfreigabe."
+    },
+    {
+      "id": "a492-adressbuch1915-27",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=27",
+      "locator": "Scanseite 27, Eintrag Graf, Gerhard",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Historische Anschrift und Beruf zum Stand des Adressbuchs.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "a492-adressbuch1915-39",
+      "title": "Adressbuch von Bergedorf und den umliegenden Gemeinden, 1915",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN776411144_1915.pdf#page=39",
+      "locator": "Scanseite 39, Eintrag Kiehn, Ernst H.",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-06",
+      "verificationStatus": "researched",
+      "limitations": "Historische Anschrift und Beruf zum Stand des Adressbuchs.",
+      "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Arbeitsauftrag 49.2 · Standortprüfung
 
-Der Bestand umfasst 165 nummerierte Einzelartikel. Die Ergänzung bearbeitet 29 davon und erfasst 29 zusätzliche Quellenzuordnungen im Quellenregister. Darunter sind 28 externe Fundstellen und eine ausdrücklich gekennzeichnete persönliche Erinnerung. Heutige Adresskoordinaten belegen den jeweiligen Kartenbezug. Die Textnachweise stehen in den Einzelartikeln bei den Aussagen.
+Der Bestand umfasst 165 nummerierte Einzelartikel. Die Ergänzung bearbeitet 29 davon und erfasst 31 zusätzliche Quellenzuordnungen im Quellenregister. Darunter sind 30 externe Fundstellen und eine ausdrücklich gekennzeichnete persönliche Erinnerung. Heutige Adresskoordinaten belegen den jeweiligen Kartenbezug. Die Textnachweise stehen in den Einzelartikeln bei den Aussagen.
 
 | Geografische Darstellung | 49.1 | 49.2 |
 | --- | ---: | ---: |
@@ -13,7 +13,7 @@ Der Bestand umfasst 165 nummerierte Einzelartikel. Die Ergänzung bearbeitet 29 
 
 Die sieben zusätzlichen Einträge mit Kartenpunkt umfassen sechs zuvor nicht geografisch zugeordnete Einrichtungen und den bisher über einen Straßenbezug dargestellten Vierländer Hof. Zwei weitere bisher ungeortete Einrichtungen erhalten einen Straßenbezug. Der Raumbezug im Empfangsgebäude und die Gaststätte Bahnhofs-Klause bleiben als getrennte Einzelartikel erhalten. Die belegte Straßenecke des Restaurants Billthal bezeichnet die Kreuzung, die genaue historische Gebäudefläche bleibt offen.
 
-Geprüft wurden zugängliche Zeitungsdigitalisate, Vereins- und Ortschroniken, das Hamburger Adressangebot sowie heutige OSM-Straßengeometrien. Für die offenen Hausnummern und Grundstücke ist der Abgleich historischer Adressbücher, Stadtpläne und Flurkarten weiterhin erforderlich. Belege ohne eindeutig identifizierte Fundstelle sind im Artikel als überliefert gekennzeichnet. Die genannten Bestände des Kultur- und Geschichtskontors, des Staatsarchivs und der Lichtwarkhefte wurden im Rahmen dieser Fassung nicht vollständig erschlossen.
+Geprüft wurden zugängliche Zeitungsdigitalisate, das Bergedorfer Adressbuch von 1915, Vereins- und Ortschroniken, das Hamburger Adressangebot sowie heutige OSM-Straßengeometrien. Für die offenen Hausnummern und Grundstücke ist der Abgleich historischer Adressbücher, Stadtpläne und Flurkarten weiterhin erforderlich. Belege ohne eindeutig identifizierte Fundstelle sind im Artikel als überliefert gekennzeichnet. Die genannten Bestände des Kultur- und Geschichtskontors, des Staatsarchivs und der Lichtwarkhefte wurden im Rahmen dieser Fassung nicht vollständig erschlossen.
 
 | Nr. | Einzelartikel | Kartenstatus | Konkreter Recherchebedarf |
 | --- | --- | --- | --- |
