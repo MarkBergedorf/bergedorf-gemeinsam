@@ -74,7 +74,7 @@ try {
     await expect(page.locator('[data-tourism-id="spaziergang"]')).toHaveCount(1);
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontaler Überlauf bei '+width);
     await page.getByRole('link',{name:'Zurück zu Gäste & Tourismus',exact:true}).click();
-    await expect(page.locator('.tourism-category-nav a')).toHaveCount(12);
+    await expect(page.locator('.tourism-category-nav a')).toHaveCount(tourismCategories.length);
     await expect(page.locator('[data-tourism-id]')).toHaveCount(0);
     await page.getByRole('searchbox').fill('Vierländer Kirchentour');
     await expect(page.locator('[data-tourism-id="kirchentour"]')).toHaveCount(1);
@@ -84,6 +84,21 @@ try {
     await page.getByRole('button',{name:'Zustimmen',exact:true}).click();
     await assertMapCategory(page,'gastronomie');
     console.log('Navigation und Gastronomiekarte bei '+width+' px geprüft.');
+    await page.goto(base+tourismCategoryHref('wochenmaerkte'));
+    await expect(page.locator('.tourism-market-marker')).toHaveCount(6);
+    await page.getByLabel('Stadtteil oder Gebiet').selectOption('Neuallermöhe');
+    await expect(page.locator('[data-tourism-id]')).toHaveCount(2);
+    await expect(page.locator('.tourism-market-marker')).toHaveCount(2);
+    await page.getByLabel('Stadtteil oder Gebiet').selectOption('');
+    await page.getByLabel('Marktart').selectOption('organic');
+    const marketDirectLink=tourismItemHref('biomarkt-bergedorf');
+    await expect(page.locator('.tourism-market-marker--organic')).toHaveCount(1);
+    await expect(page.locator('[data-tourism-id]')).toHaveCount(1);
+    await page.getByRole('button',{name:'Auf der Karte zeigen',exact:true}).click();
+    await expect(page.locator('.leaflet-popup')).toContainText('11:00–19:00');
+    await expect(page.locator('.leaflet-popup').getByRole('link',{name:'Zum Listeneintrag'})).toHaveAttribute('href',marketDirectLink);
+    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontale Überbreite der Marktansicht bei '+width+' px');
+
     await expect(page.locator('.tourism-map-canvas')).toBeVisible();
     assert.deepEqual(errors,[]);
     await page.close();
@@ -142,6 +157,20 @@ try {
     await assertMapCategory(page,category.id);
     console.log('Kategorienwechsel und Direktaufruf: '+category.id);
   }
+  for (const market of allItems.filter(item=>item.marketInfo)) {
+    await page.goto(base+tourismItemHref(market.id));
+    await expect(page.locator('[data-tourism-id="'+market.id+'"]')).toBeVisible();
+  }
+  await page.clock.setFixedTime(new Date('2026-12-24T11:00:00+01:00'));
+  await page.goto(base+tourismCategoryHref('wochenmaerkte'));
+  await page.reload();
+  await page.getByLabel('Heute geöffnet').check();
+  await expect(page.locator('.tourism-market-marker')).toHaveCount(2);
+  await expect(page.locator('[data-tourism-id]')).toHaveCount(2);
+  await page.getByLabel('Heute geöffnet').uncheck();
+  await page.getByLabel('Wochentag').selectOption('5');
+  await expect(page.locator('.tourism-market-marker')).toHaveCount(0);
+  await expect(page.locator('[data-tourism-id]')).toHaveCount(0);
   await page.goto(base+tourismCategoryHref('rad'));
   await assertMapCategory(page,'rad');
   const tour=page.locator('[data-tourism-id="kirchentour"]');
@@ -168,5 +197,5 @@ try {
   await page.reload();
   await expect(consent).toBeVisible();
   assert.equal(external.length,requestsAfterRevocation,'Abrufe nach Widerruf');
-  console.log('12 touristische Direktadressen und Kartenfreigabe geprüft · 390/768/1440 px · '+markerCount+' Stationsmarker in der Gesamtkarte · OpenFreeMap-Hintergrund gerendert · externe Hosts nach Freigabe: '+[...new Set(external.map(url=>new URL(url).hostname))].join(', '));
+  console.log(tourismCategories.length+' touristische Kategorien und Kartenfreigabe geprüft · 390/768/1440 px · '+markerCount+' Stationsmarker in der Gesamtkarte · OpenFreeMap-Hintergrund gerendert · externe Hosts nach Freigabe: '+[...new Set(external.map(url=>new URL(url).hostname))].join(', '));
 } finally { await browser.close(); }

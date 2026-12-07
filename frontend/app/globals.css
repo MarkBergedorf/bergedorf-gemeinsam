@@ -555,3 +555,14 @@
 .topic-links li a{display:flex;align-items:center;min-height:44px;padding:.5rem .75rem;border:1px solid #cbd7ce;border-radius:.4rem;background:#fff;color:#214c3b}
 .topic-links a[aria-current=page]{font-weight:700;background:#eaf1eb}
 @media print{.topic-links{display:none}}
+
+.tourism-market-fields{display:flex;flex-wrap:wrap;gap:.8rem 1rem;align-items:end}
+.tourism-market-fields label:not(.tourism-chip){display:grid;gap:.25rem}
+.tourism-market-fields select{min-height:44px;max-width:100%;font:inherit}
+.tourism-market-fields .tourism-chip{min-height:44px}
+.tourism-market-marker{background:none;border:0}
+.tourism-market-marker span{display:grid;place-items:center;width:32px;height:32px;border:2px solid white;border-radius:8px;background:#753824;color:white;font-size:12px;font-weight:800;box-shadow:0 1px 5px #0006}
+.tourism-market-marker--organic span{background:#215c38}
+.tourism-market-marker--uncertain span{background:#40506a}
+.tourism-market-details dt{font-weight:700}
+.tourism-market-details dd{margin:0 0 .45rem}

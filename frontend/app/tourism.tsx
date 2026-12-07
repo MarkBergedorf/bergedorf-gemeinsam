@@ -1,5 +1,6 @@
 'use client';
 import {useEffect,useMemo,useRef,useState} from 'react';
+import {berlinMarketDate,filterWeeklyMarkets,marketHolidaySource,marketHoursLabel,marketRegularLabel,marketWeekdays,upcomingMarketExceptions,weeklyMarkets} from '../lib/week-markets.mjs';
 import {MapPin,Search,ArrowUpRight} from 'lucide-react';
 import {tourismCategories,tourismItems,tourismHighlights,tourismMapCategories,tourismMapKinds,filterTourismItems} from '../lib/tourism-data.mjs';
 import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
@@ -28,9 +29,10 @@ function saveTourismMapConsent(accepted:boolean){
  }catch{/* The mounted map still retains the user's choice. */}
 }
 
-function TourismMap({items,categoryId,categoryName,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
+function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
  const root=useRef<HTMLDivElement>(null),map=useRef<any>(null),layer=useRef<any>(null),draw=useRef<()=>void>(()=>{}),itemsRef=useRef<any[]>(items),fitCategory=useRef<()=>void>(()=>{}),categoryRef=useRef(categoryId),completedFocus=useRef(0),mapKindsRef=useRef<Set<string>>(new Set()),gopRouteLayers=useRef<Map<string,any>>(new Map()),railRouteLayers=useRef<Map<string,any>>(new Map()),mapRouteLayers=useRef<Map<string,any>>(new Map()),stationLayers=useRef<Map<string,any>>(new Map()),visibleGopRoutesRef=useRef<Set<string>>(new Set()),visibleRailRoutesRef=useRef<Set<string>>(new Set()),visibleMapRoutesRef=useRef<Set<string>>(new Set());
- itemsRef.current=items;categoryRef.current=categoryId;
+ const marketDateRef=useRef(marketDate);
+ itemsRef.current=items;categoryRef.current=categoryId;marketDateRef.current=marketDate;
  const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.map(x=>x.id)));
  visibleGopRoutesRef.current=visibleGopRoutes;
  visibleRailRoutesRef.current=visibleRailRoutes;
@@ -85,7 +87,9 @@ function TourismMap({items,categoryId,categoryName,focusId,focusSequence,onClear
        h.textContent=item.name;p.textContent=`${categoryLabel(primaryTourismCategory(item))} · ${item.place}${item.address?' · '+item.address:''}`;
        a.href=item.coordinateSource;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Koordinatenquelle';
        const detail=document.createElement('a');detail.href=tourismItemHref(item.id);detail.textContent='Zum Listeneintrag';
-       article.append(h,p,a,detail);
+       article.append(h,p);
+       if(item.marketInfo){const hours=document.createElement('p');hours.textContent='Regulär: '+marketRegularLabel(item);article.append(hours);const exceptions=upcomingMarketExceptions(item,marketDateRef.current);if(exceptions.length){const list=document.createElement('ul');for(const entry of exceptions){const line=document.createElement('li');line.textContent=marketExceptionLabel(entry);list.append(line)}article.append(list)}if(item.marketInfo.type==='uncertain'){const status=document.createElement('p');status.textContent=item.status;article.append(status)}}
+       article.append(a,detail);
        if(item.highlight){const badge=document.createElement('p');badge.textContent='Eines der 10 Highlights von Bergedorf.de';article.appendChild(badge)}
        node.appendChild(article);
      }
@@ -93,7 +97,9 @@ function TourismMap({items,categoryId,categoryName,focusId,focusSequence,onClear
     for(const group of groups.values()){
      const first=group[0],node=document.createElement('div');
      appendPlaces(node,group);
-     const isHighlight=group.some(item=>item.highlight),marker=L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(primaryTourismCategory(first)),fillOpacity:1}).addTo(markers);
+     const market=group.find(item=>item.marketInfo);
+     const symbol=market?.marketInfo.type==='organic'?'Bio':market?.marketInfo.type==='uncertain'?'?':'M';
+     const isHighlight=group.some(item=>item.highlight),marker=market?L.marker([first.lat,first.lon],{alt:market.name,icon:L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]})}).addTo(markers):L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(primaryTourismCategory(first)),fillOpacity:1}).addTo(markers);
      marker.bindTooltip(group.length>1?`${group.length} Orte`:(first.shortName||first.name),{direction:'top'}).bindPopup(node,{maxWidth:330});
      marker.getElement()?.setAttribute('data-tourism-map-items',group.map(item=>item.id).join(' '));
     }
@@ -201,7 +207,7 @@ function TourismMap({items,categoryId,categoryName,focusId,focusSequence,onClear
   }).catch(()=>live&&setError('Die touristische Karte konnte nicht gestartet werden. Die verlinkte Ortsliste bleibt verfügbar.'));
   return()=>{live=false;controller.abort();observer?.disconnect();setMapReady(false);if(map.current){map.current.remove();map.current=null;layer.current=null}draw.current=()=>{};fitCategory.current=()=>{};mapRouteLayers.current=new Map()};
  },[consent]);
- useEffect(()=>{draw.current()},[categoryId,items,mapKinds,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes]);
+ useEffect(()=>{draw.current()},[categoryId,items,marketDate,mapKinds,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes]);
  useEffect(()=>{if(mapReady)fitCategory.current()},[categoryId,items,mapReady]);
  useEffect(()=>{
   if(!focusId||completedFocus.current===focusSequence)return;
@@ -287,22 +293,27 @@ export function TourismPage(){
  const [query,setQuery]=useState(''),[selected,setSelected]=useState<Set<string>>(()=>new Set(allCategoryIds));
  const [freeOnly,setFreeOnly]=useState(false),[bikeFriendlyOnly,setBikeFriendlyOnly]=useState(false);
  const categoryId=category?.id||'';
+ const marketPage=categoryId==='wochenmaerkte';
+ const [marketFilters,setMarketFilters]=useState({place:'',weekday:'',type:'',today:false});
+ const [marketDate,setMarketDate]=useState(berlinMarketDate);
+ useEffect(()=>{const update=()=>setMarketDate(berlinMarketDate());const interval=window.setInterval(update,30000);window.addEventListener('focus',update);return()=>{window.clearInterval(interval);window.removeEventListener('focus',update)}},[]);
  const [focus,setFocus]=useState({id:'',categoryId:'',sequence:0});
  const [showBackToTopics,setShowBackToTopics]=useState(false);
  const focusId=focus.categoryId===categoryId?focus.id:'';
  const filtering=Boolean(query.trim()||freeOnly||bikeFriendlyOnly||selected.size!==allCategoryIds.length);
  const matches=useMemo(()=>filterTourismItems({query,freeOnly,bikeFriendlyOnly}).filter(entry=>relatedIds(entry).some(id=>selected.has(id))),[query,selected,freeOnly,bikeFriendlyOnly]);
  const mapItems=useMemo(()=>{
+  if(marketPage)return filterWeeklyMarkets(weeklyMarkets,{...marketFilters,date:marketDate});
   const scoped=tourismCategoryItems(matches,categoryId);
   const station=tourismRouteMapPoints.find(point=>point.id===focusId);
   const target=tourismMapReference(station?.itemId||focusId);
   return target&&!scoped.includes(target)&&tourismCategoryItems([target],categoryId).length?[...scoped,target]:scoped;
- },[matches,categoryId,focusId]);
+ },[matches,categoryId,focusId,marketPage,marketFilters,marketDate]);
  useEffect(()=>{
   setFocus(current=>current.categoryId===categoryId?current:{id:'',categoryId,sequence:current.sequence});
  },[categoryId]);
- const sections=category?tourismSectionEntries(matches,category.id):{entries:filtering?matches:[],related:[]};
- if(item&&!sections.entries.includes(item))sections.entries=[item,...sections.entries];
+ const sections=marketPage?{entries:filterWeeklyMarkets(weeklyMarkets,{...marketFilters,date:marketDate}),related:[]}:category?tourismSectionEntries(matches,category.id):{entries:filtering?matches:[],related:[]};
+ if(item&&!sections.entries.includes(item)&&(!marketPage||(!marketFilters.place&&!marketFilters.weekday&&!marketFilters.type&&!marketFilters.today)))sections.entries=[item,...sections.entries];
  function toggle(id:string){setSelected(current=>{const next=new Set(current);next.has(id)?next.delete(id):next.add(id);return next})}
  function focusMap(id:string){
   setFocus(current=>({id,categoryId,sequence:current.sequence+1}));
@@ -313,7 +324,7 @@ export function TourismPage(){
   else if(item)document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({block:'start'});
  },[route.tab,route.id,item]);
  useEffect(()=>{const update=()=>{const page=document.querySelector('.tourism-page');if(!page){setShowBackToTopics(false);return}const rect=page.getBoundingClientRect(),top=rect.top+window.scrollY,bottom=top+rect.height;setShowBackToTopics(window.scrollY>top+420&&window.scrollY<bottom)};update();window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);return()=>{window.removeEventListener('scroll',update);window.removeEventListener('resize',update)}},[]);
- const cards=(entries:any[])=>entries.map(entry=><TourismCard key={entry.id} item={entry} onFocus={(id=entry.id)=>focusMap(id)}/>);
+ const cards=(entries:any[])=>entries.map(entry=><TourismCard key={entry.id} item={entry} marketDate={marketDate} onFocus={(id=entry.id)=>focusMap(id)}/>);
  return <div className="tourism-page">
   <section id="tourismus-start" className="section page-content tourism-intro">
    {category&&<p><a href="#tourismus">Zurück zu Gäste &amp; Tourismus</a></p>}
@@ -323,9 +334,19 @@ export function TourismPage(){
    <nav className="tourism-category-nav" aria-label="Tourismuskategorien">{tourismCategories.map(entry=><a key={entry.id} href={tourismCategoryHref(entry.id)}>{entry.label}</a>)}</nav>}
   </section>
   <section className="section tourism-content">
-   <TourismControls query={query} setQuery={setQuery} selected={selected} toggle={toggle} freeOnly={freeOnly} setFreeOnly={setFreeOnly} bikeFriendlyOnly={bikeFriendlyOnly} setBikeFriendlyOnly={setBikeFriendlyOnly} resultCount={category?sections.entries.length+sections.related.length:matches.length}/>
+   {marketPage?<section className="panel tourism-market-filter" aria-labelledby="market-filter-title">
+    <h2 id="market-filter-title">Märkte finden</h2>
+    <div className="tourism-market-fields">
+     <label>Stadtteil oder Gebiet <select value={marketFilters.place} onChange={event=>setMarketFilters({...marketFilters,place:event.target.value})}><option value="">Alle Gebiete</option>{[...new Set(weeklyMarkets.map(market=>market.place))].sort((a,b)=>a.localeCompare(b,'de')).map(place=><option key={place}>{place}</option>)}</select></label>
+     <label>Wochentag <select value={marketFilters.weekday} onChange={event=>setMarketFilters({...marketFilters,weekday:event.target.value})}><option value="">Alle Tage</option>{marketWeekdays.map(({value,label})=><option key={value} value={value}>{label}</option>)}</select></label>
+     <label>Marktart <select value={marketFilters.type} onChange={event=>setMarketFilters({...marketFilters,type:event.target.value})}><option value="">Alle Marktarten</option><option value="weekly">Wochenmarkt</option><option value="organic">Biomarkt</option><option value="uncertain">Marktstatus offen</option></select></label>
+     <label className="tourism-chip"><input type="checkbox" checked={marketFilters.today} onChange={event=>setMarketFilters({...marketFilters,today:event.target.checked})}/> Heute geöffnet</label>
+    </div>
+    <p>Der Wochentagsfilter berücksichtigt den nächsten ausgewählten Tag. „Heute geöffnet“ zeigt Märkte mit einem Termin am heutigen Tag in Hamburg, auch vor der Öffnung oder nach Marktschluss.</p>
+    <p><strong>M</strong> Wochenmarkt · <strong>Bio</strong> Biomarkt · <strong>?</strong> Marktstatus offen. <a href={marketHolidaySource} target="_blank" rel="noopener noreferrer">Amtliche Sondertermine 2026/2027</a></p>
+   </section>:<TourismControls query={query} setQuery={setQuery} selected={selected} toggle={toggle} freeOnly={freeOnly} setFreeOnly={setFreeOnly} bikeFriendlyOnly={bikeFriendlyOnly} setBikeFriendlyOnly={setBikeFriendlyOnly} resultCount={category?sections.entries.length+sections.related.length:matches.length}/>}
    {(category||filtering)&&<p><button className="text-button" type="button" onClick={()=>document.getElementById('tourismus-results')?.focus()}>Zu den Angeboten</button></p>}
-   <TourismMap items={mapItems} categoryId={categoryId} categoryName={category?.label} focusId={focusId} focusSequence={focus.sequence} onClearFocus={()=>setFocus(current=>({...current,id:''}))}/>
+   <TourismMap items={mapItems} categoryId={categoryId} categoryName={category?.label} marketDate={marketDate} focusId={focusId} focusSequence={focus.sequence} onClearFocus={()=>setFocus(current=>({...current,id:''}))}/>
    {!category&&<>
    <div className="tourism-intro-grid">
     <article className="panel"><h2>Für den ersten Besuch</h2><p>Für einen kompakten Rundgang nennt Bergedorf-Tourismus eine etwa 3 km lange Strecke mit 12 Stationen ab Serrahn: Altstadt, Kornwassermühle, St. Petri und Pauli, Schloss, Schlossgarten und Windmühle. Innenbesuche und Öffnungszeiten separat planen.</p><a href="#tourismus/rundgaenge">Rundgänge und Routen ansehen →</a></article>
@@ -356,7 +377,7 @@ function TourismControls({query,setQuery,selected,toggle,freeOnly,setFreeOnly,bi
  return <section className="tourism-filters panel" aria-label="Tourismusangebote filtern"><div className="tourism-filter-search"><label htmlFor="tourism-search">Suche nach Ort, Angebot oder Stadtteil</label><div className="tourism-searchbox"><Search size={19}/><input id="tourism-search" type="search" value={query} onChange={e=>setQuery(e.target.value)} placeholder="Zum Beispiel Vierlande, Schloss, Rad…"/></div></div><div className="tourism-filter-row"><label className="check"><input type="checkbox" checked={freeOnly} onChange={e=>setFreeOnly(e.target.checked)}/>Nur als kostenlos gekennzeichnete Angebote</label><label className="check"><input type="checkbox" checked={bikeFriendlyOnly} onChange={e=>setBikeFriendlyOnly(e.target.checked)}/>Fahrradfreundliche Unterkünfte (belegte Anbietermerkmale)</label><button className="text-button" type="button" onClick={()=>setQuery('')}>Suche leeren</button><button className="text-button" type="button" onClick={()=>{setQuery('');setFreeOnly(false);setBikeFriendlyOnly(false);tourismCategories.forEach(c=>{if(!selected.has(c.id))toggle(c.id)})}}>Alle Filter zurücksetzen</button><span>{resultCount} Treffer</span></div><details className="tourism-topic-filters"><summary>Themen auswählen ({selected.size} von {tourismCategories.length})</summary><fieldset><legend>Tourismusthemen</legend><div className="tourism-filter-chips">{tourismCategories.map(c=><label className="tourism-chip" key={c.id}><input type="checkbox" checked={selected.has(c.id)} onChange={()=>toggle(c.id)}/>{c.short}</label>)}</div></fieldset></details></section>
 }
 
-function TourismCard({item,onFocus}:{item:any,onFocus:(focusId?:string)=>void}){
+function TourismCard({item,marketDate,onFocus}:{item:any,marketDate:string,onFocus:(focusId?:string)=>void}){
  const categoryLinks=relatedTourismCategories(item);
  const source=tourismPrimarySource(item);
  const extraSources=additionalTourismSources(item);
@@ -366,6 +387,7 @@ function TourismCard({item,onFocus}:{item:any,onFocus:(focusId?:string)=>void}){
   {item.highlight&&<p className="tourism-highlight-badge">Eines der 10 Highlights von <a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Bergedorf.de</a></p>}
   <h3>{item.name}</h3><p className="tourism-place"><MapPin size={15}/>{item.place}{item.address?' · '+item.address:''}</p>
   <p>{visitorDescription(item)}</p>
+  {item.marketInfo&&<MarketSchedule item={item} date={marketDate}/>}
   {item.supplementalDescription&&<p className="tourism-supplemental">{item.supplementalDescription}</p>}
   {item.routeStations?.length>0&&<details className="tourism-stations"><summary>{item.routeStations.length} Stationen der Route</summary><ol>{item.routeStations.map((station:any)=>{const name=typeof station==='string'?station:station.name;const place=station?.itemId?tourismItems.find(entry=>entry.id===station.itemId):null;const point=station?.mapPointId?tourismRouteMapPoints.find(entry=>entry.id===station.mapPointId):null;return <li key={station?.number||name}>{place?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(place.id)}}>{name}</a>:point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:<span>{name}</span>}{station?.alternative&&<small>Alternativstrecke</small>}</li>})}</ol></details>}
   {item.routePlaceIds?.length>0&&<p className="tourism-related"><strong>Kirchen entlang der Route:</strong> {item.routePlaceIds.map((id:string,index:number)=>{const place=tourismItems.find(entry=>entry.id===id);return place?<span key={id}>{index?', ':''}<a href={tourismItemHref(id)}>{place.name}</a></span>:null})}</p>}
@@ -389,4 +411,19 @@ function TourismCard({item,onFocus}:{item:any,onFocus:(focusId?:string)=>void}){
   {points.length>1&&<details className="tourism-stations"><summary>Kartenpunkte auswählen</summary><ul>{points.map(point=><li key={point.id}><button className="text-button" type="button" onClick={()=>onFocus(point.id)}>{point.number?`Station ${point.number}: ` : ''}{point.name}</button></li>)}</ul></details>}
   {categoryLinks.length>0&&<p className="tourism-related">Auch passend: {categoryLinks.map((id:string,index:number)=><span key={id}>{index?', ':''}<a href={tourismCategoryHref(id)}>{categoryLabel(id)}</a></span>)}</p>}
  </article>
+}
+
+function marketExceptionLabel(entry:{date:string,reason:string,hours?:string[]}){
+ return entry.date.split('-').reverse().join('.')+' · '+entry.reason+(entry.hours?' · '+marketHoursLabel(entry.hours):'');
+}
+
+function MarketSchedule({item,date}:{item:any,date:string}){
+ const special=upcomingMarketExceptions(item,date);
+ return <>
+  <dl className="tourism-market-details">
+   <div><dt>Reguläre Marktzeiten</dt><dd>{marketRegularLabel(item)}{item.marketInfo.hours?' · wöchentlich':''}</dd></div>
+   {Object.entries(item.marketInfo.details).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{String(value)}</dd></div>)}
+  </dl>
+  {special.length>0&&<div className="tourism-caution"><strong>Abweichende Markttermine</strong><ul>{special.map(entry=><li key={entry.date}>{marketExceptionLabel(entry)}</li>)}</ul></div>}
+ </>;
 }
