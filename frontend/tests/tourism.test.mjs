@@ -6,14 +6,14 @@ import {tourismRailRoutes} from '../lib/tourism-rail-routes.mjs';
 import {getTourismRouteStationBounds,isBobergReferenceFeatureVisible,isSelectedGopNatureRoute,tourismMapRoutes,tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
 import {parseRoute} from '../lib/navigation.mjs';
 
-test('tourism directory has all 12 requested categories and stable unique records',()=>{
-  assert.equal(tourismCategories.length,12);
-  assert.equal(new Set(tourismCategories.map(x=>x.id)).size,12);
+test('tourism directory has all 13 categories and stable unique records',()=>{
+  assert.equal(tourismCategories.length,13);
+  assert.equal(new Set(tourismCategories.map(x=>x.id)).size,13);
   assert.equal(new Set(tourismItems.map(x=>x.id)).size,tourismItems.length);
   for(const item of tourismItems){
     assert.ok(item.name&&item.description&&item.place,item.id);
     assert.ok(item.source?.url?.startsWith('https://'),item.id);
-    assert.match(item.checkedOn,/^2026-11-\d{2}$/,item.id);
+    assert.match(item.checkedOn,item.marketInfo?/^2026-12-07$/:/^2026-11-\d{2}$/,item.id);
   }
 });
 
@@ -73,7 +73,7 @@ test('all 93 original tourism records remain; Auftrag 28 revisions are limited t
   assert.deepEqual([...revised].filter(id=>!current.has(id)),[]);
   assert.ok(tourismItems.length>baseline.length,'new records must extend the directory');
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('the ten source-selected highlights are traceable and linked to existing records',()=>{
@@ -195,7 +195,7 @@ test('Marschbahndamm and Vierländer Eisenbahndamm are separate, sourced map lin
   assert.doesNotMatch(page,/Die Linien zeigen zwei getrennte/);
   const original=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   for(const item of original)assert.ok(tourismItems.some(current=>current.id===item.id),`missing pre-existing tourism item ${item.id}`);
-  assert.equal(tourismItems.length,145,'The route overlays do not add or replace tourism directory entries');
+  assert.equal(tourismItems.length,151,'The route overlays do not add or replace tourism directory entries');
 });
 
 test('Auftrag 27 removes the five internal tourism map explanations from the public page while preserving visitor functions and source notices',async()=>{
@@ -209,8 +209,8 @@ test('Auftrag 27 removes the five internal tourism map explanations from the pub
     'Für die Große Bergedorfer Runde liegt weiterhin keine geprüfte Liniengeometrie vor',
     'GÖP-Originalkarte visuell abgeglichen; OSM-Wanderwegrelation, keine amtliche Vermessung',
   ])assert.ok(!page.includes(internalText),`public page still contains internal explanation: ${internalText}`);
-  assert.equal(tourismItems.length,145);
-  assert.equal(tourismCategories.length,12);
+  assert.equal(tourismItems.length,151);
+  assert.equal(tourismCategories.length,13);
   assert.equal(tourismItems.filter(item=>item.natureTrail).length,4);
   assert.deepEqual(tourismRailRoutes.map(route=>route.id),['marschbahndamm','vierlaender-bahndamm']);
   assert.match(page,/tourism-rail-route-controls/);
@@ -235,13 +235,13 @@ test('tourism map categories filter marked locations and keep coordinate evidenc
   assert.ok(tourismMapKinds(tourismItems.find(x=>x.id==='weinfass')).includes('special-stays'));
   assert.ok(tourismMapKinds(tourismItems.find(x=>x.id==='gedenkstaette')).includes('highlights'));
   assert.ok(tourismItems.filter(x=>x.geometryType==='area').every(x=>!Number.isFinite(x.lat)&&!Number.isFinite(x.lon)));
-  assert.equal(tourismMarkers.length,70);
+  assert.equal(tourismMarkers.length,76);
   for(const id of ['hiamo','haus-anna-elbe','hof-eggers'])assert.ok(tourismMarkers.some(x=>x.id===id&&x.coordinateSource.startsWith('https://www.openstreetmap.org/')),id);
 });
 
 test('supplementary tourism records are searchable and the 12 original tabs remain intact',async()=>{
   for(const id of ['weinfass','hamburgboats','adfc-touren','segelflugplatz-boberg','karoline','wochenmaerkte-bergedorf','bergedorfer-stadtfest','bergedorfer-weihnachtsmarkt','wutzrock','allermoeher-wiesen','alter-holzhafen','spadenlaender-spitze','bergedorfer-gehoelz'])assert.ok(tourismItems.some(x=>x.id===id),id);
-  assert.equal(tourismCategories.length,12);
+  assert.equal(tourismCategories.length,13);
   assert.ok(filterTourismItems({query:'Baumzelt'}).some(x=>x.id==='haus-anna-elbe'));
   assert.deepEqual(filterTourismItems({categoryIds:['unterkunft'],bikeFriendlyOnly:true}).map(x=>x.id),['haus-anna-elbe','hiamo']);
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
@@ -294,7 +294,7 @@ test('new tourism additions preserve the 112-entry base, separate verified offer
   assert.deepEqual(tourismItems.find(x=>x.id==='hiamo').bikeFeatures,['Listung auf der Bett+Bike-Unterkunftsplattform','Fahrradverleih und E-Bike-Verleih','Kooperation mit einer Fahrradwerkstatt','Lunchpakete','kostenfreies WLAN']);
   const originals=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('all 112 tourism entries published at the start of Ergänzungsauftrag 21.2 keep their full baseline fields',async()=>{
@@ -314,9 +314,9 @@ test('all 112 tourism entries published at the start of Ergänzungsauftrag 21.2 
 test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and only links the walk GPX',async()=>{
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
   const byId=new Map(tourismItems.map(item=>[item.id,item]));
-  assert.equal(tourismCategories.length,12);
-  assert.equal(tourismItems.length,145);
-  assert.equal(tourismMarkers.length,70);
+  assert.equal(tourismCategories.length,13);
+  assert.equal(tourismItems.length,151);
+  assert.equal(tourismMarkers.length,76);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','villenviertel','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt'])assert.ok(byId.has(id),`missing independent directory item ${id}`);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt']){
     const item=byId.get(id);
