@@ -97,9 +97,12 @@ service cloud.firestore {
 
     match /notificationDeletionLocks/{uid} {
       // The lock and preference deletion must commit in the same write batch.
-      allow create, update: if signedIn() && request.auth.uid == uid
+      allow create: if signedIn() && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['locked'])
         && request.resource.data.locked == true
+        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
+      allow update: if signedIn() && request.auth.uid == uid
+        && request.resource.data == resource.data
         && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
       allow read, delete: if false;
     }

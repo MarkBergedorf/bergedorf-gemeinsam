@@ -47,12 +47,19 @@ test('Plattform-Benachrichtigungen bleiben privat und unabhängig von der Beteil
     await assertFails(combined.commit());
     async function clearAndLock(db) {
       const batch = writeBatch(db);
-      batch.set(doc(db,lockPath),{locked:true});
+      batch.set(doc(db,lockPath),{locked:true},{merge:true});
       batch.delete(doc(db,path));
       return batch.commit();
     }
     await assertSucceeds(clearAndLock(unverified));
     await assertSucceeds(clearAndLock(adminFreeOwner));
+    const observed = new Date();
+    await environment.withSecurityRulesDisabled(async context=>{
+      await updateDoc(doc(context.firestore(),lockPath),{authAbsenceConfirmedAt:observed});
+    });
+    await assertSucceeds(clearAndLock(adminFreeOwner));
+    await assertFails(setDoc(lock,{locked:true}));
+    await assertFails(updateDoc(lock,{authAbsenceConfirmedAt:serverTimestamp()}));
     await assertFails(setDoc(doc(adminFreeOwner,path),preferences));
     await assertFails(setDoc(lock,{locked:false}));
     await assertFails(setDoc(lock,{locked:true,email:'private@example.test'}));
