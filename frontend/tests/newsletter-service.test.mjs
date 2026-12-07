@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {randomBytes} from 'node:crypto';
+import {newsletterPrivacyUrl} from '../lib/newsletter.mjs';
 import {createNewsletterService} from '../server/newsletter-service.mjs';
 
 const project = {uid:'test-user',email:'synthetic@example.test',emailVerified:true,consent:true,frequency:'immediate',topics:['rente']};
@@ -26,6 +27,7 @@ test('Simulation prüft Einwilligung, Tokenbindung, Nachrichtenlimit, Dubletten 
     assert.equal(service.enqueue([publication('vorher',time)]),0);
     assert.equal(await service.dispatch(),'accepted');
     assert.equal(await service.dispatch(),'empty');
+    assert.ok(messages[0].text.includes(newsletterPrivacyUrl));
     const confirmation = tokenFrom(messages[0].text);
     assert.equal(service.changeConsent('unsubscribe',confirmation),false);
     assert.equal(service.changeConsent('confirm',confirmation),true);
@@ -45,6 +47,7 @@ test('Simulation prüft Einwilligung, Tokenbindung, Nachrichtenlimit, Dubletten 
     service.setEnabled(false);
     assert.equal(await service.dispatch(),'disabled');
     assert.equal(service.changeConsent('unsubscribe',unsubscribe),true);
+    assert.equal(service.changeConsent('unsubscribe',unsubscribe),false);
     service.setEnabled(true);
     assert.equal(await service.dispatch(),'empty');
     assert.equal(messages.length,2);
@@ -168,6 +171,8 @@ test('Mailjet-Entwurf enthält genau einen Empfänger, direkte Links und beide A
   assert.deepEqual(message.To,[{Email:'bergedorf.gemeinsam@outlook.de'}]);
   assert.equal(message.TrackOpens,'disabled');
   assert.equal(message.TrackClicks,'disabled');
+  assert.ok(message.TextPart.includes(newsletterPrivacyUrl));
+  assert.ok(message.HTMLPart.includes('href="'+newsletterPrivacyUrl+'"'));
   assert.doesNotMatch(message.HTMLPart,/<img|<script|url\(/iu);
   assert.match(message.HTMLPart,/href="https:\/\/markbergedorf.github.io\/bergedorf-gemeinsam\/"/u);
   assert.match(message.TextPart,/https:\/\/markbergedorf.github.io\/bergedorf-gemeinsam\//u);

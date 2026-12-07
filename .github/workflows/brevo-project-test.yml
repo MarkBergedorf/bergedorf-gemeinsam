@@ -25,7 +25,8 @@ jobs:
           if (!key) throw Error('Das Brevo-Secret ist nicht verfügbar.');
           const text = [
             'Technischer Reintext-Test für Bergedorf gemeinsam.',
-            'https://markbergedorf.github.io/bergedorf-gemeinsam/'
+            'https://markbergedorf.github.io/bergedorf-gemeinsam/',
+            'Datenschutzerklärung: https://markbergedorf.github.io/bergedorf-gemeinsam/#datenschutz'
           ].join('\n\n');
           let response;
           try {

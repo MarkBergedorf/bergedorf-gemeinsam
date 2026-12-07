@@ -1,6 +1,6 @@
 import {createHmac, randomUUID, timingSafeEqual} from 'node:crypto';
 import {DatabaseSync} from 'node:sqlite';
-import {newsletterPeriod, renderNewsletter} from '../lib/newsletter.mjs';
+import {newsletterPeriod, newsletterPrivacyUrl, renderNewsletter} from '../lib/newsletter.mjs';
 import {publicationKey} from '../lib/notifications.mjs';
 
 const dayMs = 86400000;
@@ -175,7 +175,7 @@ export function createNewsletterService({
       if (!next) return 'empty';
       let message;
       if (next.kind === 'confirmation') {
-        message = {subject:'Newsletter-Anmeldung bestätigen',text:'Bestätige deine Anmeldung: '+link('confirm',next.nonce)};
+        message = {subject:'Newsletter-Anmeldung bestätigen',text:'Bestätige deine Anmeldung: '+link('confirm',next.nonce)+'\n\nDatenschutzerklärung: '+newsletterPrivacyUrl};
       } else {
         const topics = JSON.parse(next.topics);
         const entries = JSON.parse(next.data).map(entry => ({

@@ -99,12 +99,37 @@ try {
   assert.equal((await account.get()).exists,true);
   await first.getByText('Konto löschen',{exact:true}).click();
   await first.getByLabel('Ich möchte mein Konto löschen.').check();
+  const lock = getFirestore(app).doc('notificationDeletionLocks/'+uid);
+  let releaseAuthDelete;
+  const authDeletePaused = new Promise(resolve=>{releaseAuthDelete=resolve;});
+  let observeAuthDelete;
+  const authDeleteStarted = new Promise(resolve=>{observeAuthDelete=resolve;});
+  await first.route('**/accounts:delete?*',async route=>{
+    observeAuthDelete();
+    await authDeletePaused;
+    await route.fulfill({status:400,json:{error:{message:'CREDENTIAL_TOO_OLD_LOGIN_AGAIN'}}});
+  },{times:1});
+  await first.getByRole('button',{name:'Konto endgültig löschen'}).click();
+  await Promise.race([authDeleteStarted,delay(8000).then(()=>{throw Error('Auth-Löschaufruf wurde nicht erreicht.')})]);
+  assert.equal((await account.get()).exists,false);
+  assert.deepEqual((await lock.get()).data(),{locked:true});
+  assert.equal((await getAuth(app).getUser(uid)).uid,uid);
+  await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
+  await second.getByRole('checkbox',{name:'Gäste und Tourismus'}).check();
+  await second.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/}).check();
+  await second.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByText('Die Einstellungen konnten nicht gespeichert werden.')).toBeVisible();
+  assert.equal((await account.get()).exists,false);
+  releaseAuthDelete();
+  await expect(first.getByText(/Melden Sie sich aus Sicherheitsgründen erneut an/)).toBeVisible();
+  await first.getByLabel('Aktuelles Passwort (optional)').fill(password);
   await first.getByRole('button',{name:'Konto endgültig löschen'}).click();
   await expect.poll(async()=> (await account.get()).exists).toBe(false);
   await expect.poll(async()=> {
     try { await getAuth(app).getUser(uid); return 'exists'; }
     catch (error) { return error.code; }
   }).toBe('auth/user-not-found');
+  assert.deepEqual((await lock.get()).data(),{locked:true});
   assert.deepEqual(errors,[]);
   console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Kontolöschung, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
 } finally {

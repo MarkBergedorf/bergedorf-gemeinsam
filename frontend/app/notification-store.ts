@@ -79,8 +79,10 @@ export async function saveNotificationStatus(user: User, keys: string[], status:
   });
 }
 
-export async function deleteNotificationPreferences(user: User) {
-  if (!platformNotificationsEnabled) return;
+export async function lockAndDeleteNotificationPreferences(user: User) {
   const {db,sdk} = await publicFirestore();
-  await sdk.deleteDoc(sdk.doc(db, path(user)));
+  const batch = sdk.writeBatch(db);
+  batch.set(sdk.doc(db, 'notificationDeletionLocks/'+user.uid), {locked:true});
+  batch.delete(sdk.doc(db, path(user)));
+  await batch.commit();
 }

@@ -1,3 +1,5 @@
+import {newsletterPrivacyUrl} from '../lib/newsletter.mjs';
+
 export const mailjetFreeLimits = Object.freeze({dailyLimit:200, monthlyLimit:6000, contactLimit:1000});
 
 const projectMailbox = 'bergedorf.gemeinsam@outlook.de';
@@ -14,8 +16,8 @@ export function mailjetProjectTestRequest(sender) {
       From:{Email:sender,Name:'Bergedorf gemeinsam'},
       To:[{Email:projectMailbox}],
       Subject:'Bergedorf gemeinsam – Mailjet-Techniktest',
-      TextPart:'Techniktest für das Projektpostfach. Direkte Plattformadresse: '+projectUrl,
-      HTMLPart:'<p>Techniktest für das Projektpostfach.</p><p><a href="'+projectUrl+'">Bergedorf gemeinsam öffnen</a></p>',
+      TextPart:'Techniktest für das Projektpostfach. Direkte Plattformadresse: '+projectUrl+'\n\nDatenschutzerklärung: '+newsletterPrivacyUrl,
+      HTMLPart:'<p>Techniktest für das Projektpostfach.</p><p><a href="'+projectUrl+'">Bergedorf gemeinsam öffnen</a></p><p><a href="'+newsletterPrivacyUrl+'">Datenschutzerklärung</a></p>',
       TrackOpens:'disabled',
       TrackClicks:'disabled'
     }]}
