@@ -92,8 +92,21 @@ try {
   await first.getByRole('button',{name:'Einstellungen speichern'}).click();
   await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
   assert.equal((await account.get()).exists,false);
+  await first.getByRole('checkbox',{name:'Gäste und Tourismus'}).check();
+  await first.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/}).check();
+  await first.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).toBeChecked();
+  assert.equal((await account.get()).exists,true);
+  await first.getByText('Konto löschen',{exact:true}).click();
+  await first.getByLabel('Ich möchte mein Konto löschen.').check();
+  await first.getByRole('button',{name:'Konto endgültig löschen'}).click();
+  await expect.poll(async()=> (await account.get()).exists).toBe(false);
+  await expect.poll(async()=> {
+    try { await getAuth(app).getUser(uid); return 'exists'; }
+    catch (error) { return error.code; }
+  }).toBe('auth/user-not-found');
   assert.deepEqual(errors,[]);
-  console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
+  console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Kontolöschung, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
 } finally {
   await browser?.close();
   server.kill();

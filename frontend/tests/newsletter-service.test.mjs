@@ -128,3 +128,49 @@ test('Tages-, Wochen- und Monatsausgaben warten auf das Ende des Berliner Zeitra
     } finally {service.close();}
   }
 });
+
+test('optionale Kontingente begrenzen Kontakte, Einreihung und Versand auch am Monatswechsel',async()=>{
+  let time=Date.parse('2026-03-30T09:00:00Z');
+  const messages=[];
+  const service=createNewsletterService({
+    database:':memory:',tokenKey:randomBytes(32),publicUrl:'http://localhost/',
+    topicLabels:new Map([['rente','Rente']]),enabled:true,now:()=>time,
+    dailyLimit:2,monthlyLimit:2,contactLimit:1,
+    provider:{send:async value=>{messages.push(value);return {accepted:true};}}
+  });
+  try {
+    service.addSubscription(project);
+    assert.throws(()=>service.addSubscription({...project,uid:'second'}),/Kontaktkontingent/);
+    assert.equal(await service.dispatch(),'accepted');
+    assert.equal(service.changeConsent('confirm',tokenFrom(messages[0].text)),true);
+    time+=1000;
+    const first=publication('erste',time);
+    const second=publication('zweite',time);
+    assert.equal(service.enqueue([first]),1);
+    assert.equal(service.enqueue([second]),0);
+    assert.equal(await service.dispatch(),'accepted');
+    time=Date.parse('2026-03-31T09:00:00Z');
+    assert.equal(service.enqueue([second]),0);
+    assert.equal(await service.dispatch(),'quota');
+    assert.equal(service.operatorSummary().remainingMonth,0);
+    time=Date.parse('2026-04-01T09:00:00Z');
+    assert.equal(service.enqueue([second]),1);
+    assert.equal(await service.dispatch(),'accepted');
+    assert.equal(service.operatorSummary().remainingMonth,1);
+  } finally { service.close(); }
+});
+
+test('Mailjet-Entwurf enthält genau einen Empfänger, direkte Links und beide Abschaltoptionen',async()=>{
+  const {mailjetProjectTestRequest,mailjetFreeLimits}=await import('../server/mailjet-preview.mjs');
+  const {body}=mailjetProjectTestRequest('sender@example.test');
+  assert.equal(body.Messages.length,1);
+  const [message]=body.Messages;
+  assert.deepEqual(message.To,[{Email:'bergedorf.gemeinsam@outlook.de'}]);
+  assert.equal(message.TrackOpens,'disabled');
+  assert.equal(message.TrackClicks,'disabled');
+  assert.doesNotMatch(message.HTMLPart,/<img|<script|url\(/iu);
+  assert.match(message.HTMLPart,/href="https:\/\/markbergedorf.github.io\/bergedorf-gemeinsam\/"/u);
+  assert.match(message.TextPart,/https:\/\/markbergedorf.github.io\/bergedorf-gemeinsam\//u);
+  assert.deepEqual(mailjetFreeLimits,{dailyLimit:200,monthlyLimit:6000,contactLimit:1000});
+  assert.throws(()=>mailjetProjectTestRequest(),/Absenderadresse/);
+});
