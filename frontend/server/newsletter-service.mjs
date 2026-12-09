@@ -1,6 +1,6 @@
 import {createHmac, randomUUID, timingSafeEqual} from 'node:crypto';
 import {DatabaseSync} from 'node:sqlite';
-import {newsletterPeriod, renderNewsletter} from '../lib/newsletter.mjs';
+import {newsletterPeriod, newsletterPrivacyUrl, renderNewsletter} from '../lib/newsletter.mjs';
 import {publicationKey} from '../lib/notifications.mjs';
 
 const dayMs = 86400000;
@@ -9,10 +9,13 @@ const consentVersion = 'newsletter-v1';
 
 export function createNewsletterService({
   database, tokenKey, provider, publicUrl, topicLabels, operator,
-  dailyLimit = 300, now = Date.now, enabled = false
+  dailyLimit = 300, monthlyLimit, contactLimit, now = Date.now, enabled = false
 }) {
   if (!Buffer.isBuffer(tokenKey) || tokenKey.length < 32) throw new Error('Ein separater starker Tokenschlüssel ist erforderlich.');
   if (!Number.isInteger(dailyLimit) || dailyLimit < 1 || dailyLimit > 300) throw new Error('Ungültiges Tageskontingent.');
+  for (const limit of [monthlyLimit,contactLimit]) {
+    if (limit !== undefined && (!Number.isSafeInteger(limit) || limit < 1)) throw new Error('Ungültiges Kontingent.');
+  }
   const url = new URL(publicUrl);
   if (url.protocol !== 'https:' && url.hostname !== 'localhost') throw new Error('HTTPS-Adresse für Newsletter-Aktionen erforderlich.');
   const db = new DatabaseSync(database);
@@ -57,6 +60,27 @@ export function createNewsletterService({
     target.searchParams.set('token',nonce+'.'+mac(kind,nonce));
     return target.href;
   };
+  function expireQueue(time) {
+    query(`UPDATE jobs SET state='cancelled',data='{}' WHERE state='queued' AND (
+      (kind='confirmation' AND created<?) OR (kind='newsletter' AND created<?)
+      OR NOT EXISTS (SELECT 1 FROM subscriber s WHERE s.uid=jobs.uid AND s.nonce=jobs.nonce AND
+        ((jobs.kind='confirmation' AND s.state='pending') OR (jobs.kind='newsletter' AND s.state='active'))))`)
+      .run(time-dayMs,time-90*dayMs);
+  }
+  function usedQuota(time) {
+    const day = newsletterPeriod(time,'daily');
+    const used = query('SELECT used FROM dispatch_quota WHERE day=?').get(day)?.used ?? 0;
+    const month = newsletterPeriod(time,'monthly');
+    const usedMonth = monthlyLimit === undefined ? 0 :
+      query('SELECT COALESCE(SUM(used),0) AS used FROM dispatch_quota WHERE day>=? AND day<=?').get(month+'-01',month+'-31').used;
+    return {day, used, month, usedMonth};
+  }
+  function capacityForQueue(time) {
+    if (monthlyLimit === undefined) return Infinity;
+    const {used,usedMonth} = usedQuota(time);
+    const queued = query("SELECT COUNT(*) AS count FROM jobs WHERE state='queued'").get().count;
+    return Math.max(0, Math.min(dailyLimit-used,monthlyLimit-usedMonth)-queued);
+  }
   function addSubscription({uid, email, emailVerified, consent, frequency, topics}) {
     if (!uid || emailVerified !== true || consent !== true || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
         !frequencies.has(frequency) || (topics !== 'all' && (!Array.isArray(topics) || !topics.length ||
@@ -69,6 +93,16 @@ export function createNewsletterService({
         return;
       }
       if (current?.state === 'pending' && time-current.requested < 15*60000) return;
+      if (contactLimit !== undefined) {
+        const contacts = query("SELECT COUNT(*) AS count FROM subscriber WHERE uid<>? AND (state='active' OR (state='pending' AND requested>=?))").get(uid,time-dayMs).count;
+        if (contacts >= contactLimit) throw new Error('Kontaktkontingent ausgeschöpft.');
+      }
+      if (monthlyLimit !== undefined) {
+        expireQueue(time);
+        // Replacing an existing queued confirmation does not take a second slot.
+        const existing = query("SELECT id FROM jobs WHERE uid=? AND state='queued'").get(uid);
+        if (!existing && capacityForQueue(time) === 0) throw new Error('Versandkontingent ausgeschöpft.');
+      }
       if (current?.state === 'active') recordConsent(current.nonce,'revoked',time);
       const nonce = randomUUID();
       query("UPDATE jobs SET state='cancelled', data='{}' WHERE uid=? AND state='queued'").run(uid);
@@ -104,8 +138,11 @@ export function createNewsletterService({
   function enqueue(publications) {
     return transaction(() => {
       const time = now();
+      if (monthlyLimit !== undefined) expireQueue(time);
+      const remaining = capacityForQueue(time);
       let count = 0;
-      for (const row of query("SELECT * FROM subscriber WHERE state='active'").all()) {
+      for (const row of query("SELECT * FROM subscriber WHERE state='active' ORDER BY requested,uid").all()) {
+        if (count >= remaining) break;
         const eligible = publications.filter(entry => {
           const published = Date.parse(entry.publishedAt);
           return entry.status === 'published' && published > row.consented && published <= time && published >= time-90*dayMs &&
@@ -131,19 +168,14 @@ export function createNewsletterService({
     const work = transaction(() => {
       if (!sendingAllowed()) return 'disabled';
       const time = now();
-      query(`UPDATE jobs SET state='cancelled',data='{}' WHERE state='queued' AND (
-        (kind='confirmation' AND created<?) OR (kind='newsletter' AND created<?)
-        OR NOT EXISTS (SELECT 1 FROM subscriber s WHERE s.uid=jobs.uid AND s.nonce=jobs.nonce AND
-          ((jobs.kind='confirmation' AND s.state='pending') OR (jobs.kind='newsletter' AND s.state='active'))))`)
-        .run(time-dayMs,time-90*dayMs);
-      const day = newsletterPeriod(time,'daily');
-      const used = query('SELECT used FROM dispatch_quota WHERE day=?').get(day)?.used ?? 0;
-      if (used >= dailyLimit) return 'quota';
+      expireQueue(time);
+      const {day,used,usedMonth} = usedQuota(time);
+      if (used >= dailyLimit || (monthlyLimit !== undefined && usedMonth >= monthlyLimit)) return 'quota';
       const next = query("SELECT j.*,s.email,s.topics FROM jobs j JOIN subscriber s USING(uid) WHERE j.state='queued' ORDER BY j.created,j.id LIMIT 1").get();
       if (!next) return 'empty';
       let message;
       if (next.kind === 'confirmation') {
-        message = {subject:'Newsletter-Anmeldung bestätigen',text:'Bestätige deine Anmeldung: '+link('confirm',next.nonce)};
+        message = {subject:'Newsletter-Anmeldung bestätigen',text:'Bestätige deine Anmeldung: '+link('confirm',next.nonce)+'\n\nDatenschutzerklärung: '+newsletterPrivacyUrl};
       } else {
         const topics = JSON.parse(next.topics);
         const entries = JSON.parse(next.data).map(entry => ({
@@ -172,10 +204,11 @@ export function createNewsletterService({
     return state;
   }
   function operatorSummary() {
-    const day = newsletterPeriod(now(),'daily');
-    const used = query('SELECT used FROM dispatch_quota WHERE day=?').get(day)?.used ?? 0;
+    const {day,used,month,usedMonth} = usedQuota(now());
     return {
       enabled:sendingAllowed(), day, used, dailyLimit, remaining:dailyLimit-used,
+      ...(monthlyLimit === undefined ? {} : {month,usedMonth,monthlyLimit,remainingMonth:Math.max(0,monthlyLimit-usedMonth)}),
+      ...(contactLimit === undefined ? {} : {contactLimit}),
       lastAcceptedNewsletterDay:query("SELECT MAX(attempt_day) AS day FROM jobs WHERE kind='newsletter' AND state='accepted'").get().day,
       subscriptions:query('SELECT state, COUNT(*) AS count FROM subscriber GROUP BY state').all(),
       topics:query(`SELECT t.value AS topic, COUNT(*) AS count FROM subscriber, json_each(

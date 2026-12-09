@@ -1,6 +1,6 @@
 import type {User} from 'firebase/auth';
 import {publicFirestore} from './participation/firestore-client';
-import {currentNotificationStates, publicationKey, subscriptionDates, validatePublications} from '../lib/notifications.mjs';
+import {canSaveNotificationSelection, currentNotificationStates, publicationKey, subscriptionDates, validatePublications} from '../lib/notifications.mjs';
 import publications from '../lib/publications.json';
 import {notificationTopics} from '../lib/site-topics';
 
@@ -45,7 +45,7 @@ export async function observeNotifications(
   return () => { account(); stop(); };
 }
 
-export async function saveNotificationPreferences(user: User, mode: NotificationMode, topics: string[], entries: Publication[]) {
+export async function saveNotificationPreferences(user: User, mode: NotificationMode, topics: string[], entries: Publication[], expected: NotificationPreferences | null, explicitConsent: boolean) {
   const {db,sdk} = await publicFirestore();
   const ref = sdk.doc(db, path(user));
   if (mode === 'off') {
@@ -54,6 +54,9 @@ export async function saveNotificationPreferences(user: User, mode: Notification
   }
   await sdk.runTransaction(db, async transaction => {
     const previous = (await transaction.get(ref)).data() as NotificationPreferences | undefined;
+    if (!canSaveNotificationSelection(expected, previous, explicitConsent)) {
+      throw new Error('notification-selection-changed');
+    }
     transaction.set(ref, {
       ...subscriptionDates(mode, mode === 'all' ? [] : topics, previous, Date.now()),
       consentVersion: 'platform-v1',
@@ -79,8 +82,10 @@ export async function saveNotificationStatus(user: User, keys: string[], status:
   });
 }
 
-export async function deleteNotificationPreferences(user: User) {
-  if (!platformNotificationsEnabled) return;
+export async function lockAndDeleteNotificationPreferences(user: User) {
   const {db,sdk} = await publicFirestore();
-  await sdk.deleteDoc(sdk.doc(db, path(user)));
+  const batch = sdk.writeBatch(db);
+  batch.set(sdk.doc(db, 'notificationDeletionLocks/'+user.uid), {locked:true}, {merge:true});
+  batch.delete(sdk.doc(db, path(user)));
+  await batch.commit();
 }

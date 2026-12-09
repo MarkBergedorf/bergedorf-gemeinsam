@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {navigationItems} from '../lib/main-navigation.mjs';
 import {currentNotificationStates, personalNotifications, subscriptionDates, validatePublications} from '../lib/notifications.mjs';
-import {newsletterPeriod, renderNewsletter} from '../lib/newsletter.mjs';
+import {newsletterPeriod, newsletterPrivacyUrl, renderNewsletter} from '../lib/newsletter.mjs';
 
 const sectionSource = readFileSync(new URL('../lib/data.ts', import.meta.url), 'utf8').split('\n')[0];
 const sections = Array.from(sectionSource.matchAll(/\{id:'([^']+)',label:'[^']+',short:'([^']+)'/g), ([,id,short]) => ({id,short}));
@@ -64,8 +64,22 @@ test('Newsletter erzeugt Text und HTML, maskiert HTML und unterdrückt leere Aus
     period:'2026-12-04', settingsUrl:'https://markbergedorf.github.io/bergedorf-gemeinsam/#konto',
     unsubscribeUrl:'https://example.org/abmelden', operator:'Bergedorf gemeinsam'
   });
+  assert.ok(message.text.includes(newsletterPrivacyUrl));
+  assert.ok(message.html.includes('href="'+newsletterPrivacyUrl+'"'));
   assert.match(message.html, /&lt;Fotos&gt;/);
   assert.match(message.html, /bergedorf-gemeinsam\/#geschichte/);
   assert.match(message.text, /https:\/\/example.org\/abmelden/);
   assert.match(message.text, /<Fotos>/);
+});
+
+test('eine veraltete Sitzung kann Themenänderungen oder einen Widerruf nicht überschreiben', async () => {
+  const {canSaveNotificationSelection} = await import('../lib/notifications.mjs');
+  const current = {mode:'selected',since:20,topicSince:{rente:20,politik:30},status:{}};
+  assert.equal(canSaveNotificationSelection(null, undefined, true), true);
+  assert.equal(canSaveNotificationSelection(null, undefined, false), false);
+  assert.equal(canSaveNotificationSelection(current, undefined, false), false);
+  assert.equal(canSaveNotificationSelection(current, undefined, true), false);
+  assert.equal(canSaveNotificationSelection(null, current, true), false);
+  assert.equal(canSaveNotificationSelection(current,{...current,topicSince:{rente:20}},false), false);
+  assert.equal(canSaveNotificationSelection(current,{...current,topicSince:{politik:30,rente:20},status:{x:'read'}},false), true);
 });

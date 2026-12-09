@@ -43,6 +43,7 @@ test('Löschaufträge verarbeiten, wiederaufnehmen und Auth erst nach erfolgreic
   assert.equal((await db.doc('abuseReports/report-' + uid).get()).get('reporterUid'), 'former-participant');
   const job = await db.doc('accountDeletionJobs/' + requestId).get();
   assert.equal(job.get('status'), 'complete');
+  assert.deepEqual((await db.doc('notificationDeletionLocks/' + uid).get()).data(), {locked:true});
   assert.equal(job.get('uid'), undefined);
   assert.deepEqual(job.get('choices'), choices);
   assert.equal((await db.collection('accountDeletionJobs/' + requestId + '/operations').get()).empty, true);
