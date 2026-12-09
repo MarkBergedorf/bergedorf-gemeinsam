@@ -56,3 +56,24 @@ Direktaufruf, Mausüberfahrt, Zoom und Verschieben geschlossen. Die Kartenansich
 wurden visuell geprüft. Im automatisierten Test wurden externe Kacheln zur
 reproduzierbaren Kontrolle abgefangen. Produktionsbuild, 531 Projekttests und
 lokaler Integritätsabgleich der 284 im Manifest erfassten Dateien waren erfolgreich.
+
+## Kreisflächen und Recherchefilter
+
+Die Karte verwendet die gespeicherten WGS84-Koordinaten `lat` und `lon` als
+Kreismittelpunkt. Die Begründung `basis` nennt den jeweiligen Bezug, etwa eine
+heutige Adresse in Howe (Capeletti), das Bahnhofsumfeld (Klatsch) oder eine
+Brücke im Billeabschnitt Marienburg. Gemeinsame Mittelpunkte und Radien werden
+jeweils nur einmal gezeichnet.
+
+Leaflet übernimmt den gespeicherten Wert `radius` direkt als Meterangabe. Die
+34 Radius-Datensätze enthalten 35, 45, 50, 55, 65, 75, 90, 125, 155 oder 325 m.
+Die Karte ermittelt die Radien weder beim Laden noch anhand des Zooms. Historische
+Quellen und Erinnerungen können das Umfeld begründen. Die Radiuswerte dienen als
+grafische Schätzwerte, ohne eine historisch vermessene Grenze oder gesicherte
+Entfernung auszuweisen. Die Legende zeigt dafür einen gestrichelten Musterkreis.
+
+Die 17 Recherchefilter bilden ein Raster mit einer Spalte auf Smartphones,
+zwei Spalten auf Tablets und drei auf Desktop-Bildschirmen. Kleine native
+Kontrollkästchen stehen links in vollständig anklickbaren Beschriftungen.
+Auf Touchgeräten beträgt die Höhe dieser Fläche mindestens 44 CSS-Pixel.
+Mehrfachauswahl und das gemeinsame Zurücksetzen aller Filter bleiben erhalten.

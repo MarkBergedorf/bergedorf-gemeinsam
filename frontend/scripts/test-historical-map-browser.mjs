@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import binary from '@sparticuz/chromium';
+import {filterHistoricalDirectory} from '../lib/historical-directory.mjs';
 
 const base = process.env.HISTORICAL_TEST_URL || 'http://127.0.0.1:4186/bergedorf-gemeinsam/';
 const browser = await chromium.launch({executablePath:await binary.executablePath(),args:binary.args.filter(a=>a!=='--single-process')});
@@ -23,6 +24,53 @@ try {
     const zoomIn = map.locator('.leaflet-control-zoom-in');
     await page.goto(base+hash+'&ort=bla-bla');
     await expect(shell.getByText('169 historische Ortsdatensätze insgesamt')).toBeVisible();
+    const needs = shell.getByRole('group',{name:'Recherchebedarf filtern'});
+    const options = needs.getByRole('checkbox');
+    const ids = ['street','address','house-number','position','historic-name','alternate-name','operator',
+      'opening-year','closing-year','operator-change','period','type','events','photos','documents','social-meaning','conflict'];
+    await expect(options).toHaveCount(ids.length);
+    const layout = await needs.locator('.historic-need-options').evaluate(grid => {
+      const boxes = [...grid.querySelectorAll('label')].map(label => {
+        const input = label.querySelector('input').getBoundingClientRect();
+        const text = label.querySelector('span').getBoundingClientRect();
+        return input.width >= 14 && input.width <= 18 && input.right < text.left &&
+          Math.abs(input.top - text.top) < 6 && label.getBoundingClientRect().height >= (innerWidth < 800 ? 44 : 32);
+      });
+      return {columns:getComputedStyle(grid).gridTemplateColumns.split(' ').length, aligned:boxes.every(Boolean)};
+    });
+    assert.deepEqual(layout,{columns:width===390?1:width===768?2:3,aligned:true});
+    const reset = needs.getByRole('button',{name:'Filter zurücksetzen'});
+    for (const [index,id] of ids.entries()) {
+      await options.nth(index).locator('..').locator('span').click();
+      await expect(options.nth(index)).toBeChecked();
+      await expect(needs.getByText('1 Filter ausgewählt')).toBeVisible();
+      const count = filterHistoricalDirectory({needs:[id]}).length;
+      await expect(shell.getByRole('status').first()).toContainText(new RegExp('^'+count+' nummerierte Datensätze'));
+      await reset.click();
+      await expect(options.nth(index)).not.toBeChecked();
+    }
+    await options.nth(2).check();
+    await options.nth(6).check();
+    await expect(needs.getByText('2 Filter ausgewählt')).toBeVisible();
+    const both = filterHistoricalDirectory({needs:['house-number','operator']}).length;
+    await expect(shell.getByRole('status').first()).toContainText(new RegExp('^'+both+' nummerierte Datensätze'));
+    await reset.click();
+    await expect(needs.getByText('0 Filter ausgewählt')).toBeVisible();
+    for (const [index,[label,key,value]] of [
+      ['Stadtteil oder Gebiet','district','Bergedorf'], ['Straße','street','Alte Holstenstraße'],
+      ['Ortstyp','kind','Gaststätte'], ['Standortgenauigkeit','accuracy','documented']
+    ].entries()) {
+      const field = shell.locator('.historic-map-filters select').nth(index);
+      assert((await field.locator('..').textContent()).startsWith(label));
+      await field.selectOption(value);
+      const count = filterHistoricalDirectory({[key]:value}).length;
+      await expect(shell.getByRole('status').first()).toContainText(new RegExp('^'+count+' nummerierte Datensätze'));
+      await reset.click();
+      await expect(field).toHaveValue('');
+    }
+    await expect(shell.getByText(/Gestrichelter orangefarbener Kreis/)).toBeVisible();
+    await expect(shell.locator('.historic-radius-sample')).toHaveCSS('border-top-style','dashed');
+    if (process.env.HISTORICAL_SCREENSHOTS) await needs.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/filter-'+width+'.png'});
     await load.click();
     await page.getByRole('button',{name:'Ablehnen',exact:true}).click();
     assert.equal(external.length,0);
