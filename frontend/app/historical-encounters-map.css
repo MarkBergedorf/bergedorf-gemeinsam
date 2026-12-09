@@ -14,14 +14,6 @@
 .loneliness-page .historical-encounters-map{height:min(68vh,650px);min-height:360px;border:2px solid #8b7d5e;border-radius:.55rem;background:#e9e1cd;filter:sepia(.18) saturate(.76)}
 .loneliness-page .historical-encounters-pin{display:grid;place-items:center;border:2px solid #fff3d7;border-radius:50%;background:#735434;color:#fff9e9;box-shadow:0 1px 5px #0009;font-size:19px;font-weight:800}
 .loneliness-page .historical-encounters-pin.landmark{background:#3c5961}
-.loneliness-page .historic-map-popup{max-height:55vh;overflow:auto;line-height:1.45}
-.loneliness-page .historic-map-popup section{padding:.55rem 0;border-bottom:1px solid #d8d0c0}
-.loneliness-page .historic-map-popup img{display:block;width:100%;max-height:190px;object-fit:cover;margin:.5rem 0}
-.loneliness-page .historic-map-popup figure{margin:.5rem 0;padding:.4rem;background:#f5f0e4}
-.loneliness-page .historic-map-popup figcaption{font-size:.85rem;line-height:1.4}
-.loneliness-page .historic-map-tooltip{box-sizing:border-box;display:grid;gap:.3rem;width:min(260px,calc(100vw - 48px));min-width:min(190px,calc(100vw - 48px));max-width:min(260px,calc(100vw - 48px));white-space:normal;overflow-wrap:break-word;word-break:normal;font-size:.85rem;line-height:1.4}
-.loneliness-page .historic-map-popup small{display:block;margin:.4rem 0;color:#4c473c}
-.loneliness-page .historic-map-popup a{display:inline-block;margin:.35rem 0;min-height:36px}
 .loneliness-page .historic-unlocated{margin-top:1.5rem;padding:1rem;background:#f4f7f4;border:1px solid #cbd7cb;border-radius:.55rem}
 .loneliness-page .historic-unlocated ul{columns:2;column-gap:2rem}
 .loneliness-page .historic-unlocated li{break-inside:avoid;margin:.45rem 0;line-height:1.5}
@@ -75,19 +67,68 @@
 .loneliness-page .historic-locator-approximate{border-color:#a94a0f!important;color:#8a390d!important}
 
 .loneliness-page .historic-place-name {
-  max-width: min(112px, 30vw);
-  white-space: normal;
-  overflow-wrap: anywhere;
+  width: max-content;
+  min-width: max-content;
+  max-width: none;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+  writing-mode: horizontal-tb;
   text-align: center;
   font-size: .75rem;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.25;
 }
-.loneliness-page .historic-place-name small {
+.loneliness-page .historic-label-content {
+  display: grid;
+  justify-items: center;
+  gap: .25rem;
+  white-space: nowrap;
+}
+.loneliness-page .historic-label-content img {
   display: block;
-  margin-top: .2rem;
-  font-weight: 500;
+  width: 68px;
+  height: 45px;
+  object-fit: cover;
+  border-radius: .2rem;
+}
+.loneliness-page .historic-map-details {
+  margin-top: 1rem;
+  padding: clamp(.75rem,2vw,1.25rem);
+  border: 1px solid #aeb9ae;
+  border-radius: .55rem;
+  background: #fff;
+}
+.loneliness-page .historic-map-details header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .75rem;
+}
+.loneliness-page .historic-map-details h3 {
+  margin: 0;
+  scroll-margin-top: 7rem;
+}
+.loneliness-page .historic-map-details h4 {
+  margin-bottom: .35rem;
+}
+.loneliness-page .historic-map-detail-content section + section {
+  border-top: 1px solid #d8d0c0;
+  margin-top: 1rem;
+  padding-top: .5rem;
+}
+.loneliness-page .historic-map-detail-content a {
+  display: block;
+  margin-block: .5rem;
+}
+.loneliness-page .historic-map-exterior {
+  width: min(100%, 400px);
+  margin: .75rem 0;
 }
 .loneliness-page .historic-map-exterior img {
+  display: block;
+  max-width: 100%;
+  max-height: 230px;
   object-fit: contain;
 }

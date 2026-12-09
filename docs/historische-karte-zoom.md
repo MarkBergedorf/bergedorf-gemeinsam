@@ -1,25 +1,37 @@
 # Historische Karte der Begegnungsorte
 
 Die Bezirksübersicht zeigt Standortzeichen und Gruppen mit Anzahl. Die vorhandene
-Gruppierung fasst Punkte im Abstand von höchstens 38 Bildschirmpixeln zusammen.
-Ab Zoomstufe 16 tragen getrennt sichtbare historische Standorte ihren Namen.
-Einträge in einer Gruppe bleiben einzeln im Kartenfenster erreichbar. Anschriften
-und Verzeichnisnummern stehen im Kartenfenster und im Verzeichnis.
+Gruppierung fasst benachbarte historische Standorte im Abstand von höchstens 38
+Bildschirmpixeln zusammen. Die beiden Orientierungspunkte werden separat angezeigt.
 
-Die Straßenebene der historischen Ortsdaten entfällt. Die normale OpenStreetMap-
-Grundkarte bleibt als Orientierung bestehen. Ungefähre Standorte erscheinen nur
-bei einem im Datenbestand hinterlegten Radius als gestrichelte Flächen. Unbestätigte
-Adresshinweise ohne solchen Bereich sowie widersprüchliche Bezüge bleiben mit ihren
-Nachweisen im Verzeichnis. Direktlinks zu diesen Orten führen weiterhin zur
-Kartenansicht mit einem Hinweis und einem Link zum jeweiligen Einzelartikel. Die
-Kartenstatistik zählt die tatsächlich angezeigten Einrichtungen.
+Ab Zoomstufe 16 tragen getrennt sichtbare historische Standorte einen einzeiligen
+Kurznamen. Einzelzuordnungen leiten sich aus den vorhandenen Namen und belegten
+Nutzungsphasen ab. Am Kartenrand konnten die vorherige flexible Breite und der
+erlaubte Umbruch innerhalb eines Wortes den Ortsnamen auf einen Buchstaben pro
+Zeile verengen. Die Beschriftung verwendet jetzt ihre natürliche Textbreite,
+waagerechte Schreibrichtung und keinen Zeilenumbruch. Die Karte sucht neben und
+oberhalb oder unterhalb des Markers nach einem freien Platz. Ist keiner frei,
+bleibt der Marker bedienbar und der Name erscheint, sobald beim weiteren Zoomen
+oder Verschieben Platz frei wird.
+
+Klick, Berührung oder Tastatur öffnen die Standortinformationen in einem eigenen
+Abschnitt unterhalb der Karte. Dort bleiben die vollständigen Namen, Nummern,
+Anschriften, Standortbelege, offenen Fragen und Einzelartikel erreichbar.
+„Schließen“ und Escape schließen den Abschnitt. Ein Kartendirektlink zentriert
+weiterhin auf einen darstellbaren Ort. Laden, Zoomen, Verschieben und Überfahren
+öffnen keine Standortdetails.
+
+Die historische Straßenebene entfällt. Ungefähre Standorte erscheinen nur bei
+einem im Datenbestand hinterlegten Radius als gestrichelte Flächen. Unbestätigte
+Adresshinweise ohne solchen Bereich sowie widersprüchliche Bezüge bleiben mit
+ihren Nachweisen im Verzeichnis. Die Kartenstatistik zählt die tatsächlich
+angezeigten Einrichtungen.
 
 ## Außenansichten
 
-Ab Zoomstufe 18 weist das Namensschild eines einzelnen Kartenpunkts auf sein
-Außenfoto hin. Das Foto erscheint mit Herkunft und Beschreibung beim Öffnen.
-Für die Auswahl wurden die vorhandenen Vorschaubilder und ihre redaktionellen
-Zuordnungen geprüft.
+Ab Zoomstufe 18 erscheint an einem einzeln beschrifteten Kartenpunkt mit
+eindeutig zugeordneter Außenansicht ein kleines Bild. Die Bildquelle und der
+Bildnachweis stehen in den Standortinformationen. Geprüfte Zuordnungen:
 
 | Einrichtung | Bild |
 | --- | --- |
@@ -29,19 +41,18 @@ Zuordnungen geprüft.
 | Eckermann / Zumsel | B072, spätere Außenansicht |
 | Bahnhofsgaststätten | B086 |
 
-Beim Laden gelten weiterhin Freigabestatus, Ortszuordnung und Quellenangaben des
-Bildbestands. Außenansichten weiterer Orte können nach gesicherter Zuordnung in
-die Auswahl aufgenommen werden. Eine Außenansicht ist kein zusätzlicher Beleg
-für die Genauigkeit des Kartenstandorts. Alle Bilder bleiben über ihre bisherigen
-Galerien aufrufbar.
+Die Auswahl nutzt die vorhandene Rechte- und Ortszuordnung. Eine Außenansicht
+ist kein Nachweis zusätzlicher Standortgenauigkeit. Alle Bilder bleiben über
+ihre bisherigen Galerien aufrufbar.
 
-## Prüfung
+## Prüfung der Korrektur
 
-Der Produktionsbuild und alle 531 Projekttests waren erfolgreich. Chromium
-prüfte die private lokale Produktionsvorschau bei 390, 768 und 1440 Pixeln:
-Karteneinwilligung und Widerruf, Übersicht ohne Namensschilder, unveränderte
-Nummernsuche, Verzeichnislink für unsichere Standorte, fehlende Straßen-Overlays,
-Namensschild ab Zoomstufe 16 sowie Vorschau und Bildquelle von Rastro bei
-stärkerem Zoom. Im automatisierten Test wurden Tile-Anfragen nach der Prüfung
-der Einwilligung abgefangen; der externe Kacheldienst antwortete beim gesonderten
-Abruf aus der Entwicklungsumgebung nicht innerhalb des Zeitlimits.
+Chromium hat die Ansichten bei 390, 768 und 1440 Pixeln gerendert. Die Prüfung
+umfasste Gruppenzahlen, einen langen vollständigen Namen mit Kurzbeschriftung,
+Einzeiligkeit im Bildschirm- und Drucklayout, das Rastro-Außenfoto ab Zoomstufe
+18, Öffnen per Klick, Touch und Tastatur, Schließen mit Fokusrückgabe und den
+unveränderten Link zum Einzelartikel. Die Standortdetails blieben bei
+Direktaufruf, Mausüberfahrt, Zoom und Verschieben geschlossen. Die Kartenansichten
+wurden visuell geprüft. Im automatisierten Test wurden externe Kacheln zur
+reproduzierbaren Kontrolle abgefangen. Produktionsbuild, 531 Projekttests und
+lokaler Integritätsabgleich der 284 im Manifest erfassten Dateien waren erfolgreich.

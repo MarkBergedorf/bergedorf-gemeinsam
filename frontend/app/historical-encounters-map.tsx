@@ -27,6 +27,108 @@ const mappedIds = new Set(mapPoints.filter(point => !point.landmark).map(point =
 const namesFromZoom = 16;
 const photosFromZoom = 18;
 
+const shortNames: Record<string,string> = {
+  'holsteinischer-hof':'Holsteinischer Hof', sonne:'Zur Sonne',
+  eckermann:'Ballhaus Eckermann', spectrum:'Spectrum', 'die-13':'Die 13',
+  anker:'Zum Anker', kogge:'Kogge / Hiev-In', 'engel-alt':'Engel', belami:'BeLaMi',
+  suhrhof13:'Zum Treppchen', garbers:'Garbers', loma:'Loma', schuetzenhof:'Schützenhof',
+  'furtweg-kneipen':'Kneipen am Furtweg', 'buch-bahnhof':'Bücher-/Comictauschladen',
+  'bahnhof-friseur':'Friseur', 'bahnhof-drogerie':'Drogerie / Parfümerie', 'bahnhof-hydro':'Hydrokultur',
+  'bahnhof-lebensmittel':'Lebensmittelladen', 'bahnhof-schlachter':'Schlachter',
+  'bahnhof-spielwaren':'Spielwarenladen', 'bahnhof-spielsalon':'Spielsalon',
+  'bahnhof-angeln':'Angelgeschäft', 'bahnhof-weitere-eisdiele':'Eisdiele am Bahnhof',
+  'burgdorf-alt':'Spielwaren Burgdorf', 'napoli-sachsentor':'Napoli (Sachsentor)',
+  'napoli-lohbruegge':'Napoli (Lohbrügge)', 'restaurant-billthal':'Billthal',
+  marienburg:'Marienburg', 'stadt-luebeck':'Stadt Lübeck', 'stadt-schleswig':'Stadt Schleswig',
+  gewerkschaftshaus:'Gewerkschaftshaus', 'frische-quelle':'Zur frischen Quelle', eldorado:'Eldorado',
+  'nyx-sander-strasse':'Galerie Nyx', 'boberger-dorfkrug':'Boberger Dorfkrug',
+  'zum-glueckshaus':'Zum Glückshaus', 'nikos-treff-historischer-hinweis':'Niko’s Treff',
+  'weinstube-90-bacchus':'Weinstube 90 / Bacchus', 'tante-emma-nagel':'Tante-Emma-Laden Nagel',
+  'stadt-hamburg':'Stadt Hamburg', 'indianapolis-roller-park':'Indianapolis',
+  'ballerbude-ewald':'Ballerbude', 'meta-otto':'Meta Otto', 'gaststaette-ebert':'Ebert',
+  'sander-dickkopp':'Sander Dickkopp', 'goldener-anker':'Goldener Anker'
+};
+
+function layoutLabels(map: any, markers: any[]) {
+  const view = map.getContainer().getBoundingClientRect();
+  const intersects = (a: DOMRect,b: DOMRect) =>
+    a.left < b.right+3 && a.right+3 > b.left && a.top < b.bottom+3 && a.bottom+3 > b.top;
+  const occupied: DOMRect[] = markers.map(marker => marker.getElement().getBoundingClientRect())
+    .filter(rect => rect.right>view.left && rect.left<view.right && rect.bottom>view.top && rect.top<view.bottom);
+  for (const marker of markers) {
+    const tooltip = marker.getTooltip();
+    const label = tooltip?.getElement();
+    if (!label) continue;
+    const icon = marker.getElement().getBoundingClientRect();
+    label.style.visibility = 'hidden';
+    if (icon.right<view.left || icon.left>view.right || icon.bottom<view.top || icon.top>view.bottom) continue;
+    for (const [direction,offset] of [['right',[17,0]],['left',[-17,0]],['top',[0,-17]],['bottom',[0,17]]] as const) {
+      tooltip.options.direction = direction;
+      tooltip.options.offset = offset;
+      tooltip.update();
+      const bounds = label.getBoundingClientRect();
+      if (bounds.left<view.left+4 || bounds.right>view.right-4 ||
+          bounds.top<view.top+4 || bounds.bottom>view.bottom-4 ||
+          occupied.some(rect => intersects(bounds,rect))) continue;
+      label.style.visibility = '';
+      occupied.push(bounds);
+      break;
+    }
+  }
+}
+
+function detailText(tag: string, value: string) {
+  const node = document.createElement(tag);
+  node.textContent = value;
+  return node;
+}
+function detailLink(href: string, text: string, external = true) {
+  const link = document.createElement('a');
+  link.href = href;
+  link.textContent = text;
+  if (external) {
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+  }
+  return link;
+}
+function locationDetails(entries: Point[], places: Map<string, (typeof historicalPlaces)[number]>) {
+  const list = document.createElement('div');
+  list.className = 'historic-map-detail-content';
+  for (const point of entries) {
+    const row = document.createElement('section');
+    if (point.landmark) {
+      row.append(detailText('h4',point.name),detailText('p',point.basis+' · Orientierungspunkt, kein historischer Betriebsnachweis'));
+      if (point.source) row.append(detailLink(point.source,'Quelle öffnen ↗'));
+      list.append(row);
+      continue;
+    }
+    const place = places.get(point.id);
+    if (!place) continue;
+    const category = point.precision === 'approximate' ? 'approximate' : historicalLocationCategory(place);
+    row.append(
+      detailText('h4','Nr. '+historicalDirectoryNumber(place.id)+' · '+place.name),
+      detailText('p',place.address+' · '+place.kind+' · '+place.district),
+      detailText('p',locationCategoryLabels[category].label+'. '+point.basis+' Historische Gebäudefläche und früherer Eingang können davon abweichen.')
+    );
+    if (place.aliases?.length) row.append(detailText('p','Weitere Namen: '+place.aliases.join(', ')));
+    for (const phase of place.phases ?? []) {
+      row.append(detailText('h5',phase.name+' · '+phase.period),detailText('p',phase.statement));
+    }
+    if (point.referenceAddress) row.append(detailText('p','Heutiger Adressbezug: '+point.referenceAddress));
+    const source = point.source || point.osm;
+    if (source) row.append(detailLink(source,'Geografische Quelle öffnen ↗'));
+    if (point.historicalSource) row.append(detailLink(point.historicalSource,'Historischen Standortbeleg öffnen ↗'));
+    const questions = historicalResearchNeeds(place).filter((need:any)=>['street','address','house-number','position','conflict'].includes(need.id));
+    if (questions.length) row.append(detailText('p','Noch offen: '+questions.map((need:any)=>need.question).join(' ')));
+    const photo = exteriorPhotos.get(place.id);
+    if (photo) row.append(exteriorFigure(photo));
+    row.append(detailLink(historicalPlaceHref(place.id),'Standortgeschichte, Quellen und offene Fragen öffnen →',false));
+    list.append(row);
+  }
+  return list;
+}
+
 const mapIcon = (L:any,place:any,approximate:boolean) => {
   const category = approximate ? 'approximate' : historicalLocationCategory(place);
   return L.divIcon({
@@ -64,32 +166,116 @@ function CategoryLegend(){
 function PlaceRows({rows}:{rows:any[]}){return <ol className="historic-numbered-list">{rows.map((p:any)=>{const category=historicalLocationCategory(p),status=locationCategoryLabels[category],needs=historicalResearchNeeds(p);return <li key={p.id} value={Number(historicalDirectoryNumber(p.id))}><article><div className="historic-place-row-heading"><span className={'historic-location-symbol historic-symbol-'+category} aria-label={status.label}>{status.symbol}</span><strong>Nr. {historicalDirectoryNumber(p.id)}</strong><a href={historicalPlaceHref(p.id)}>{p.name}</a><span className="historic-row-status">{status.label}</span></div><p>{p.address} · {p.kind} · {p.district}</p>{needs.length>0&&<p><strong>Gesucht:</strong> {needs.map((n:any)=>n.label).join(' · ')}</p>}<a href={historicalPlaceHref(p.id)}>Einzelartikel und Quellen öffnen →</a></article></li>})}</ol>}
 
 export function HistoricalEncountersMap({selectedId=''}:{selectedId?:string}){
+ const panel=useRef<HTMLElement>(null),panelContent=useRef<HTMLDivElement>(null),panelHeading=useRef<HTMLHeadingElement>(null),detailTrigger=useRef<HTMLElement>(null);
  const root=useRef<HTMLDivElement>(null),paintRef=useRef<()=>void>(()=>{}),latest=useRef<any>({selectedId,query:'',district:'',street:'',kind:'',accuracy:'',needs:[]});
  const [query,setQuery]=useState(''),[district,setDistrict]=useState(''),[street,setStreet]=useState(''),[kind,setKind]=useState(''),[accuracy,setAccuracy]=useState(''),[needs,setNeeds]=useState<string[]>([]),[error,setError]=useState(''),[retry,setRetry]=useState(0);
  latest.current={selectedId,query,district,street,kind,accuracy,needs};
  const consent=useSyncExternalStore(historyMapConsent.subscribe,historyMapConsent.get,()=>false),privacy=useMapPrivacy('openfreemap',()=>historyMapConsent.set(true));
  const filtered=filterHistoricalDirectory({query,district,street,kind,accuracy,needs});
- useEffect(()=>{let live=true,map:any,observer:any;if(!consent||!root.current)return;
-  import('leaflet').then(async L=>{if(!live||!root.current)return;map=L.map(root.current,{...mapInteractionOptions,maxZoom:20,keyboard:true,fadeAnimation:false});const viewport=createMapViewport(map,20),size=map.getSize(),overview=districtOverview(districtBounds,size.x,size.y);map.setView([overview.lat,overview.lon],overview.zoom,{animate:false});viewport.apply();
-   const tiles=await import('../lib/history-tiles.mjs');if(!live)return;tiles.historyTiles(L,(message:string)=>live&&setError(message),{extendedPlaces:false,baseUrl:import.meta.env.BASE_URL}).addTo(map);const group=L.layerGroup().addTo(map);function paint(){group.clearLayers();const state=latest.current,selected=filterHistoricalDirectory(state),selectedIds=new Set(selected.map((p:any)=>p.id)),byId=new Map(historicalPlaces.map((p:any)=>[p.id,p]));const rows=(mapPoints as Point[]).filter(p=>{if(p.landmark)return true;return selectedIds.has(p.id)});const projected=(p:any)=>map.project([p.lat,p.lon],map.getZoom());
-    const shadedAreas=new Set<string>();
-    for(const p of rows){const key=[p.lat,p.lon,p.radius].join(':');if(!p.radius||shadedAreas.has(key))continue;shadedAreas.add(key);L.circle([p.lat,p.lon],{radius:p.radius,color:'#b75312',weight:2,dashArray:'5 4',fillOpacity:.13,interactive:false}).addTo(group)}
-    for(const cluster of clusterPoints(rows,projected,38)){const list=document.createElement('div');list.className='historic-map-popup';const tip=document.createElement('div');tip.className='historic-map-tooltip';for(const p of cluster.entries){if(p.landmark){const row=document.createElement('section'),title=document.createElement('strong'),note=document.createElement('p'),a=document.createElement('a');title.textContent=p.name;note.textContent=p.basis+' · Orientierungspunkt, kein historischer Betriebsnachweis';a.href=p.source;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Quelle öffnen ↗';row.append(title,note,a);list.append(row);continue}const item=byId.get(p.id) as any;if(!item)continue;const row=document.createElement('section'),title=document.createElement('strong'),detail=document.createElement('p'),basis=document.createElement('small'),a=document.createElement('a'),status=locationCategoryLabels[historicalLocationCategory(item)];title.textContent='Nr. '+historicalDirectoryNumber(item.id)+' · '+item.name;detail.textContent=item.address+' · '+item.kind+' · '+item.district;basis.textContent=(p.precision==='approximate'?locationCategoryLabels.approximate.label:status.label)+'. '+p.basis+' Historische Gebäudefläche und früherer Eingang können davon abweichen.';a.href=historicalPlaceHref(item.id);a.textContent='Standortgeschichte, Quellen und offene Fragen öffnen →';row.append(title,detail,basis,a);const temporal=document.createElement('p');temporal.textContent=[(item.aliases||[]).length?'Weitere Namen: '+item.aliases.join(', '):'',...new Set((item.phases||[]).map((phase:any)=>phase.period))].filter(Boolean).join(' · ');if(temporal.textContent)row.insertBefore(temporal,a);if(p.referenceAddress){const ref=document.createElement('p');ref.textContent='Heutiger Adressbezug: '+p.referenceAddress;row.insertBefore(ref,a)}const sourceUrl=p.source||p.osm;if(sourceUrl){const geoSource=document.createElement('a');geoSource.href=sourceUrl;geoSource.target='_blank';geoSource.rel='noopener noreferrer';geoSource.textContent='Geografische Quelle öffnen ↗';row.insertBefore(geoSource,a)}if(p.historicalSource){const historical=document.createElement('a');historical.href=p.historicalSource;historical.target='_blank';historical.rel='noopener noreferrer';historical.textContent='Historischen Standortbeleg öffnen ↗';row.insertBefore(historical,a)}const questions=historicalResearchNeeds(item).filter((need:any)=>['street','address','house-number','position','conflict'].includes(need.id));if(questions.length){const open=document.createElement('p');open.textContent='Noch offen: '+questions.map((n:any)=>n.question).join(' ');row.insertBefore(open,a)}const photo=exteriorPhotos.get(item.id);if(cluster.entries.length===1&&map.getZoom()>=photosFromZoom&&photo)row.insertBefore(exteriorFigure(photo),a);list.append(row);}const label=cluster.entries.length===1?cluster.entries.map((p:any)=>p.landmark?p.name:(byId.get(p.id) as any)?.name).filter(Boolean).join(''):`${cluster.entries.length} Kartenbezüge in dieser Nähe`;if(cluster.entries.length>1){const heading=document.createElement('p');heading.textContent=label;list.prepend(heading);const summary=document.createElement('strong'),count=document.createElement('span');summary.textContent=label;count.textContent='Marker anklicken, um die nummerierten Einträge zu öffnen';tip.append(summary,count)}const single=cluster.entries.length===1?cluster.entries[0]:null,singlePlace=single&&!single.landmark?byId.get(single.id) as any:null,icon=singlePlace?mapIcon(L,singlePlace,single?.precision==='approximate'):L.divIcon({className:single?.landmark?'historical-encounters-pin landmark':'historic-locator-cluster',html:cluster.entries.length>1?String(cluster.entries.length):single?.landmark?'◆':'?',iconSize:[44,42],iconAnchor:[22,21]});const selectedCluster=cluster.entries.some((p:any)=>p.id===state.selectedId);const marker=L.marker([cluster.lat,cluster.lon],{title:label,alt:label,keyboard:true,icon});if(singlePlace&&map.getZoom()>=namesFromZoom){
-     const name=document.createElement('span');
-     name.textContent=singlePlace.name+(single?.precision==='approximate'?' · ungefährer Bereich':'');
-     if(map.getZoom()>=photosFromZoom&&exteriorPhotos.has(singlePlace.id)){
-      const photo=document.createElement('small');photo.textContent='Außenfoto im Kartenpunkt';name.append(photo);
+ function closeDetails(restoreFocus: boolean) {
+  if (panel.current) panel.current.hidden = true;
+  panelContent.current?.replaceChildren();
+  if (restoreFocus) (detailTrigger.current?.isConnected ? detailTrigger.current : root.current)?.focus();
+  detailTrigger.current = null;
+ }
+ useEffect(() => {
+  let live = true, map: any, observer: ResizeObserver;
+  if (!consent || !root.current) return;
+  import('leaflet').then(async L => {
+   if (!live || !root.current) return;
+   map = L.map(root.current,{...mapInteractionOptions,maxZoom:20,keyboard:true,fadeAnimation:false});
+   const viewport = createMapViewport(map,20);
+   const size = map.getSize(), overview = districtOverview(districtBounds,size.x,size.y);
+   map.setView([overview.lat,overview.lon],overview.zoom,{animate:false});
+   viewport.apply();
+   const tiles = await import('../lib/history-tiles.mjs');
+   if (!live) return;
+   tiles.historyTiles(L,(message:string)=>live&&setError(message),{extendedPlaces:false,baseUrl:import.meta.env.BASE_URL}).addTo(map);
+   const group = L.layerGroup().addTo(map);
+   const places = new Map(historicalPlaces.map(place => [place.id,place]));
+   let markers: any[] = [];
+   const positionLabels = () => layoutLabels(map, markers);
+   function paint() {
+    group.clearLayers();
+    markers = [];
+    const state = latest.current, zoom = map.getZoom();
+    const selectedIds = new Set(filterHistoricalDirectory(state).map((place:any) => place.id));
+    const rows = mapPoints.filter(point => point.landmark || selectedIds.has(point.id));
+    const shadedAreas = new Set<string>();
+    for (const point of rows) {
+     const key = [point.lat,point.lon,point.radius].join(':');
+     if (!point.radius || shadedAreas.has(key)) continue;
+     shadedAreas.add(key);
+     L.circle([point.lat,point.lon],{radius:point.radius,color:'#b75312',weight:2,dashArray:'5 4',fillOpacity:.13,interactive:false}).addTo(group);
+    }
+    const groups = clusterPoints(rows.filter(point => !point.landmark), (point:Point) => map.project([point.lat,point.lon],zoom), 38);
+    const landmarks = rows.filter(point => point.landmark).map(point => ({entries:[point], lat:point.lat, lon:point.lon}));
+    for (const cluster of [...groups,...landmarks]) {
+     const single = cluster.entries.length === 1 ? cluster.entries[0] : null;
+     const place = single && !single.landmark ? places.get(single.id) : null;
+     const accessibleName = place?.name ?? single?.name ?? `${cluster.entries.length} Kartenbezüge in dieser Nähe`;
+     const icon = place ? mapIcon(L,place,single?.precision==='approximate') : L.divIcon({
+      className:single?.landmark?'historical-encounters-pin landmark':'historic-locator-cluster',
+      html:single?'◆':String(cluster.entries.length),iconSize:single?[24,24]:[44,42],iconAnchor:single?[12,12]:[22,21]
+     });
+     const marker = L.marker([cluster.lat,cluster.lon],{keyboard:true,icon,zIndexOffset:single?.landmark?-500:0}).addTo(group);
+     const markerElement = marker.getElement();
+     markerElement.setAttribute('aria-label',accessibleName);
+     markerElement.addEventListener('keydown', (event: KeyboardEvent) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      event.stopPropagation();
+      marker.fire('click');
+     });
+     if (place && zoom >= namesFromZoom) {
+      const label = document.createElement('span');
+      label.className = 'historic-label-content';
+      label.append(detailText('span',shortNames[place.id] ?? place.name));
+      const photo = zoom >= photosFromZoom ? exteriorPhotos.get(place.id) : undefined;
+      if (photo) {
+       const image = document.createElement('img');
+       image.src = photo.variants[0].thumbnail;
+       image.alt = '';
+       image.loading = 'lazy';
+       label.append(image);
+      }
+      marker.bindTooltip(label,{permanent:true,direction:'right',offset:[17,0],className:'historic-place-name',opacity:1});
      }
-     marker.bindTooltip(name,{permanent:true,direction:'top',offset:[0,-19],className:'historic-place-name',opacity:1});
-    }else if(!single)marker.bindTooltip(tip,{direction:'auto',sticky:true,opacity:.96});marker.bindPopup(list,{maxWidth:360,maxHeight:Math.max(140,Math.min(Math.round(window.innerHeight*.42),Math.round(map.getSize().y*.35))),autoPan:!selectedCluster,autoPanPadding:[24,24]});marker.addTo(group);marker.getElement()?.setAttribute('aria-label',label);if(selectedCluster)marker.openPopup()}
+     marker.on('click', () => {
+      if (!panel.current || !panelContent.current) return;
+      detailTrigger.current = marker.getElement();
+      panelContent.current.replaceChildren(locationDetails(cluster.entries,places));
+      panel.current.hidden = false;
+      panelHeading.current?.focus();
+     });
+     if (single?.id === state.selectedId) markers.unshift(marker);
+     else markers.push(marker);
+    }
+    positionLabels();
    }
-   paintRef.current=paint;paint();map.on('zoomend resize',paint);if(latest.current.selectedId){const point=mapPoints.find(p=>p.id===latest.current.selectedId);if(point)map.setView([point.lat,point.lon],namesFromZoom,{animate:false})}observer=new ResizeObserver(()=>resizeMapViewport(map,viewport));observer.observe(root.current);
+   paintRef.current = paint;
+   paint();
+   map.on('zoomend resize',paint);
+   map.on('moveend',positionLabels);
+   const point = mapPoints.find(point => point.id === latest.current.selectedId);
+   if (point) map.setView([point.lat,point.lon],namesFromZoom,{animate:false});
+   observer = new ResizeObserver(() => resizeMapViewport(map,viewport));
+   observer.observe(root.current);
   }).catch(()=>live&&setError('Die historische Karte konnte nicht geladen werden. Die nummerierte Ortsliste bleibt verfügbar.'));
-  return()=>{live=false;observer?.disconnect();if(map){map.off();map.remove()}};
+  return () => {
+   live = false;
+   observer?.disconnect();
+   closeDetails(false);
+   paintRef.current = () => {};
+   if (map) { map.off(); map.remove(); }
+  };
  },[consent,retry]);
- useEffect(()=>{paintRef.current()},[query,district,street,kind,accuracy,needs,selectedId]);
+ useEffect(()=>{closeDetails(false);paintRef.current()},[query,district,street,kind,accuracy,needs,selectedId]);
  const locations=historicalDirectoryStats(),mappedVisible=filtered.filter((p:any)=>mappedIds.has(p.id));
- return <section className="historic-map-shell" aria-labelledby="historical-map-heading"><h2 id="historical-map-heading">Historische Karte – ehemalige Begegnungsorte in Bergedorf</h2><p>Die Karte und das Verzeichnis zeigen, was zu den historischen Standorten bekannt ist und an welchen Stellen Angaben fehlen. Die historischen Einrichtungen werden nicht als heutige Betriebe dargestellt.</p><p className="historic-map-base-note"><strong>Die Kartenansicht zeigt die heutige OpenStreetMap-Grundlage.</strong> Grüne und blaue Zeichen stehen für belegte Standorte oder heutige Adressbezüge. Gestrichelte orange Flächen zeigen ungefähre Bereiche. Straßenhinweise, unbestätigte Anschriften und widersprüchliche Angaben stehen im Verzeichnis.</p><DirectDirectoryLinks/><section className="historic-directory-statistics" aria-label="Automatische Übersicht über den Datenbestand"><h3>Historische Übersicht</h3><ul><li>{locations.total} historische Ortsdatensätze insgesamt</li><li>{mappedIds.size} Orte mit Standort oder ungefährem Bereich auf der Karte</li><li>{locations.total-mappedIds.size} Orte mit Standortangaben ausschließlich im Verzeichnis oder ohne bekannte Lage</li></ul><p>Standortkategorien: {locations.counts.documented} gut belegt · {locations.counts.address} Anschrift bekannt · {locations.counts.street} Straße bekannt · {locations.counts.approximate} ungefährer Bereich · {locations.counts.conflicting} widersprüchlich · {locations.counts.unknown} unbekannt</p></section><div className="historic-map-filters"><label>Name, Verzeichnisnummer, Straße, Ortstyp oder Zeitraum suchen<input type="search" value={query} onChange={e=>setQuery(e.target.value)} maxLength={200} placeholder="Zum Beispiel Destille oder Rappoltweg"/></label><label>Stadtteil oder Gebiet<select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">Alle Gebiete</option>{allDistricts.map(d=><option key={d} value={d}>{d}</option>)}</select></label><label>Straße<select value={street} onChange={e=>setStreet(e.target.value)}><option value="">Alle Straßenangaben</option>{allStreets.map(s=><option key={s}>{s}</option>)}</select></label><label>Ortstyp<select value={kind} onChange={e=>setKind(e.target.value)}><option value="">Alle Ortstypen</option>{allKinds.map(k=><option key={k}>{k}</option>)}</select></label><label>Standortgenauigkeit<select value={accuracy} onChange={e=>setAccuracy(e.target.value)}><option value="">Alle Genauigkeitsstufen</option>{Object.entries(locationCategoryLabels).map(([id,item]:any)=><option key={id} value={id}>{item.label}</option>)}</select></label><fieldset className="historic-need-filters"><legend>Recherchebedarf filtern</legend>{needsOptions.map(([id,label])=><label key={id}><input type="checkbox" checked={needs.includes(id)} onChange={e=>setNeeds(prev=>e.target.checked?[...prev,id]:prev.filter(x=>x!==id))}/>{label}</label>)}</fieldset><button type="button" className="outline small" onClick={()=>{setQuery('');setDistrict('');setStreet('');setKind('');setAccuracy('');setNeeds([])}}>Filter zurücksetzen</button></div><p role="status">{filtered.length} nummerierte Datensätze passen. {mappedVisible.length} davon sind mit Standort oder ungefährem Bereich auf der Karte dargestellt.</p>{error&&<p role="status">{error}</p>}<div id="historical-encounters-map-direct-target" className="historic-map-controls">{consent?<button type="button" className="text-button" onClick={()=>historyMapConsent.set(false)}>Karte entladen</button>:<button type="button" className="outline" onClick={e=>privacy.ask(e)}>Historische Karte laden</button>}<button type="button" className="outline" disabled={!consent} onClick={()=>setRetry(v=>v+1)}>Karte neu laden</button><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Kartendaten: © OpenStreetMap-Mitwirkende ↗</a><a href="https://suche.transparenz.hamburg.de/dataset/zentraler-adressservice-hamburg6" target="_blank" rel="noopener noreferrer">Adressdaten: Freie und Hansestadt Hamburg, LGV · Datenlizenz Deutschland – Namensnennung 2.0 ↗</a></div><div className="historical-encounters-map" ref={root} role="application" aria-label="Interaktive Karte historischer Begegnungsorte und ungefährer Bereiche"/><CategoryLegend/>{selectedId&&!mappedIds.has(selectedId)&&<p>Für den verlinkten Ort ist kein Standort oder Bereich auf der Karte dargestellt. <a href={historicalPlaceHref(selectedId)}>Standortangaben im Einzelartikel ansehen</a></p>}<p>Kartenpunkte lassen sich mit Maus, Berührung und Tastatur öffnen. Beim Hineinzoomen erscheinen die Ortsnamen und bei verfügbaren Außenfotos ein Hinweis am Kartenpunkt.</p>{privacy.dialog}</section>
+ return <section className="historic-map-shell" aria-labelledby="historical-map-heading"><h2 id="historical-map-heading">Historische Karte – ehemalige Begegnungsorte in Bergedorf</h2><p>Die Karte und das Verzeichnis zeigen, was zu den historischen Standorten bekannt ist und an welchen Stellen Angaben fehlen. Die historischen Einrichtungen werden nicht als heutige Betriebe dargestellt.</p><p className="historic-map-base-note"><strong>Die Kartenansicht zeigt die heutige OpenStreetMap-Grundlage.</strong> Grüne und blaue Zeichen stehen für belegte Standorte oder heutige Adressbezüge. Gestrichelte orange Flächen zeigen ungefähre Bereiche. Straßenhinweise, unbestätigte Anschriften und widersprüchliche Angaben stehen im Verzeichnis.</p><DirectDirectoryLinks/><section className="historic-directory-statistics" aria-label="Automatische Übersicht über den Datenbestand"><h3>Historische Übersicht</h3><ul><li>{locations.total} historische Ortsdatensätze insgesamt</li><li>{mappedIds.size} Orte mit Standort oder ungefährem Bereich auf der Karte</li><li>{locations.total-mappedIds.size} Orte mit Standortangaben ausschließlich im Verzeichnis oder ohne bekannte Lage</li></ul><p>Standortkategorien: {locations.counts.documented} gut belegt · {locations.counts.address} Anschrift bekannt · {locations.counts.street} Straße bekannt · {locations.counts.approximate} ungefährer Bereich · {locations.counts.conflicting} widersprüchlich · {locations.counts.unknown} unbekannt</p></section><div className="historic-map-filters"><label>Name, Verzeichnisnummer, Straße, Ortstyp oder Zeitraum suchen<input type="search" value={query} onChange={e=>setQuery(e.target.value)} maxLength={200} placeholder="Zum Beispiel Destille oder Rappoltweg"/></label><label>Stadtteil oder Gebiet<select value={district} onChange={e=>setDistrict(e.target.value)}><option value="">Alle Gebiete</option>{allDistricts.map(d=><option key={d} value={d}>{d}</option>)}</select></label><label>Straße<select value={street} onChange={e=>setStreet(e.target.value)}><option value="">Alle Straßenangaben</option>{allStreets.map(s=><option key={s}>{s}</option>)}</select></label><label>Ortstyp<select value={kind} onChange={e=>setKind(e.target.value)}><option value="">Alle Ortstypen</option>{allKinds.map(k=><option key={k}>{k}</option>)}</select></label><label>Standortgenauigkeit<select value={accuracy} onChange={e=>setAccuracy(e.target.value)}><option value="">Alle Genauigkeitsstufen</option>{Object.entries(locationCategoryLabels).map(([id,item]:any)=><option key={id} value={id}>{item.label}</option>)}</select></label><fieldset className="historic-need-filters"><legend>Recherchebedarf filtern</legend>{needsOptions.map(([id,label])=><label key={id}><input type="checkbox" checked={needs.includes(id)} onChange={e=>setNeeds(prev=>e.target.checked?[...prev,id]:prev.filter(x=>x!==id))}/>{label}</label>)}</fieldset><button type="button" className="outline small" onClick={()=>{setQuery('');setDistrict('');setStreet('');setKind('');setAccuracy('');setNeeds([])}}>Filter zurücksetzen</button></div><p role="status">{filtered.length} nummerierte Datensätze passen. {mappedVisible.length} davon sind mit Standort oder ungefährem Bereich auf der Karte dargestellt.</p>{error&&<p role="status">{error}</p>}<div id="historical-encounters-map-direct-target" className="historic-map-controls">{consent?<button type="button" className="text-button" onClick={()=>historyMapConsent.set(false)}>Karte entladen</button>:<button type="button" className="outline" onClick={e=>privacy.ask(e)}>Historische Karte laden</button>}<button type="button" className="outline" disabled={!consent} onClick={()=>setRetry(v=>v+1)}>Karte neu laden</button><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">Kartendaten: © OpenStreetMap-Mitwirkende ↗</a><a href="https://suche.transparenz.hamburg.de/dataset/zentraler-adressservice-hamburg6" target="_blank" rel="noopener noreferrer">Adressdaten: Freie und Hansestadt Hamburg, LGV · Datenlizenz Deutschland – Namensnennung 2.0 ↗</a></div><div className="historical-encounters-map" ref={root} tabIndex={0} role="application" aria-label="Interaktive Karte historischer Begegnungsorte und ungefährer Bereiche"/><section ref={panel} hidden className="historic-map-details" aria-labelledby="historic-details-heading" onKeyDown={event=>{if(event.key==='Escape')closeDetails(true)}}>
+  <header><h3 id="historic-details-heading" ref={panelHeading} tabIndex={-1}>Standortinformationen</h3><button type="button" className="outline small" onClick={()=>closeDetails(true)}>Schließen</button></header>
+  <div ref={panelContent}/>
+ </section><CategoryLegend/>{selectedId&&!mappedIds.has(selectedId)&&<p>Für den verlinkten Ort ist kein Standort oder Bereich auf der Karte dargestellt. <a href={historicalPlaceHref(selectedId)}>Standortangaben im Einzelartikel ansehen</a></p>}<p>Kartenpunkte lassen sich mit Maus, Berührung und Tastatur öffnen. Beim Hineinzoomen erscheinen die Kurznamen und, falls vorhanden, ein historisches Außenfoto. Standortinformationen öffnen sich unterhalb der Karte.</p>{privacy.dialog}</section>
 }
 
 export function HistoricalCollectionMapView({selectedId=''}:{selectedId?:string}){
