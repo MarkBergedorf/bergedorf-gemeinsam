@@ -20,7 +20,6 @@
 .loneliness-page .historic-map-popup figure{margin:.5rem 0;padding:.4rem;background:#f5f0e4}
 .loneliness-page .historic-map-popup figcaption{font-size:.85rem;line-height:1.4}
 .loneliness-page .historic-map-tooltip{box-sizing:border-box;display:grid;gap:.3rem;width:min(260px,calc(100vw - 48px));min-width:min(190px,calc(100vw - 48px));max-width:min(260px,calc(100vw - 48px));white-space:normal;overflow-wrap:break-word;word-break:normal;font-size:.85rem;line-height:1.4}
-.loneliness-page .historic-map-tooltip img{width:100%;max-height:75px;object-fit:cover}
 .loneliness-page .historic-map-popup small{display:block;margin:.4rem 0;color:#4c473c}
 .loneliness-page .historic-map-popup a{display:inline-block;margin:.35rem 0;min-height:36px}
 .loneliness-page .historic-unlocated{margin-top:1.5rem;padding:1rem;background:#f4f7f4;border:1px solid #cbd7cb;border-radius:.55rem}
@@ -67,12 +66,28 @@
 .loneliness-page .historic-location-legend h3{margin:.2rem 0 .6rem}
 .loneliness-page .historic-locator-pin,.loneliness-page .historic-locator-cluster{display:flex!important;align-items:center;justify-content:center;gap:2px;background:#fff!important;border:2px solid #34463a!important;border-radius:1.25rem!important;color:#163d2f!important;box-shadow:0 1px 5px #0008!important;font-size:12px!important;font-weight:800!important}
 .loneliness-page .historic-locator-pin span{font-size:15px;line-height:1}
-.loneliness-page .historic-locator-pin b{font-size:9px;white-space:nowrap}
 .loneliness-page .historic-locator-documented{border-color:#176b3a!important}
 .loneliness-page .historic-locator-address{border-color:#1f5caa!important}
 .loneliness-page .historic-locator-cluster{background:#fff!important;font-size:14px!important}
 .loneliness-page .historic-map-shell .historic-map-base-note{background:#edf2ed;border-left-color:#3c5441}
 @media(max-width:640px){.loneliness-page .historic-directory-heading{display:block}.loneliness-page .historic-directory-heading>a{margin-top:.7rem}.loneliness-page .historic-numbered-list{padding-left:2.5rem}.loneliness-page .historic-index-card{padding:.8rem}.loneliness-page .historic-location-legend ul{grid-template-columns:1fr}}
 
-.loneliness-page .historic-locator-approximate{background:#a94a0f;color:#fff}
-.loneliness-page .historic-locator-conflicting{background:#a51616;color:#fff}
+.loneliness-page .historic-locator-approximate{border-color:#a94a0f!important;color:#8a390d!important}
+
+.loneliness-page .historic-place-name {
+  max-width: min(112px, 30vw);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.loneliness-page .historic-place-name small {
+  display: block;
+  margin-top: .2rem;
+  font-weight: 500;
+}
+.loneliness-page .historic-map-exterior img {
+  object-fit: contain;
+}

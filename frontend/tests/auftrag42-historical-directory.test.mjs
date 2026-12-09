@@ -50,6 +50,7 @@ test('Vollständiges Verzeichnis, offene Recherchefilter und Kartendarstellung s
  for(const label of ['Standort gut belegt','Anschrift bekannt','Straße bekannt','Ungefährer Bereich bekannt','Standortangaben widersprüchlich','Standort unbekannt'])assert.ok(directory.includes(label));
  assert.ok(map.includes('historical-directory-content')===false);assert.ok(route.includes('historical-directory-content'));
  assert.ok(map.includes('Kartendaten: © OpenStreetMap-Mitwirkende'));
- for(const label of ['Orte mit eigenem Kartenmarker','zusätzlich über Straßenlinien dargestellte Orte','insgesamt geografisch dargestellte Orte','noch nicht geografisch dargestellte Orte','Noch offen: '])assert.ok(map.includes(label));
+ for(const label of ['Orte mit Standort oder ungefährem Bereich auf der Karte','Orte mit Standortangaben ausschließlich im Verzeichnis oder ohne bekannte Lage','Noch offen: '])assert.ok(map.includes(label));
+ assert.doesNotMatch(map,/streetReferences|L\.geoJSON|Straßenlinien/);
  assert.ok(page.includes('historischeDirectoryNumber(place.id)')||page.includes('historicalDirectoryNumber(place.id)'));
 });
