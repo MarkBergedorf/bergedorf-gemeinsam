@@ -56,11 +56,12 @@ try {
     await expect(shell.getByRole('status').first()).toContainText(new RegExp('^'+both+' nummerierte Datensätze'));
     await reset.click();
     await expect(needs.getByText('0 Filter ausgewählt')).toBeVisible();
-    for (const [label,key,value] of [
+    for (const [index,[label,key,value]] of [
       ['Stadtteil oder Gebiet','district','Bergedorf'], ['Straße','street','Alte Holstenstraße'],
       ['Ortstyp','kind','Gaststätte'], ['Standortgenauigkeit','accuracy','documented']
-    ]) {
-      const field = shell.getByLabel(label,{exact:true});
+    ].entries()) {
+      const field = shell.locator('.historic-map-filters select').nth(index);
+      assert((await field.locator('..').textContent()).startsWith(label));
       await field.selectOption(value);
       const count = filterHistoricalDirectory({[key]:value}).length;
       await expect(shell.getByRole('status').first()).toContainText(new RegExp('^'+count+' nummerierte Datensätze'));
