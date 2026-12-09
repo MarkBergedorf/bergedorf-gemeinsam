@@ -28,3 +28,22 @@ test('Neue Befunde ergänzen bestehende Nummern, Phasen und Quellen', () => {
   assert.equal(historicalStreet(places.find(place => place.id === 'sahlmann')), 'Neuer Weg');
   assert.equal(historicalMapPointsFor('kulmbacher').length, 2);
 });
+
+test('Bahnhofsklause hat einen heutigen Adresspunkt, die beiden Nachfolgelokale teilen einen Suchbereich', () => {
+  const klause = historicalMapPoint('bahnhofsklause');
+  assert.equal(klause.precision, 'address');
+  assert.equal(klause.referenceAddress, 'Am Bahnhof 1, 21029 Hamburg');
+  assert.equal(klause.radius, undefined);
+  const kleckersdorf = historicalMapPoint('kleckersdorf'), klatsch = historicalMapPoint('klatsch');
+  assert.equal(kleckersdorf.precision, 'approximate');
+  assert.equal(kleckersdorf.radius, 25);
+  assert.deepEqual([kleckersdorf.lat,kleckersdorf.lon,kleckersdorf.radius], [klatsch.lat,klatsch.lon,klatsch.radius]);
+  assert.equal(kleckersdorf.referenceAddress, 'Am Bahnhof 16, 21029 Hamburg');
+  for (const [id,number,related] of [['kleckersdorf','077','klatsch'],['klatsch','076','kleckersdorf']]) {
+    const place = places.find(place => place.id === id);
+    assert.equal(directoryNumbers[id], number);
+    assert.match(place.address, /historische Hausnummer offen/);
+    assert.equal(place.related.filter(link => link.id === related).length, 1);
+    assert.ok(place.sources.includes('bahnhof-erinnerung-2026-12-10'));
+  }
+});

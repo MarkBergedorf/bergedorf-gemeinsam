@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bahnhofsklause",
+    "lat": 53.4897682,
+    "lon": 10.2072236,
+    "precision": "address",
+    "referenceAddress": "Am Bahnhof 1, 21029 Hamburg",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B1",
+    "historicalSource": "https://www.hamburg-magazin.net/bahnhofs-klause/",
+    "basis": "Gastronomieeintrag vom 15. Juni 2018 nennt Am Bahnhof 1. Der amtliche heutige Adresspunkt dient zur Orientierung; die Erinnerung verortet die Bahnhofsklause links neben dem Eiscafé Florida. Historischer Ladenraum und Eingang sind nicht punktgenau belegt."
+  },
+  {
+    "id": "klatsch",
+    "lat": 53.48965,
+    "lon": 10.207421,
+    "precision": "approximate",
+    "radius": 25,
+    "referenceAddress": "Am Bahnhof 16, 21029 Hamburg",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B16",
+    "basis": "Amtlicher heutiger Adresspunkt an der Kurve im Komplex gegenüber der Bahnhofsklause. Beide historischen Betriebe werden laut persönlicher Erinnerung denselben Räumen zugeordnet. Der Radius von 25 Metern ist ein redaktioneller Suchbereich; historische Hausnummer, Räume und Eingang bleiben offen."
+  },
+  {
+    "id": "kleckersdorf",
+    "lat": 53.48965,
+    "lon": 10.207421,
+    "precision": "approximate",
+    "radius": 25,
+    "referenceAddress": "Am Bahnhof 16, 21029 Hamburg",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B16",
+    "basis": "Amtlicher heutiger Adresspunkt an der Kurve im Komplex gegenüber der Bahnhofsklause. Beide historischen Betriebe werden laut persönlicher Erinnerung denselben Räumen zugeordnet. Der Radius von 25 Metern ist ein redaktioneller Suchbereich; historische Hausnummer, Räume und Eingang bleiben offen."
+  }
+]

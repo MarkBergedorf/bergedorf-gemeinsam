@@ -151,6 +151,28 @@ try {
     await expect(details).toBeHidden();
     assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),width+' px');
     if (process.env.HISTORICAL_SCREENSHOTS) await map.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/karte-'+width+'.png'});
+    await unload.click();
+    await page.goto(base+hash+'&ort=bahnhofsklause');
+    await page.reload();
+    await load.click();
+    await consent.click();
+    await search.fill('Nr. 006');
+    await map.getByRole('button',{name:'Bahnhofsklause',exact:true}).click();
+    await expect(details.getByText('Nr. 006 · Bahnhofsklause')).toBeVisible();
+    await expect(details.getByText(/Am Bahnhof 1, 21029 Hamburg/).first()).toBeVisible();
+    await unload.click();
+    await page.goto(base+hash+'&ort=klatsch');
+    await page.reload();
+    await load.click();
+    await consent.click();
+    await search.fill('Kurvenbereich gegenüber der Bahnhofsklause');
+    await expect(map.locator('.leaflet-overlay-pane path[stroke-dasharray]')).toHaveCount(1);
+    await map.getByRole('button',{name:'2 Kartenbezüge in dieser Nähe',exact:true}).click();
+    await expect(details.getByText('Nr. 076 · Klatsch')).toBeVisible();
+    await expect(details.getByText(/Nr\. 077 · Klein Kleckersdorf/)).toBeVisible();
+    await expect(details.locator('a[href$="ort=klatsch"]')).toHaveCount(1);
+    await expect(details.locator('a[href$="ort=kleckersdorf"]')).toHaveCount(1);
+    if (process.env.HISTORICAL_SCREENSHOTS) await details.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/bahnhof-'+width+'.png'});
     await page.close();
   }
   console.log('Historische Karte: Gruppen, Kurznamen in Bildschirm und Druck, Außenfoto, Klick/Tap/Tastatur, Schließen und keine automatischen Details · 390/768/1440 px');
