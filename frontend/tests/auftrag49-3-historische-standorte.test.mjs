@@ -11,7 +11,7 @@ test('Neue Belege und Suchräume ergänzen die historischen Einzelartikel und Nu
   const place=id=>places.find(p=>p.id===id);
   for(const [id,update] of Object.entries(revision.updates)){
     assert.ok(place(id).phases.length>update.phases.length,id);
-    assert.deepEqual(place(id).phases.slice(-update.phases.length),update.phases);
+    for (const phase of update.phases) assert.ok(place(id).phases.includes(phase),id);
     for(const entry of update.phases)assert.ok(entry.sources.every(source=>knownSources.has(source)),id);
   }
   for(const [id,street] of [['stadt-petersburg','Sachsentor'],['hansa-saal','Am Brink'],['roehmer','Alte Holstenstraße']]){

@@ -1,0 +1,164 @@
+{
+  "updates": {
+    "bahnhofsklause": {
+      "editorialUpdate": "2026-12-10",
+      "address": "Am Bahnhof 1, 21029 Hamburg (Gastronomieeintrag vom 15. Juni 2018)",
+      "mapStreet": "Am Bahnhof",
+      "phases": [
+        {
+          "name": "Nachbarschaft zum Eiscafé Florida",
+          "period": "Persönliche Erinnerung, übermittelt am 10. Dezember 2026",
+          "statement": "Mark Petersen erinnert die Bahnhofsklause unmittelbar links neben dem ehemaligen Eiscafé Florida, in der Blickrichtung des übermittelten Kartenausschnitts. Der Gastronomieeintrag vom 15. Juni 2018 führt die Anschrift Am Bahnhof 1 und beschreibt die Lage allgemein als im Bahnhof. Die Erinnerung präzisiert die Lage in der Bahnhofszeile. Florida wird in B002 ebenfalls unter Am Bahnhof 1 geführt. Der heutige amtliche Adresspunkt bezeichnet die gemeinsame Anschrift, ohne die damaligen Räume oder Eingänge voneinander zu trennen.",
+          "status": "erinnerung",
+          "sources": [
+            "bahnhof-erinnerung-2026-12-10",
+            "a492-klause",
+            "bahnhof-adresspunkt-1"
+          ]
+        }
+      ],
+      "sources": [
+        "bahnhof-erinnerung-2026-12-10",
+        "a492-klause",
+        "bahnhof-adresspunkt-1"
+      ],
+      "related": [
+        {
+          "id": "florida",
+          "relation": "Erinnertes unmittelbar benachbartes Eiscafé."
+        }
+      ],
+      "openQuestions": [
+        "Wo lagen die einzelnen historischen Ladenräume und Eingänge der Bahnhofsklause und des Eiscafés Florida?",
+        "Wann begann und endete der Betrieb der Bahnhofsklause?",
+        "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      ]
+    },
+    "kleckersdorf": {
+      "editorialUpdate": "2026-12-10",
+      "address": "Am Bahnhof, Kurvenbereich gegenüber der Bahnhofsklause (persönliche Erinnerung; historische Hausnummer offen)",
+      "mapStreet": "Am Bahnhof",
+      "phases": [
+        {
+          "name": "Klein Kleckersdorf vor Klatsch",
+          "period": "Persönliche Erinnerung, übermittelt am 10. Dezember 2026",
+          "statement": "Erinnert wird die linke Gebäudeecke im Kurvenbereich der Straße Am Bahnhof, direkt gegenüber der Bahnhofsklause, im von Am Bahnhof und Weidenbaumsweg umschlossenen Komplex. Der heutige amtliche Adresspunkt Am Bahnhof 16 ist der Bezug für diese Gebäudeseite. Weidenbaumsweg 6 gehört zum selben Flurstück 1889 und bezeichnet eine andere Seite des Komplexes. Die historische Hausnummer und der genaue Eingang sind offen. Nach der Erinnerung befand sich hier zunächst Klein Kleckersdorf und später Klatsch in denselben Räumen. Der frühere Hinweis „Alte Holstenstraße, nahe altem Bahnhof“ bleibt als abweichende frühere Angabe nachvollziehbar.",
+          "status": "erinnerung",
+          "sources": [
+            "bahnhof-erinnerung-2026-12-10",
+            "bahnhof-adresspunkt-16",
+            "bahnhof-gebaeudekomplex"
+          ]
+        }
+      ],
+      "sources": [
+        "bahnhof-erinnerung-2026-12-10",
+        "bahnhof-adresspunkt-16",
+        "bahnhof-gebaeudekomplex"
+      ],
+      "related": [
+        {
+          "id": "klatsch",
+          "relation": "Nach persönlicher Erinnerung der spätere Betrieb in denselben Räumen."
+        }
+      ],
+      "openQuestions": [
+        "Welche historische Hausnummer und welcher Eingang gehörten zu den Gaststätten?",
+        "Welche datierten Anzeigen oder Verzeichnisse belegen die Nutzungsfolge und das Wechseljahr?",
+        "Ist der frühere Verzeichnishinweis Alte Holstenstraße eine allgemeine Lagebeschreibung oder bezeichnet er eine andere Betriebsphase?",
+        "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      ],
+      "replaceRelated": [
+        "klatsch"
+      ]
+    },
+    "klatsch": {
+      "editorialUpdate": "2026-12-10",
+      "address": "Am Bahnhof, Kurvenbereich gegenüber der Bahnhofsklause (persönliche Erinnerung; historische Hausnummer offen)",
+      "mapStreet": "Am Bahnhof",
+      "phases": [
+        {
+          "name": "Klatsch nach Klein Kleckersdorf",
+          "period": "Persönliche Erinnerung, übermittelt am 10. Dezember 2026",
+          "statement": "Erinnert wird die linke Gebäudeecke im Kurvenbereich der Straße Am Bahnhof, direkt gegenüber der Bahnhofsklause, im von Am Bahnhof und Weidenbaumsweg umschlossenen Komplex. Der heutige amtliche Adresspunkt Am Bahnhof 16 ist der Bezug für diese Gebäudeseite. Weidenbaumsweg 6 gehört zum selben Flurstück 1889 und bezeichnet eine andere Seite des Komplexes. Die historische Hausnummer und der genaue Eingang sind offen. Mark Petersen erinnert Klatsch als späteren Betrieb in denselben Räumen wie Klein Kleckersdorf. Ein Wechseljahr ist bisher unbelegt.",
+          "status": "erinnerung",
+          "sources": [
+            "bahnhof-erinnerung-2026-12-10",
+            "bahnhof-adresspunkt-16",
+            "bahnhof-gebaeudekomplex"
+          ]
+        }
+      ],
+      "sources": [
+        "bahnhof-erinnerung-2026-12-10",
+        "bahnhof-adresspunkt-16",
+        "bahnhof-gebaeudekomplex"
+      ],
+      "related": [
+        {
+          "id": "kleckersdorf",
+          "relation": "Nach persönlicher Erinnerung der frühere Betrieb in denselben Räumen."
+        }
+      ],
+      "openQuestions": [
+        "Welche historische Hausnummer und welcher Eingang gehörten zu den Gaststätten?",
+        "Welche datierten Anzeigen oder Verzeichnisse belegen die Nutzungsfolge und das Wechseljahr?",
+        "Ist der frühere Verzeichnishinweis Alte Holstenstraße eine allgemeine Lagebeschreibung oder bezeichnet er eine andere Betriebsphase?",
+        "Genaue Zeiträume, Betreiber- und Nutzungsfolge sowie heutige Nutzung anhand datierter Originalquellen prüfen."
+      ],
+      "replaceRelated": [
+        "kleckersdorf"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "bahnhof-erinnerung-2026-12-10",
+      "title": "Mark Petersen – Standorterinnerung vom 10. Dezember 2026",
+      "url": null,
+      "publisher": "Mark Petersen",
+      "locator": "Bahnhofsumfeld Bergedorf",
+      "type": "Persönliche Erinnerung",
+      "checked": "2026-12-10",
+      "verificationStatus": "Persönliche Erinnerung",
+      "limitations": "Erinnerte Nachbarschaft und Betriebsfolge. Der übermittelte Kartenausschnitt dient der Orientierung am heutigen Straßen- und Gebäudegrundriss.",
+      "imageRights": "Keine Bildfreigabe aus dieser Quellenangabe abgeleitet."
+    },
+    {
+      "id": "bahnhof-adresspunkt-1",
+      "title": "Zentraler AdressService – Am Bahnhof 1",
+      "url": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B1",
+      "publisher": "Freie und Hansestadt Hamburg, LGV",
+      "locator": "Bahnhofsumfeld Bergedorf",
+      "type": "Amtlicher heutiger Adresspunkt",
+      "checked": "2026-12-10",
+      "verificationStatus": "Amtlicher heutiger Adresspunkt",
+      "limitations": "Heutige Adresskoordinate. Keine historische Laden- oder Eingangsposition.",
+      "imageRights": "Keine Bildfreigabe aus dieser Quellenangabe abgeleitet."
+    },
+    {
+      "id": "bahnhof-adresspunkt-16",
+      "title": "Zentraler AdressService – Am Bahnhof 16",
+      "url": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B16",
+      "publisher": "Freie und Hansestadt Hamburg, LGV",
+      "locator": "Bahnhofsumfeld Bergedorf",
+      "type": "Amtlicher heutiger Adresspunkt",
+      "checked": "2026-12-10",
+      "verificationStatus": "Amtlicher heutiger Adresspunkt",
+      "limitations": "Flurstück 1889. Die Zuordnung zu den früheren Lokalen beruht auf einer persönlichen Erinnerung.",
+      "imageRights": "Keine Bildfreigabe aus dieser Quellenangabe abgeleitet."
+    },
+    {
+      "id": "bahnhof-gebaeudekomplex",
+      "title": "OpenStreetMap – Heutiger Gebäudekomplex am Bahnhof",
+      "url": "https://www.openstreetmap.org/relation/2884598",
+      "publisher": "OpenStreetMap-Mitwirkende",
+      "locator": "Bahnhofsumfeld Bergedorf",
+      "type": "Heutiger Gebäudegrundriss",
+      "checked": "2026-12-10",
+      "verificationStatus": "Heutiger Gebäudegrundriss",
+      "limitations": "Zeigt den heutigen Komplex mit dem Adressbezug Weidenbaumsweg 6. Für historische Ladenräume oder Eingänge liegt damit kein Nachweis vor.",
+      "imageRights": "Keine Bildfreigabe aus dieser Quellenangabe abgeleitet."
+    }
+  ]
+}

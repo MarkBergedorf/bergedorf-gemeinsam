@@ -27,13 +27,13 @@ test('Ergänzungen sind Teil der nummerierten Einzelartikel und verlinken gülti
 });
 
 test('Überlieferte Läden in der Bahnhofszeile teilen einen ungefähren Marker mit Einzelartikeln', () => {
-  const ids = Object.keys(update.updates).filter(id => update.updates[id].sources.includes('a491-db') && id !== 'bahnhofsgaststaetten');
+  const ids = Object.keys(update.updates).filter(id => update.updates[id].sources.includes('a491-db') && !['bahnhofsgaststaetten','bahnhofsklause'].includes(id));
   const points = ids.map(historicalMapPoint);
-  assert.equal(points.length, 13);
+  assert.equal(points.length, 12);
   assert.ok(points.every(point => point?.precision === 'approximate'));
   const [cluster, ...others] = clusterPoints(points, p => ({x: p.lon, y: p.lat}), 0);
   assert.deepEqual(others, []);
   assert.deepEqual(cluster.entries.map(p => p.id), ids);
   const {mapped, streetReferenced, mapEntries, unlocated} = historicalDirectoryStats();
-  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:95, streetReferenced:62, mapEntries:157, unlocated:12});
+  assert.deepEqual({mapped, streetReferenced, mapEntries, unlocated}, {mapped:96, streetReferenced:61, mapEntries:157, unlocated:12});
 });
