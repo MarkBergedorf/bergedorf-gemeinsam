@@ -71,3 +71,15 @@ test('Newsletter erzeugt Text und HTML, maskiert HTML und unterdrückt leere Aus
   assert.match(message.text, /https:\/\/example.org\/abmelden/);
   assert.match(message.text, /<Fotos>/);
 });
+
+test('eine veraltete Sitzung kann Themenänderungen oder einen Widerruf nicht überschreiben', async () => {
+  const {canSaveNotificationSelection} = await import('../lib/notifications.mjs');
+  const current = {mode:'selected',since:20,topicSince:{rente:20,politik:30},status:{}};
+  assert.equal(canSaveNotificationSelection(null, undefined, true), true);
+  assert.equal(canSaveNotificationSelection(null, undefined, false), false);
+  assert.equal(canSaveNotificationSelection(current, undefined, false), false);
+  assert.equal(canSaveNotificationSelection(current, undefined, true), false);
+  assert.equal(canSaveNotificationSelection(null, current, true), false);
+  assert.equal(canSaveNotificationSelection(current,{...current,topicSince:{rente:20}},false), false);
+  assert.equal(canSaveNotificationSelection(current,{...current,topicSince:{politik:30,rente:20},status:{x:'read'}},false), true);
+});

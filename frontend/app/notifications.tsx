@@ -64,23 +64,32 @@ export function NotificationAccount({user}: {user: User}) {
 function NotificationSettings({user, preferences, entries}: {user: User, preferences: NotificationPreferences | null, entries: Publication[]}) {
   const savedMode = preferences?.mode ?? 'off';
   const savedTopics = notificationTopics.filter(topic => Object.hasOwn(preferences?.topicSince ?? {}, topic.id)).map(topic => topic.id);
-  const [draft, setDraft] = useState<{mode: NotificationMode, topics: string[]} | null>(null);
+  const [draft, setDraft] = useState<{mode: NotificationMode, topics: string[], expected: NotificationPreferences | null} | null>(null);
   const [consent, setConsent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState('');
   const mode = draft?.mode ?? savedMode;
   const topics = draft?.topics ?? savedTopics;
 
+  function changeSelection(selection: {mode: NotificationMode, topics: string[]}) {
+    setDraft(current => ({...selection, expected: current ? current.expected : preferences}));
+  }
+
   async function save() {
+    if (!draft) return;
     setBusy(true);
     setMessage('');
     try {
-      await saveNotificationPreferences(user, mode, topics, entries);
+      await saveNotificationPreferences(user, mode, topics, entries, draft.expected, consent);
       setDraft(null);
       setConsent(false);
       setMessage('Ihre Einstellungen wurden gespeichert.');
-    } catch {
-      setMessage('Die Einstellungen konnten nicht gespeichert werden.');
+    } catch (error) {
+      if (error instanceof Error && error.message === 'notification-selection-changed') {
+        setDraft(null);
+        setConsent(false);
+        setMessage('Die Themenauswahl wurde in einer anderen Sitzung geändert. Bitte prüfen Sie Ihre aktuelle Auswahl.');
+      } else setMessage('Die Einstellungen konnten nicht gespeichert werden.');
     } finally { setBusy(false); }
   }
 
@@ -90,19 +99,19 @@ function NotificationSettings({user, preferences, entries}: {user: User, prefere
     <fieldset disabled={busy}>
       <legend>Über welche Themen möchten Sie informiert werden?</legend>
       <label className="auth-check"><input type="checkbox" checked={mode === 'all'}
-        onChange={event => setDraft({mode: event.target.checked ? 'all' : 'off', topics: []})}/>
+        onChange={event => changeSelection({mode: event.target.checked ? 'all' : 'off', topics: []})}/>
         Alle Themen abonnieren, einschließlich künftig hinzukommender Themen
       </label>
       {notificationTopics.map(topic => <label key={topic.id} className="auth-check">
         <input type="checkbox" checked={mode === 'all' || topics.includes(topic.id)} onChange={event => {
           const selected = mode === 'all' ? notificationTopics.map(item => item.id) : topics;
           const next = event.target.checked ? [...selected, topic.id] : selected.filter(id => id !== topic.id);
-          setDraft({mode: next.length ? 'selected' : 'off', topics: next});
+          changeSelection({mode: next.length ? 'selected' : 'off', topics: next});
         }}/>{topic.label}
       </label>)}
       <div className="notification-actions">
-        <button type="button" className="outline small" onClick={() => setDraft({mode:'selected', topics:notificationTopics.map(topic => topic.id)})}>Alle aktuellen Themen auswählen</button>
-        <button type="button" className="outline small" onClick={() => setDraft({mode:'off', topics:[]})}>Alle Themen abwählen</button>
+        <button type="button" className="outline small" onClick={() => changeSelection({mode:'selected', topics:notificationTopics.map(topic => topic.id)})}>Alle aktuellen Themen auswählen</button>
+        <button type="button" className="outline small" onClick={() => changeSelection({mode:'off', topics:[]})}>Alle Themen abwählen</button>
       </div>
       {savedMode === 'off' && mode !== 'off' && <label className="auth-check">
         <input type="checkbox" checked={consent} onChange={event => setConsent(event.target.checked)}/>

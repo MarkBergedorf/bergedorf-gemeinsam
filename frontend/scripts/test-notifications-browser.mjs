@@ -88,8 +88,15 @@ try {
   await first.getByRole('button',{name:'Aus meiner Übersicht entfernen'}).click();
   await expect(second.getByRole('link',{name:'Benachrichtigungen',exact:true})).toBeVisible();
   await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
+  await second.getByRole('checkbox',{name:'Die Rente ist sicher'}).check();
   await first.getByRole('button',{name:'Alle Themen abwählen'}).click();
   await first.getByRole('button',{name:'Einstellungen speichern'}).click();
+  const freshConsent = second.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/});
+  await expect(freshConsent).toBeVisible();
+  await expect(second.getByRole('button',{name:'Einstellungen speichern'})).toBeDisabled();
+  await freshConsent.check();
+  await second.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByText('Die Themenauswahl wurde in einer anderen Sitzung geändert.',{exact:false})).toBeVisible();
   await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
   assert.equal((await account.get()).exists,false);
   await first.getByRole('checkbox',{name:'Gäste und Tourismus'}).check();
