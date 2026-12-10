@@ -19,7 +19,7 @@ test('Neue Belege und Suchräume ergänzen die historischen Einzelartikel und Nu
     assert.equal(historicalLocationCategory(place(id)),'street');
     assert.equal(historicalMapPoint(id),null);
   }
-  for(const id of ['capeletti','klatsch','marienburg']){
+  for(const id of ['capeletti','marienburg']){
     assert.equal(historicalMapPoint(id).precision,'approximate');
     assert.ok(historicalMapPoint(id).radius>0);
   }

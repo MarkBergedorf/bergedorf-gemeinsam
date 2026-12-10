@@ -29,14 +29,16 @@ test('Neue Befunde ergänzen bestehende Nummern, Phasen und Quellen', () => {
   assert.equal(historicalMapPointsFor('kulmbacher').length, 2);
 });
 
-test('Bahnhofsklause hat einen heutigen Adresspunkt, die beiden Nachfolgelokale teilen einen Suchbereich', () => {
+test('Bahnhofsklause hat einen heutigen Adresspunkt, die beiden Nachfolgelokale teilen einen durch Zeitzeugenaussage bestätigten Standort', () => {
   const klause = historicalMapPoint('bahnhofsklause');
   assert.equal(klause.precision, 'address');
   assert.equal(klause.referenceAddress, 'Am Bahnhof 1, 21029 Hamburg');
   assert.equal(klause.radius, undefined);
   const kleckersdorf = historicalMapPoint('kleckersdorf'), klatsch = historicalMapPoint('klatsch');
-  assert.equal(kleckersdorf.precision, 'approximate');
-  assert.equal(kleckersdorf.radius, 25);
+  assert.equal(kleckersdorf.precision, 'witness');
+  assert.equal(klatsch.precision, 'witness');
+  assert.equal(kleckersdorf.radius, undefined);
+  assert.deepEqual([kleckersdorf.lat,kleckersdorf.lon], [53.48965,10.207421]);
   assert.deepEqual([kleckersdorf.lat,kleckersdorf.lon,kleckersdorf.radius], [klatsch.lat,klatsch.lon,klatsch.radius]);
   assert.equal(kleckersdorf.referenceAddress, 'Am Bahnhof 16, 21029 Hamburg');
   for (const [id,number,related] of [['kleckersdorf','077','klatsch'],['klatsch','076','kleckersdorf']]) {

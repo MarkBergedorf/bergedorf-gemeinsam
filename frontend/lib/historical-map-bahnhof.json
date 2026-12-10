@@ -13,20 +13,18 @@
     "id": "klatsch",
     "lat": 53.48965,
     "lon": 10.207421,
-    "precision": "approximate",
-    "radius": 25,
+    "precision": "witness",
     "referenceAddress": "Am Bahnhof 16, 21029 Hamburg",
     "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B16",
-    "basis": "Amtlicher heutiger Adresspunkt an der Kurve im Komplex gegenüber der Bahnhofsklause. Beide historischen Betriebe werden laut persönlicher Erinnerung denselben Räumen zugeordnet. Der Radius von 25 Metern ist ein redaktioneller Suchbereich; historische Hausnummer, Räume und Eingang bleiben offen."
+    "basis": "Mark Petersen bestätigt aus eigener Erinnerung die dargestellte Position als gemeinsamen historischen Standort. Hier befand sich zuerst Klein Kleckersdorf und anschließend Klatsch. Am Bahnhof 16 ist der heutige amtliche Adressbezug. Die historische Hausnummer und das genaue Wechseljahr sind offen."
   },
   {
     "id": "kleckersdorf",
     "lat": 53.48965,
     "lon": 10.207421,
-    "precision": "approximate",
-    "radius": 25,
+    "precision": "witness",
     "referenceAddress": "Am Bahnhof 16, 21029 Hamburg",
     "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BA1890%3B16",
-    "basis": "Amtlicher heutiger Adresspunkt an der Kurve im Komplex gegenüber der Bahnhofsklause. Beide historischen Betriebe werden laut persönlicher Erinnerung denselben Räumen zugeordnet. Der Radius von 25 Metern ist ein redaktioneller Suchbereich; historische Hausnummer, Räume und Eingang bleiben offen."
+    "basis": "Mark Petersen bestätigt aus eigener Erinnerung die dargestellte Position als gemeinsamen historischen Standort. Hier befand sich zuerst Klein Kleckersdorf und anschließend Klatsch. Am Bahnhof 16 ist der heutige amtliche Adressbezug. Die historische Hausnummer und das genaue Wechseljahr sind offen."
   }
 ]

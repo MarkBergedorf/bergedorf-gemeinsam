@@ -25,3 +25,7 @@ Adressdaten: [Zentraler AdressService Hamburg](https://suche.transparenz.hamburg
 Freie und Hansestadt Hamburg, LGV, Datenlizenz Deutschland – Namensnennung 2.0.
 Abgefragt über die OGC API, Koordinaten WGS 84. Gebäudegrundrisse:
 [© OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright).
+
+## Nachtrag zur Standortbestätigung vom 10. Dezember 2026
+
+Mark Petersen bestätigt aus eigener Erinnerung den bereits dargestellten gemeinsamen Standort von Klein Kleckersdorf (077) und Klatsch (076) bei 53.48965, 10.207421. Der zuvor verwendete redaktionelle Suchradius von 25 Metern entfällt für beide Einträge. Die Gruppenzahl 2 verweist weiterhin auf zwei eigenständige Artikel. Am Bahnhof 16 bleibt der heutige Adressbezug. Die historische Hausnummer und das Jahr des Betriebswechsels bleiben offen.
