@@ -275,7 +275,7 @@
         {
           "name": "Dokumentierter gleichnamiger Betrieb am Reetwerder",
           "period": "Etwa 2008 und später",
-          "statement": "Niko’s Treff ist am Reetwerder 9 dokumentiert. Die Zeit berichtete am 6. Mai 2014 über den Kneipenwirt Nikolaos Tsampikos Sisalouis. Der Bericht blickt auf etwa sechs Jahre Betrieb zurück. Die Identität mit dem von Sonja Wendt erinnerten Betrieb bleibt offen.",
+          "statement": "Niko’s Treff ist am Reetwerder 9 dokumentiert. Die Zeit berichtete am 6. Mai 2014 über den Kneipenwirt Nikolaos Tsampikos Sisalouis. Der Bericht blickt auf etwa sechs Jahre Betrieb zurück. Die Identität mit dem von Sonja Wendt erinnerten Betrieb bleibt offen. Dieser öffentliche Beleg betrifft den heutigen Betrieb. Er wird als Vergleichsquelle geführt und begründet keine Position für den historischen Recherchehinweis Nr. 099.",
           "status": "teilweise_belegt",
           "sources": [
             "a492-nikos",
@@ -287,7 +287,7 @@
         "a492-nikos",
         "a492-nikos-zeit"
       ],
-      "address": "Belegter gleichnamiger Betrieb: Reetwerder 9, Hamburg-Bergedorf; Erinnerungszuordnung offen"
+      "address": "Standort des erinnerten Lokals offen"
     },
     "penny-lane": {
       "phases": [
@@ -548,6 +548,49 @@
             "a492-pilz1900"
           ]
         }
+      ]
+    },
+    "bei-alex": {
+      "address": "Reetwerder 9, 21029 Hamburg (Verzeichniseintrag „Alex Treff 90“)",
+      "geolocationStatus": "address_documented",
+      "editorialUpdate": "2026-12-10",
+      "currentUse": "Am Reetwerder 9 besteht heute Niko’s Treff, eine Dart- und Fußballkneipe. Das Impressum nennt Nikolaus Tsampikos Sisalouis. Telefon: 040 721 31 75. Die genaue Zuordnung der früheren Gasträume und eine direkte Betriebsübernahme sind offen.",
+      "openQuestions": [
+        "Historische Adresse, Betreiber und Nutzungswechsel bestätigen.",
+        "Heutige Verzeichnisse nicht als Beleg vergangener Phasen behandeln.",
+        "Wie lautete der vollständige Name auf zeitgenössischen Schildern oder Anzeigen, und wer betrieb das Lokal?",
+        "Wann öffnete und schloss Alex Treff 90, und gab es eine direkte Übernahme durch Niko’s Treff?",
+        "Welche Räumlichkeiten und welcher Eingang gehörten zu Alex Treff 90? Gibt es datierte Fotos, Anzeigen oder andere Originalbelege?"
+      ],
+      "phases": [
+        {
+          "name": "Möglicher Vorgängerbetrieb von Niko’s Treff",
+          "period": "Persönliche Erinnerung vom 10. Dezember 2026",
+          "statement": "Mark Petersen erinnert „Bei Alex“ als möglichen Vorgänger von Niko’s Treff. Stadtleben führt „Alex Treff 90“ am Reetwerder 9. Die übereinstimmende Anschrift stützt den Standortbezug. Die Verbindung des erinnerten Namens „Bei Alex“ zum Verzeichniseintrag, dieselben Gasträume und eine direkte Übernahme sind bislang nicht unabhängig belegt.",
+          "status": "erinnerung",
+          "sources": [
+            "alex-erinnerung-2026-12-10",
+            "stadtleben-alex"
+          ]
+        },
+        {
+          "name": "Heutiger Betrieb an derselben Anschrift",
+          "period": "Niko’s Treff ist im Mai 2014 dokumentiert und wird weiterhin geführt.",
+          "statement": "Ein Bericht der ZEIT vom 6. Mai 2014 blickt auf etwa sechs Jahre Betrieb zurück. Das deutet auf einen Betriebsbeginn um 2008 hin. Ein konkretes Eröffnungsdatum und ein Übergang von Alex Treff 90 gehen daraus nicht hervor.",
+          "status": "teilweise_belegt",
+          "sources": [
+            "a492-nikos-zeit",
+            "a492-nikos",
+            "nikos-home",
+            "nikos-tsg"
+          ]
+        }
+      ],
+      "sources": [
+        "alex-erinnerung-2026-12-10",
+        "a492-nikos-zeit",
+        "a492-nikos",
+        "nikos-home"
       ]
     }
   },
@@ -923,6 +966,30 @@
       "verificationStatus": "researched",
       "limitations": "Historische Anschrift und Beruf zum Stand des Adressbuchs.",
       "imageRights": "Aus diesem Verweis wird keine Bildfreigabe abgeleitet."
+    },
+    {
+      "id": "alex-erinnerung-2026-12-10",
+      "title": "Mark Petersen – persönliche Erinnerung vom 10. Dezember 2026",
+      "url": null,
+      "publisher": "Mark Petersen",
+      "locator": "",
+      "type": "Persönliche Erinnerung",
+      "checked": "2026-12-10",
+      "verificationStatus": "Persönliche Erinnerung",
+      "limitations": "Mögliche Betriebsfolge, keine Bestätigung der Übergabe.",
+      "imageRights": "Textquelle."
+    },
+    {
+      "id": "nikos-home",
+      "title": "Niko’s Treff – Betreiberwebsite",
+      "url": "https://www.nikos-treff.de/",
+      "publisher": "Niko’s Treff",
+      "locator": "",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-10",
+      "verificationStatus": "researched",
+      "limitations": "Eigendarstellung als Dart- und Fußballkneipe. Die relative Zeitangabe auf der Startseite hat keinen eindeutigen Bezugszeitpunkt.",
+      "imageRights": "Textquelle."
     }
   ]
 }

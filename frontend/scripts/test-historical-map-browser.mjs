@@ -174,6 +174,14 @@ try {
     await expect(details.locator('a[href$="ort=kleckersdorf"]')).toHaveCount(1);
     if (process.env.HISTORICAL_SCREENSHOTS) await map.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/bahnhof-map-'+width+'.png'});
     if (process.env.HISTORICAL_SCREENSHOTS) await details.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/bahnhof-'+width+'.png'});
+    await search.fill('Nr. 001');
+    await map.getByRole('button',{name:'„Bei Alex“ / Alex Treff 90',exact:true}).click();
+    await expect(details.getByText('Nr. 001 · „Bei Alex“ / Alex Treff 90')).toBeVisible();
+    await expect(details.getByText(/Heute befindet sich dort Niko’s Treff/)).toBeVisible();
+    await expect(details.locator('a[href$="ort=bei-alex"]')).toHaveCount(1);
+    if (process.env.HISTORICAL_SCREENSHOTS) await map.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/reetwerder-'+width+'.png'});
+    await search.fill('Nr. 099');
+    await expect(map.getByRole('button',{name:/Niko.s Treff/})).toHaveCount(0);
     await page.close();
   }
   console.log('Historische Karte: Gruppen, Kurznamen in Bildschirm und Druck, Außenfoto, Klick/Tap/Tastatur, Schließen und keine automatischen Details · 390/768/1440 px');

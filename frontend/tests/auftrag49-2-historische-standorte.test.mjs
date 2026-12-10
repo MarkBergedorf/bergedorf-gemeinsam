@@ -49,3 +49,15 @@ test('Bahnhofsklause hat einen heutigen Adresspunkt, die beiden Nachfolgelokale 
     assert.ok(place.sources.includes('bahnhof-erinnerung-2026-12-10'));
   }
 });
+
+test('Reetwerder 9 kartiert Alex Treff 90 als Adressbezug und erhält Nr. 099 als Recherchehinweis', () => {
+  const hint = 'nikos-treff-historischer-hinweis';
+  const point = historicalMapPoint('bei-alex');
+  assert.equal(directoryNumbers['bei-alex'], '001');
+  assert.equal(directoryNumbers[hint], '099');
+  assert.equal(point.precision, 'address');
+  assert.equal(point.referenceAddress, 'Reetwerder 9, 21029 Hamburg');
+  assert.match(point.historicalSource, /stadtleben/);
+  assert.equal(historicalMapPoint(hint), null);
+  assert.ok(places.find(place => place.id === 'bei-alex').sources.includes('alex-erinnerung-2026-12-10'));
+});

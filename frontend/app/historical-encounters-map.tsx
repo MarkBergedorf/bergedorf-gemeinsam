@@ -42,7 +42,7 @@ const shortNames: Record<string,string> = {
   marienburg:'Marienburg', 'stadt-luebeck':'Stadt Lübeck', 'stadt-schleswig':'Stadt Schleswig',
   gewerkschaftshaus:'Gewerkschaftshaus', 'frische-quelle':'Zur frischen Quelle', eldorado:'Eldorado',
   'nyx-sander-strasse':'Galerie Nyx', 'boberger-dorfkrug':'Boberger Dorfkrug',
-  'zum-glueckshaus':'Zum Glückshaus', 'nikos-treff-historischer-hinweis':'Niko’s Treff',
+  'zum-glueckshaus':'Zum Glückshaus', 'bei-alex':'Alex Treff 90',
   'weinstube-90-bacchus':'Weinstube 90 / Bacchus', 'tante-emma-nagel':'Tante-Emma-Laden Nagel',
   'stadt-hamburg':'Stadt Hamburg', 'indianapolis-roller-park':'Indianapolis',
   'ballerbude-ewald':'Ballerbude', 'meta-otto':'Meta Otto', 'gaststaette-ebert':'Ebert',

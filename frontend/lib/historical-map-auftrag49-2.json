@@ -31,16 +31,6 @@
     "radius": 90
   },
   {
-    "id": "nikos-treff-historischer-hinweis",
-    "lat": 53.49076,
-    "lon": 10.2092931,
-    "basis": "Nachgewiesener Betrieb Niko’s Treff. Die Zuordnung zur früheren Erinnerung ist offen.",
-    "precision": "address",
-    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR0920%3B9",
-    "historicalSource": "https://www.nikos-treff.de/impressum",
-    "referenceAddress": "Reetwerder 9, 21029 Hamburg"
-  },
-  {
     "id": "radio-sorg",
     "lat": 53.4855597,
     "lon": 10.2168892,
