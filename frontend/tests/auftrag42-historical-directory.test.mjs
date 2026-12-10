@@ -18,8 +18,8 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
  const stats=historicalDirectoryStats();assert.equal(stats.total,169);assert.equal(stats.mapped,96);assert.equal(stats.mapEntries,157);assert.equal(stats.streetReferenced,61);assert.equal(stats.unlocated,12);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),169);
- assert.deepEqual(stats.counts,{documented:5,address:46,street:58,approximate:42,conflicting:8,unknown:10});
- assert.deepEqual(stats.pointCounts,{documented:5,address:46,approximate:40,conflicting:5});
+ assert.deepEqual(stats.counts,{documented:5,address:46,street:58,witness:2,approximate:40,conflicting:8,unknown:10});
+ assert.deepEqual(stats.pointCounts,{documented:5,address:46,witness:2,approximate:38,conflicting:5});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='destille')),'street');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='hansa-saal')),'unknown');

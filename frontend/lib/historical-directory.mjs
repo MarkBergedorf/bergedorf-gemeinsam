@@ -25,6 +25,7 @@ export const locationCategoryLabels={
  documented:{symbol:'●',label:'Standort gut belegt',shape:'circle',description:'Adresse und heutiger Kartenbezug sind belegt; die historische Gebäudefläche kann davon abweichen.'},
  address:{symbol:'■',label:'Anschrift bekannt',shape:'square',description:'Straße und Hausnummer liegen vor; die historische Gebäudeposition ist noch nicht sicher zugeordnet.'},
  street:{symbol:'▲',label:'Straße bekannt',shape:'triangle',description:'Der Straßenbezug ist bekannt, eine Hausnummer oder genaue Stelle fehlt.'},
+ witness:{symbol:'●',label:'Standort durch Zeitzeugenaussage bestätigt',shape:'circle',description:'Die Position ist aus persönlicher Erinnerung bestätigt. Die historische Hausnummer kann offen sein.'},
  approximate:{symbol:'◆',label:'Ungefährer Bereich bekannt',shape:'diamond',description:'Ein Bereich oder Orientierungspunkt ist überliefert; er ist keine genaue historische Standortmarke.'},
  conflicting:{symbol:'?',label:'Standortangaben widersprüchlich',shape:'question',description:'Konkrete, voneinander abweichende Standortangaben müssen geklärt werden.'},
  unknown:{symbol:'○',label:'Standort unbekannt',shape:'empty',description:'Es liegt keine ausreichende geografische Zuordnung für eine Kartenmarke vor.'}
@@ -101,9 +102,9 @@ export function filterHistoricalDirectory({query='',district='',street='',kind='
  });
 }
 export function historicalDirectoryStats(){
- const counts={documented:0,address:0,street:0,approximate:0,conflicting:0,unknown:0};
+ const counts={documented:0,address:0,street:0,witness:0,approximate:0,conflicting:0,unknown:0};
  for(const p of places)counts[historicalLocationCategory(p)]++;
- const pointCounts={documented:0,address:0,approximate:0,conflicting:0};
+ const pointCounts={documented:0,address:0,witness:0,approximate:0,conflicting:0};
  for(const place of places.filter(p=>exactPointById.has(p.id))){const point=exactPointById.get(place.id);pointCounts[point.precision||'documented']++}
  const roads=new Set(streetReferenceRows.filter(s=>(s.results||[]).length).map(s=>s.name));
  const streetReferenced=places.filter(p=>!exactPointById.has(p.id)&&roads.has(historicalStreetReferenceName(historicalStreet(p)))&&['street','address','conflicting','approximate'].includes(historicalLocationCategory(p)));

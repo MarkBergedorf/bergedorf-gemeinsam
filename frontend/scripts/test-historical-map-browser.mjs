@@ -166,12 +166,13 @@ try {
     await load.click();
     await consent.click();
     await search.fill('Kurvenbereich gegenüber der Bahnhofsklause');
-    await expect(map.locator('.leaflet-overlay-pane path[stroke-dasharray]')).toHaveCount(1);
+    await expect(map.locator('.leaflet-overlay-pane path[stroke-dasharray]')).toHaveCount(0);
     await map.getByRole('button',{name:'2 Kartenbezüge in dieser Nähe',exact:true}).click();
     await expect(details.getByText('Nr. 076 · Klatsch')).toBeVisible();
     await expect(details.getByText(/Nr\. 077 · Klein Kleckersdorf/)).toBeVisible();
     await expect(details.locator('a[href$="ort=klatsch"]')).toHaveCount(1);
     await expect(details.locator('a[href$="ort=kleckersdorf"]')).toHaveCount(1);
+    if (process.env.HISTORICAL_SCREENSHOTS) await map.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/bahnhof-map-'+width+'.png'});
     if (process.env.HISTORICAL_SCREENSHOTS) await details.screenshot({path:process.env.HISTORICAL_SCREENSHOTS+'/bahnhof-'+width+'.png'});
     await page.close();
   }
