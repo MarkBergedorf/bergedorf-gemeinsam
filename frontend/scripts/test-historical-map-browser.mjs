@@ -138,8 +138,9 @@ try {
     await expect(label).not.toHaveAttribute('id',initialLabelId);
     await zoomIn.click();
     const image = label.locator('img');
-    await expect(image).toHaveAttribute('src',/b057-/);
-    await expect.poll(()=>image.evaluate(img=>img.complete&&img.naturalWidth>0)).toBe(true);
+    await expect(image).toHaveCount(0);
+    const withheld = await page.request.get(new URL('assets/historical/b057-rastro-fassade-mit-lesbarer-lokalbeschriftung.jpg', base).href);
+    assert(!withheld.headers()['content-type']?.startsWith('image/'));
     await expect(details).toBeHidden();
     await expect(map.locator('.leaflet-popup')).toHaveCount(0);
     await expect(map.locator('.leaflet-overlay-pane path:not([stroke-dasharray])')).toHaveCount(0);
