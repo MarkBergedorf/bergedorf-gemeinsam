@@ -48,3 +48,13 @@ test('Nr. 105 trennt die erinnerte Gaststättenanschrift vom amtlichen Adressnac
   assert.match(entry.phases.at(-1).statement, /weder der Parzelle noch einem konkreten Gebäude zugeordnet/);
   assert.ok(entry.phases.at(-1).sources.includes('a522-lgv-weidenbaumsweg'));
 });
+
+test('Zum Hundebaum behält Nr. 170 und die ungefähre Lage ohne Gebäudezuordnung', () => {
+  const entry = place('zum-hundebaum');
+  assert.equal(directoryNumbers[entry.id], '170');
+  assert.equal(places.length, 172);
+  assert.equal(historicalMapPoint(entry.id), null);
+  assert.deepEqual(entry.sources, ['a52-gauger', 'a523-gauger', 'a523-dk5']);
+  assert.match(entry.phases[0].statement, /Ehepaar.*Süßigkeiten/);
+  assert.match(entry.phases[1].statement, /Blickrichtung ist unbekannt/);
+});
