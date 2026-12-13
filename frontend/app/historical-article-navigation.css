@@ -1,0 +1,19 @@
+.loneliness-page .historic-article-navigation,.loneliness-page .historic-article-search{padding:.75rem 0;border-block-end:1px solid #d5ded8;margin-block-end:.75rem}
+.loneliness-page .historic-article-navigation:last-child{border-block-end:0;border-block-start:1px solid #d5ded8;margin-block-start:1rem}
+.loneliness-page .historic-article-navigation p{margin:0 0 .45rem}
+.loneliness-page .historic-article-nav-links{display:flex;flex-wrap:wrap;gap:.3rem 1rem}
+.loneliness-page .historic-article-nav-links>*{padding:.35rem 0}
+.loneliness-page .historic-article-nav-links [aria-disabled=true]{opacity:.64}
+.loneliness-page .historic-article-picker,.loneliness-page .historic-article-search form{display:flex;align-items:end;flex-wrap:wrap;gap:.5rem;margin-block-start:.5rem}
+.loneliness-page .historic-article-picker label,.loneliness-page .historic-article-search label{flex-basis:100%}
+.loneliness-page .historic-article-picker select,.loneliness-page .historic-article-search input{flex:1 1 14rem;min-width:0;max-width:100%;margin:0}
+.loneliness-page .historic-article-search summary{cursor:pointer;font-weight:650}
+.loneliness-page .historic-article-number-navigation{display:flex;align-items:center;gap:clamp(.3rem,2vw,.75rem)}
+.loneliness-page .historic-article-number-navigation .historic-directory-number{min-width:0;margin:0}
+.loneliness-page .historic-article-number-navigation>a,.loneliness-page .historic-article-number-navigation>span{display:inline-grid;flex:0 0 44px;min-height:44px;place-items:center;border:1px solid currentColor;border-radius:.45rem;color:inherit;font-size:1.55rem;line-height:1;text-decoration:none}
+.loneliness-page .historic-article-number-navigation>a:hover{background:#e5efe9}
+.loneliness-page .historic-article-number-navigation>a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.loneliness-page .historic-article-number-navigation>[aria-disabled=true]{opacity:.5}
+.loneliness-page nav.historic-article-navigation{display:block;border-block-start:0}
+.loneliness-page nav.historic-article-navigation:last-child{border-block-start:1px solid #d5ded8}
+.loneliness-page .historic-article-navigation>div{margin:0;padding:0}

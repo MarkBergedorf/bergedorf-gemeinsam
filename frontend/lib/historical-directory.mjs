@@ -92,12 +92,12 @@ export const historicalDirectoryKinds=[...new Set(places.map(p=>p.kind))].sort((
 export const historicalDirectoryStreets=[...new Set(places.map(p=>historicalStreet(p)).filter(Boolean))].sort((a,b)=>collator.compare(a,b));
 export const historicalDirectoryNumberById=new Map(Object.entries(directoryNumberRows));
 export const historicalDirectoryNumber=id=>historicalDirectoryNumberById.get(id)||'—';
-export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false}={}){
+export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false,includeHistoricalNames=false}={}){
  const number=String(query).trim().match(/^(?:Nr\.?\s*)?(\d{3})$/i)?.[1];
  const q=String(query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de').trim();
  return historicalDirectoryEntries.filter(p=>{
   const placeStreet=historicalStreet(p),category=historicalLocationCategory(p),placeNeeds=historicalResearchNeeds(p);
-  const hay=[p.name,...(p.aliases||[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
+  const hay=[p.name,...(p.aliases||[]),...(includeHistoricalNames?[placeStreet,...(p.priorAddresses??[p.priorAddress]),...p.phases.map(phase=>phase.name)]:[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
   return (!q||(number?historicalDirectoryNumber(p.id)===number:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
  });
 }
