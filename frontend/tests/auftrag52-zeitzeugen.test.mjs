@@ -29,3 +29,12 @@ test('Neue nummerierte Einträge sind eigenständig und besitzen keine unbelegte
   }
   assert.notEqual(place('stadt-hamburg').address, place('stadt-hamburg-curslack').address);
 });
+
+test('Kanzler-Namensphase und Brenzels Gebäudezuordnung haben getrennte Belegstände', () => {
+  const [siteEvidence, memory] = revision.updates['boberger-dorfkrug'].phases;
+  assert.deepEqual(siteEvidence.sources, ['rfv-chronik', 'iba-dorfkrug', 'hamburg-dorfkrug']);
+  assert.match(siteEvidence.statement, /Boberger Furtweg 1/);
+  assert.match(memory.statement, /Gebäude Boberger Furtweg 1.*bleibt offen/);
+  assert.equal(sources.find(source => source.id === 'a52-bergedorfer-fotos').publisher,
+    'Bergedorfer Fotos – von damals bis heute');
+});

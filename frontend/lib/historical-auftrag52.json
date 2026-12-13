@@ -130,15 +130,15 @@
         {
           "name": "Erinnerte Namensfolge Baumann → Hitscher",
           "period": "Zeitpunkt offen",
-          "statement": "Ronald Hartmann nennt Baumann ausdrücklich als Vorgängernamen. Der Zeitpunkt des Wechsels bleibt offen.",
+          "statement": "Der Facebook-Hinweis aus „Bergedorfer Fotos – von damals bis heute“ nennt Baumann ausdrücklich als Vorgängernamen. Der Zeitpunkt des Wechsels bleibt offen.",
           "sources": [
-            "a52-hartmann"
+            "a52-bergedorfer-fotos"
           ],
           "status": "erinnerung"
         }
       ],
       "sources": [
-        "a52-hartmann"
+        "a52-bergedorfer-fotos"
       ],
       "editorialUpdate": "2026-12-13"
     },
@@ -147,24 +147,35 @@
         {
           "name": "Ergänzender Hinweis auf John Kratzmann",
           "period": "Zeitpunkt offen",
-          "statement": "Ronald Hartmann nennt John Kratzmann im Zusammenhang mit dem alten Schützengrund. Die bereits erfassten Belege führen J. Kratzmann. Die Auflösung des Initials durch die Erinnerung bleibt unabhängig zu bestätigen.",
+          "statement": "Der Facebook-Hinweis aus „Bergedorfer Fotos – von damals bis heute“ nennt John Kratzmann im Zusammenhang mit dem alten Schützengrund. Die bereits erfassten Belege führen J. Kratzmann. Die Auflösung des Initials durch die Erinnerung bleibt unabhängig zu bestätigen.",
           "sources": [
-            "a52-hartmann"
+            "a52-bergedorfer-fotos"
           ],
           "status": "erinnerung"
         }
       ],
       "sources": [
-        "a52-hartmann"
+        "a52-bergedorfer-fotos"
       ],
       "editorialUpdate": "2026-12-13"
     },
     "boberger-dorfkrug": {
       "phases": [
         {
+          "name": "Quellenabgleich zur Namensphase Zum Kanzler",
+          "period": "1948 und 1949; Namenswechsel laut Betreiberinterview",
+          "statement": "Die Chronik des Reit- und Fahrvereins Billwerder verortet die Versammlung vom 21. November 1948 im früheren Vereinslokal „Karl Kanzler“ und bezeichnet dieses als heutigen Dorfkrug. Für 1949 nennt sie die Generalversammlung im Lokal „Zum Kanzler“. Im IBA-Interview ordnet der heutige Betreiber den Namen Zum Kanzler ab 1947 und den Namen Dorfkrug ab 1978 demselben Haus an der Einmündung in den Billwerder Billdeich zu. Das Hamburger Branchenbuch führt den Dorfkrug unter Boberger Furtweg 1. Diese Quellen stützen gemeinsam die Zuordnung der historischen Namensphase zu diesem Standort. Die Jahresgrenzen 1947 und 1978 stammen aus dem Interview; die Person des letzten Wirts und eine lückenlose Betriebsfolge sind damit nicht belegt.",
+          "sources": [
+            "rfv-chronik",
+            "iba-dorfkrug",
+            "hamburg-dorfkrug"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
           "name": "Erinnerung an die Gaststube Zum Kanzler",
           "period": "Zeitpunkt offen",
-          "statement": "Joachim Brenzel erinnert in Billwerder eine schlicht eingerichtete Kneipe mit vielen Gästen aus der Landwirtschaft. Er nennt Wolfgang Gräfe, mit der möglichen Schreibweise Graeve, als Wirt und erinnert ihn möglicherweise als letzten Betreiber.",
+          "statement": "Joachim Brenzel erinnert in Billwerder eine schlicht eingerichtete Kneipe mit vielen Gästen aus der Landwirtschaft. Er nennt Wolfgang Gräfe, mit der möglichen Schreibweise Graeve, als Wirt und erinnert ihn möglicherweise als letzten Betreiber. Die Erinnerung liefert keine eindeutige Anschrift. Ihre Zuordnung zum Gebäude Boberger Furtweg 1 und zu dessen konkreter Betriebsphase bleibt offen.",
           "sources": [
             "a52-brenzel"
           ],
@@ -172,6 +183,9 @@
         }
       ],
       "sources": [
+        "rfv-chronik",
+        "iba-dorfkrug",
+        "hamburg-dorfkrug",
         "a52-brenzel"
       ],
       "editorialUpdate": "2026-12-13"
@@ -355,15 +369,15 @@
   },
   "sources": [
     {
-      "id": "a52-hartmann",
-      "publisher": "Ronald Hartmann",
+      "id": "a52-bergedorfer-fotos",
+      "publisher": "Bergedorfer Fotos – von damals bis heute",
       "title": "Facebook-Hinweise, übermittelt am 13. Dezember 2026",
       "url": "",
       "locator": "Facebook-Hinweise, übermittelt am 13. Dezember 2026",
       "type": "zeitzeugenaussage",
       "checked": "2026-12-13",
       "verificationStatus": "witness",
-      "limitations": "Die Angaben stammen aus der Übermittlung des Plattformbetreibers. Der Profilverweis ist kein Link auf einen Einzelkommentar.",
+      "limitations": "Vom Plattformbetreiber übermittelter Facebook-Hinweis. Persönliche Urheberschaft und Direktlink zum Kommentar sind nicht nachgewiesen.",
       "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
     },
     {
