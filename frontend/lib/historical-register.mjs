@@ -11,6 +11,8 @@ import newPlaces from './historical-auftrag50.json' with {type:'json'};
 
 import station from './historical-standort-bahnhof.json' with {type:'json'};
 
+import witnesses from './historical-auftrag52.json' with {type:'json'};
+
 const unique = values => [...new Set(values)];
 
 const originalPlaces = [
@@ -29,13 +31,17 @@ const originalPlaces = [
   }),
   ...editorial.places,
   ...newPlaces.places,
+  ...witnesses.places,
 ];
 function applyFollowup(place, updates) {
   const update = updates[place.id];
   if (!update) return place;
+  const {additionalAliases, additionalQuestions, ...fields} = update;
   return {
     ...place,
-    ...update,
+    ...fields,
+    ...(additionalAliases ? {aliases: unique([...place.aliases, ...additionalAliases])} : {}),
+    ...(additionalQuestions ? {openQuestions: unique([...place.openQuestions, ...additionalQuestions])} : {}),
     phases: [...place.phases, ...update.phases],
     sources: unique([...place.sources, ...update.sources]),
     related: [...place.related.filter(link => !update.replaceRelated?.includes(link.id)), ...(update.related ?? [])],
@@ -46,13 +52,13 @@ function applyFollowup(place, updates) {
   };
 }
 
-export const places = [followup, latest, research, station].reduce(
+export const places = [followup, latest, research, station, witnesses].reduce(
   (places, revision) => places.map(place => applyFollowup(place, revision.updates)),
   originalPlaces,
 );
 
 export const directoryNumbers = {
   ...baselineNumbers,
-  ...Object.fromEntries([...editorial.places, ...newPlaces.places].map(place => [place.id, place.number])),
+  ...Object.fromEntries([...editorial.places, ...newPlaces.places, ...witnesses.places].map(place => [place.id, place.number])),
 };
-export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources, ...research.sources, ...newPlaces.sources, ...station.sources];
+export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources, ...research.sources, ...newPlaces.sources, ...station.sources, ...witnesses.sources];

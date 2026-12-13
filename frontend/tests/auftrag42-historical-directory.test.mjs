@@ -9,7 +9,7 @@ import {historicalDirectoryEntries,historicalDirectoryNumberById,historicalDirec
 
 test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persistenten Verzeichnisnummern versehen',()=>{
  assert.equal(places.length,149);assert.equal(new Set(places.map(p=>p.id)).size,149);
- assert.equal(Object.keys(numberData).length,149);assert.equal(historicalDirectoryNumberById.size,169);
+ assert.equal(Object.keys(numberData).length,149);assert.equal(historicalDirectoryNumberById.size,172);
  assert.equal(new Set(Object.values(numberData)).size,149);assert.deepEqual([...Object.values(numberData)].sort(),Array.from({length:149},(_,i)=>String(i+1).padStart(3,'0')));
  const sorted=[...historicalDirectoryEntries].sort((a,b)=>new Intl.Collator('de',{sensitivity:'base',numeric:true}).compare(a.name,b.name)||a.id.localeCompare(b.id));
  assert.deepEqual(historicalDirectoryEntries.map(p=>p.id),sorted.map(p=>p.id));
@@ -17,8 +17,8 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 });
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
- const stats=historicalDirectoryStats();assert.equal(stats.total,169);assert.equal(stats.mapped,95);assert.equal(stats.mapEntries,156);assert.equal(stats.streetReferenced,61);assert.equal(stats.unlocated,13);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),169);
- assert.deepEqual(stats.counts,{documented:5,address:46,street:58,witness:2,approximate:39,conflicting:8,unknown:11});
+ const stats=historicalDirectoryStats();assert.equal(stats.total,172);assert.equal(stats.mapped,95);assert.equal(stats.mapEntries,157);assert.equal(stats.streetReferenced,62);assert.equal(stats.unlocated,15);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),172);
+ assert.deepEqual(stats.counts,{documented:5,address:48,street:59,witness:2,approximate:39,conflicting:8,unknown:11});
  assert.deepEqual(stats.pointCounts,{documented:5,address:46,witness:2,approximate:37,conflicting:5});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='destille')),'street');
@@ -40,7 +40,7 @@ test('Straßenhinweise verwenden aktuelle OSM-Linien statt erfundener Standortpu
 });
 
 test('Vollständiges Verzeichnis, offene Recherchefilter und Kartendarstellung sind erreichbar',()=>{
- assert.equal(filterHistoricalDirectory().length,169);
+ assert.equal(filterHistoricalDirectory().length,172);
  assert.ok(filterHistoricalDirectory({query:'Destille'}).some(p=>p.id==='destille'));
  assert.ok(filterHistoricalDirectory({needs:['house-number']}).every(p=>historicalResearchNeeds(p).some(n=>n.id==='house-number')));
  assert.ok(filterHistoricalDirectory({accuracy:'conflicting'}).every(p=>historicalLocationCategory(p)==='conflicting'));
