@@ -37,7 +37,7 @@ test('map integration keeps the original archive view and exposes direct and rev
  assert.ok(page.includes('historicalMapHref(place.id)'));
  assert.ok(page.includes('historicalMapHref()'));
  assert.ok(archive.includes('historicalPlaces.length'));
- assert.ok(archive.includes('Historische Bildsammlung – alle 88 Abbildungen'));
+ assert.ok(archive.includes('Historische Bildsammlung – alle {historicalMedia.reduce'));
 });
 
 test('historical map consent can be rejected or granted and the loaded map can be unloaded',()=>{

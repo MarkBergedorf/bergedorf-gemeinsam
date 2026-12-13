@@ -301,7 +301,7 @@
   },
   "B025": {
     "checked": "2026-12-13",
-    "originNote": null,
+    "originNote": "Historische Ladenfronten mit Beschriftung „Café Hersberg“. Im Bild steht die Adresse der Facebook-Sammlungsseite „Bergedorfer Fotos von damals bis heute“.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -325,7 +325,7 @@
   },
   "B028": {
     "checked": "2026-12-13",
-    "originNote": "Google Street View, Wiedergabe als Bildschirmaufnahme.",
+    "originNote": "Google Maps / Street View. Die Bildschirmaufnahme zeigt die Fassade „Bla Bla“ und oben links eine Google-Anbieterkennzeichnung.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -333,7 +333,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Freigabe für diese Wiedergabe fehlt. Originalpanorama identifizieren und für einen zulässigen Link oder eine zulässige Einbettung prüfen.",
+    "openQuestion": "Panorama, Aufnahmedatum und vollständige Anbieterattribution sind offen. Google erlaubt keine separat gespeicherten Street-View-Screenshots. Für eine Verlinkung oder Einbettung ist das Originalpanorama zu identifizieren.",
     "provider": "Google Street View",
     "providerTerms": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
   },
@@ -411,7 +411,7 @@
   },
   "B034": {
     "checked": "2026-12-13",
-    "originNote": "Bille-Anzeigen-Rundschau, Artikel zum Gasthof Zur Sonne.",
+    "originNote": "Bille-Anzeigen-Rundschau, 13. August 1970, Jahrgang 7, Nr. 33, Seite 1. Historischer Gasthof Zur Sonne.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -419,7 +419,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Ausgabe, Verlagsnachfolge und Rechte am Artikel und abgedruckten Foto prüfen."
+    "openQuestion": "Historische Verbindung zum heutigen Bille Wochenblatt und ausdrückliche Freigabe für Artikel und Foto sind offen."
   },
   "B035": {
     "checked": "2026-12-13",
@@ -783,7 +783,7 @@
   },
   "B066": {
     "checked": "2026-12-13",
-    "originNote": "Zeitungsausschnitte zum Café Möller. Handschriftlicher Datumsvermerk 18.12.88.",
+    "originNote": "Historische Bildsammlung Ronald Hartmann. Nutzung als Sammlungsmaterial mit freundlicher Genehmigung vom 11. November 2026. Ursprüngliche Zeitung, Verfasser und Fotograf bislang nicht ermittelt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -791,7 +791,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Ausgabe, Verlag und Rechte an Text und Bildern prüfen. Der Vermerk ist kein gesichertes Erscheinungsdatum."
+    "openQuestion": "Handschriftlicher Datumsvermerk: 18. Dezember 1988. Ausgabe, Verlag und Rechte an Text und Bildern sind offen."
   },
   "B067": {
     "checked": "2026-12-13",
@@ -1035,7 +1035,7 @@
   },
   "B087": {
     "checked": "2026-12-13",
-    "originNote": "Google Street View, Wiedergabe als Bildschirmaufnahme.",
+    "originNote": "Google Maps / Street View, laut Herkunftsangabe des Betreibers. Die Bildschirmaufnahme zeigt die Gaststättenfassade „Engel“ und sichtbare Bedienelemente.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -1043,21 +1043,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Freigabe für diese Wiedergabe fehlt. Originalpanorama identifizieren und für einen zulässigen Link oder eine zulässige Einbettung prüfen.",
-    "provider": "Google Street View",
-    "providerTerms": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
-  },
-  "B088": {
-    "checked": "2026-12-13",
-    "originNote": "Google Street View, Wiedergabe als Bildschirmaufnahme.",
-    "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
-    "pendingRequest": null,
-    "openQuestion": "Freigabe für diese Wiedergabe fehlt. Originalpanorama identifizieren und für einen zulässigen Link oder eine zulässige Einbettung prüfen.",
+    "openQuestion": "Panorama, Aufnahmedatum und vollständige Anbieterattribution sind offen. Google erlaubt keine separat gespeicherten Street-View-Screenshots. Für eine Verlinkung oder Einbettung ist das Originalpanorama zu identifizieren.",
     "provider": "Google Street View",
     "providerTerms": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
   }
