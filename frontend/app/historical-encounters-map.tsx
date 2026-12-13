@@ -144,7 +144,7 @@ function exteriorFigure(media: (typeof historicalMedia)[number]) {
   img.src = media.variants[0].thumbnail;
   img.alt = media.alt;
   img.loading = 'lazy';
-  caption.textContent = media.title+' · '+media.evidence+' · '+media.credit;
+  caption.textContent = media.title+' · '+media.evidence+' · '+media.credit+' · '+(media.variants[0].provenance.originNote ?? 'Ursprüngliche Quelle und Urheber bislang nicht zugeordnet.');
   const source = document.createElement('a');
   source.href = media.sourceUrl;
   source.target = '_blank';
