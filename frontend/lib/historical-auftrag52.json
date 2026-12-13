@@ -17,23 +17,37 @@
         {
           "name": "Eckkneipe mit Kaninchenausstellungen",
           "period": "1960er- und 1970er-Jahre laut Erinnerung",
-          "statement": "Heinz Gauger erinnert eine alte Eckkneipe an der Chrysanderstraße und Sander Straße. Er verbindet sie mit einem Kaninchenzuchtverein und mit Ausstellungen im rückwärtigen Garten. Zeitweise sei die Gaststätte ein lebhafter Treffpunkt gewesen.",
+          "statement": "Heinz Gauger erinnert „Zum Hundebaum“ als alte Eckkneipe an der Chrysanderstraße und Sander Straße in den 1960er- und 1970er-Jahren. Ein Ehepaar habe die Gaststätte betrieben; die Namen sind ihm entfallen. Sie sei besonders als Treffpunkt der Kaninchenzüchter bekannt gewesen. Ein Kaninchenzuchtverein habe im Garten hinter dem Haus Ausstellungen veranstaltet, bei denen zeitweise viel los gewesen sei. Gauger und andere Kinder hätten dort gelegentlich Süßigkeiten gekauft. Wegen ihres Alters hätten sie sich jedoch nicht als Gäste in der Gaststätte aufgehalten.",
           "sources": [
-            "a52-gauger"
+            "a52-gauger",
+            "a523-gauger"
           ],
           "status": "erinnerung"
+        },
+        {
+          "name": "Erinnerte Ecklage und späterer Abriss",
+          "period": "Abrisszeitpunkt offen",
+          "statement": "Gauger erinnert die rechte Ecke an der Einmündung der Sander Straße in die Chrysanderstraße. Seine Blickrichtung ist unbekannt. Die amtlichen historischen Karten zeigen mehrere Gebäude im Eckbereich, weisen aber keinen davon als diese Gaststätte aus. Nach Gaugers Erinnerung wurde das damalige Gebäude später abgerissen. Hausnummer, genaue Gebäudeposition und Abrisszeitpunkt sind bislang nicht unabhängig belegt.",
+          "sources": [
+            "a523-gauger",
+            "a523-dk5"
+          ],
+          "status": "teilweise_belegt"
         }
       ],
       "socialFunction": "Erinnerter Treffpunkt im Viertel und für die Kaninchenzucht.",
-      "transition": "Betriebsende offen.",
+      "transition": "Das Gebäude wurde laut Gaugers Erinnerung später abgerissen. Das Schließungs- und das Abrissjahr bleiben offen.",
       "currentUse": "Heutige Gebäudenutzung nicht zugeordnet.",
       "images": [],
       "sources": [
-        "a52-gauger"
+        "a52-gauger",
+        "a523-gauger",
+        "a523-dk5"
       ],
       "openQuestions": [
-        "Welche historische Hausnummer, Gebäudeecke und welcher Kaninchenzuchtverein lassen sich belegen?",
-        "Wer betrieb die Gaststätte und wann begann und endete der Betrieb?"
+        "Aus welcher Blickrichtung ist die rechte Ecke gemeint? Welche historische Hausnummer und welches Gebäude lassen sich belegen?",
+        "Wie hießen das Betreiberpaar und der Kaninchenzuchtverein?",
+        "Wann begann und endete der Betrieb und wann wurde das Gebäude laut unabhängigen Unterlagen abgerissen?"
       ],
       "related": [],
       "checked": "2026-12-13",
@@ -641,6 +655,30 @@
       "checked": "2026-12-13",
       "verificationStatus": "researched",
       "limitations": "Heutiger amtlicher Adressbestand. Kein Nachweis historischer Betreiber, Nutzungen oder Gebäudekontinuität.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a523-gauger",
+      "publisher": "Heinz Gauger",
+      "title": "Ergänzende Facebook-Erinnerung vom 13. Dezember 2026, 22:33 Uhr",
+      "url": "",
+      "locator": "Übermittelte Antwort auf die Standortfrage des Plattformbetreibers",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Die Blickrichtung, die Namen des Betreiberpaars und der Abrisszeitpunkt sind offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a523-dk5",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "title": "Historische Karten 1:5000, Kartenausschnitte am Eckbereich",
+      "url": "https://md.umwelt.info/dataset/metaver-hh/7A32A730-8B7A-4BB1-9D7F-D0BB37805696",
+      "locator": "WMS-Ausschnitte der Ebenen 1960–1970, 1970–1980, 1980–1990 und 2005",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Grundrisse zeigen die Bebauung. Die Karten identifizieren kein Gebäude als Zum Hundebaum.",
       "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
     }
   ]
