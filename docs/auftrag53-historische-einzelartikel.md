@@ -1,0 +1,9 @@
+# Arbeitsauftrag 53 · Historische Einzelartikel
+
+Auftrag 42 führte stabile Verzeichnisnummern, den alphabetischen Verzeichniseinstieg und Direktadressen ein. Die Einzelartikel wurden innerhalb der Themenroute t10-6 eingebettet. Die zusätzlichen Themenlinks stammten aus dem gemeinsamen Themenkopf: EncounterReturn prüfte die Verzeichnisroute, nicht den Einzelartikel. Die allgemeine Suche prüfte lediglich, ob die Kartenansicht geöffnet war. Der Kartenlink stand sowohl in der Themenroute als auch im Einzelartikel.
+
+Die Einzelartikel behalten die bestehende Hierarchie und verwenden die Verzeichnisnummern für die Nachbarn und die direkte Auswahl. Die Themensuche bleibt in der Themenvorlage. Die Artikelsuche nutzt den Filter des Verzeichnisses mit einem erweiterten Suchumfang für Phasennamen und frühere Anschriften.
+
+Die Darstellung aller Einträge unterdrückt wortgleiche Zusammenfassungen, wortgleiche Einstiege und identische Wiederholungen. Nr. 105 hat zusätzlich eine redaktionelle Lesefassung mit der jüngsten Datierung und einer getrennten Einordnung der Standortbelege. Der Rohbestand einschließlich früherer Phasen, Fragen, Quellenverweise und Medienrechte bleibt unverändert. So bleibt bei der Boberger Höhe der ausführliche Hinweis mit der Korrektur der früheren Verknüpfung zu „Zum Kanzler“ sichtbar, ohne dass die kürzere Vorfassung unmittelbar davor wiederholt wird. Eine unsichere Datierung, abweichende Erinnerung oder sonstige inhaltliche Aussage wird nicht allein aufgrund ihres Alters ausgeblendet.
+
+Arbeitsauftrag 53.1 setzt am Artikelanfang je einen Richtungspfeil unmittelbar neben die Nummer. Die ausgeschriebenen Navigationslinks bleiben am Artikelende. Die Beratungsschaltfläche stammte aus einer separaten Bedingung für Themenpfade unter „Stadtteile“. Diese Bedingung nimmt gültige historische Einzelartikel jetzt aus, während die Verzeichnisübersicht den Zugang weiterhin anzeigt.
