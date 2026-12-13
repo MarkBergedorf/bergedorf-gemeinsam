@@ -25,5 +25,5 @@ test('Arbeitsauftrag 37: Zeitzeugen, Archivbelege und offene Standorte bleiben g
  assert(dorfkrug.related.some(r=>r.id==='boberger-hoehe'));
  assert(frische.sources.includes('heidi-bei-han'));
  assert(/nicht bestätigt|nicht belegt|offen|ungeklärt/i.test(eldorado.phases[0].statement));
- assert.equal(media.length,85);
+ assert.equal(media.length,84);
 });

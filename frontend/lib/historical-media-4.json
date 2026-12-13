@@ -3278,44 +3278,5 @@
       "engel-alt"
     ],
     "credit": "Sammlung Ronald Hartmann · Bergedorfer Fotos – von damals bis heute"
-  },
-  {
-    "id": "B088",
-    "numbers": [
-      "B088"
-    ],
-    "title": "Weitere Street-View-Wiedergabe am früheren Engel-Standort.",
-    "description": "Weitere Street-View-Wiedergabe am früheren Engel-Standort.",
-    "evidence": "Umgebung und Beschriftung; keine eigenständige Bestätigung von Betreiberfolge oder Umzugsdatum.",
-    "kind": "streetview",
-    "dating": "Historisches Aufnahmedatum nicht gesichert; Dateiname und Screenshotdatum sind keine Motivdatierung.",
-    "source": "Historische Bildsammlung Ronald Hartmann – Bergedorfer Fotos von damals bis heute.",
-    "sourceUrl": "https://www.facebook.com/profile/100055060130452/search/?q=kneipen",
-    "rightsStatus": "approved",
-    "rightsNote": "Nutzung als Sammlungsmaterial von Ronald Hartmann am 11. November 2026 freigegeben.",
-    "publicFile": "/bergedorf-gemeinsam/assets/historical/b088-weitere-street-view-wiedergabe-am-fruheren-engel-standort.jpg",
-    "alt": "Weitere Street-View-Wiedergabe am früheren Engel-Standort.",
-    "checked": "2026-11-12",
-    "variants": [
-      {
-        "number": "B088",
-        "archivePaths": [
-          "08_Engel_frueherer_Standort_Alte_Holstenstrasse/B088_Engel_fr_herer_Standort.jpg"
-        ],
-        "sha256": "7274a51766dc223af1d81ca0aaa693bfe5ac02354ec800e76bca019d314d6935",
-        "dimensions": [
-          1536,
-          864
-        ],
-        "reportLines": "757–761",
-        "originalFilename": "B088__IMG_8388.jpeg",
-        "publicFile": "/bergedorf-gemeinsam/assets/historical/b088-weitere-street-view-wiedergabe-am-fruheren-engel-standort.jpg",
-        "thumbnail": "/bergedorf-gemeinsam/assets/historical/b088-weitere-street-view-wiedergabe-am-fruheren-engel-standort-vorschau.jpg"
-      }
-    ],
-    "siteIds": [
-      "engel-alt"
-    ],
-    "credit": "Sammlung Ronald Hartmann · Bergedorfer Fotos – von damals bis heute"
   }
 ]
