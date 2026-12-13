@@ -320,7 +320,7 @@
     "id": "eldorado",
     "lat": 53.48756,
     "lon": 10.20329,
-    "basis": "Erinnerter Bereich gegenüber Stuhlrohrstraße. Annäherung anhand der OSM-Abschnitte 265305017 und 152462757. Hausnummer und Räume offen.",
+    "basis": "Erinnerter Bereich gegenüber der Stuhlrohrstraße. Annäherung anhand der OSM-Abschnitte 265305017 und 152462757. Nr. 36 ist als Gaststättenanschrift erinnert; die genaue Gebäudezuordnung bleibt offen.",
     "precision": "approximate",
     "source": "https://www.openstreetmap.org/way/152462757",
     "radius": 45

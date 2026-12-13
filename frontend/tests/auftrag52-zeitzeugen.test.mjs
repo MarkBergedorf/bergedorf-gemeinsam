@@ -38,3 +38,13 @@ test('Kanzler-Namensphase und Brenzels Gebäudezuordnung haben getrennte Belegst
   assert.equal(sources.find(source => source.id === 'a52-bergedorfer-fotos').publisher,
     'Bergedorfer Fotos – von damals bis heute');
 });
+
+test('Nr. 105 trennt die erinnerte Gaststättenanschrift vom amtlichen Adressnachweis', () => {
+  const entry = place('eldorado');
+  assert.equal(directoryNumbers[entry.id], '105');
+  assert.match(entry.address, /Nr\. 36 laut Andreas Köcher/);
+  assert.match(entry.priorAddresses.at(-1), /Hausnummer\/Räume offen/);
+  assert.equal(historicalMapPoint(entry.id).precision, 'approximate');
+  assert.match(entry.phases.at(-1).statement, /weder der Parzelle noch einem konkreten Gebäude zugeordnet/);
+  assert.ok(entry.phases.at(-1).sources.includes('a522-lgv-weidenbaumsweg'));
+});

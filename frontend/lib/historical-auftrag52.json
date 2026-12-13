@@ -200,12 +200,59 @@
             "a52-koecher"
           ],
           "status": "erinnerung"
+        },
+        {
+          "name": "Post, Luftpost und Café Kabuff",
+          "period": "Anfang der 1980er-Jahre bis etwa 1983; anschließend Café Kabuff",
+          "statement": "Andreas Köcher erinnert zuerst die Post und danach die Luftpost. Diese Phase endete seiner Erinnerung nach ungefähr 1983. Die Betreiber kennt er nicht. Anschließend übernahm ihm zufolge der Taxifahrer H. Büsselmann das Café Kabuff und führte es vergleichsweise kurze Zeit.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Übernahme durch T. Corleis",
+          "period": "1986 laut Andreas Köcher",
+          "statement": "Nach Köchers Erinnerung übernahm T. Corleis 1986. Ob der Name Café Kabuff bestehen blieb, ist offen. Köcher erinnert T. Corleis als aus Trittau kommend und später als Betreiber des Mr. Pommeroy in Wedel sowie als Geschäftsführer des Elephant in Trittau. Diese Tätigkeiten sind nicht unabhängig bestätigt.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Eldorado und spätere Übernahme",
+          "period": "1987 und danach laut Andreas Köcher",
+          "statement": "Laut Köcher übernahm der Busfahrer R. Disch 1987 und gab der Gaststätte den Namen Eldorado. Sie sei bis in die frühen Morgenstunden geöffnet und ein beliebter Kaffeetreff für Taxifahrer gewesen. H.-I. Wick arbeitete nach Köchers Erinnerung als Koch im Eldorado und blieb auch nach der Betriebsaufgabe von R. Disch dort. Der Name des späteren Betreibers und der Zeitpunkt seiner Übernahme sind unbekannt.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Abgleich der erinnerten Anschrift",
+          "period": "Historischer Adressbeleg 1926 und amtlicher Adressbestand",
+          "statement": "Andreas Köcher erinnert Weidenbaumsweg 36. Ein digitalisiertes Zeitungsblatt von 1926 nennt die Hausnummer. Der Zentrale AdressService Hamburg des Landesbetriebs Geoinformation und Vermessung führt sie im heutigen Adressbestand unter 21035 Hamburg. Beide Nachweise belegen die Adresse für ihren jeweiligen Zeitpunkt. Die Gaststätten der 1980er-Jahre sind damit weder der Parzelle noch einem konkreten Gebäude zugeordnet. Die Karte zeigt weiterhin nur den erinnerten Bereich gegenüber der Stuhlrohrstraße.",
+          "sources": [
+            "a522-koecher-eldorado",
+            "a522-adressnachweis-1926",
+            "a522-lgv-weidenbaumsweg"
+          ],
+          "status": "teilweise_belegt"
         }
       ],
       "sources": [
-        "a52-koecher"
+        "a52-koecher",
+        "a522-koecher-eldorado",
+        "a522-adressnachweis-1926",
+        "a522-lgv-weidenbaumsweg"
       ],
-      "editorialUpdate": "2026-12-13"
+      "editorialUpdate": "2026-12-13",
+      "address": "Weidenbaumsweg gegenüber der Stuhlrohrstraße; Nr. 36 laut Andreas Köcher, Gaststättenanschrift nicht unabhängig bestätigt",
+      "additionalQuestions": [
+        "Welche zeitgenössischen Gewerbeeinträge, Anzeigen oder Bauakten verbinden die Gaststätten mit Weidenbaumsweg 36?",
+        "Unter welchem Namen führte T. Corleis das Lokal? Lassen sich seine späteren Tätigkeiten in Wedel und Trittau belegen?",
+        "Wer übernahm nach R. Disch und wann?"
+      ]
     },
     "garbers": {
       "phases": [
@@ -558,6 +605,42 @@
       "checked": "2026-12-13",
       "verificationStatus": "researched",
       "limitations": "Belegt die gastronomische Nutzung des früheren Bahnhofs Curslack-Neuengamme.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-koecher-eldorado",
+      "publisher": "Andreas Köcher",
+      "title": "Ergänzende Facebook-Erinnerungen vom 13. Dezember 2026",
+      "url": "",
+      "locator": "19:39 und 19:43 Uhr; ergänzende Namensvorgabe um 19:44 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Betriebsfolge, Anschrift, Beschäftigung und Öffnungszeiten bleiben Zeitzeugenaussagen. Betreiber werden mit Initialen und Nachnamen wiedergegeben.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-adressnachweis-1926",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Historisches Zeitungsblatt vom 23. März 1926",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19260323.pdf#page=4",
+      "locator": "Seite 4, Nennung der Adresse Weidenbaumsweg 36",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Belegt die Existenz der Hausnummer 1926. Kein Beleg für die Gastronomienutzung in den 1980er-Jahren.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-lgv-weidenbaumsweg",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "title": "Zentraler AdressService Hamburg",
+      "url": "https://suche.transparenz.hamburg.de/dataset/zentraler-adressservice-hamburg6",
+      "locator": "CSV für Bergedorf, Weidenbaumsweg, Hausnummer 36, PLZ 21035",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Heutiger amtlicher Adressbestand. Kein Nachweis historischer Betreiber, Nutzungen oder Gebäudekontinuität.",
       "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
     }
   ]
