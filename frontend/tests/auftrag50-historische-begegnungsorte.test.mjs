@@ -8,9 +8,9 @@ import {historicalPlaceHref} from '../lib/loneliness-local.mjs';
 test('Vier neue Artikel belegen die Nummern 166 bis 169 und haben eigene Direktadressen',()=>{
   const knownSources=new Set(sources.map(source=>source.id));
   const numbers=['166','167','168','169'];
-  assert.equal(places.length,169);
+  assert.equal(places.length,172);
   assert.deepEqual(revision.places.map(place=>directoryNumbers[place.id]),numbers);
-  assert.equal(new Set(Object.values(directoryNumbers)).size,169);
+  assert.equal(new Set(Object.values(directoryNumbers)).size,172);
   for(const entry of revision.places){
     assert.ok(places.includes(entry));
     assert.ok(historicalPlaceHref(entry.id).endsWith('ort='+entry.id));
