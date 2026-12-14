@@ -18,3 +18,14 @@ Heinz Gauger erinnert einen Treffpunkt im Gebiet Wiesnerring. Lage, Zeitraum, Ar
 ## Bild- und Quellennachweise
 
 Drei private Originaldateien und ihre Prüfsummen sind im internen Quellenregister verknüpft. Für jedes Motiv sind Herkunft und Nutzungsrechte gesondert zu klären. Der Artikel enthält Text und Quellenhinweise.
+
+## Ergänzung 55.1 vom 14. Dezember 2026
+
+Kirsten Loessel nennt Wiesnerring 3, einen unmittelbar benachbarten kleinen EDEKA, die Schließung im Jahr 2000 und ein gemeinsames Restetrinken mit Ausräumen am 1. Januar 2001. Der letzte reguläre Öffnungstag, das Eröffnungsjahr und die Betreiberfolge bleiben offen. Die genannten weiteren Fotos sind eine Recherchespur ohne neue Bildnummer.
+
+Der amtliche Adressbestand führt Wiesnerring 3 und 5 getrennt auf demselben ALKIS-Flurstück 4315. Der heutige Punkt der Nummer 3 liegt bei 53,48272120824459° N und 10,19919408415731° E. Die Karte kennzeichnet ihn als Adressbezug. Die DK5-Ausschnitte und das LGV-Luftbild erlauben keine eindeutige historische Zuweisung des Eingangs oder der Gasträume. Die digital verfügbaren Hauptreihen der Hamburger und Bergedorfer Adressbücher reichen bis 1966 beziehungsweise 1938. Sie decken den überlieferten Betriebszeitraum nicht ab. Der heutige Brancheneintrag „Am Wiesnerring“ führt ebenfalls die Nummer 3, dokumentiert jedoch keinen historischen Betriebszeitraum.
+
+- [Amtlicher Hauskoordinatenpunkt Wiesnerring 3](https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2500%3B3)
+- [Amtlicher Hauskoordinatenpunkt Wiesnerring 5](https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2500%3B5)
+- [Digitalisierte Adressbücher, Staats- und Universitätsbibliothek Hamburg](https://bibliothekssystem.sub.uni-hamburg.de/themen/geschichte.html)
+- [Brancheneintrag Am Wiesnerring](https://www.dasoertliche.de/Themen/Am-Wiesnerring-Hamburg-Bergedorf-Wiesnerring)

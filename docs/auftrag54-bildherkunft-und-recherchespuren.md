@@ -8,6 +8,6 @@ Die Rückmeldung unterscheidet den Familienbestand von geschenkten, überlassene
 |---|---|
 | Makullas Ballhaus | Bestehender Eintrag Nr. 150, ID `makullas-ballhaus`. Hinweis auf *Lohbrügge – Band 2, Felder und Fabriken* (1. Auflage 2000). Fundseiten und Angaben aus dem Buch noch nicht überprüft. |
 | Proppen Meyer | Kein eindeutiger Treffer beim Namens-, Alias- und Adressabgleich. Schreibweise und Fundseite in Band 2 zu prüfen. Recherchehinweis ohne neuen Standortdatensatz. |
-| Gastwirtschaft am Wiesnerring | Ursprüngliche Bildankündigung von Ronald Hartmann. Der Standort ist inzwischen als Nr. 173 erfasst. Historische Hausnummer und Bildrechte bleiben offen. [Fortführung in Arbeitsauftrag 55](auftrag55-wiesnerring.md). |
+| Gastwirtschaft am Wiesnerring | Ursprüngliche Bildankündigung von Ronald Hartmann. Der Standort ist inzwischen als Nr. 173 erfasst. Die Hausnummer 3 ist als Zeitzeugenerinnerung erfasst. Bildrechte bleiben offen. [Fortführung in Arbeitsauftrag 55](auftrag55-wiesnerring.md). |
 
 [Bibliografischer Nachweis beim Kultur- & Geschichtskontor](https://geschichts-kontor.de/veroeffentlichungen/)
