@@ -57,3 +57,7 @@ Hamburger DK5-Karten der Zeitschnitte 1970–1980, 1980–1990 und 2005 wurden f
 - Wiesnerring: Eröffnung, Ende der Wirtszeit Otto Witthans’, weitere Betreiberfolge, letzter regulärer Öffnungstag, genaue Räume und Bildrechte.
 - Katendeich: Beginn und Ende der erinnerten Bewirtschaftung, Vertragsunterlagen, genaue Räume, Zugänglichkeit, Rolle für Nichtvereinsmitglieder und Bildquellen. Die angekündigte Rückfrage bleibt als Vorbereitung dokumentiert.
 - Zum Bagger: historischer Nutzungszeitraum, exakte Lage des Treffpunkts, weitere Erinnerungen und Entstehung des Teichs. Die Dokumentation behandelt die überlieferte gemeinsame Freizeitgestaltung.
+
+## Ergänzung 55.3 vom 14. Dezember 2026
+
+Kirsten Loessel übermittelte Maiks Schätzung, wonach sein Vater Otto Witthans die Gaststätte ungefähr von 1972 bis zur Schließung im Jahr 2000 führte. Das entspräche rund 28 Jahren. Beginn und durchgehende Bewirtschaftung sind vorläufige Familienerinnerungen. Maik möchte bei seiner Mutter nachfragen. Offen bleiben das ursprüngliche Eröffnungsjahr, mögliche frühere Betreiber und der letzte reguläre Öffnungstag. Loessels frühere Erinnerung an das Restetrinken und Ausräumen am 1. Januar 2001 bleibt als eigener Beleg für das Abschiedstreffen erhalten. Der Verzeichnisbestand bleibt bei 175.
