@@ -17,8 +17,8 @@ import {historicalPlaces,resolveLocalView} from '../lib/loneliness-local.mjs';
 import {historicalDirectoryNumber,historicalMapPoint,filterHistoricalDirectory} from '../lib/historical-directory.mjs';
 
 test('alle Bestandsnummern, Routen, Phasen, Bilder und Quellen bleiben erhalten',()=>{
- assert.equal(historicalPlaces.length,173);
- assert.equal(new Set(historicalPlaces.map(place=>historicalDirectoryNumber(place.id))).size,173);
+ assert.equal(historicalPlaces.length,175);
+ assert.equal(new Set(historicalPlaces.map(place=>historicalDirectoryNumber(place.id))).size,175);
  for(const old of baselinePlaces){
   const current=resolveLocalView('t10-6',{ort:old.id}).place;
   assert.equal(historicalDirectoryNumber(old.id),baselineNumbers[old.id]);
