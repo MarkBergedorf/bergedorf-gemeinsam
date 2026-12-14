@@ -13,6 +13,8 @@ import station from './historical-standort-bahnhof.json' with {type:'json'};
 
 import witnesses from './historical-auftrag52.json' with {type:'json'};
 
+import wiesnerring from './historical-auftrag55.json' with {type:'json'};
+
 const unique = values => [...new Set(values)];
 
 const originalPlaces = [
@@ -32,6 +34,7 @@ const originalPlaces = [
   ...editorial.places,
   ...newPlaces.places,
   ...witnesses.places,
+  ...wiesnerring.places,
 ];
 function applyFollowup(place, updates) {
   const update = updates[place.id];
@@ -59,6 +62,6 @@ export const places = [followup, latest, research, station, witnesses].reduce(
 
 export const directoryNumbers = {
   ...baselineNumbers,
-  ...Object.fromEntries([...editorial.places, ...newPlaces.places, ...witnesses.places].map(place => [place.id, place.number])),
+  ...Object.fromEntries([...editorial.places, ...newPlaces.places, ...witnesses.places, ...wiesnerring.places].map(place => [place.id, place.number])),
 };
-export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources, ...research.sources, ...newPlaces.sources, ...station.sources, ...witnesses.sources];
+export const sources = [...baselineSources, ...editorial.sources, ...followup.sources, ...latest.sources, ...research.sources, ...newPlaces.sources, ...station.sources, ...witnesses.sources, ...wiesnerring.sources];

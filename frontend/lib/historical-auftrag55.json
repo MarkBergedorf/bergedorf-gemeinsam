@@ -1,0 +1,170 @@
+{
+  "places": [
+    {
+      "id": "gaststaette-wiesnerring",
+      "number": "173",
+      "name": "Gaststätte Wiesnerring",
+      "aliases": [
+        "Gaststätte Wiesnerring Bergedorf"
+      ],
+      "address": "Wiesnerring, Bergedorf-West; historische Hausnummer offen",
+      "district": "Bergedorf",
+      "kind": "Gaststätte",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "mapStreet": "Wiesnerring",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Otto Witthans und die Stammkundschaft",
+          "period": "1980er-Jahre laut Heinz Gauger",
+          "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Mike, dem Sohn des Wirts, befreundet. Ob Mike später die Gaststätte übernahm, ist unbekannt.",
+          "sources": [
+            "a55-gauger"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Der Wirt beim Bergedorfer Stadtfest",
+          "period": "Jahre nicht näher belegt",
+          "statement": "Gauger erinnert Otto Witthans als regelmäßigen Teilnehmer am Bergedorfer Stadtfest. Sein gewohnter Standplatz sei unter der Bahnbrücke gewesen. Dort habe reger Betrieb geherrscht. Die überdachte Lage bot bei Regen Schutz.",
+          "sources": [
+            "a55-gauger"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Erinnerungen an das Wohngebiet",
+          "period": "Rückblick im Dezember 2026",
+          "statement": "Eckard Schamidatus erinnert den Wiesnerring als alte Heimat. Carsten Kröger erinnert sich positiv an seine Zeit im Quartier. Beide Aussagen beziehen sich auf das Wohngebiet.",
+          "sources": [
+            "a55-quartier"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Historische Bildhinweise und heutiger Markt",
+          "period": "Historische Hausnummer und Zeit der Nachnutzung offen",
+          "statement": "Eine historische Montage ist mit „Gaststätte Wiesnerring Bergedorf“ beschriftet und zeigt eine Außenansicht sowie drei Innenansichten. Eine separate Aufnahme zeigt den Eingang mit Gaststättenschild. Die dritte Abbildung zeigt das Wohngebiet. Eine historische Hausnummer ist auf den Gaststättenbildern nicht zu erkennen. Der Beitrag vermutet einen Frischemarkt in der ehemaligen Gaststätte. Mark Petersen erinnert einen EDEKA rechts neben der Gaststätte zu einem späteren Zeitpunkt. EDEKA führt den heutigen Markt am Wiesnerring 5, 21035 Hamburg; auch ein Branchenverzeichnis nennt dort einen Frischemarkt. Ob damit dasselbe Gebäude, ein Nachbargebäude oder eine spätere bauliche Veränderung gemeint ist, bleibt offen.",
+          "sources": [
+            "a55-bildbeitrag",
+            "a55-mark",
+            "a55-edeka",
+            "a55-frischemarkt",
+            "a55-dk5"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "",
+      "transition": "Eröffnungs- und Schließungsjahr sowie die vollständige Betreiberfolge sind offen.",
+      "currentUse": "Die heutige Nutzung der früheren Gaststättenräume ist nicht eindeutig belegt.",
+      "images": [],
+      "sources": [
+        "a55-gauger",
+        "a55-quartier",
+        "a55-bildbeitrag",
+        "a55-mark",
+        "a55-edeka",
+        "a55-frischemarkt",
+        "a55-dk5"
+      ],
+      "openQuestions": [
+        "Welche historische Hausnummer, welcher Eingang und welche Räume gehörten zur Gaststätte?",
+        "Wie lagen Gaststätte und Lebensmittelmarkt zueinander, und wie wurden die früheren Räume später genutzt?",
+        "Wann öffnete und schloss die Gaststätte, und wer führte sie vor oder nach Otto Witthans?",
+        "Wer fotografierte die übermittelten Motive, und welche Nutzungsrechte sind belegbar?"
+      ],
+      "related": [],
+      "checked": "2026-12-14",
+      "reportRefs": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "a55-gauger",
+      "title": "Erinnerungen an die Gaststätte und das Stadtfest, übermittelt am 14. Dezember 2026",
+      "publisher": "Heinz Gauger",
+      "url": "",
+      "locator": "Erinnerungen an die Gaststätte und das Stadtfest, übermittelt am 14. Dezember 2026",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerungen. Betreiberfolge und historische Anschrift unabhängig nicht bestätigt.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-quartier",
+      "title": "Erinnerungen an das Wohngebiet Wiesnerring, 14. Dezember 2026",
+      "publisher": "Eckard Schamidatus und Carsten Kröger",
+      "url": "",
+      "locator": "Erinnerungen an das Wohngebiet Wiesnerring, 14. Dezember 2026",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Die Aussagen betreffen das Wohngebiet und belegen keine Besuche der Gaststätte.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-bildbeitrag",
+      "title": "Übermittelter Facebook-Beitrag zur Gaststätte Wiesnerring, Dezember 2026",
+      "publisher": "Facebook-Beitrag, übermittelt vom Plattformbetreiber",
+      "url": "",
+      "locator": "Übermittelter Facebook-Beitrag zur Gaststätte Wiesnerring, Dezember 2026",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Die mitgeteilten Bildbeschriftungen und der Hinweis auf die Nachnutzung sind Recherchehinweise. Die Bilddateien sind nicht zur Veröffentlichung freigegeben.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-mark",
+      "title": "Erinnerung an den benachbarten Lebensmittelmarkt, 14. Dezember 2026",
+      "publisher": "Mark Petersen",
+      "url": "",
+      "locator": "Erinnerung an den benachbarten Lebensmittelmarkt, 14. Dezember 2026",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Erinnerung an einen späteren Zustand. Gebäudeeinheit und Hausnummer der Gaststätte offen.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-edeka",
+      "title": "EDEKA Halmschlag, heutige Marktadresse",
+      "publisher": "EDEKA",
+      "url": "https://www.edeka.de/maerkte/213998/",
+      "locator": "EDEKA Halmschlag, heutige Marktadresse",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt die heutige Marktadresse, keine Zuordnung der historischen Gaststätte.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-frischemarkt",
+      "title": "Branchenverzeichniseintrag EDEKA Frischemarkt",
+      "publisher": "kaufDA",
+      "url": "https://www.kaufda.de/Filialen/Hamburg/Frischemarkt-Wiesnerring-Wiesnerring-EDEKA-Frischemarkt/v-f87215105",
+      "locator": "Branchenverzeichniseintrag EDEKA Frischemarkt",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Verwendet den Namen Frischemarkt für Wiesnerring 5. Kein historischer Gebäudenachweis.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a55-dk5",
+      "title": "Historische Karten 1:5000, Kartenausschnitte am Wiesnerring",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "url": "https://md.umwelt.info/dataset/metaver-hh/7A32A730-8B7A-4BB1-9D7F-D0BB37805696",
+      "locator": "Historische Karten 1:5000, Kartenausschnitte am Wiesnerring",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Gebäudeumrisse allein bestimmen weder den Gaststätteneingang noch die Nutzung einzelner Räume.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    }
+  ]
+}
