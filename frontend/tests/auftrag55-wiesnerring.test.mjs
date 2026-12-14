@@ -6,7 +6,7 @@ import {historicalPlaceHref} from '../lib/loneliness-local.mjs';
 
 test('Wiesnerring ist ein eigener, quellenbezogener Textartikel mit amtlichem Adressbezug', () => {
   const id = 'gaststaette-wiesnerring';
-  const matches = places.filter(place => /wiesnerring/i.test(place.name));
+  const matches = places.filter(place => /gaststätte wiesnerring/i.test(place.name));
   assert.deepEqual(matches.map(place => place.id), [id]);
   const [place] = matches;
   assert.equal(directoryNumbers[id], '173');
@@ -26,5 +26,27 @@ test('Wiesnerring ist ein eigener, quellenbezogener Textartikel mit amtlichem Ad
   for (const source of [...place.sources, ...place.phases.flatMap(phase => phase.sources)]) {
     assert(sourceIds.has(source), source);
   }
-  assert(!places.some(other => /hinten am bagger/i.test(other.name)));
+  assert.match(place.phases[0].statement, /Maik.*Gaststätte seines Vaters nicht übernahm/);
+  assert.doesNotMatch(JSON.stringify(place), /\bMike\b/);
+});
+
+test('Katendeich und Zum Bagger sind eigenständige Begegnungsorte mit belegten Ortsbezügen', () => {
+  const cases = [
+    {id: 'klubheim-sportplatz-katendeich', number: '174', period: /Rund 33 Jahre/, address: /Katendeich 14/},
+    {id: 'zum-bagger-wiesnerring', number: '175', period: /Nutzungszeitraum noch offen/, address: /genauer Treffpunkt offen/},
+  ];
+  for (const {id,number,period,address} of cases) {
+    const matches = places.filter(place => place.id === id);
+    assert.equal(matches.length, 1);
+    const [place] = matches;
+    assert.equal(directoryNumbers[id], number);
+    assert.equal(historicalMapPoint(id), null);
+    assert.equal(place.coordinates, null);
+    assert.deepEqual(place.images, []);
+    assert.match(place.phases[0].period, period);
+    assert.match(place.address, address);
+  }
+  const bagger = places.find(place => place.id === 'zum-bagger-wiesnerring');
+  assert.match(bagger.phases[0].statement, /Schätzung etwa 200 Meter/);
+  assert.match(bagger.phases[1].statement, /am besten belegte Bezug/);
 });

@@ -52,7 +52,7 @@ test('Nr. 105 trennt die erinnerte Gaststättenanschrift vom amtlichen Adressnac
 test('Zum Hundebaum behält Nr. 170 und die ungefähre Lage ohne Gebäudezuordnung', () => {
   const entry = place('zum-hundebaum');
   assert.equal(directoryNumbers[entry.id], '170');
-  assert.equal(places.length, 173);
+  assert.equal(places.length, 175);
   assert.equal(historicalMapPoint(entry.id), null);
   assert.deepEqual(entry.sources, ['a52-gauger', 'a523-gauger', 'a523-dk5']);
   assert.match(entry.phases[0].statement, /Ehepaar.*Süßigkeiten/);

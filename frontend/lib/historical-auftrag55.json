@@ -19,9 +19,10 @@
         {
           "name": "Otto Witthans und die Stammkundschaft",
           "period": "1980er-Jahre laut Heinz Gauger",
-          "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Mike, dem Sohn des Wirts, befreundet. Ob Mike später die Gaststätte übernahm, ist unbekannt.",
+          "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Maik, dem Sohn des Wirts, befreundet. Kirsten Loessel nennt die Schreibweise Maik und berichtet, dass er die Gaststätte seines Vaters nicht übernahm. Wer die Gaststätte danach bis zur Schließung 2000 führte, bleibt offen.",
           "sources": [
-            "a55-gauger"
+            "a55-gauger",
+            "a552-loessel"
           ],
           "status": "erinnerung"
         },
@@ -81,17 +82,162 @@
         "a55-frischemarkt",
         "a55-dk5",
         "a551-loessel",
-        "a551-lgv"
+        "a551-lgv",
+        "a552-loessel"
       ],
       "openQuestions": [
         "Wo lagen der damalige Eingang und die Gasträume am Wiesnerring 3?",
         "Wie lagen Gaststätte und Lebensmittelmarkt innerhalb des Grundstücks zueinander, und wie wurden die früheren Räume später genutzt?",
-        "Wann wurde die Gaststätte eröffnet, bis wann betrieb Otto Witthans sie, übernahm sein Sohn Mike den Betrieb und wer führte die Gaststätte zuletzt?",
+        "Wann wurde die Gaststätte eröffnet, bis wann betrieb Otto Witthans sie, und wer führte die Gaststätte danach bis zur Schließung?",
         "Wann war der letzte reguläre Öffnungstag?",
         "Wer fotografierte die bereits übermittelten Motive, und welche Nutzungsrechte sind belegbar?",
         "Kirsten Loessel nennt weitere historische Fotos im eigenen oder gemeinsamen Bestand. Übermittlung, Urheberschaft und Veröffentlichungserlaubnis stehen aus."
       ],
-      "related": [],
+      "related": [
+        {
+          "id": "klubheim-sportplatz-katendeich",
+          "relation": "Kirsten Loessel und Maik Witthans bewirtschafteten dieses eigenständige Klubheim."
+        },
+        {
+          "id": "zum-bagger-wiesnerring",
+          "relation": "Heinz Gauger erinnert einen informellen Treffpunkt in der Nachbarschaft am Wiesnerring."
+        }
+      ],
+      "checked": "2026-12-14",
+      "reportRefs": []
+    },
+    {
+      "id": "klubheim-sportplatz-katendeich",
+      "number": "174",
+      "name": "Klubheim am Sportplatz Katendeich",
+      "aliases": [
+        "Klubheim Katendeich",
+        "Vereinsheim Katendeich"
+      ],
+      "address": "Sportanlage Katendeich 14, 21035 Hamburg (Nettelnburg); genaue Räume offen",
+      "district": "Bergedorf",
+      "kind": "Klubheim",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "address_documented",
+      "mapStreet": "Katendeich",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Bewirtschaftung durch Kirsten Loessel und Maik",
+          "period": "Rund 33 Jahre laut Kirsten Loessel; Beginn und Ende offen",
+          "statement": "Kirsten Loessel erinnert, dass sie das Klubheim gemeinsam mit Maik Witthans ungefähr 33 Jahre lang betrieb. Nach ihrer Aussage kündigte der Verein das Vertragsverhältnis. Vertragsunterlagen und genaue Betriebsdaten liegen bislang nicht vor.",
+          "sources": [
+            "a552-loessel"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Sportanlage und Vereinszuordnung",
+          "period": "Heutiger Adressbezug; Vereinsdokumente von 2019 bis 2025",
+          "statement": "Amtliche Unterlagen führen die Sportanlage und das SVNA-Vereinszentrum am Katendeich 14. Der Sportverein Nettelnburg/Allermöhe von 1930 e. V. nennt dort seine Geschäftsstelle. Ein Vereinsbericht von 2019 führt Maik Witthans als Mannschaftsbetreuer am Katendeich. Eine Schlechtwetterliste des Bezirksschiedsrichterausschusses Bergedorf von 2025 ordnet ihn ebenfalls dieser Anlage zu. Die genaue Lage der damaligen Klubheimräume bleibt offen.",
+          "sources": [
+            "a552-svna",
+            "a552-sport",
+            "a552-wahl",
+            "a552-svna-2019",
+            "a552-bsa"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Das Klubheim gehörte zum Umfeld des Vereinssports. Welche Rolle es im Quartier spielte und ob auch Menschen ohne Vereinsmitgliedschaft Zugang hatten, ist noch zu klären.",
+      "transition": "Nach Loessels Aussage kündigte der Verein das Vertragsverhältnis. Zeitpunkt und anschließende Bewirtschaftung sind offen.",
+      "currentUse": "Sportanlage und Vereinszentrum sind am Katendeich 14 dokumentiert. Die heutige Nutzung der damaligen Klubheimräume ist offen.",
+      "images": [],
+      "sources": [
+        "a552-loessel",
+        "a552-svna",
+        "a552-sport",
+        "a552-wahl",
+        "a552-svna-2019",
+        "a552-bsa"
+      ],
+      "openQuestions": [
+        "Wie hießen das Klubheim und die konkrete gastronomische Einrichtung offiziell?",
+        "Wann begann und endete die Bewirtschaftung, und wo genau lagen die Räume?",
+        "War das Klubheim auch für Nichtvereinsmitglieder zugänglich, und welche gesellschaftliche Rolle hatte es?",
+        "Welche historischen Fotos oder Unterlagen sind verfügbar und für die Veröffentlichung freigegeben?"
+      ],
+      "related": [
+        {
+          "id": "gaststaette-wiesnerring",
+          "relation": "Maik war der Sohn des Wiesnerring-Wirts Otto Witthans. Laut Kirsten Loessel übernahm er dessen Gaststätte nicht."
+        }
+      ],
+      "checked": "2026-12-14",
+      "reportRefs": []
+    },
+    {
+      "id": "zum-bagger-wiesnerring",
+      "number": "175",
+      "name": "„Zum Bagger“ – informeller Treffpunkt",
+      "aliases": [
+        "Zum Bagger",
+        "hinten am Bagger"
+      ],
+      "address": "Grünbereich beim Wiesnerring in Richtung Kampbille; genauer Treffpunkt offen",
+      "district": "Bergedorf",
+      "kind": "Informeller Treffpunkt",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "area_only",
+      "mapStreet": "Wiesnerring",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Treffen am Wiesnerring",
+          "period": "Erinnerter Nutzungszeitraum noch offen",
+          "statement": "Heinz Gauger erinnert, dass man in den Wiesnerring einbog, nach seiner Schätzung etwa 200 Meter geradeaus fuhr, rechts Richtung Kindergarten abbog und dem rückwärtigen Fußweg nach links folgte. Dort traf man sich zum gemeinsamen Zeitverbringen, Angeln und Campen. Nach Gaugers Erinnerung wohnten mehrere Personen aus seinem damaligen Freundeskreis am Wiesnerring. Weitere Zeitzeugen könnten Auskunft geben.",
+          "sources": [
+            "a552-gauger"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Abgleich mit dem Nettelnburger Baggersee",
+          "period": "Historischer und heutiger räumlicher Bezug",
+          "statement": "Der Nettelnburger Baggersee ist der am besten belegte Bezug zur Wegbeschreibung. Der Bergedorfer Anglerverein nennt den Zugang über Weidenbaumsweg und Wiesnerring. Die Begründung zum Bebauungsplan Bergedorf 98 beschreibt einen Teich in einer Parkanlage, eine benachbarte Kindertagesstätte und einen Fuß- und Radweg zum Wiesnerring. In den ausgewerteten Hamburger Stadtplänen der Zeitschnitte 1970–1980, 1980–1990 und 2005 liegt ein als Teich eingetragenes Gewässer westlich des Kinderheims, zwischen Kampbille und Bahngelände. Das Luftbild von 2024 zeigt das Gewässer und die umgebenden Wege weiterhin. Der Wasserverband Nettelnburg unterscheidet den „großen Bagger“ zwischen Kampbille und Bahndamm von einem kleineren historischen Baggerloch an der früheren Ziegenweide. „Zum Bagger“ ist der erinnerte Name des Treffpunkts. Welcher Uferabschnitt genutzt wurde und wie das Gewässer ursprünglich entstand, ist für diesen Eintrag noch nicht abschließend belegt.",
+          "sources": [
+            "a552-bav",
+            "a552-bplan",
+            "a552-kita",
+            "a552-wasser",
+            "a55-dk5",
+            "a552-dop"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Ein informeller Begegnungsort im öffentlichen Raum. Die Erinnerung belegt, wie der Freundeskreis den Ort für gemeinsame Freizeit und persönliche Begegnungen nutzte.",
+      "transition": "Der erinnerte Nutzungszeitraum und ein möglicher Wandel der Treffpunktfunktion sind offen.",
+      "currentUse": "Der Anglerverein dokumentiert den Nettelnburger Baggersee als Pachtgewässer in einer öffentlichen Grünanlage.",
+      "images": [],
+      "sources": [
+        "a552-gauger",
+        "a552-bav",
+        "a552-bplan",
+        "a552-kita",
+        "a552-wasser",
+        "a55-dk5",
+        "a552-dop"
+      ],
+      "openQuestions": [
+        "An welchem Uferabschnitt oder Wegpunkt lag der erinnerte Treffpunkt?",
+        "In welchen Jahren und von welchen Gruppen wurde er genutzt?",
+        "Wie entstand das Gewässer, und welche zeitgenössischen Belege gibt es für die Bezeichnung und die Nutzung?"
+      ],
+      "related": [
+        {
+          "id": "gaststaette-wiesnerring",
+          "relation": "Die Gaststätte war ein eigener Begegnungsort im selben Wohngebiet."
+        }
+      ],
       "checked": "2026-12-14",
       "reportRefs": []
     }
@@ -204,6 +350,150 @@
       "verificationStatus": "researched",
       "limitations": "Bestätigt die heutige amtliche Adresse. Die historische Lage des Eingangs und der Gasträume bleibt offen.",
       "imageRights": "Adressdaten: Datenlizenz Deutschland – Namensnennung 2.0."
+    },
+    {
+      "id": "a552-loessel",
+      "title": "Erinnerung an Maik und das Klubheim Katendeich, 14. Dezember 2026, 14:54 Uhr",
+      "publisher": "Kirsten Loessel",
+      "url": "",
+      "locator": "Übermittelter Facebook-Kommentar",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Aussage zu Nichtübernahme, gemeinsamer Bewirtschaftung, Betriebsdauer und Vertragskündigung.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-gauger",
+      "title": "Erinnerung an den Treffpunkt „Zum Bagger“, 14. Dezember 2026, 14:58 Uhr",
+      "publisher": "Heinz Gauger",
+      "url": "",
+      "locator": "Übermittelter Facebook-Kommentar",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Die ungefähr 200 Meter sind eine subjektive Schätzung.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-svna",
+      "title": "SVNA-Geschäftsstelle am Katendeich",
+      "publisher": "SV Nettelnburg/Allermöhe von 1930 e. V.",
+      "url": "https://svna.de/geschaeftsstelle/",
+      "locator": "Geschäftsstelle, Katendeich 14",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt Vereinsbezug und Anlagenanschrift, keine historischen Vertragsdaten.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-sport",
+      "title": "Sportanlage Katendeich 14 (Nettelnburg)",
+      "publisher": "Hamburgische Bürgerschaft",
+      "url": "https://www.buergerschaft-hh.de/parldok/dokument/50771/konzentration_und_wegfall_von_flaechen_zur_sportlichen_nutzung.pdf#page=6",
+      "locator": "Sportanlagenübersicht, PDF-Seite 6",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Amtlicher Beleg für die Sportanlage.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-wahl",
+      "title": "SVNA-Vereinszentrum am Katendeich 14",
+      "publisher": "Statistikamt Nord",
+      "url": "https://www.statistik-nord.de/fileadmin/Dokumente/Wahlen/Hamburg/Bezirksversammlungswahlen/2024/Vor_der_Wahl/Adressen-_und_Stra%C3%9Fenverzeichnis_2024.pdf#page=46",
+      "locator": "Wahllokalverzeichnis 2024, PDF-Seite 46",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt das Vereinszentrum an dieser Adresse.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-svna-2019",
+      "title": "Vereinsbericht zu SVNA III, Juli 2019",
+      "publisher": "SV Nettelnburg/Allermöhe von 1930 e. V.",
+      "url": "https://svna.de/2019/07/spielersuche-fuer-svna-iii/",
+      "locator": "Spielersuche für SVNA III",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Nennt Maik Witthans als Mannschaftsbetreuer und den Katendeich als Heimspielstätte.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-bsa",
+      "title": "Schlechtwetterliste des BSA Bergedorf vom November 2025",
+      "publisher": "Bezirksschiedsrichterausschuss Bergedorf",
+      "url": "https://se4a3600113ba8942.jimcontent.com/download/version/1763980973/module/15401795723/name/Schlechtwetterliste%2B24.11.2025.pdf#page=2",
+      "locator": "PDF-Seite 2, Zeile SV Nettelnburg-Allermöhe",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Verknüpft Maik Witthans mit dem Katendeich. Eine Betreiberlaufzeit ist daraus nicht ableitbar.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-bav",
+      "title": "Nettelnburger Baggersee und Zugänge",
+      "publisher": "Bergedorfer Anglerverein",
+      "url": "https://www.bergedorfer-anglerverein.de/bestimmg/BAV_Gewaesserbuch_2022_print.pdf#page=37",
+      "locator": "Gewässerbuch, Seite 37",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt das Gewässer, den Zugang über den Wiesnerring und Angelstege.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-bplan",
+      "title": "Parkanlage mit Teich und Fußwegen am Wiesnerring",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "url": "https://archiv.transparenz.hamburg.de/hmbtgarchive/HMDK/bergedorf98_10205_snap_1.PDF#page=7",
+      "locator": "Begründung zum Bebauungsplan Bergedorf 98, PDF-Seiten 7 und 8",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt Park, Teich, Kita und Fußwegbezug.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-kita",
+      "title": "Kita am Wiesnerring 35",
+      "publisher": "Hamburgische Bürgerschaft",
+      "url": "https://www.buergerschaft-hh.de/ParlDok/dokument/54239/kitas-in-hamburgs-osten.pdf#page=5",
+      "locator": "Drucksache 21/5747, Anlage 2, PDF-Seite 5",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt den Kita-Standort spätestens 2016, keinen konkreten historischen Fußweg.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-wasser",
+      "title": "Großer Bagger und historisches kleineres Baggerloch",
+      "publisher": "Wasserverband Nettelnburg",
+      "url": "https://www.nettelnburg.com/ehemalige-gremienvertreter-des-wasserverbandes/geschichte-der-siedlung-nettelnburg/ergaenzung-der-bebauung-1950/",
+      "locator": "Ergänzung der Bebauung um 1950",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Unterscheidet zwei historisch als Bagger oder Baggerloch bezeichnete Gewässer.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a552-dop",
+      "title": "Luftbild der Parkanlage und Umgebung",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "url": "https://md.umwelt.info/dataset/metaver-hh/cc0eaed8-cb36-44a0-9bda-153f28d9e7ba",
+      "locator": "DOP-Zeitreihe belaubt, Zeitscheibe 2024",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Zeigt Gewässer und heutige Wege, keine historischen Aktivitäten oder Treffpunkte.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
     }
   ]
 }
