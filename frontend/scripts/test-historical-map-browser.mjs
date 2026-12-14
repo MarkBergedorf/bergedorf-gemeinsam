@@ -23,7 +23,7 @@ try {
     const search = shell.getByRole('searchbox');
     const zoomIn = map.locator('.leaflet-control-zoom-in');
     await page.goto(base+hash+'&ort=bla-bla');
-    await expect(shell.getByText('172 historische Ortsdatensätze insgesamt')).toBeVisible();
+    await expect(shell.getByText('173 historische Ortsdatensätze insgesamt')).toBeVisible();
     const needs = shell.getByRole('group',{name:'Recherchebedarf filtern'});
     const options = needs.getByRole('checkbox');
     const ids = ['street','address','house-number','position','historic-name','alternate-name','operator',
