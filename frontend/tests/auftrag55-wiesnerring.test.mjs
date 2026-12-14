@@ -27,6 +27,11 @@ test('Wiesnerring ist ein eigener, quellenbezogener Textartikel mit amtlichem Ad
     assert(sourceIds.has(source), source);
   }
   assert.match(place.phases[0].statement, /Maik.*Gaststätte seines Vaters nicht übernahm/);
+  const familyEstimate = place.phases.find(phase => phase.sources.includes('a553-loessel'));
+  assert.equal(familyEstimate.status, 'erinnerung');
+  assert.match(familyEstimate.period, /1972 bis 2000.*vorläufiger Familienerinnerung/);
+  assert.match(familyEstimate.statement, /rund 28 Jahren.*durchgehende Bewirtschaftung.*vorläufige Familienerinnerungen.*Mutter überprüfen/);
+  assert.match(familyEstimate.statement, /Eröffnungsjahr.*frühere Betreiber.*ungeklärt/);
   assert.doesNotMatch(JSON.stringify(place), /\bMike\b/);
 });
 
