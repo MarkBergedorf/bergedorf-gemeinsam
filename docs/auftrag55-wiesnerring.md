@@ -29,3 +29,31 @@ Der amtliche Adressbestand führt Wiesnerring 3 und 5 getrennt auf demselben ALK
 - [Amtlicher Hauskoordinatenpunkt Wiesnerring 5](https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2500%3B5)
 - [Digitalisierte Adressbücher, Staats- und Universitätsbibliothek Hamburg](https://bibliothekssystem.sub.uni-hamburg.de/themen/geschichte.html)
 - [Brancheneintrag Am Wiesnerring](https://www.dasoertliche.de/Themen/Am-Wiesnerring-Hamburg-Bergedorf-Wiesnerring)
+
+## Ergänzung 55.2 vom 14. Dezember 2026
+
+### Verzeichnisbestand
+
+Namen, Namensvarianten, Anschriften und IDs der 173 bisherigen Einträge wurden auf die beiden neuen Orte geprüft. Nr. 173 bleibt der Gaststätte Wiesnerring zugeordnet. Kirsten Loessel nennt die Schreibweise Maik und berichtet, dass der Sohn die Gaststätte seines Vaters nicht übernahm. Wer den Betrieb danach bis 2000 führte, bleibt offen.
+
+| Nr. | Begegnungsort | Belegter Ortsbezug und Grenze |
+|---|---|---|
+| 174 | Klubheim am Sportplatz Katendeich | Sportanlage und SVNA-Vereinszentrum am Katendeich 14, 21035 Hamburg, sind amtlich dokumentiert. Vereins- und Schiedsrichterunterlagen verknüpfen Maik Witthans mit dieser Anlage. Die konkreten ehemaligen Gasträume und der Eingang bleiben offen. |
+| 175 | „Zum Bagger“ – informeller Treffpunkt | Der Nettelnburger Baggersee ist der am besten belegte räumliche Bezug. Die erinnerte Weglänge ist eine subjektive Schätzung. Uferabschnitt und Zeit der Nutzung sind offen. |
+
+Beide neuen Artikel erhalten einen Ortsbezug im Text. Sie erhalten keine punktgenaue Markierung. Der Bestand wächst auf 175 Einträge.
+
+### Standortabgleich „Zum Bagger“
+
+Hamburger DK5-Karten der Zeitschnitte 1970–1980, 1980–1990 und 2005 wurden für den Ausschnitt 10,1918–10,2017° O, 53,4818–53,4894° N geprüft. Sie zeigen westlich des Kinderheims zwischen Kampbille und Bahngelände einen als „Teich“ bezeichneten Wasserkörper. Das LGV-Orthophoto 2024 zeigt das Gewässer und die umgebenden Wege. Die Begründung zu Bergedorf 98 beschreibt einen Zugang über den Wiesnerring, den benachbarten Kita-Standort und die Grünverbindung. Das Gewässerbuch des Anglervereins nennt denselben Zugang und den Namen Nettelnburger Baggersee. Die Chronik des Wasserverbands unterscheidet den „großen Bagger“ an der Kampbille vom kleineren historischen Baggerloch an der Ziegenweide. Gewässerentstehung, historischer Fußweg im Detail und konkreter Uferabschnitt bleiben offen.
+
+- [Gewässerbuch des Bergedorfer Anglervereins, Seite 37](https://www.bergedorfer-anglerverein.de/bestimmg/BAV_Gewaesserbuch_2022_print.pdf#page=37)
+- [Planbegründung Bergedorf 98, PDF-Seiten 7 und 8](https://archiv.transparenz.hamburg.de/hmbtgarchive/HMDK/bergedorf98_10205_snap_1.PDF#page=7)
+- [Historische DK5-Karten](https://md.umwelt.info/dataset/metaver-hh/7A32A730-8B7A-4BB1-9D7F-D0BB37805696)
+- [LGV-Luftbilddienst](https://md.umwelt.info/dataset/metaver-hh/cc0eaed8-cb36-44a0-9bda-153f28d9e7ba)
+
+### Offene Recherche
+
+- Wiesnerring: Eröffnung, Ende der Wirtszeit Otto Witthans’, weitere Betreiberfolge, letzter regulärer Öffnungstag, genaue Räume und Bildrechte.
+- Katendeich: Beginn und Ende der erinnerten Bewirtschaftung, Vertragsunterlagen, genaue Räume, Zugänglichkeit, Rolle für Nichtvereinsmitglieder und Bildquellen. Die angekündigte Rückfrage bleibt als Vorbereitung dokumentiert.
+- Zum Bagger: historischer Nutzungszeitraum, exakte Lage des Treffpunkts, weitere Erinnerungen und Entstehung des Teichs. Die Dokumentation behandelt die überlieferte gemeinsame Freizeitgestaltung.
