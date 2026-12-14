@@ -19,10 +19,19 @@
         {
           "name": "Otto Witthans und die Stammkundschaft",
           "period": "1980er-Jahre laut Heinz Gauger",
-          "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Maik, dem Sohn des Wirts, befreundet. Kirsten Loessel nennt die Schreibweise Maik und berichtet, dass er die Gaststätte seines Vaters nicht übernahm. Wer die Gaststätte danach bis zur Schließung 2000 führte, bleibt offen.",
+          "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Maik, dem Sohn des Wirts, befreundet. Kirsten Loessel nennt die Schreibweise Maik und berichtet, dass er die Gaststätte seines Vaters nicht übernahm.",
           "sources": [
             "a55-gauger",
             "a552-loessel"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Vermutete Betriebszeit unter Otto Witthans",
+          "period": "Ungefähr 1972 bis 2000 laut vorläufiger Familienerinnerung",
+          "statement": "Kirsten Loessel berichtete am 14. Dezember 2026, dass Maik die Betriebszeit seines Vaters Otto Witthans auf ungefähr 1972 bis zur Schließung im Jahr 2000 schätzt. Das entspräche rund 28 Jahren. Der Beginn 1972 und eine durchgehende Bewirtschaftung bis zur Schließung sind vorläufige Familienerinnerungen. Maik möchte die Jahresangaben noch bei seiner Mutter überprüfen. Das ursprüngliche Eröffnungsjahr der Gaststätte und mögliche frühere Betreiber sind ungeklärt.",
+          "sources": [
+            "a553-loessel"
           ],
           "status": "erinnerung"
         },
@@ -83,12 +92,13 @@
         "a55-dk5",
         "a551-loessel",
         "a551-lgv",
-        "a552-loessel"
+        "a552-loessel",
+        "a553-loessel"
       ],
       "openQuestions": [
         "Wo lagen der damalige Eingang und die Gasträume am Wiesnerring 3?",
         "Wie lagen Gaststätte und Lebensmittelmarkt innerhalb des Grundstücks zueinander, und wie wurden die früheren Räume später genutzt?",
-        "Wann wurde die Gaststätte eröffnet, bis wann betrieb Otto Witthans sie, und wer führte die Gaststätte danach bis zur Schließung?",
+        "Wann wurde die Gaststätte eröffnet, wer führte sie vor Otto Witthans, und lässt sich seine durchgehende Betreiberzeit ab etwa 1972 bis zur Schließung 2000 bestätigen?",
         "Wann war der letzte reguläre Öffnungstag?",
         "Wer fotografierte die bereits übermittelten Motive, und welche Nutzungsrechte sind belegbar?",
         "Kirsten Loessel nennt weitere historische Fotos im eigenen oder gemeinsamen Bestand. Übermittlung, Urheberschaft und Veröffentlichungserlaubnis stehen aus."
@@ -493,6 +503,18 @@
       "checked": "2026-12-14",
       "verificationStatus": "researched",
       "limitations": "Zeigt Gewässer und heutige Wege, keine historischen Aktivitäten oder Treffpunkte.",
+      "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a553-loessel",
+      "title": "Vorläufige Familienerinnerung zur Betriebszeit Otto Witthans’, 14. Dezember 2026",
+      "publisher": "Kirsten Loessel",
+      "url": "",
+      "locator": "Übermittelter Facebook-Kommentar mit Maiks Schätzung",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Maiks Schätzung wurde von Kirsten Loessel übermittelt. Der Beginn um 1972 und eine durchgehende Betreiberzeit bis zur Schließung 2000 sind noch zu überprüfen.",
       "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
     }
   ]
