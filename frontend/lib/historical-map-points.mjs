@@ -8,6 +8,7 @@ import researchPoints from './historical-map-auftrag49-3.json' with {type:'json'
 import newPoints from './historical-map-auftrag50.json' with {type:'json'};
 
 import stationPoints from './historical-map-bahnhof.json' with {type:'json'};
+import wiesnerringPoint from './historical-map-auftrag55-1.json' with {type:'json'};
 
 const revisedStationIds = new Set(stationPoints.map(point => point.id));
 
@@ -21,6 +22,7 @@ export const historicalLocationPoints = [
   ...followupPoints.filter(point => !revisedStationIds.has(point.id)),
   ...newPoints,
   ...stationPoints,
+  ...wiesnerringPoint,
 ];
 const byPlace = new Map();
 for (const point of historicalLocationPoints) {

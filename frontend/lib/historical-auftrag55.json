@@ -7,12 +7,12 @@
       "aliases": [
         "Gaststätte Wiesnerring Bergedorf"
       ],
-      "address": "Wiesnerring, Bergedorf-West; historische Hausnummer offen",
+      "address": "Wiesnerring 3, 21035 Hamburg (nach Kirsten Loessel), Bergedorf-West",
       "district": "Bergedorf",
       "kind": "Gaststätte",
       "recordType": "physical_site",
       "evidenceLevel": "eyewitness",
-      "geolocationStatus": "area_only",
+      "geolocationStatus": "address_documented",
       "mapStreet": "Wiesnerring",
       "coordinates": null,
       "phases": [
@@ -45,20 +45,31 @@
         },
         {
           "name": "Historische Bildhinweise und heutiger Markt",
-          "period": "Historische Hausnummer und Zeit der Nachnutzung offen",
-          "statement": "Eine historische Montage ist mit „Gaststätte Wiesnerring Bergedorf“ beschriftet und zeigt eine Außenansicht sowie drei Innenansichten. Eine separate Aufnahme zeigt den Eingang mit Gaststättenschild. Die dritte Abbildung zeigt das Wohngebiet. Eine historische Hausnummer ist auf den Gaststättenbildern nicht zu erkennen. Der Beitrag vermutet einen Frischemarkt in der ehemaligen Gaststätte. Mark Petersen erinnert einen EDEKA rechts neben der Gaststätte zu einem späteren Zeitpunkt. EDEKA führt den heutigen Markt am Wiesnerring 5, 21035 Hamburg; auch ein Branchenverzeichnis nennt dort einen Frischemarkt. Ob damit dasselbe Gebäude, ein Nachbargebäude oder eine spätere bauliche Veränderung gemeint ist, bleibt offen.",
+          "period": "Historische Anschrift und heutiger Adressbezug",
+          "statement": "Eine historische Montage ist mit „Gaststätte Wiesnerring Bergedorf“ beschriftet und zeigt eine Außenansicht sowie drei Innenansichten. Eine separate Aufnahme zeigt den Eingang mit Gaststättenschild. Die dritte Abbildung zeigt das Wohngebiet. Auf den Gaststättenbildern ist keine Hausnummer lesbar. Kirsten Loessel erinnert sich an Wiesnerring 3 und einen kleinen EDEKA unmittelbar neben der Gaststätte. Das stützt Mark Petersens Erinnerung an einen später rechts benachbarten EDEKA. Der heutige EDEKA Halmschlag wird am Wiesnerring 5 geführt; auch ein Branchenverzeichnis nennt dort einen Frischemarkt. Die Hamburger Adressdaten führen die Nummern 3 und 5 als getrennte Adresspunkte auf demselben Flurstück. Der ursprüngliche Facebook-Beitrag vermutet einen Frischemarkt in der ehemaligen Gaststätte. Die genaue Zuordnung der historischen Räume, ihres Eingangs und ihrer späteren Nutzung bleibt offen.",
           "sources": [
             "a55-bildbeitrag",
             "a55-mark",
             "a55-edeka",
             "a55-frischemarkt",
-            "a55-dk5"
+            "a55-dk5",
+            "a551-loessel",
+            "a551-lgv"
           ],
           "status": "teilweise_belegt"
+        },
+        {
+          "name": "Schließung und gemeinsamer Abschied",
+          "period": "2000 und 1. Januar 2001 laut Kirsten Loessel",
+          "statement": "Nach Kirsten Loessels Erinnerung schloss die Gaststätte im Jahr 2000. Am 1. Januar 2001 traf man sich noch einmal zum gemeinsamen Restetrinken und zum Ausräumen der Gaststätte. Dieses Abschiedstreffen bildet den Abschluss der überlieferten Betriebsgeschichte. Der letzte reguläre Öffnungstag ist unbekannt.",
+          "sources": [
+            "a551-loessel"
+          ],
+          "status": "erinnerung"
         }
       ],
       "socialFunction": "",
-      "transition": "Eröffnungs- und Schließungsjahr sowie die vollständige Betreiberfolge sind offen.",
+      "transition": "Das erinnerte Schließungsjahr ist 2000. Eröffnungsjahr, letzter regulärer Öffnungstag und vollständige Betreiberfolge bleiben offen.",
       "currentUse": "Die heutige Nutzung der früheren Gaststättenräume ist nicht eindeutig belegt.",
       "images": [],
       "sources": [
@@ -68,13 +79,17 @@
         "a55-mark",
         "a55-edeka",
         "a55-frischemarkt",
-        "a55-dk5"
+        "a55-dk5",
+        "a551-loessel",
+        "a551-lgv"
       ],
       "openQuestions": [
-        "Welche historische Hausnummer, welcher Eingang und welche Räume gehörten zur Gaststätte?",
-        "Wie lagen Gaststätte und Lebensmittelmarkt zueinander, und wie wurden die früheren Räume später genutzt?",
-        "Wann öffnete und schloss die Gaststätte, und wer führte sie vor oder nach Otto Witthans?",
-        "Wer fotografierte die übermittelten Motive, und welche Nutzungsrechte sind belegbar?"
+        "Wo lagen der damalige Eingang und die Gasträume am Wiesnerring 3?",
+        "Wie lagen Gaststätte und Lebensmittelmarkt innerhalb des Grundstücks zueinander, und wie wurden die früheren Räume später genutzt?",
+        "Wann wurde die Gaststätte eröffnet, bis wann betrieb Otto Witthans sie, übernahm sein Sohn Mike den Betrieb und wer führte die Gaststätte zuletzt?",
+        "Wann war der letzte reguläre Öffnungstag?",
+        "Wer fotografierte die bereits übermittelten Motive, und welche Nutzungsrechte sind belegbar?",
+        "Kirsten Loessel nennt weitere historische Fotos im eigenen oder gemeinsamen Bestand. Übermittlung, Urheberschaft und Veröffentlichungserlaubnis stehen aus."
       ],
       "related": [],
       "checked": "2026-12-14",
@@ -165,6 +180,30 @@
       "verificationStatus": "researched",
       "limitations": "Gebäudeumrisse allein bestimmen weder den Gaststätteneingang noch die Nutzung einzelner Räume.",
       "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a551-loessel",
+      "title": "Erinnerungen an Anschrift, Nachbarladen und Betriebsende, 14. Dezember 2026",
+      "publisher": "Kirsten Loessel",
+      "url": "",
+      "locator": "Übermittelter Facebook-Kommentar auf die Rückfrage des Plattformbetreibers",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Die historische Nutzung der Hausnummer, das Betriebsende und das Abschiedstreffen sind hierdurch zeitzeugenschaftlich überliefert. Der letzte reguläre Öffnungstag bleibt offen.",
+      "imageRights": "Weitere Fotos wurden genannt. Übermittlung, Urheberschaft und Freigabe stehen aus."
+    },
+    {
+      "id": "a551-lgv",
+      "title": "Amtlicher Adresspunkt Wiesnerring 3, 21035 Hamburg",
+      "publisher": "Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation und Vermessung",
+      "url": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2500%3B3",
+      "locator": "Zentraler AdressService Hamburg, Hauskoordinaten",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Bestätigt die heutige amtliche Adresse. Die historische Lage des Eingangs und der Gasträume bleibt offen.",
+      "imageRights": "Adressdaten: Datenlizenz Deutschland – Namensnennung 2.0."
     }
   ]
 }
