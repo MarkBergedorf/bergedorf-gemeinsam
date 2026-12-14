@@ -1,0 +1,11 @@
+[
+  {
+    "id": "gaststaette-wiesnerring",
+    "lat": 53.48272120824459,
+    "lon": 10.19919408415731,
+    "precision": "address",
+    "referenceAddress": "Wiesnerring 3, 21035 Hamburg",
+    "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BW2500%3B3",
+    "basis": "Kirsten Loessel nennt Wiesnerring 3 als historische Gaststättenanschrift. Die Markierung zeigt den heutigen amtlichen Adresspunkt zur Orientierung. Der historische Eingang und die Gasträume sind nicht punktgenau belegt."
+  }
+]
