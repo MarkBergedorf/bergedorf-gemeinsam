@@ -36,8 +36,8 @@
     "openQuestion": "Originalfundstelle und Fotograf ermitteln. Die Aufschrift belegt keine Rechtekette."
   },
   "B004": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -45,11 +45,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B005": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -57,31 +57,31 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B006": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B007": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B008": {
     "checked": "2026-12-13",
@@ -168,8 +168,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B014": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -177,7 +177,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B015": {
     "checked": "2026-12-13",
@@ -240,40 +240,40 @@
     "openQuestion": "Kartenrückseite, Verlag, Urheber und nachweisbare Erstveröffentlichung prüfen. Motiv und handschriftlicher Gruß genügen für die Schutzfristprüfung nicht."
   },
   "B020": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute. Der Zusatz „m“ am Anfang des bestätigten Blocks ist nicht aufgelöst.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B021": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B022": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B023": {
     "checked": "2026-12-13",
@@ -288,8 +288,8 @@
     "openQuestion": "Originalpublikation, Werbegrafik und gegebenenfalls Bildrechte ermitteln."
   },
   "B024": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -297,11 +297,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B025": {
-    "checked": "2026-12-13",
-    "originNote": "Historische Ladenfronten mit Beschriftung „Café Hersberg“. Im Bild steht die Adresse der Facebook-Sammlungsseite „Bergedorfer Fotos von damals bis heute“.",
+    "checked": "2026-12-17",
+    "originNote": "Geschenk aus dem Kreis der Bergedorf-Fans laut Hartmann vom 14. Dezember 2026.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -309,7 +309,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Urheber und Nutzungsrechte sind unklar. Eine schriftliche Rechteübertragung ist nicht mehr vorhanden. Der Schenkungsvermerk belegt die Herkunft des Exemplars."
   },
   "B027": {
     "checked": "2026-12-13",
@@ -374,20 +374,20 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B031": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B032": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -395,11 +395,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B033": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -407,7 +407,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B034": {
     "checked": "2026-12-13",
@@ -423,7 +423,7 @@
   },
   "B035": {
     "checked": "2026-12-13",
-    "originNote": "Zweiteiliger Vergleich mit Hartmann-Sammlungskennzeichnung.",
+    "originNote": "Zweiteiliger Vergleich mit Hartmann-Sammlungskennzeichnung. Zweiteiliger Vergleich mit Hartmann-Sammlungskennzeichnung. Zuordnungshinweis vom 13. Dezember 2026: Nur unteres Teilbild B035b auf dem Zettel; oberes Teilbild ohne Einzelangabe",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -431,7 +431,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Urheber und Datierung beider Teilaufnahmen getrennt klären."
+    "openQuestion": "Urheber und Datierung beider Teilaufnahmen getrennt klären. Urheber und Datierung beider Teilaufnahmen getrennt klären. B035b: Fotograf und Berechtigung bestimmen. B035a: Herkunft und Rechte eigenständig prüfen. Keine Freigabe auf das Gesamtmotiv übertragen."
   },
   "B036": {
     "checked": "2026-12-13",
@@ -614,8 +614,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B052": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -623,7 +623,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B053": {
     "checked": "2026-12-13",
@@ -638,8 +638,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B054": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -647,11 +647,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B055": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -659,7 +659,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B056": {
     "checked": "2026-12-13",
@@ -674,8 +674,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B057": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage; zusätzlicher kurzer Strich neben 57",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -683,7 +683,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen. Der kleine Strich neben 57 ist nicht gedeutet."
   },
   "B058": {
     "checked": "2026-12-13",
@@ -722,8 +722,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B061": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -731,11 +731,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B062": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Lesung „62“ plausibel, erste Ziffer überschrieben",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -743,7 +743,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Vermutete Lesung „62“, erste Ziffer überschrieben. Bildnummer, Einzelurheber und Nutzungsberechtigung bleiben zu klären."
   },
   "B063": {
     "checked": "2026-12-13",
@@ -758,8 +758,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B064": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -767,7 +767,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B065": {
     "checked": "2026-12-13",
@@ -782,8 +782,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B066": {
-    "checked": "2026-12-13",
-    "originNote": "Historische Bildsammlung Ronald Hartmann. Nutzung als Sammlungsmaterial mit freundlicher Genehmigung vom 11. November 2026. Ursprüngliche Zeitung, Verfasser und Fotograf bislang nicht ermittelt.",
+    "checked": "2026-12-17",
+    "originNote": "Historische Bildsammlung Ronald Hartmann. Nutzung als Sammlungsmaterial mit freundlicher Genehmigung vom 11. November 2026. Ursprüngliche Zeitung, Verfasser und Fotograf bislang nicht ermittelt. Historische Bildsammlung Ronald Hartmann. Nutzung als Sammlungsmaterial mit freundlicher Genehmigung vom 11. November 2026. Ursprüngliche Zeitung, Verfasser und Fotograf bislang nicht ermittelt. Zuordnungshinweis vom 13. Dezember 2026: „66“ auf dem Zettel; B066 fehlt im tatsächlich versandten Bildbogen. Der vorhandene Datensatz beschreibt einen Zeitungsausschnitt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -791,11 +791,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Handschriftlicher Datumsvermerk: 18. Dezember 1988. Ausgabe, Verlag und Rechte an Text und Bildern sind offen."
+    "openQuestion": "Handschriftlicher Datumsvermerk: 18. Dezember 1988. Die Nummer 66 steht auf der Liste, B066 fehlt im versandten Bildbogen. Zeitungsausgabe, Verlag, Verfasser, Fotograf und Rechte an Text, Foto sowie gegebenenfalls Layout sind offen."
   },
   "B067": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -803,7 +803,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B068": {
     "checked": "2026-12-13",
@@ -902,8 +902,8 @@
     "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
   },
   "B076": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Historische Ansichtskarte aus der Sammlung Ronald Hartmann. Handschriftlich „aus AK“, bestätigt am 14. Dezember 2026.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -911,11 +911,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Originalkarte mit Rückseite, Erstveröffentlichung, Fotograf und Verlag oder ein belastbarer Nachweis des Schutzfristablaufs fehlen."
   },
   "B077": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Historische Ansichtskarte aus der Sammlung Ronald Hartmann. Handschriftlich „aus AK“, bestätigt am 14. Dezember 2026.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -923,7 +923,7 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Originalkarte mit Rückseite, Erstveröffentlichung, Fotograf und Verlag oder ein belastbarer Nachweis des Schutzfristablaufs fehlen."
   },
   "B078": {
     "checked": "2026-12-13",
@@ -986,8 +986,8 @@
     "openQuestion": "Fundstelle, Ausgabe und Datierung der Anzeige ermitteln. Der genannte Gastwirt ist kein Urhebernachweis."
   },
   "B083": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Zuordnungshinweis vom 13. Dezember 2026: Familienaufnahme laut Sammelaussage: Ronald Hartmann oder ein Elternteil; Einzelurheber nicht benannt.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -995,11 +995,11 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Familienaufnahme laut Sammelauskunft. Der einzelne Fotograf und bei Elternaufnahmen die Rechtsnachfolge oder eine anderweitige Nutzungsberechtigung sind zu belegen."
   },
   "B084": {
-    "checked": "2026-12-13",
-    "originNote": "Im Bild ist die Facebook-Sammlungsseite „Bergedorfer Fotos von damals bis heute“ angegeben.",
+    "checked": "2026-12-17",
+    "originNote": "Geschenk aus dem Kreis der Bergedorf-Fans laut Hartmann vom 14. Dezember 2026.",
     "originalPublicationUrl": null,
     "creator": null,
     "rightsHolder": null,
@@ -1007,19 +1007,19 @@
     "individualStatus": "additional_clearance_required",
     "individualPermissionEvidence": null,
     "pendingRequest": null,
-    "openQuestion": "Originalquelle der dargestellten Aufnahme und Urheber ermitteln."
+    "openQuestion": "Urheber und Nutzungsrechte sind unklar. Eine schriftliche Rechteübertragung ist nicht mehr vorhanden. Der Schenkungsvermerk belegt die Herkunft des Exemplars."
   },
   "B085": {
-    "checked": "2026-12-13",
-    "originNote": null,
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute.",
     "originalPublicationUrl": null,
-    "creator": null,
-    "rightsHolder": null,
-    "rightsBasis": "collection_permission",
-    "individualStatus": "additional_clearance_required",
-    "individualPermissionEvidence": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
     "pendingRequest": null,
-    "openQuestion": "Originalfundstelle, Urheberschaft und Datierung anhand des Ausgangsbilds oder eines datierten Nachweises klären."
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen."
   },
   "B086": {
     "checked": "2026-12-13",
@@ -1046,5 +1046,32 @@
     "openQuestion": "Panorama, Aufnahmedatum und vollständige Anbieterattribution sind offen. Google erlaubt keine separat gespeicherten Street-View-Screenshots. Für eine Verlinkung oder Einbettung ist das Originalpanorama zu identifizieren.",
     "provider": "Google Street View",
     "providerTerms": "https://about.google/brand-resource-center/products-and-services/geo-guidelines/"
+  },
+  "B035a": {
+    "checked": "2026-12-13",
+    "originNote": "Oberes Teilbild des historischen Gebäudevergleichs. Die handschriftliche Nennung von B035b betrifft das untere Teilbild.",
+    "originalPublicationUrl": null,
+    "creator": null,
+    "rightsHolder": null,
+    "rightsBasis": "collection_permission",
+    "individualStatus": "additional_clearance_required",
+    "individualPermissionEvidence": null,
+    "pendingRequest": null,
+    "openQuestion": "Ursprünglicher Fotograf, Vorlage und Nutzungsberechtigung des oberen Teilbilds offen."
+  },
+  "B035b": {
+    "checked": "2026-12-17",
+    "originNote": "Fotografie von Ronald Hartmann · Sammlung Bergedorfer Fotos – von damals bis heute. Ausschließlich unteres Vergleichsbild, als eigener Ausschnitt veröffentlicht.",
+    "originalPublicationUrl": null,
+    "creator": "Ronald Hartmann",
+    "rightsHolder": "Ronald Hartmann",
+    "rightsBasis": "rightsholder_permission",
+    "individualStatus": "rightsholder_permission",
+    "individualPermissionEvidence": "Eigene Aufnahme laut Zuordnung vom 14. Dezember 2026. Einfaches Nutzungsrecht für die nicht kommerzielle Website Bergedorf gemeinsam einschließlich Vorschau, erteilt am 11. November 2026.",
+    "pendingRequest": null,
+    "openQuestion": "Datierung und ursprüngliche Einzelveröffentlichung noch offen.",
+    "publicFile": "/bergedorf-gemeinsam/assets/historical/b035b-spaetere-bebauung-standort-zur-sonne.jpg",
+    "thumbnail": "/bergedorf-gemeinsam/assets/historical/b035b-spaetere-bebauung-standort-zur-sonne-vorschau.jpg",
+    "alt": "Spätere Bebauung am Standort des Gasthofs Zur Sonne."
   }
 }
