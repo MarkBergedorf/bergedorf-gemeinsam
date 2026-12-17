@@ -1279,6 +1279,104 @@
     "kogge": {
       "phases": [
         {
+          "name": "Bau und Einrichtung im Serrahn-Hafen",
+          "period": "1967–1968",
+          "statement": "Die Bergedorf-Chronik nennt den Bau 1967 auf einer Harburger Werft für den Gastronomen Helmar Prelle und den Liegeplatz im Serrahn-Hafen ab 1968. Dort wurden Masten angebracht und der Rumpf mit Beton stabilisiert. Die Freiwillige Feuerwehr Boberg berichtet vom Einsatz beim Brand des Gaststättenschiffs am 22. Dezember 1968.",
+          "sources": [
+            "a62-chronik1968",
+            "a62-brand1968"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Helmar Prelle und seine Familie an Bord",
+          "period": "Laut Jürgen Pelch ungefähr bis 1972",
+          "statement": "Jürgen Pelch erinnert Prelle als Initiator des Baus und Betreiber. Nach seiner Erinnerung lebte Prelle mit seiner Familie an Bord und führte die Kogge etwa bis 1972. Die Werft wird in der Ortschronik als Erbauer genannt. Beginn und Ende des Betriebs, tatsächlicher Übergabetermin, unmittelbarer Nachfolger und genaue Lage der Wohnräume sind offen.",
+          "sources": [
+            "a62-pelch",
+            "a62-chronik1968"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Kajüte und Diskothek in Lüders Erinnerung",
+          "period": "1974 bis etwa 1976 oder 1977",
+          "statement": "Joachim Lüder erinnert sich, dass er nach Gert Knesel und unter Manne Proske zunächst auf der Kajüte arbeitete und danach nach unten in die Diskothek wechselte. Er schildert diese Zeit sehr positiv. Für die Mitte der 1970er-Jahre ist damit eine Diskothek als persönliche Erinnerung überliefert. Die Aussage gibt einen Hinweis auf die Raumgliederung. Lüders konkrete Tätigkeit, Knesels und Proskes Funktionen, die Einrichtung der Diskothek und die genaue Lage von Bar, Tanzfläche und Wohnräumen sind offen.",
+          "sources": [
+            "a62-lueder"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Erinnerte Pächter nach Lüders Tätigkeit",
+          "period": "Nach etwa 1976 oder 1977, genaue Daten offen",
+          "statement": "Lüder nennt nach seiner eigenen Tätigkeit Michael Glave als Pächter für eine vergleichsweise kurze Zeit. Danach nennt er Mile. Der Abstand zu Lüders Ausscheiden und die genauen Übernahmedaten bleiben offen. Ob Mile mit dem später von Andreas Ruks genannten Miro identisch war, ist ungeklärt.",
+          "sources": [
+            "a62-lueder",
+            "a62-ruks"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Helmar Prelles späteres Diskothekenschiff Marieville",
+          "period": "1981",
+          "statement": "Die Hamburger Morgenpost verortet Prelles gewaltsamen Tod 1981 auf der Marieville im Isebekkanal an der Hoheluftbrücke. Dieser spätere Abschnitt seiner Biografie betrifft ein anderes Schiff und einen anderen Liegeplatz als die Bergedorfer Kogge.",
+          "sources": [
+            "a62-mopo"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Miro, Tetsche und die Musik",
+          "period": "Etwa 1983–1985 und bis in die frühen 1990er-Jahre laut Andreas Ruks",
+          "statement": "Ruks erinnert Miro ungefähr von 1983 bis 1985 und DJs am Wochenende. Danach nennt er Tetsche bis in die frühen 1990er-Jahre. Heinz Gauger erinnert Peter als vielseitige helfende Hand Tetsches schon ungefähr Anfang der 1980er-Jahre. Der persönliche Bezug und die erinnerte Betreiberfolge belegen unterschiedliche Sachverhalte. Der Beginn von Tetsches Betriebsführung und die zeitliche Überschneidung bleiben offen. Ruks erinnert außerdem, dass Bernd, zuvor DJ im Miami Beach, später auf der Kogge auflegte. Bernds Nachname und die Tätigkeitszeiten bleiben offen.",
+          "sources": [
+            "a62-ruks",
+            "a62-gauger",
+            "a62-lueder"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "„Koggen Peter“",
+          "period": "Erinnerungszeitraum offen",
+          "statement": "Joachim Lüder erinnert seinen engen Freund Peter Gwiasta als jemanden, der auf der Kogge oft Musik auflegte und dafür Getränke bekam. Heinz Gauger verwendet die Namensform Peter Gweaster und erinnert auch Anstricharbeiten. Gwiasta ist die vorläufige Schreibweise nach Lüder. Namensschreibweise, Zeitraum und formelle Stellung sind ungeklärt.",
+          "sources": [
+            "a62-lueder",
+            "a62-gauger"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Gastronomische Erinnerung: „Rostiger Nagel“",
+          "period": "Zeitpunkt offen",
+          "statement": "Mathias Zaum erinnert den Rostigen Nagel als für die Kogge typisches Getränk aus Würfelzucker, Tabasco und weißem Rum in einem 2-cl-Glas. Herkunft des Namens, Angebotszeit, Getränkekarte und Betreiberphase bleiben offen.",
+          "sources": [
+            "a62-zaum"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Brand und erinnerte Nutzung als Fischrestaurant",
+          "period": "1994 und eine bislang undatierte Betriebsphase",
+          "statement": "Die taz berichtete am 21. Oktober 1994 über einen Brand am Bergedorfer Disco-Schiff und den damaligen Verdacht auf Brandstiftung. Andreas Ruks erinnert sich außerdem an ein späteres Fischrestaurant, das er als wenig erfolgreich einschätzte. Eigenname, Betreiber, Laufzeit und zeitliche Stellung dieser Nutzung zum Brand sind offen.",
+          "sources": [
+            "a62-brand1994",
+            "a62-ruks"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Wassereinbruch und Abwrackung",
+          "period": "Februar 2004 und danach",
+          "statement": "Der Einsatzbericht datiert den Wassereinbruch auf den 1. Februar 2004 um 13:32 Uhr. Laut Bergedorf-Chronik war das Schiff zuvor monatelang leer und wurde nach dem Vollaufen vor Ort abgewrackt. Der Feuerwehrbericht nennt die Abwrackung wenige Monate später. Das genaue Datum ist offen.",
+          "sources": [
+            "feuerwehr2004",
+            "a62-chronik2004"
+          ],
+          "status": "dokumentiert"
+        },
+        {
           "name": "Historische Listenanschrift und Feuerwehreinsatz",
           "period": "Historische Liste und 1. Februar 2004",
           "statement": "B002 führt Kogge unter Serrahnstraße 9. Der Feuerwehreinsatzbericht nennt Serrahnstraße 2 für den Wassereinbruch am 1. Februar 2004 um 13:32 Uhr. Die Angaben bezeichnen unterschiedliche Quellenbezüge; die Listenanschrift legt keinen Liegeplatz fest. Frühere Recherchen beschreiben das Restaurantschiff als Nachbau einer Hansekogge und berichten von späterer Abwrackung. Der im Novemberbericht erinnerte Untergang 2002 bleibt neben dem dokumentierten Einsatz 2004 als widersprüchlicher Hinweis bestehen. Das Namens- und Betreiberverhältnis zu Hiev-In ist ungeklärt.",
@@ -1293,9 +1391,35 @@
       "sources": [
         "a48-b002",
         "feuerwehr2004",
-        "a48-abschnitt-28"
+        "a48-abschnitt-28",
+        "a62-chronik1968",
+        "a62-brand1968",
+        "a62-pelch",
+        "a62-lueder",
+        "a62-ruks",
+        "a62-mopo",
+        "a62-gauger",
+        "a62-zaum",
+        "a62-brand1994",
+        "a62-chronik2004"
       ],
-      "editorialUpdate": "2026-12-06"
+      "editorialUpdate": "2026-12-17",
+      "socialFunction": "Die Kogge verband Schiffsgastronomie im Serrahn-Hafen mit Diskotheken- und Musikkultur. Erinnerungen von Gästen und Mitarbeitenden beschreiben persönliche Begegnungen, Musik von DJs und besondere Getränke. Bernds erinnerter Wechsel vom Miami Beach zur Kogge verweist auf Verbindungen innerhalb der Bergedorfer Ausgehkultur. Ein Wasserrettungseinsatz ist für 2004 dokumentiert.",
+      "openQuestions": [
+        "Wann eröffnete die Gaststätte, wann endete Prelles Betriebsführung, und wer folgte ihm unmittelbar?",
+        "Welche vollständigen Namen, Funktionen und Zeiten sind für Gert Knesel, Manne Proske, Michael Glave, Mile, Miro, Tetsche, Peter und DJ Bernd belegt?",
+        "Wie sind Mile und Miro sowie die unterschiedlichen Zeitangaben zu Tetsche einzuordnen?",
+        "Wie waren Kajüte, Diskothek, Bar, Tanzfläche, Musikausstattung und Wohnräume angeordnet, und wann wurde die Diskothek eingerichtet?",
+        "Wie hieß das Fischrestaurant, wer betrieb es und wann bestand es im Verhältnis zum Brand 1994?",
+        "Was belegen Anzeigen, Getränkekarten, Veranstaltungsprogramme, Eintrittskarten und Fotos zum Rostigen Nagel und zur Betriebsgeschichte?",
+        "Wie verhalten sich die Bezeichnung Hiev-In und die historischen Adressbezüge Serrahnstraße 9 und 2 zueinander, und wann wurde die Kogge abgewrackt?"
+      ],
+      "related": [
+        {
+          "id": "miami-beach",
+          "relation": "Andreas Ruks erinnert, dass DJ Bernd nach seiner Tätigkeit im Miami Beach später auf der Kogge auflegte."
+        }
+      ]
     },
     "time": {
       "phases": [
@@ -1876,6 +2000,28 @@
       "phases": [],
       "sources": [
         "a48-alt-tante-emma-nagel-1"
+      ]
+    },
+    "miami-beach": {
+      "phases": [
+        {
+          "name": "Musikalische Verbindung zur Kogge",
+          "period": "Zeitpunkte offen",
+          "statement": "Andreas Ruks erinnert Bernd als DJ aus dem Miami Beach, der später auch auf der Bergedorfer Kogge auflegte. Nachname und Tätigkeitsdaten bleiben offen.",
+          "sources": [
+            "a62-ruks"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a62-ruks"
+      ],
+      "related": [
+        {
+          "id": "kogge",
+          "relation": "Andreas Ruks verbindet DJ Bernd mit dem Miami Beach und der Bergedorfer Kogge."
+        }
       ]
     }
   },
@@ -3462,6 +3608,126 @@
       "type": "research-note",
       "verificationStatus": "source_identified",
       "imageRights": "Bildrechte aus diesem Quellenverweis nicht abgeleitet."
+    },
+    {
+      "id": "a62-chronik1968",
+      "publisher": "Bergedorf-Chronik",
+      "title": "Bergedorf in den 1960er Jahren, Eintrag 1968",
+      "url": "https://bergedorf-chronik.de/1960.html",
+      "locator": "Bergedorf in den 1960er Jahren, Eintrag 1968",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Nennt den Bau für Prelle, das Baujahr 1967, den Liegeplatz 1968, Masten und Beton. Keine durchgehende Betreiberfolge.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-brand1968",
+      "publisher": "Dorfanger Boberg e. V. / Freiwillige Feuerwehr Boberg",
+      "title": "Dorfzeitung 5/2015, PDF-Seite 28",
+      "url": "https://www.dorfanger-boberg-ev.de/assets/dorfzeitung_ffb_2015-5_web.pdf#page=28",
+      "locator": "Dorfzeitung 5/2015, PDF-Seite 28",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Der Rückblick dokumentiert den Einsatz am Brand des Gaststättenschiffs am 22. Dezember 1968.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-mopo",
+      "publisher": "Hamburger Morgenpost",
+      "title": "120 Seiten Verbrechen, Abschnitt Hoheluft",
+      "url": "https://www.mopo.de/hamburg/120-seiten-verbrechen-die-spektakulaersten-faelle-des-mopo-reporters/552160",
+      "locator": "120 Seiten Verbrechen, Abschnitt Hoheluft",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Verortet Prelles gewaltsamen Tod 1981 auf dem Diskothekenschiff Marieville im Isebekkanal an der Hoheluftbrücke.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-brand1994",
+      "publisher": "taz",
+      "title": "Brandstiftung, 21. Oktober 1994",
+      "url": "https://taz.de/Brandstiftung/!1537609/",
+      "locator": "Brandstiftung, 21. Oktober 1994",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Zeitgenössischer Bericht über den Brand des Disco-Schiffs in Bergedorf und damaligen Brandstiftungsverdacht.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-chronik2004",
+      "publisher": "Bergedorf-Chronik",
+      "title": "Bergedorf in den 2000er Jahren, Eintrag Februar 2004",
+      "url": "https://bergedorf-chronik.de/2000.html",
+      "locator": "Bergedorf in den 2000er Jahren, Eintrag Februar 2004",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Nennt Vollaufen im Februar 2004 und anschließende Abwrackung vor Ort. Kein exakter Abwracktermin.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-pelch",
+      "publisher": "Jürgen Pelch",
+      "title": "Erinnerungen an Helmar Prelle und seine Familie",
+      "url": "",
+      "locator": "Erinnerungen an Helmar Prelle und seine Familie",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerungen zur Führung der Gaststätte, zur Familie an Bord und zum ungefähren Ende um 1972.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-ruks",
+      "publisher": "Andreas Ruks",
+      "title": "Erinnerungen an Miro, Tetsche und DJ Bernd",
+      "url": "",
+      "locator": "Erinnerungen an Miro, Tetsche und DJ Bernd",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Angaben zur Reihenfolge, Zeit, Musik und späteren Nutzung. Die wirtschaftliche Bewertung des Fischrestaurants ist subjektiv.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-zaum",
+      "publisher": "Mathias Zaum",
+      "title": "Erinnerung an den Rostigen Nagel",
+      "url": "",
+      "locator": "Erinnerung an den Rostigen Nagel",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Zeitraum, Namensherkunft und Betreiberphase sind offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-gauger",
+      "publisher": "Heinz Gauger",
+      "title": "Erinnerungen an „Koggen Peter“",
+      "url": "",
+      "locator": "Erinnerungen an „Koggen Peter“",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung an eine helfende Rolle im Umfeld Tetsches. Namensform und Zeit bleiben zu prüfen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a62-lueder",
+      "publisher": "Joachim Lüder",
+      "title": "Erinnerungen an Kajüte, Diskothek und Pachtfolge, 16. Dezember 2026",
+      "url": "",
+      "locator": "Erinnerungen an Kajüte, Diskothek und Pachtfolge, 16. Dezember 2026",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerungen. Der genaue Übergang der Pacht sowie die betrieblichen Funktionen und Namensformen bleiben offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
     }
   ]
 }
