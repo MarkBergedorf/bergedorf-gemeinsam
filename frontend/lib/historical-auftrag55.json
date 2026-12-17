@@ -17,21 +17,42 @@
       "coordinates": null,
       "phases": [
         {
+          "name": "Gustav Wurst und seine Familie",
+          "period": "1961–1966",
+          "statement": "Andreas Tilgner erinnert, dass sein Großonkel Gustav Wurst die Gaststätte von 1961 bis 1963 selbst führte, sie anschließend bis 1966 verpachtete und sie 1966 verkauft wurde. Tilgners Vater half bei seinem Onkel aus und lernte in der Gaststätte seine spätere Frau kennen. Birgit Szamettat erinnert sich an einen Wirt namens Herr Wurst und daran, dass ihr Vater dort arbeitete. Die beiden Erinnerungen ergänzen einander. Früherer Betrieb, Pächter, Käufer und die Übergänge zu Itze Ebermann bleiben offen.",
+          "sources": [
+            "a61-tilgner",
+            "a61-szamettat"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Familie Ebermann und Wiesnerring",
+          "period": "1961 laut Andreas Rudolph",
+          "statement": "Andreas Rudolph erinnert den Zuzug der Familie Ebermann von Hein & Dietrich zum Wiesnerring im Jahr 1961. Eine Stolpersteinbiografie dokumentiert für eine andere Familie das Wohnen auf dem Gelände der Bergedorfer Glasfabrik schon ab 1901. Die Wohnverhältnisse und der genaue Bezug der Familie Ebermann zur Fabrik bleiben offen. Wann Itze Ebermann die Gaststätte übernahm, ist ungeklärt.",
+          "sources": [
+            "a61-rudolph",
+            "a61-stolpersteine"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Itze Ebermann und Otto Witthans",
+          "period": "27. September 1974 laut Familienauskunft",
+          "statement": "Nach präzisierter Familienauskunft von Kirsten Loessel übernahm Otto Witthans die Gaststätte am 27. September 1974 von Itze Ebermann, dem Großonkel von Maik. Otto habe sie rund 26 Jahre geführt. Loessel half gelegentlich aus und zog nach eigener Aussage 1996 endgültig aus Eimsbüttel in das Gebiet. Sie erinnert Stammgäste und Fußballspieler des SCN. Maik übernahm die Gaststätte seines Vaters nicht. Kirsten Loessel und Maik führten stattdessen rund 33 Jahre das Klubheim am Sportplatz Katendeich. Loessel zufolge beendete der Verein das Vertragsverhältnis. Der genaue Verlauf der letzten Betriebsjahre bleibt wegen abweichender Erinnerungen offen.",
+          "sources": [
+            "a61-loessel",
+            "a552-loessel"
+          ],
+          "status": "erinnerung"
+        },
+        {
           "name": "Otto Witthans und die Stammkundschaft",
           "period": "1980er-Jahre laut Heinz Gauger",
           "statement": "Heinz Gauger erinnert Otto Witthans als Wirt der Gaststätte am Wiesnerring und berichtet, dass der Betrieb überwiegend von seiner Stammkundschaft lebte. Gauger war mit Maik, dem Sohn des Wirts, befreundet. Kirsten Loessel nennt die Schreibweise Maik und berichtet, dass er die Gaststätte seines Vaters nicht übernahm.",
           "sources": [
             "a55-gauger",
             "a552-loessel"
-          ],
-          "status": "erinnerung"
-        },
-        {
-          "name": "Vermutete Betriebszeit unter Otto Witthans",
-          "period": "Ungefähr 1972 bis 2000 laut vorläufiger Familienerinnerung",
-          "statement": "Kirsten Loessel berichtete am 14. Dezember 2026, dass Maik die Betriebszeit seines Vaters Otto Witthans auf ungefähr 1972 bis zur Schließung im Jahr 2000 schätzt. Das entspräche rund 28 Jahren. Der Beginn 1972 und eine durchgehende Bewirtschaftung bis zur Schließung sind vorläufige Familienerinnerungen. Maik möchte die Jahresangaben noch bei seiner Mutter überprüfen. Das ursprüngliche Eröffnungsjahr der Gaststätte und mögliche frühere Betreiber sind ungeklärt.",
-          "sources": [
-            "a553-loessel"
           ],
           "status": "erinnerung"
         },
@@ -45,6 +66,19 @@
           "status": "erinnerung"
         },
         {
+          "name": "Frühschoppen und Fußballvereinsfeiern",
+          "period": "Zeitliche Einordnung offen",
+          "statement": "Marina Ebermann erinnert sich, dass ihr Vater sonntags häufig zum Frühschoppen kam. Werner Brau, genannt Charly, erinnert gesellige Fußballvereinsfeiern und das Trinken aus Bierstiefeln. Er bezeichnet seinen damaligen Verein als FCN. Die Vereinschronik nennt den 1. FC Nettelnburg als ursprünglichen Namen und die Fusion mit TuS Neu-Allermöhe zum SVNA ab 1. Januar 1996. Die Satzung nennt den Sport-Club Nettelnburg von 1930 e. V. als Vorgänger. Die Zuordnung der einzelnen erinnerten Gaststättenbesuche zu konkreten Vereinsphasen bleibt offen.",
+          "sources": [
+            "a61-marina",
+            "a61-brau",
+            "a61-loessel",
+            "a61-svna",
+            "a61-satzung"
+          ],
+          "status": "erinnerung"
+        },
+        {
           "name": "Erinnerungen an das Wohngebiet",
           "period": "Rückblick im Dezember 2026",
           "statement": "Eckard Schamidatus erinnert den Wiesnerring als alte Heimat. Carsten Kröger erinnert sich positiv an seine Zeit im Quartier. Beide Aussagen beziehen sich auf das Wohngebiet.",
@@ -54,9 +88,21 @@
           "status": "erinnerung"
         },
         {
+          "name": "Alltag, Entstehung der Siedlung und Sturmerinnerung",
+          "period": "Siedlungsbau um 1961, Erinnerungszeitraum offen",
+          "statement": "Birgit Szamettat erinnert sich an 47 Jahre im Wiesnerring. Bei späteren Besuchen empfand sie ihre frühere Heimat als weniger schön. Werner Zielichowski war nach seiner Erinnerung fünf Jahre alt, als Baugruben für die Wohnblöcke ausgehoben wurden. Die Hamburger Bergedorf-Tabelle datiert die Siedlung Wiesnerring auf 1961. Die Bezirksversammlung nennt die 1950er und 1960er Jahre als Entstehungszeit des Quartiers. Zielichowski erinnert außerdem Erdnüsse aus einem Automaten für einen Groschen, also zehn Pfennig, sowie durch einen Orkan abgedeckte Dächer. Standort, Zugehörigkeit, Bauart und Nutzungszeit des Automaten, der Erstbezug der betreffenden Häuser und das konkrete Sturmereignis sind offen.",
+          "sources": [
+            "a61-szamettat",
+            "a61-zielichowski",
+            "a61-bautabelle",
+            "a61-wohnbau"
+          ],
+          "status": "erinnerung"
+        },
+        {
           "name": "Historische Bildhinweise und heutiger Markt",
           "period": "Historische Anschrift und heutiger Adressbezug",
-          "statement": "Eine historische Montage ist mit „Gaststätte Wiesnerring Bergedorf“ beschriftet und zeigt eine Außenansicht sowie drei Innenansichten. Eine separate Aufnahme zeigt den Eingang mit Gaststättenschild. Die dritte Abbildung zeigt das Wohngebiet. Auf den Gaststättenbildern ist keine Hausnummer lesbar. Kirsten Loessel erinnert sich an Wiesnerring 3 und einen kleinen EDEKA unmittelbar neben der Gaststätte. Das stützt Mark Petersens Erinnerung an einen später rechts benachbarten EDEKA. Der heutige EDEKA Halmschlag wird am Wiesnerring 5 geführt; auch ein Branchenverzeichnis nennt dort einen Frischemarkt. Die Hamburger Adressdaten führen die Nummern 3 und 5 als getrennte Adresspunkte auf demselben Flurstück. Der ursprüngliche Facebook-Beitrag vermutet einen Frischemarkt in der ehemaligen Gaststätte. Die genaue Zuordnung der historischen Räume, ihres Eingangs und ihrer späteren Nutzung bleibt offen.",
+          "statement": "Eine historische Montage ist mit „Gaststätte Wiesnerring Bergedorf“ beschriftet und zeigt eine Außenansicht sowie drei Innenansichten. Eine separate Aufnahme zeigt den Eingang mit Gaststättenschild. Die dritte Abbildung zeigt das Wohngebiet. Auf den Gaststättenbildern ist keine Hausnummer lesbar. Kirsten Loessel erinnert sich an Wiesnerring 3 und einen kleinen EDEKA unmittelbar neben der Gaststätte. Das stützt Mark Petersens Erinnerung an einen später rechts benachbarten EDEKA. Der heutige EDEKA Halmschlag wird am Wiesnerring 5 geführt; auch ein Branchenverzeichnis nennt dort einen Frischemarkt. Die Hamburger Adressdaten führen die Nummern 3 und 5 als getrennte Adresspunkte auf demselben Flurstück. Der ursprüngliche Facebook-Beitrag vermutet einen Frischemarkt in der ehemaligen Gaststätte. Die genaue Zuordnung der historischen Räume, ihres Eingangs und ihrer späteren Nutzung bleibt offen. Angelika Matusczak erinnert, dass sie als Kind im EDEKA direkt neben der Gaststätte Eis kaufte. Ihr Bericht stützt den gleichzeitigen Betrieb beider Einrichtungen und die Erinnerungen von Mark Petersen, Kirsten Loessel und Sönke Pinnau an die Nachbarschaft. Der genaue Zeitraum ist offen.",
           "sources": [
             "a55-bildbeitrag",
             "a55-mark",
@@ -64,22 +110,27 @@
             "a55-frischemarkt",
             "a55-dk5",
             "a551-loessel",
-            "a551-lgv"
+            "a551-lgv",
+            "a61-matusczak",
+            "a61-pinnau"
           ],
           "status": "teilweise_belegt"
         },
         {
-          "name": "Schließung und gemeinsamer Abschied",
-          "period": "2000 und 1. Januar 2001 laut Kirsten Loessel",
-          "statement": "Nach Kirsten Loessels Erinnerung schloss die Gaststätte im Jahr 2000. Am 1. Januar 2001 traf man sich noch einmal zum gemeinsamen Restetrinken und zum Ausräumen der Gaststätte. Dieses Abschiedstreffen bildet den Abschluss der überlieferten Betriebsgeschichte. Der letzte reguläre Öffnungstag ist unbekannt.",
+          "name": "Abweichende Erinnerungen an Schließung und Marktumbau",
+          "period": "Mitte der 1990er-Jahre bis Anfang 2001",
+          "statement": "Sönke Pinnau erinnert die Schließung Mitte der 1990er-Jahre und eine anschließende Erweiterung des benachbarten EDEKA-Marktes. Pinnau berichtet, dass er selbst beim Umbau mitarbeitete und die Arbeiten nach seiner Erinnerung im Jahr 2000 bereits abgeschlossen waren. Kirsten Loessel datiert die Schließung dagegen auf 2000 und erinnert ein Restetrinken mit Ausräumen am 1. Januar 2001. Danach seien die Räume vollständig in den EDEKA-Markt einbezogen worden. Der letzte reguläre Öffnungstag und der Ablauf des Umbaus sind offen. Pinnau erinnert als damalige Bezeichnung möglicherweise EDEKA Lünstedt und Clausen. Schreibweise, Firmierung, Betreiberfolge und die Verbindung zum heutigen EDEKA Halmschlag sind weiter zu prüfen.",
           "sources": [
-            "a551-loessel"
+            "a61-pinnau",
+            "a551-loessel",
+            "a61-loessel",
+            "a55-edeka"
           ],
           "status": "erinnerung"
         }
       ],
-      "socialFunction": "",
-      "transition": "Das erinnerte Schließungsjahr ist 2000. Eröffnungsjahr, letzter regulärer Öffnungstag und vollständige Betreiberfolge bleiben offen.",
+      "socialFunction": "Die Gaststätte war ein Treffpunkt für Stammgäste, Frühschoppen und Fußballvereinsfeiern. Andreas Tilgner erinnert sie als Ort, an dem sich seine Eltern kennenlernten. Der benachbarte Lebensmittelmarkt gehörte zur Nahversorgung und zum Alltag im Quartier.",
+      "transition": "Schließung und Einbeziehung der Gasträume in den Lebensmittelmarkt sind unterschiedlich datiert. Der genaue Ablauf ist offen.",
       "currentUse": "Die heutige Nutzung der früheren Gaststättenräume ist nicht eindeutig belegt.",
       "images": [],
       "sources": [
@@ -93,15 +144,30 @@
         "a551-loessel",
         "a551-lgv",
         "a552-loessel",
-        "a553-loessel"
+        "a61-tilgner",
+        "a61-szamettat",
+        "a61-rudolph",
+        "a61-stolpersteine",
+        "a61-loessel",
+        "a61-marina",
+        "a61-brau",
+        "a61-svna",
+        "a61-satzung",
+        "a61-zielichowski",
+        "a61-bautabelle",
+        "a61-wohnbau",
+        "a61-matusczak",
+        "a61-pinnau"
       ],
       "openQuestions": [
-        "Wo lagen der damalige Eingang und die Gasträume am Wiesnerring 3?",
-        "Wie lagen Gaststätte und Lebensmittelmarkt innerhalb des Grundstücks zueinander, und wie wurden die früheren Räume später genutzt?",
-        "Wann wurde die Gaststätte eröffnet, wer führte sie vor Otto Witthans, und lässt sich seine durchgehende Betreiberzeit ab etwa 1972 bis zur Schließung 2000 bestätigen?",
-        "Wann war der letzte reguläre Öffnungstag?",
-        "Wer fotografierte die bereits übermittelten Motive, und welche Nutzungsrechte sind belegbar?",
-        "Kirsten Loessel nennt weitere historische Fotos im eigenen oder gemeinsamen Bestand. Übermittlung, Urheberschaft und Veröffentlichungserlaubnis stehen aus."
+        "Wann wurde die Gaststätte eröffnet, und wer führte sie vor Gustav Wurst?",
+        "Wer pachtete zwischen 1963 und 1966, wer kaufte 1966, und wann begann Itze Ebermann?",
+        "Wann schloss die Gaststätte tatsächlich, wann war der letzte reguläre Öffnungstag und in welchen Schritten wurde der Markt erweitert?",
+        "Wie lautete die Firmierung von Lünstedt und Clausen, und wer führte oder besaß den Markt bis zu EDEKA Halmschlag?",
+        "Wo lagen der damalige Eingang, die genauen Gasträume und der Nussautomat, und wann entstand die Nahversorgung?",
+        "Welche Wohnblöcke erinnert Werner Zielichowski, wann wurden sie bezogen, und welcher Orkan deckte ihre Dächer ab?",
+        "Welche Fotos sind verfügbar, wer hat sie aufgenommen, und ist Andreas Tilgner mit dem Bilderspender A. T. identisch?",
+        "Welchen genauen Bezug hatte die Familie Ebermann zu Hein & Dietrich und ist eine Verwandtschaft zwischen Marina und Itze Ebermann belegt?"
       ],
       "related": [
         {
@@ -113,7 +179,7 @@
           "relation": "Heinz Gauger erinnert einen informellen Treffpunkt in der Nachbarschaft am Wiesnerring."
         }
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "reportRefs": []
     },
     {
@@ -154,6 +220,18 @@
             "a552-bsa"
           ],
           "status": "teilweise_belegt"
+        },
+        {
+          "name": "Vorgängervereine und Verbindung zum Wiesnerring",
+          "period": "Bis 1996 und Erinnerungen an das Klubheim",
+          "statement": "Der SVNA nennt den 1930 gegründeten 1. FC Nettelnburg und die Fusion mit TuS Neu-Allermöhe zum 1. Januar 1996. Seine Satzung führt den Sport-Club Nettelnburg von 1930 e. V. als Vorgänger. Die Kürzel FCN und SCN erscheinen in Erinnerungen an Fußballgäste der Gaststätte Wiesnerring. Die Zuordnung der einzelnen Erinnerungen zu bestimmten Vereinsphasen ist offen.",
+          "sources": [
+            "a61-svna",
+            "a61-satzung",
+            "a61-brau",
+            "a61-loessel"
+          ],
+          "status": "teilweise_belegt"
         }
       ],
       "socialFunction": "Das Klubheim gehörte zum Umfeld des Vereinssports. Welche Rolle es im Quartier spielte und ob auch Menschen ohne Vereinsmitgliedschaft Zugang hatten, ist noch zu klären.",
@@ -166,7 +244,11 @@
         "a552-sport",
         "a552-wahl",
         "a552-svna-2019",
-        "a552-bsa"
+        "a552-bsa",
+        "a61-svna",
+        "a61-satzung",
+        "a61-brau",
+        "a61-loessel"
       ],
       "openQuestions": [
         "Wie hießen das Klubheim und die konkrete gastronomische Einrichtung offiziell?",
@@ -180,7 +262,7 @@
           "relation": "Maik war der Sohn des Wiesnerring-Wirts Otto Witthans. Laut Kirsten Loessel übernahm er dessen Gaststätte nicht."
         }
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "reportRefs": []
     },
     {
@@ -203,7 +285,7 @@
         {
           "name": "Treffen am Wiesnerring",
           "period": "Erinnerter Nutzungszeitraum noch offen",
-          "statement": "Heinz Gauger erinnert, dass man in den Wiesnerring einbog, nach seiner Schätzung etwa 200 Meter geradeaus fuhr, rechts Richtung Kindergarten abbog und dem rückwärtigen Fußweg nach links folgte. Dort traf man sich zum gemeinsamen Zeitverbringen, Angeln und Campen. Nach Gaugers Erinnerung wohnten mehrere Personen aus seinem damaligen Freundeskreis am Wiesnerring. Weitere Zeitzeugen könnten Auskunft geben.",
+          "statement": "Heinz Gauger erinnert, dass man in den Wiesnerring einbog, nach seiner Schätzung etwa 200 Meter geradeaus fuhr, rechts Richtung Kindergarten abbog und dem rückwärtigen Fußweg nach links folgte. Dort traf man sich zum gemeinsamen Zeitverbringen, Angeln und Campen. Nach Gaugers Erinnerung wohnten mehrere Personen aus seinem damaligen Freundeskreis am Wiesnerring. Weitere Zeitzeugen könnten Auskunft geben. Umgangssprachlich erinnert Gauger die Bezeichnungen „Bagger“ beziehungsweise „See“. Der konkrete historische Treffpunkt am Ufer bleibt offen.",
           "sources": [
             "a552-gauger"
           ],
@@ -222,6 +304,15 @@
             "a552-dop"
           ],
           "status": "teilweise_belegt"
+        },
+        {
+          "name": "Persönliche Beobachtungen zur späteren Nutzung",
+          "period": "Zeitraum offen",
+          "statement": "Mark Petersen erinnert sich an regelmäßige Fahrradfahrten am Bereich vorbei und an eine zeitweise vorhandene kleine Hütte. Nach seiner persönlichen Beobachtung trafen sich dort auch junge Menschen, die er als Neonazis beziehungsweise Skinheads wahrnahm. Der Bereich hatte aus seiner Sicht damals einen schlechten Ruf. Nach späterer Wohnbebauung in der Umgebung nahm Petersen wieder häufiger Familien wahr und beobachtete die zuvor erwähnte Gruppe nicht mehr. Die genaue Straße und die Zeitpunkte sind offen. Aus der zeitlichen Abfolge lässt sich kein ursächlicher Zusammenhang ableiten.",
+          "sources": [
+            "a61-mark-bagger"
+          ],
+          "status": "erinnerung"
         }
       ],
       "socialFunction": "Ein informeller Begegnungsort im öffentlichen Raum. Die Erinnerung belegt, wie der Freundeskreis den Ort für gemeinsame Freizeit und persönliche Begegnungen nutzte.",
@@ -235,12 +326,15 @@
         "a552-kita",
         "a552-wasser",
         "a55-dk5",
-        "a552-dop"
+        "a552-dop",
+        "a61-mark-bagger"
       ],
       "openQuestions": [
         "An welchem Uferabschnitt oder Wegpunkt lag der erinnerte Treffpunkt?",
         "In welchen Jahren und von welchen Gruppen wurde er genutzt?",
-        "Wie entstand das Gewässer, und welche zeitgenössischen Belege gibt es für die Bezeichnung und die Nutzung?"
+        "Wie entstand das Gewässer, und welche zeitgenössischen Belege gibt es für die Bezeichnung und die Nutzung?",
+        "Wo stand die erinnerte Hütte, wann wurde die Umgebung bebaut, und welche Straße ist gemeint?",
+        "Wann und wo entstand die übermittelte Fotografie, wer nahm sie auf, und welche Bild- und Persönlichkeitsrechte gelten für die Fotografie und Kartenabbildung?"
       ],
       "related": [
         {
@@ -248,7 +342,7 @@
           "relation": "Die Gaststätte war ein eigener Begegnungsort im selben Wohngebiet."
         }
       ],
-      "checked": "2026-12-14",
+      "checked": "2026-12-17",
       "reportRefs": []
     }
   ],
@@ -516,6 +610,186 @@
       "verificationStatus": "witness",
       "limitations": "Maiks Schätzung wurde von Kirsten Loessel übermittelt. Der Beginn um 1972 und eine durchgehende Betreiberzeit bis zur Schließung 2000 sind noch zu überprüfen.",
       "imageRights": "Keine Bildfreigabe aus diesem Quellenverweis."
+    },
+    {
+      "id": "a61-mark-bagger",
+      "publisher": "Mark Petersen",
+      "title": "Persönliche Erinnerungen an den Bereich am Baggersee",
+      "url": "",
+      "locator": "Persönliche Erinnerungen an den Bereich am Baggersee",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Übermittelte Zusammenfassung. Straße, Hütte und Zeitraum sind nicht unabhängig belegt.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-loessel",
+      "publisher": "Kirsten Loessel",
+      "title": "Präzisierte Familienauskunft zu Otto Witthans und Itze Ebermann",
+      "url": "",
+      "locator": "Präzisierte Familienauskunft zu Otto Witthans und Itze Ebermann",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Übermittelte Familienauskunft. Das Übergabedatum und die rund 26 Jahre sind historisch noch nicht unabhängig belegt.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-pinnau",
+      "publisher": "Sönke Pinnau",
+      "title": "Erinnerungen an Schließung, EDEKA und Umbau",
+      "url": "",
+      "locator": "Erinnerungen an Schließung, EDEKA und Umbau",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung eines am Umbau Beteiligten. Schließung Mitte der 1990er-Jahre und bereits fertiger Umbau im Jahr 2000 sind nicht unabhängig datiert.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-szamettat",
+      "publisher": "Birgit Szamettat",
+      "title": "Erinnerungen an den Wiesnerring und den Wirt Herr Wurst",
+      "url": "",
+      "locator": "Erinnerungen an den Wiesnerring und den Wirt Herr Wurst",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung an den Wirt, an die Mitarbeit ihres Vaters und an das Quartier.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-tilgner",
+      "publisher": "Andreas Tilgner",
+      "title": "Familienerinnerungen zu Gustav Wurst",
+      "url": "",
+      "locator": "Familienerinnerungen zu Gustav Wurst",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Betriebsführung, Verpachtung und Verkauf sind überlieferte Familienangaben. Kein Nachweis der Identität mit dem Bilderspender A. T.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-marina",
+      "publisher": "Marina Ebermann",
+      "title": "Erinnerung an den sonntäglichen Frühschoppen",
+      "url": "",
+      "locator": "Erinnerung an den sonntäglichen Frühschoppen",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Eine Verwandtschaft mit Itze Ebermann ist offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-brau",
+      "publisher": "Werner Brau, genannt Charly",
+      "title": "Erinnerungen an Fußballvereinsfeiern",
+      "url": "",
+      "locator": "Erinnerungen an Fußballvereinsfeiern",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung unter der Bezeichnung FCN.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-rudolph",
+      "publisher": "Andreas Rudolph",
+      "title": "Erinnerung an den Zuzug der Familie Ebermann",
+      "url": "",
+      "locator": "Erinnerung an den Zuzug der Familie Ebermann",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Kein Beleg für Tätigkeit im Glaswerk oder Gaststättenbetrieb.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-matusczak",
+      "publisher": "Angelika Matusczak",
+      "title": "Kindheitserinnerung an den EDEKA neben der Gaststätte",
+      "url": "",
+      "locator": "Kindheitserinnerung an den EDEKA neben der Gaststätte",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Genauer Zeitraum offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-zielichowski",
+      "publisher": "Werner Zielichowski",
+      "title": "Kindheitserinnerungen an Baugruben, Nussautomat und Orkan",
+      "url": "",
+      "locator": "Kindheitserinnerungen an Baugruben, Nussautomat und Orkan",
+      "type": "übermittelter Quellenhinweis",
+      "checked": "2026-12-17",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Automat, Häuser und Sturmzeitpunkt sind noch zu bestimmen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-svna",
+      "publisher": "SV Nettelnburg/Allermöhe",
+      "title": "Vereinsgeschichte des SVNA",
+      "url": "https://svna.de/svna/",
+      "locator": "Vereinsgeschichte des SVNA",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Nennt 1. FC Nettelnburg und den Zusammenschluss mit TuS Neu-Allermöhe zum 1. Januar 1996.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-satzung",
+      "publisher": "SV Nettelnburg/Allermöhe",
+      "title": "Satzung mit Präambel, Stand 30. Mai 2018",
+      "url": "https://svna.de/wp-content/uploads/2020/01/Satzung-2018-mit-Pr%C3%A4ambel-Stand-2018-05-30.pdf#page=2",
+      "locator": "Satzung mit Präambel, Stand 30. Mai 2018",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Die Präambel nennt den Sport-Club Nettelnburg von 1930 e. V. als Vorgänger.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-wohnbau",
+      "publisher": "Bezirksversammlung Bergedorf",
+      "title": "Quartiersentwicklung Wiesnerring, Drucksache 21-1764.01",
+      "url": "https://bv-hh.de/bergedorf/documents/quartiersentwicklung-wiesnerring-181861",
+      "locator": "Quartiersentwicklung Wiesnerring, Drucksache 21-1764.01",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Ordnet die Errichtung durch Bergedorf-Bille den 1950er und 1960er Jahren zu.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-bautabelle",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Bergedorf-Tabelle, Siedlung Wiesnerring, Block 602-020-022",
+      "url": "https://www.hamburg.de/resource/blob/188954/45ab59db770099612d260ee035b06840/download-bergedorf-tabelle-data.pdf#page=5",
+      "locator": "Bergedorf-Tabelle, Siedlung Wiesnerring, Block 602-020-022",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Datierung der Siedlung auf 1961. Exakte Baujahre einzelner erinnerter Häuser und Erstbezug bleiben offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a61-stolpersteine",
+      "publisher": "Stolpersteine Hamburg",
+      "title": "Biografie Hamfried Schiemeck, BIO_ID 4532",
+      "url": "https://www.stolpersteine-hamburg.de/en.php?BIO_ID=4532&LANGUAGE=EN&MAIN_ID=7&VIEW=PRINT&p=179",
+      "locator": "Biografie Hamfried Schiemeck, BIO_ID 4532",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-17",
+      "verificationStatus": "researched",
+      "limitations": "Die englische Wiedergabe belegt das Wohnen der Familie Schiemeck auf dem Glasfabrikgelände ab 1901. Sie belegt keine Verbindung zur Familie Ebermann und keinen Wohnungsstatus für diese Familie.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
     }
   ]
 }

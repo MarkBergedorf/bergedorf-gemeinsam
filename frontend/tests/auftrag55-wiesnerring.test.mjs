@@ -18,20 +18,19 @@ test('Wiesnerring ist ein eigener, quellenbezogener Textartikel mit amtlichem Ad
   assert.match(point.basis, /heutigen amtlichen Adresspunkt/);
   assert.equal(place.coordinates, null);
   assert.match(place.address, /Wiesnerring 3.*Kirsten Loessel/);
-  assert.match(place.phases.at(-1).statement, /schloss die Gaststätte im Jahr 2000/);
-  assert.match(place.phases.at(-1).statement, /1. Januar 2001.*Restetrinken.*letzte reguläre Öffnungstag ist unbekannt/);
+  const closure = place.phases.at(-1);
+  assert.match(closure.statement, /Pinnau erinnert die Schließung Mitte der 1990er-Jahre/);
+  assert.match(closure.statement, /im Jahr 2000 bereits abgeschlossen.*Restetrinken mit Ausräumen am 1. Januar 2001/);
   assert.deepEqual(place.images, []);
   assert(place.phases.some(phase => phase.status === 'erinnerung' && phase.statement.includes('Otto Witthans')));
   const sourceIds = new Set(sources.map(source => source.id));
   for (const source of [...place.sources, ...place.phases.flatMap(phase => phase.sources)]) {
     assert(sourceIds.has(source), source);
   }
-  assert.match(place.phases[0].statement, /Maik.*Gaststätte seines Vaters nicht übernahm/);
-  const familyEstimate = place.phases.find(phase => phase.sources.includes('a553-loessel'));
-  assert.equal(familyEstimate.status, 'erinnerung');
-  assert.match(familyEstimate.period, /1972 bis 2000.*vorläufiger Familienerinnerung/);
-  assert.match(familyEstimate.statement, /rund 28 Jahren.*durchgehende Bewirtschaftung.*vorläufige Familienerinnerungen.*Mutter überprüfen/);
-  assert.match(familyEstimate.statement, /Eröffnungsjahr.*frühere Betreiber.*ungeklärt/);
+  const family = place.phases.find(phase => phase.sources.includes('a61-loessel'));
+  assert.equal(family.status, 'erinnerung');
+  assert.match(family.statement, /27. September 1974.*Itze Ebermann.*26 Jahre/);
+  assert.doesNotMatch(place.phases.map(phase => phase.statement).join(' '), /1972/);
   assert.doesNotMatch(JSON.stringify(place), /\bMike\b/);
 });
 
