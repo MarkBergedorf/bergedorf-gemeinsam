@@ -4,6 +4,11 @@ import imageProvenance from './historical-image-provenance.json' with {type:'jso
 import districts from './loneliness-districts-4.json' with {type:'json'};
 import {historicalLocationPoints as mapPoints} from './historical-map-points.mjs';
 const media=mediaRows.map(item=>({...item,variants:item.variants.map(variant=>({...variant,provenance:imageProvenance[variant.number]}))}));
+const comparisonParts=['B035a','B035b'].map(number=>{
+ const provenance=imageProvenance[number];
+ return {number,provenance,publicFile:provenance.publicFile,thumbnail:provenance.thumbnail,alt:provenance.alt};
+});
+export const historicalGalleryVariants=item=>item.id==='B035'?comparisonParts:item.variants;
 const sources=Array.isArray(sourceRows)?Object.fromEntries(sourceRows.map(s=>[s.id,s])):sourceRows;
 export {places as historicalPlaces,media as historicalMedia,sources as historicalSources,districts as lonelinessDistricts,mapPoints as historicalMapPoints};
 export const historicalBase='#einsamkeit/stadtteile/t10-6';
@@ -16,7 +21,12 @@ export const historicalPlaceById=id=>places.find(p=>p.id===historicalCanonicalId
 export const districtById=id=>districts.find(p=>p.id===id)||null;
 export const mediaByNumber=n=>media.find(m=>m.numbers.includes(n))||null;
 const verifiedImageUse=new Set(['rightsholder_permission','public_domain','licensed','other_documented_basis']);
-export const publishableMedia=items=>items.filter(m=>m.variants.every(v=>verifiedImageUse.has(v.provenance?.individualStatus)&&v.provenance?.individualPermissionEvidence)&&m.rightsStatus==='approved'&&typeof m.publicFile==='string'&&m.publicFile.startsWith('/bergedorf-gemeinsam/')&&m.alt&&m.sourceUrl&&m.credit);
+export const publishableGalleryVariants=item=>historicalGalleryVariants(item).filter(variant=>
+ item.rightsStatus==='approved'&&item.alt&&item.sourceUrl&&item.credit&&
+ verifiedImageUse.has(variant.provenance?.individualStatus)&&variant.provenance?.individualPermissionEvidence&&
+ [variant.publicFile,variant.thumbnail].every(path=>path?.startsWith('/bergedorf-gemeinsam/assets/historical/')));
+export const publishableMedia=items=>items.filter(item=>
+ item.id!=='B035'&&publishableGalleryVariants(item).length===item.variants.length);
 const normalize=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
 export function filterHistoricalPlaces({query='',includeResearch=false}={}){const words=normalize(query).trim().split(/\s+/).filter(Boolean);return places.filter(p=>(includeResearch||p.evidenceLevel==='independent')&&words.every(w=>normalize([p.name,...p.aliases,p.address,p.district,p.kind,p.socialFunction,...p.phases.map(phase=>phase.period)].join(' ')).includes(w)));}
 export function historicalSearchText(id){return ['t10-6','t2-5','t2-5-1','t2-5-2','t2-5-3','t2-5-4','t2-5-5','t2-5-6'].includes(id)?places.map(p=>[p.name,...p.aliases,p.address,p.socialFunction].join(' ')).join(' '):'';}

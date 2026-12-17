@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2769,
-      "sha256": "a50e80dd3674d45afb032503b5725e1f15a57c1e46c7ef2903f6b25181f29686"
+      "sha256": "24430f3b187d5047f2a2b44772970ac3e64e3a289e992be247d04753523159f7"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -52,6 +52,86 @@
       "sha256": "d6ba89f4f26b94fe266ec59a341ebd7d91404587af437e2e2bdc12fb4020ee39"
     },
     {
+      "path": "assets/historical/b006-baustellenbild-mit-bauschutt-vorschau.jpg",
+      "bytes": 47159,
+      "sha256": "a6a98f3b1d1738c7741ee2b5faabca5b564eb48d9d428df643f22a04fcfc76b7"
+    },
+    {
+      "path": "assets/historical/b006-baustellenbild-mit-bauschutt.jpg",
+      "bytes": 481466,
+      "sha256": "7dae86fb18fd8c7c4cbe771be8493f6e2bd3d032d8a8d419c6a6dce02592753a"
+    },
+    {
+      "path": "assets/historical/b007-gebaude-und-baustellenzustand-mit-pamukkale-schild-vorschau.jpg",
+      "bytes": 44297,
+      "sha256": "2b09beb943f160ba2b557d6d0bd78fa964022ba3845fde3f7a714d377832add2"
+    },
+    {
+      "path": "assets/historical/b007-gebaude-und-baustellenzustand-mit-pamukkale-schild.jpg",
+      "bytes": 432986,
+      "sha256": "930cd68152b8818aa1175f811b5e0dd7388bf6899d54053004785756fb5a7cfb"
+    },
+    {
+      "path": "assets/historical/b020-neue-fotoansicht-des-wasserturms-vorschau.jpg",
+      "bytes": 37077,
+      "sha256": "ab042266eca82b05d8623ff6d127dd8317e30b026b6e88117f4f96c2e107c4b2"
+    },
+    {
+      "path": "assets/historical/b020-neue-fotoansicht-des-wasserturms.jpg",
+      "bytes": 126986,
+      "sha256": "05a117018658584f209da2956fc3f14d257b9e2bcac0f7b08b51c69a496e52fa"
+    },
+    {
+      "path": "assets/historical/b021-zweite-wasserturmaufnahme-vorschau.jpg",
+      "bytes": 21707,
+      "sha256": "f5a8bd07ec0ada42c960ed3ab2fe059077fe4b3f1b7230fda91687ed6d4bebb7"
+    },
+    {
+      "path": "assets/historical/b021-zweite-wasserturmaufnahme.jpg",
+      "bytes": 64101,
+      "sha256": "ba1aa23dbbcf660421b4844ee9a5cd0bdd69dc6aae3cfeecfbef390e0f864dd5"
+    },
+    {
+      "path": "assets/historical/b022-wasserturm-als-eigenes-bauwerksmotiv-vorschau.jpg",
+      "bytes": 34649,
+      "sha256": "e283004843bbbb03493418b935946d6838b9b52ad9fccf994ce64bdae98e7ed1"
+    },
+    {
+      "path": "assets/historical/b022-wasserturm-als-eigenes-bauwerksmotiv.jpg",
+      "bytes": 118767,
+      "sha256": "c7e47fc12140420b3c1be0c157bb2dc774ad1cf04f125fa0fa79466f20b172a8"
+    },
+    {
+      "path": "assets/historical/b031-altere-geschafts-gebaudereihe-bei-bahnstrecke-vorschau.jpg",
+      "bytes": 38209,
+      "sha256": "71c0ef532dfb03a20b9d335ff23138223c323ad3309566a1858ac45bdcc9a818"
+    },
+    {
+      "path": "assets/historical/b031-altere-geschafts-gebaudereihe-bei-bahnstrecke.jpg",
+      "bytes": 489697,
+      "sha256": "8b2c7f22178e2fbe0c3440c8416080c767dabfcf003ea9d7da3a446fdc7848f5"
+    },
+    {
+      "path": "assets/historical/b035b-spaetere-bebauung-standort-zur-sonne-vorschau.jpg",
+      "bytes": 84229,
+      "sha256": "6e2640ce797d236ab34996319b5fe96ed3b7ad8bdfdfb9ae13a7d1aa489e2ad6"
+    },
+    {
+      "path": "assets/historical/b035b-spaetere-bebauung-standort-zur-sonne.jpg",
+      "bytes": 263053,
+      "sha256": "347a7ecef9a3297a21475286facfd2636163177386df8cd2214cf2c53ec6e231"
+    },
+    {
+      "path": "assets/historical/b085-ubersichtsaufnahme-der-baustelle-und-wasserflache-am-serrahn-vorschau.jpg",
+      "bytes": 38680,
+      "sha256": "cc556057f0e1ee2ce5fd6c703fb360fc85cc38b6b0887a365c683d9f488e52a5"
+    },
+    {
+      "path": "assets/historical/b085-ubersichtsaufnahme-der-baustelle-und-wasserflache-am-serrahn.jpg",
+      "bytes": 147425,
+      "sha256": "4d611c0f3864c084e662b60bfa03667981d785ae73dd5e9cf91e9a28f827d354"
+    },
+    {
       "path": "assets/history-infrastructure.geojson",
       "bytes": 210216,
       "sha256": "9ff14e629ada89b14dbb456dfb95f6cc8088b66d7f03682b74c9bd04cb825dab"
@@ -67,9 +147,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-DrSBv-nW.js",
+      "path": "assets/history-tiles-Cj7J8Ynf.js",
       "bytes": 558642,
-      "sha256": "4060d2728866b32148b8647f8a61d4144d8e7cc71fabb6d0aa33ec6a2c94ea85"
+      "sha256": "c08f13ca7690053470c7bf6a70c42754796d80824b79d9fc7a136f633b9529c2"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -107,9 +187,9 @@
       "sha256": "02a7f4251e97387380f22b32e8e47d7d9a2f57defe58eea76e6800f5561e730f"
     },
     {
-      "path": "assets/index-DUh_iW67.js",
-      "bytes": 4129651,
-      "sha256": "6c3dcee8cc805d690d0ed0d5427690043774f1e68d9ffd4301f30af21450a914"
+      "path": "assets/index-DFx9RHkO.js",
+      "bytes": 4137212,
+      "sha256": "92ccbde870a222e23da3e7e6cd913c3fa37149d1da1f5aee42caa053726a488e"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -132,9 +212,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-BpeuUFDH.js",
+      "path": "assets/leaflet-src--ablLFUb.js",
       "bytes": 148818,
-      "sha256": "a0dbc953acc809ebbf2149860551e51c84231005e28a25ef1d4a652a2866009c"
+      "sha256": "a01a88e371592d77919cdf036ce134cc880351d680444221aaa33cf0c28e43ea"
     },
     {
       "path": "assets/leaflet.css",
@@ -514,7 +594,7 @@
     {
       "path": "index.html",
       "bytes": 2769,
-      "sha256": "a50e80dd3674d45afb032503b5725e1f15a57c1e46c7ef2903f6b25181f29686"
+      "sha256": "24430f3b187d5047f2a2b44772970ac3e64e3a289e992be247d04753523159f7"
     },
     {
       "path": "manifest.webmanifest",
