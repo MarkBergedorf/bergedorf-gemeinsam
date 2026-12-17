@@ -58,3 +58,19 @@ test('Zum Hundebaum behält Nr. 170 und die ungefähre Lage ohne Gebäudezuordnu
   assert.match(entry.phases[0].statement, /Ehepaar.*Süßigkeiten/);
   assert.match(entry.phases[1].statement, /Blickrichtung ist unbekannt/);
 });
+
+test('Curslack trennt zeitgenössische Belege, Wörmers Erinnerungen und heutige Betriebsnamen', () => {
+  const town = place('stadt-hamburg-curslack');
+  const station = place('zum-alten-bahnhof-curslack');
+  const memory = record => record.phases.find(phase => phase.sources.includes('a56-woermer'));
+  assert.equal(directoryNumbers[town.id], '171');
+  assert.equal(directoryNumbers[station.id], '172');
+  assert.equal(directoryNumbers['stadt-hamburg'], '063');
+  assert.equal(memory(town).status, 'erinnerung');
+  assert.match(memory(town).statement, /Carsten Eggers.*Sohn Thomas Eggers.*Zeitpunkt der Übernahme bleibt offen/);
+  assert(town.phases.some(phase => phase.sources.includes('a56-aye') && phase.period.includes('1959')));
+  assert.equal(memory(station).status, 'erinnerung');
+  assert.match(memory(station).period, /Anfang der 1980er-Jahre/);
+  assert.match(memory(station).statement, /Eigenname und die damaligen Betreiber sind ihm nicht bekannt/);
+  assert(station.phases.some(phase => phase.sources.includes('a56-vum-bahnhof') && phase.period.includes('2015')));
+});
