@@ -1,0 +1,813 @@
+{
+  "places": [
+    {
+      "id": "zum-hundebaum",
+      "number": "170",
+      "name": "Zum Hundebaum",
+      "aliases": [],
+      "address": "Erinnerte Ecke Chrysanderstraße / Sander Straße",
+      "district": "Bergedorf",
+      "kind": "Eckkneipe",
+      "recordType": "physical_site",
+      "evidenceLevel": "eyewitness",
+      "geolocationStatus": "approximate",
+      "mapStreet": "Chrysanderstraße",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Eckkneipe mit Kaninchenausstellungen",
+          "period": "1960er- und 1970er-Jahre laut Erinnerung",
+          "statement": "Heinz Gauger erinnert „Zum Hundebaum“ als alte Eckkneipe an der Chrysanderstraße und Sander Straße in den 1960er- und 1970er-Jahren. Ein Ehepaar habe die Gaststätte betrieben; die Namen sind ihm entfallen. Sie sei besonders als Treffpunkt der Kaninchenzüchter bekannt gewesen. Ein Kaninchenzuchtverein habe im Garten hinter dem Haus Ausstellungen veranstaltet, bei denen zeitweise viel los gewesen sei. Gauger und andere Kinder hätten dort gelegentlich Süßigkeiten gekauft. Wegen ihres Alters hätten sie sich jedoch nicht als Gäste in der Gaststätte aufgehalten.",
+          "sources": [
+            "a52-gauger",
+            "a523-gauger"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Erinnerte Ecklage und späterer Abriss",
+          "period": "Abrisszeitpunkt offen",
+          "statement": "Gauger erinnert die rechte Ecke an der Einmündung der Sander Straße in die Chrysanderstraße. Seine Blickrichtung ist unbekannt. Die amtlichen historischen Karten zeigen mehrere Gebäude im Eckbereich, weisen aber keinen davon als diese Gaststätte aus. Nach Gaugers Erinnerung wurde das damalige Gebäude später abgerissen. Hausnummer, genaue Gebäudeposition und Abrisszeitpunkt sind bislang nicht unabhängig belegt.",
+          "sources": [
+            "a523-gauger",
+            "a523-dk5"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Erinnerter Treffpunkt im Viertel und für die Kaninchenzucht.",
+      "transition": "Das Gebäude wurde laut Gaugers Erinnerung später abgerissen. Das Schließungs- und das Abrissjahr bleiben offen.",
+      "currentUse": "Heutige Gebäudenutzung nicht zugeordnet.",
+      "images": [],
+      "sources": [
+        "a52-gauger",
+        "a523-gauger",
+        "a523-dk5"
+      ],
+      "openQuestions": [
+        "Aus welcher Blickrichtung ist die rechte Ecke gemeint? Welche historische Hausnummer und welches Gebäude lassen sich belegen?",
+        "Wie hießen das Betreiberpaar und der Kaninchenzuchtverein?",
+        "Wann begann und endete der Betrieb und wann wurde das Gebäude laut unabhängigen Unterlagen abgerissen?"
+      ],
+      "related": [],
+      "checked": "2026-12-13",
+      "reportRefs": []
+    },
+    {
+      "id": "stadt-hamburg-curslack",
+      "number": "171",
+      "name": "Gaststätte Stadt Hamburg (Curslack)",
+      "aliases": [],
+      "address": "Curslacker Heerweg 1, 21039 Hamburg",
+      "district": "Curslack",
+      "kind": "Historischer Gasthof mit Saal",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "mapStreet": "Curslacker Heerweg",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Historischer Gasthof am Curslacker Heerweg",
+          "period": "1853 oder 1863, Saalumbau 1893",
+          "statement": "Thomas Wörmer nennt die Gaststätte Stadt Hamburg am Curslacker Heerweg 1. Die amtliche Planbegründung dokumentiert das Gasthaus an dieser Anschrift und nennt 1853 als Baujahr sowie 1893 als Jahr der Saalerneuerung. Die aktuelle Denkmalliste datiert das Gebäude dagegen auf 1863 und führt für 1893 einen Anbau auf. Der Eintrag ist vom gleichnamigen Betrieb im Sachsentor zu unterscheiden.",
+          "sources": [
+            "a52-woermer",
+            "a52-plan-curslack",
+            "a52-denkmale"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Frühere Wirte in Zeitungsquellen",
+          "period": "1909, 1926 und 1930",
+          "statement": "Das Hamburger Echo führt den Curslacker Gasthof Stadt Hamburg im Dezember 1909 mit Cäsar Eggers. Eine Anzeige von 1926 nennt R. Eggers als Inhaber. Eine Konfirmationsanzeige in der Bergedorfer Zeitung von 1930 nennt Richard Eggers und seine Frau beim Curslacker Gasthof.",
+          "sources": [
+            "a56-echo-1909",
+            "a56-anzeige-1926",
+            "a56-bz-1930"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Übernahme durch Carsten und Mariechen-Katharina Eggers",
+          "period": "1. Mai 1959 laut lokalhistorischem Beitrag",
+          "statement": "Karin Aye berichtet in einem 1991 erschienenen Beitrag in De Latücht, dass Carsten Eggers und seine Frau Mariechen-Katharina den Gasthof am 1. Mai 1959 von Helene Eggers übernahmen. Die heutige Tanzschule gibt diesen Beitrag auf ihrer Website wieder.",
+          "sources": [
+            "a56-aye"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Erinnerte Übergabe an Thomas Eggers",
+          "period": "Anfang der 1980er-Jahre laut Thomas Wörmer",
+          "statement": "Thomas Wörmer erinnert sich, dass Carsten Eggers die Gaststätte bereits zuvor führte und ihm sein Sohn Thomas Eggers nachfolgte. Wörmer ordnet seine Erinnerung ungefähr dem Beginn der 1980er-Jahre zu. Der genaue Zeitpunkt der Übernahme bleibt offen.",
+          "sources": [
+            "a56-woermer"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "socialFunction": "Gasthof mit Saal als örtlicher Versammlungs- und Begegnungsort.",
+      "transition": "Die Übernahme von 1959 ist lokalhistorisch überliefert. Die spätere Nachfolge von Thomas Eggers beruht auf einer Zeitzeugenerinnerung. Die vollständige Betreiberfolge bleibt offen.",
+      "currentUse": "Die Tanzschule Der TANZSaal nennt Curslacker Heerweg 1 als Standort und nutzt nach eigener Darstellung Räume des ehemaligen Gasthofs.",
+      "images": [],
+      "sources": [
+        "a52-woermer",
+        "a52-plan-curslack",
+        "a52-denkmale",
+        "a56-echo-1909",
+        "a56-anzeige-1926",
+        "a56-bz-1930",
+        "a56-aye",
+        "a56-woermer"
+      ],
+      "openQuestions": [
+        "Wann wurde der Gaststättenbetrieb eröffnet und wann endete er?",
+        "Wann übernahm Thomas Eggers, wie lange führte er das Haus und welche weiteren Betreiber sind belegt?"
+      ],
+      "related": [],
+      "checked": "2026-12-14",
+      "reportRefs": []
+    },
+    {
+      "id": "zum-alten-bahnhof-curslack",
+      "number": "172",
+      "name": "Zum Alten Bahnhof (Curslack)",
+      "aliases": [],
+      "address": "Odemanns Heck 5, 21039 Hamburg",
+      "district": "Curslack",
+      "kind": "Ehemaliger Bahnhof, heute Hotel und Gaststätte",
+      "recordType": "physical_site",
+      "evidenceLevel": "independent",
+      "geolocationStatus": "address_documented",
+      "mapStreet": "Odemanns Heck",
+      "coordinates": null,
+      "phases": [
+        {
+          "name": "Erinnerte Bahnhofsgaststätte am Marschbahndamm",
+          "period": "Ungefähr Anfang der 1980er-Jahre laut Thomas Wörmer",
+          "statement": "Thomas Wörmer erinnert sich an die Bahnhofsgaststätte etwa zur selben Zeit wie an die Gaststätte Stadt Hamburg in Curslack. Der damalige Eigenname und die damaligen Betreiber sind ihm nicht bekannt.",
+          "sources": [
+            "a56-woermer"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Gastronomische Nutzung unter dem Namen Zum Alten Bahnhof",
+          "period": "Spätestens 2015 unter diesem Namen dokumentiert",
+          "statement": "Das Vier- & Marschlande Regionalmagazin berichtet von mehreren Wirten nach der Umnutzung des Bahnhofs zur Gaststätte und von der Wiedereröffnung am 14. Mai 2015 unter Jens Heimbach mit Unterstützung seiner Frau Birgitt. Der Beitrag verwendet bereits die Bezeichnung Zum Alten Bahnhof. Für den von Wörmer erinnerten Betrieb Anfang der 1980er-Jahre ist dieser Name bislang nicht belegt.",
+          "sources": [
+            "a56-vum-bahnhof"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Gaststätte am ehemaligen Bahnhof Curslack-Neuengamme",
+          "period": "2023 als Gaststätte dokumentiert",
+          "statement": "Thomas Wörmer nennt eine Bahnhofsgaststätte am Marschbahndamm. Im ehemaligen Bahnhof Curslack-Neuengamme ist die Gaststätte Zum Alten Bahnhof dokumentiert. Der Betrieb nennt Odemanns Heck 5 als heutige Anschrift und den Marschbahndamm direkt hinter der Terrasse. Wann der von Wörmer erinnerte Betrieb begann und ob er bereits diesen Namen trug, bleibt offen.",
+          "sources": [
+            "a52-woermer",
+            "a52-alter-bahnhof",
+            "a52-bahnhof-curslack"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "socialFunction": "Hotel und Gaststätte am Rad- und Wanderweg des früheren Bahndamms.",
+      "transition": "Das ehemalige Bahnhofsgebäude wird gastronomisch genutzt.",
+      "currentUse": "Der Betrieb führt sich derzeit als Hotel und Restaurant.",
+      "images": [],
+      "sources": [
+        "a52-woermer",
+        "a52-alter-bahnhof",
+        "a52-bahnhof-curslack",
+        "a56-woermer",
+        "a56-vum-bahnhof"
+      ],
+      "openQuestions": [
+        "Seit wann gibt es an dieser Stelle eine Gaststätte und welche Betriebsnamen sind historisch belegt?",
+        "Wer führte die Bahnhofsgaststätte Anfang der 1980er-Jahre und wie hieß sie zu dieser Zeit?"
+      ],
+      "related": [],
+      "checked": "2026-12-14",
+      "reportRefs": []
+    }
+  ],
+  "updates": {
+    "hitschers-gesellschaftshaus": {
+      "phases": [
+        {
+          "name": "Erinnerte Namensfolge Baumann → Hitscher",
+          "period": "Zeitpunkt offen",
+          "statement": "Der Facebook-Hinweis aus „Bergedorfer Fotos – von damals bis heute“ nennt Baumann ausdrücklich als Vorgängernamen. Der Zeitpunkt des Wechsels bleibt offen.",
+          "sources": [
+            "a52-bergedorfer-fotos"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-bergedorfer-fotos"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "alter-schuetzengrund": {
+      "phases": [
+        {
+          "name": "Ergänzender Hinweis auf John Kratzmann",
+          "period": "Zeitpunkt offen",
+          "statement": "Der Facebook-Hinweis aus „Bergedorfer Fotos – von damals bis heute“ nennt John Kratzmann im Zusammenhang mit dem alten Schützengrund. Die bereits erfassten Belege führen J. Kratzmann. Die Auflösung des Initials durch die Erinnerung bleibt unabhängig zu bestätigen.",
+          "sources": [
+            "a52-bergedorfer-fotos"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-bergedorfer-fotos"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "boberger-dorfkrug": {
+      "phases": [
+        {
+          "name": "Quellenabgleich zur Namensphase Zum Kanzler",
+          "period": "1948 und 1949; Namenswechsel laut Betreiberinterview",
+          "statement": "Die Chronik des Reit- und Fahrvereins Billwerder verortet die Versammlung vom 21. November 1948 im früheren Vereinslokal „Karl Kanzler“ und bezeichnet dieses als heutigen Dorfkrug. Für 1949 nennt sie die Generalversammlung im Lokal „Zum Kanzler“. Im IBA-Interview ordnet der heutige Betreiber den Namen Zum Kanzler ab 1947 und den Namen Dorfkrug ab 1978 demselben Haus an der Einmündung in den Billwerder Billdeich zu. Das Hamburger Branchenbuch führt den Dorfkrug unter Boberger Furtweg 1. Diese Quellen stützen gemeinsam die Zuordnung der historischen Namensphase zu diesem Standort. Die Jahresgrenzen 1947 und 1978 stammen aus dem Interview; die Person des letzten Wirts und eine lückenlose Betriebsfolge sind damit nicht belegt.",
+          "sources": [
+            "rfv-chronik",
+            "iba-dorfkrug",
+            "hamburg-dorfkrug"
+          ],
+          "status": "teilweise_belegt"
+        },
+        {
+          "name": "Erinnerung an die Gaststube Zum Kanzler",
+          "period": "Zeitpunkt offen",
+          "statement": "Joachim Brenzel erinnert in Billwerder eine schlicht eingerichtete Kneipe mit vielen Gästen aus der Landwirtschaft. Er nennt Wolfgang Gräfe, mit der möglichen Schreibweise Graeve, als Wirt und erinnert ihn möglicherweise als letzten Betreiber. Die Erinnerung liefert keine eindeutige Anschrift. Ihre Zuordnung zum Gebäude Boberger Furtweg 1 und zu dessen konkreter Betriebsphase bleibt offen.",
+          "sources": [
+            "a52-brenzel"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "rfv-chronik",
+        "iba-dorfkrug",
+        "hamburg-dorfkrug",
+        "a52-brenzel"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "eldorado": {
+      "phases": [
+        {
+          "name": "Erinnerte Betriebsfolge von der Post zum Eldorado",
+          "period": "Zeitpunkte offen",
+          "statement": "Andreas Köcher erinnert am Weidenbaumsweg gegenüber der Stuhlrohrstraße zunächst Post beziehungsweise Luftpost, danach Café Kabuff mit H. Büsselmann und anschließend Eldorado mit R. Disch. In seiner Erinnerung hieß die Post beziehungsweise Luftpost eine „Kifferkneipe“. Das Eldorado erinnert er als Treffpunkt, an dem Taxifahrer Kaffee tranken. Heute werde das Haus zum Wohnen genutzt.",
+          "sources": [
+            "a52-koecher"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Post, Luftpost und Café Kabuff",
+          "period": "Anfang der 1980er-Jahre bis etwa 1983; anschließend Café Kabuff",
+          "statement": "Andreas Köcher erinnert zuerst die Post und danach die Luftpost. Diese Phase endete seiner Erinnerung nach ungefähr 1983. Die Betreiber kennt er nicht. Anschließend übernahm ihm zufolge der Taxifahrer H. Büsselmann das Café Kabuff und führte es vergleichsweise kurze Zeit.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Übernahme durch T. Corleis",
+          "period": "1986 laut Andreas Köcher",
+          "statement": "Nach Köchers Erinnerung übernahm T. Corleis 1986. Ob der Name Café Kabuff bestehen blieb, ist offen. Köcher erinnert T. Corleis als aus Trittau kommend und später als Betreiber des Mr. Pommeroy in Wedel sowie als Geschäftsführer des Elephant in Trittau. Diese Tätigkeiten sind nicht unabhängig bestätigt.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Eldorado und spätere Übernahme",
+          "period": "1987 und danach laut Andreas Köcher",
+          "statement": "Laut Köcher übernahm der Busfahrer R. Disch 1987 und gab der Gaststätte den Namen Eldorado. Sie sei bis in die frühen Morgenstunden geöffnet und ein beliebter Kaffeetreff für Taxifahrer gewesen. H.-I. Wick arbeitete nach Köchers Erinnerung als Koch im Eldorado und blieb auch nach der Betriebsaufgabe von R. Disch dort. Der Name des späteren Betreibers und der Zeitpunkt seiner Übernahme sind unbekannt.",
+          "sources": [
+            "a522-koecher-eldorado"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Abgleich der erinnerten Anschrift",
+          "period": "Historischer Adressbeleg 1926 und amtlicher Adressbestand",
+          "statement": "Andreas Köcher erinnert Weidenbaumsweg 36. Ein digitalisiertes Zeitungsblatt von 1926 nennt die Hausnummer. Der Zentrale AdressService Hamburg des Landesbetriebs Geoinformation und Vermessung führt sie im heutigen Adressbestand unter 21035 Hamburg. Beide Nachweise belegen die Adresse für ihren jeweiligen Zeitpunkt. Die Gaststätten der 1980er-Jahre sind damit weder der Parzelle noch einem konkreten Gebäude zugeordnet. Die Karte zeigt weiterhin nur den erinnerten Bereich gegenüber der Stuhlrohrstraße.",
+          "sources": [
+            "a522-koecher-eldorado",
+            "a522-adressnachweis-1926",
+            "a522-lgv-weidenbaumsweg"
+          ],
+          "status": "teilweise_belegt"
+        }
+      ],
+      "sources": [
+        "a52-koecher",
+        "a522-koecher-eldorado",
+        "a522-adressnachweis-1926",
+        "a522-lgv-weidenbaumsweg"
+      ],
+      "editorialUpdate": "2026-12-13",
+      "address": "Weidenbaumsweg gegenüber der Stuhlrohrstraße; Nr. 36 laut Andreas Köcher, Gaststättenanschrift nicht unabhängig bestätigt",
+      "additionalQuestions": [
+        "Welche zeitgenössischen Gewerbeeinträge, Anzeigen oder Bauakten verbinden die Gaststätten mit Weidenbaumsweg 36?",
+        "Unter welchem Namen führte T. Korleis das Lokal? Lassen sich seine späteren Tätigkeiten in Wedel und Trittau belegen?",
+        "Wer übernahm nach R. Disch und wann?"
+      ]
+    },
+    "garbers": {
+      "phases": [
+        {
+          "name": "Garbers als Tanz- und Begegnungsort",
+          "period": "Zeitpunkt offen",
+          "statement": "Birgitta Meyer verbrachte nach eigener Erinnerung viel Zeit bei Garbers. Für sie und ihre Generation war es ein besonders beliebter Begegnungsort. Sie selbst empfand Garbers als den einzigen guten Ort zum Tanzen in Bergedorf.",
+          "sources": [
+            "a52-meyer-garbers"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-meyer-garbers"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "mulzer-voelkel": {
+      "phases": [
+        {
+          "name": "Erinnerte Gaststube, Namenskorrektur und Beschäftigung",
+          "period": "Bis 1963 laut Familienerinnerung",
+          "statement": "Erika Rutz erinnert eine alte, gemütliche Gaststätte an einer Ecke der Ernst-Mantius-Straße und schrieb zunächst „Münster und Völker“. Marina Knuddels präzisiert den Namen zu Mulzer & Völkel, kurz M&V. Ihr Vater lernte dort nach ihrer Erinnerung das Zapfen und arbeitete bis 1963 in der Gaststätte. Die erinnerte Ecklage weicht von der bisherigen Zuordnung Reetwerder / Alte Holstenstraße ab.",
+          "sources": [
+            "a52-rutz",
+            "a52-knuddels"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-rutz",
+        "a52-knuddels"
+      ],
+      "editorialUpdate": "2026-12-13",
+      "additionalQuestions": [
+        "Wie verhält sich die erinnerte Ecke Ernst-Mantius-Straße zur bisherigen Standortzuordnung Reetwerder / Alte Holstenstraße?"
+      ],
+      "additionalAliases": [
+        "M&V"
+      ]
+    },
+    "udo-70": {
+      "phases": [
+        {
+          "name": "Udo Evert und der erinnerte Übergang zu Alex Treff 90",
+          "period": "Anfang bis Mitte der 1980er-Jahre laut Erinnerung",
+          "statement": "Das Facebook-Profil „Quarkbällchen Kann Das“ erinnert Udo Evert als Betreiber von Udo 70 und eine zum Betrieb gehörende Wohnung über der Gaststätte. Nach dieser Erinnerung war Udo 70 der Vorgänger von Alex Treff 90. Die genaue Hauseinheit, das Übergangsjahr und eine durchgehende Betriebsfolge zum heutigen Niko’s Treff bleiben offen.",
+          "sources": [
+            "a52-quarkbaellchen"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-quarkbaellchen"
+      ],
+      "editorialUpdate": "2026-12-13",
+      "related": [
+        {
+          "id": "bei-alex",
+          "label": "Alex Treff 90 – erinnerter Nachfolgebetrieb"
+        }
+      ]
+    },
+    "bei-alex": {
+      "phases": [
+        {
+          "name": "Udo 70 als erinnerter Vorgänger",
+          "period": "Betriebswechsel zeitlich offen",
+          "statement": "Das Facebook-Profil „Quarkbällchen Kann Das“ erinnert Udo 70 als Vorgänger von Alex Treff 90. Die Zuordnung von Udo 70 zur genauen Hauseinheit am Reetwerder 9 sowie der Zeitpunkt des Wechsels sind offen. Die Aussage belegt keine direkte Betriebsnachfolge zum heutigen Niko’s Treff.",
+          "sources": [
+            "a52-quarkbaellchen"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-quarkbaellchen"
+      ],
+      "editorialUpdate": "2026-12-13",
+      "related": [
+        {
+          "id": "udo-70",
+          "label": "Udo 70 – erinnerter Vorgängerbetrieb"
+        }
+      ]
+    },
+    "rappolt-stuebchen": {
+      "phases": [
+        {
+          "name": "Erinnerung an Udos Stübchen",
+          "period": "Mitte bis Ende der 1980er-Jahre laut Erinnerung",
+          "statement": "Das Facebook-Profil „Quarkbällchen Kann Das“ ordnet Udos Stübchen ungefähr in die Mitte bis zum Ende der 1980er-Jahre ein. Die Erinnerung nennt außerdem Zum Stübchen und Die 13. Die drei Bezeichnungen werden getrennt geführt; eine Gleichsetzung ist bislang unbelegt.",
+          "sources": [
+            "a52-quarkbaellchen"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-quarkbaellchen"
+      ],
+      "editorialUpdate": "2026-12-13",
+      "additionalQuestions": [
+        "Sind Udos Stübchen und Zum Stübchen zwei Betriebe oder unterschiedliche Bezeichnungen? Welche Anschriften sind historisch nachweisbar?"
+      ]
+    },
+    "loma": {
+      "phases": [
+        {
+          "name": "Überlieferter Blick auf das Loma",
+          "period": "1984 laut Zeitzeugin",
+          "statement": "Birgitta Meyer ordnet eine wiedergefundene Aufnahme dem Loma zu und datiert sie auf 1984. Die Beschriftung ist laut Übermittlung wegen der Bildqualität nicht eindeutig lesbar. Motiv, Datierung und fotografische Urheberschaft sind noch unabhängig zu prüfen. Die Aufnahme ist derzeit keine öffentliche Abbildung.",
+          "sources": [
+            "a52-meyer-loma"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-meyer-loma"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "eichen": {
+      "phases": [
+        {
+          "name": "Erinnerte Ecklage und Namensvarianten",
+          "period": "Zeitpunkt offen",
+          "statement": "Andreas Hohmann nennt Zu den Eichen und Zu den drei Eichen sowie die Ecke Gojenbergsweg / August-Bebel-Straße. Die Angabe ergänzt die bisherigen Adresshinweise. Ob die erinnerte Ecke, der ältere Nachweis Bergstraße / Gojenbergsweg und die Zuordnung August-Bebel-Straße 20 dieselbe historische Gebäudeposition meinen, bleibt zu klären.",
+          "sources": [
+            "a52-hohmann-eichen"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-hohmann-eichen"
+      ],
+      "editorialUpdate": "2026-12-13"
+    },
+    "toepferkrug": {
+      "phases": [
+        {
+          "name": "Gaststätte Am Brink als erinnerte Vorgängerbezeichnung",
+          "period": "Zeitpunkt offen",
+          "statement": "Andreas Hohmann nennt die bereits dokumentierte Adresse Bergedorfer Straße 150 und erinnert dort zuvor eine Gaststätte Am Brink unmittelbar am damaligen Autoverleih. Die Betriebsfolge und der Zusammenhang mit weiteren ähnlich bezeichneten Lokalen bleiben zu prüfen.",
+          "sources": [
+            "a52-hohmann-toepferkrug"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a52-hohmann-toepferkrug"
+      ],
+      "editorialUpdate": "2026-12-13"
+    }
+  },
+  "sources": [
+    {
+      "id": "a52-bergedorfer-fotos",
+      "publisher": "Bergedorfer Fotos – von damals bis heute",
+      "title": "Facebook-Hinweise, übermittelt am 13. Dezember 2026",
+      "url": "",
+      "locator": "Facebook-Hinweise, übermittelt am 13. Dezember 2026",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Vom Plattformbetreiber übermittelter Facebook-Hinweis. Persönliche Urheberschaft und Direktlink zum Kommentar sind nicht nachgewiesen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-brenzel",
+      "publisher": "Joachim Brenzel",
+      "title": "Facebook-Erinnerung, übermittelt am 13. Dezember 2026",
+      "url": "",
+      "locator": "Facebook-Erinnerung, übermittelt am 13. Dezember 2026",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Stellung als letzter Wirt und Schreibweise sind offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-koecher",
+      "publisher": "Andreas Köcher",
+      "title": "Facebook-Erinnerung, übermittelt am 13. Dezember 2026",
+      "url": "",
+      "locator": "Facebook-Erinnerung, übermittelt am 13. Dezember 2026",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung an Nutzungsfolge und Gaststättenpublikum.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-meyer-garbers",
+      "publisher": "Birgitta Meyer",
+      "title": "Facebook-Kommentar vom 30. November 2026, 16:49 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 30. November 2026, 16:49 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Wertung und Erinnerung.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-gauger",
+      "publisher": "Heinz Gauger",
+      "title": "Facebook-Kommentar vom 30. November 2026, 17:05 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 30. November 2026, 17:05 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Historische Hausnummer und Gebäude sind offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-rutz",
+      "publisher": "Erika Rutz",
+      "title": "Facebook-Kommentar vom 30. November 2026, 17:24 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 30. November 2026, 17:24 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Erinnerte Ecke und abweichender Name.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-knuddels",
+      "publisher": "Marina Knuddels",
+      "title": "Facebook-Kommentar vom 13. Dezember 2026, 17:22 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 13. Dezember 2026, 17:22 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Namenskorrektur und Familienerinnerung zur Beschäftigung.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-quarkbaellchen",
+      "publisher": "Quarkbällchen Kann Das (Facebook-Profil)",
+      "title": "Bearbeiteter Facebook-Kommentar vom 1. Dezember 2026, 17:08 Uhr",
+      "url": "",
+      "locator": "Bearbeiteter Facebook-Kommentar vom 1. Dezember 2026, 17:08 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Familienerinnerung mit ungefähren Zeitangaben.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-meyer-loma",
+      "publisher": "Birgitta Meyer",
+      "title": "Bearbeiteter Facebook-Kommentar vom 1. Dezember 2026, 18:25 Uhr",
+      "url": "",
+      "locator": "Bearbeiteter Facebook-Kommentar vom 1. Dezember 2026, 18:25 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Motivzuordnung und Datierung durch die Zeitzeugin. Private Bildvorlage ohne dokumentierte Fotofreigabe.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-woermer",
+      "publisher": "Thomas Wörmer",
+      "title": "Facebook-Kommentar vom 1. Dezember 2026, 20:59 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 1. Dezember 2026, 20:59 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Zeitzeugenhinweise auf zwei Curslacker Gaststätten.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-hohmann-eichen",
+      "publisher": "Andreas Hohmann",
+      "title": "Facebook-Kommentar vom 2. Dezember 2026, 14:31 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 2. Dezember 2026, 14:31 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Erinnerte Namensvarianten und Ecklage.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-hohmann-toepferkrug",
+      "publisher": "Andreas Hohmann",
+      "title": "Facebook-Kommentar vom 2. Dezember 2026, 14:37 Uhr",
+      "url": "",
+      "locator": "Facebook-Kommentar vom 2. Dezember 2026, 14:37 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Erinnerung an Anschrift, Vorgängername und benachbarten Autoverleih.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-plan-curslack",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Begründung zum Bebauungsplan Curslack 17",
+      "url": "https://archiv.transparenz.hamburg.de/hmbtgarchive/HMDK/curslack17_105123_snap_1.PDF#page=18",
+      "locator": "Begründung zum Bebauungsplan Curslack 17",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Dokumentiert Baugeschichte und Anschrift des historischen Curslacker Gasthauses.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-denkmale",
+      "publisher": "Freie und Hansestadt Hamburg",
+      "title": "Denkmalliste Hamburg, Bezirk Bergedorf, Eintrag 29713",
+      "url": "https://www.hamburg.de/resource/blob/104684/174fe7664da0365dc3586c74447795dd/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=48",
+      "locator": "Denkmalliste Hamburg, Bezirk Bergedorf, Eintrag 29713",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Amtlicher Gebäudebeleg mit abweichender Datierung.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-alter-bahnhof",
+      "publisher": "Hotel & Restaurant Zum Alten Bahnhof",
+      "title": "Anfahrt und Anschrift des heutigen Betriebs",
+      "url": "https://zumaltenbahnhof-curslack.com/anfahrt/",
+      "locator": "Anfahrt und Anschrift des heutigen Betriebs",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Belegt heutige Anschrift und die Lage am Marschbahndamm.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a52-bahnhof-curslack",
+      "publisher": "Radio Hamburg",
+      "title": "Das ist Curslack, November 2023",
+      "url": "https://www.radiohamburg.de/aktuelles/stadtteil-der-woche/Das-ist-Curslack-id1001129.html",
+      "locator": "Das ist Curslack, November 2023",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Belegt die gastronomische Nutzung des früheren Bahnhofs Curslack-Neuengamme.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-koecher-eldorado",
+      "publisher": "Andreas Köcher",
+      "title": "Ergänzende Facebook-Erinnerungen vom 13. Dezember 2026",
+      "url": "",
+      "locator": "19:39 und 19:43 Uhr; ergänzende Namensvorgabe um 19:44 Uhr",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Betriebsfolge, Anschrift, Beschäftigung und Öffnungszeiten bleiben Zeitzeugenaussagen. Betreiber werden mit Initialen und Nachnamen wiedergegeben.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-adressnachweis-1926",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Historisches Zeitungsblatt vom 23. März 1926",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1012344304_19260323.pdf#page=4",
+      "locator": "Seite 4, Nennung der Adresse Weidenbaumsweg 36",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Belegt die Existenz der Hausnummer 1926. Kein Beleg für die Gastronomienutzung in den 1980er-Jahren.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a522-lgv-weidenbaumsweg",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "title": "Zentraler AdressService Hamburg",
+      "url": "https://suche.transparenz.hamburg.de/dataset/zentraler-adressservice-hamburg6",
+      "locator": "CSV für Bergedorf, Weidenbaumsweg, Hausnummer 36, PLZ 21035",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Heutiger amtlicher Adressbestand. Kein Nachweis historischer Betreiber, Nutzungen oder Gebäudekontinuität.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a523-gauger",
+      "publisher": "Heinz Gauger",
+      "title": "Ergänzende Facebook-Erinnerung vom 13. Dezember 2026, 22:33 Uhr",
+      "url": "",
+      "locator": "Übermittelte Antwort auf die Standortfrage des Plattformbetreibers",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-13",
+      "verificationStatus": "witness",
+      "limitations": "Persönliche Erinnerung. Die Blickrichtung, die Namen des Betreiberpaars und der Abrisszeitpunkt sind offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a523-dk5",
+      "publisher": "Landesbetrieb Geoinformation und Vermessung Hamburg",
+      "title": "Historische Karten 1:5000, Kartenausschnitte am Eckbereich",
+      "url": "https://md.umwelt.info/dataset/metaver-hh/7A32A730-8B7A-4BB1-9D7F-D0BB37805696",
+      "locator": "WMS-Ausschnitte der Ebenen 1960–1970, 1970–1980, 1980–1990 und 2005",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-13",
+      "verificationStatus": "researched",
+      "limitations": "Grundrisse zeigen die Bebauung. Die Karten identifizieren kein Gebäude als Zum Hundebaum.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-woermer",
+      "publisher": "Thomas Wörmer",
+      "title": "Ergänzende Facebook-Erinnerung zu zwei Curslacker Gaststätten vom 14. Dezember 2026",
+      "url": "",
+      "locator": "Ergänzende Facebook-Erinnerung zu zwei Curslacker Gaststätten vom 14. Dezember 2026",
+      "type": "zeitzeugenaussage",
+      "checked": "2026-12-14",
+      "verificationStatus": "witness",
+      "limitations": "Die Betreiberfolge und die zeitliche Einordnung sind persönliche Erinnerungen. Der genaue Übergabetermin, der historische Eigenname der Bahnhofsgaststätte und ihre damaligen Betreiber bleiben offen.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-echo-1909",
+      "publisher": "Hamburger Echo",
+      "title": "Gaststättenverzeichnis vom 3. Dezember 1909, PDF-Seite 10",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1754726119_19091203/PDF/PPN1754726119_19091203.pdf#page=10",
+      "locator": "Gaststättenverzeichnis vom 3. Dezember 1909, PDF-Seite 10",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Nennt Cäsar Eggers beim Gasthof Stadt Hamburg in Curslack.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-anzeige-1926",
+      "publisher": "Hamburger Fremdenblatt",
+      "title": "Versteigerungsanzeige vom 16. Juni 1926, PDF-Seite 9",
+      "url": "https://pdf.sub.uni-hamburg.de/kitodo/PPN1699277745_19260616AB.pdf#page=9",
+      "locator": "Versteigerungsanzeige vom 16. Juni 1926, PDF-Seite 9",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Nennt R. Eggers als Inhaber und den Gasthof als Versteigerungsort.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-bz-1930",
+      "publisher": "Bergedorfer Zeitung",
+      "title": "Konfirmationsanzeigen vom 12. April 1930, PDF-Seite 9",
+      "url": "https://img.sub.uni-hamburg.de/kitodo/PPN1012344304_19300412/PDF/PPN1012344304_19300412.pdf#page=9",
+      "locator": "Konfirmationsanzeigen vom 12. April 1930, PDF-Seite 9",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Nennt Richard Eggers und Frau beim Gasthof Stadt Hamburg in Curslack.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-aye",
+      "publisher": "Karin Aye, De Latücht, wiedergegeben von Der TANZSaal",
+      "title": "Eine historische Vierländer Gaststätte: Gasthof Stadt Hamburg, Heft 6, September 1991",
+      "url": "https://www.der-tanzsaal.de/geschichte/",
+      "locator": "Eine historische Vierländer Gaststätte: Gasthof Stadt Hamburg, Heft 6, September 1991",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Lokalhistorischer Rückblick mit Übernahmedatum vom 1. Mai 1959. Kein Beleg für die Übergabe an Thomas Eggers. Die Tanzschule beschreibt auch ihre heutige Nutzung.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    },
+    {
+      "id": "a56-vum-bahnhof",
+      "publisher": "Vier- & Marschlande Regionalmagazin",
+      "title": "Zum alten Bahnhof – Hotel & Gaststätte, 10. August 2015",
+      "url": "https://vum-magazin.de/2015/08/10/zum-alten-bahnhof-hotel-gaststaette/",
+      "locator": "Zum alten Bahnhof – Hotel & Gaststätte, 10. August 2015",
+      "type": "historical-or-official-source",
+      "checked": "2026-12-14",
+      "verificationStatus": "researched",
+      "limitations": "Belegt den Namen Zum Alten Bahnhof im Jahr 2015 und berichtet über die damalige Wiedereröffnung. Kein Nachweis der Bezeichnung und Wirte um 1980.",
+      "imageRights": "Aus dem Quellenverweis folgt keine Bildfreigabe."
+    }
+  ]
+}

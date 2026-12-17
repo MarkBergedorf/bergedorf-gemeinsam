@@ -1,0 +1,434 @@
+{
+  "updates": {
+    "eldorado": {
+      "phases": [],
+      "sources": [
+        "a63-koecher"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "phaseEdits": {
+        "Übernahme durch T. Corleis": {
+          "name": "Übernahme durch T. Korleis",
+          "period": "1986 laut Andreas Köcher",
+          "statement": "Nach Köchers Erinnerung übernahm T. Korleis 1986. Ob er unter dem Namen Café Kabuff weiterführte, bleibt offen. Köcher erinnert spätere Tätigkeiten beim Mr. Pommeroy in Wedel und beim Elephant in Trittau. Dafür fehlt eine unabhängige Bestätigung.",
+          "sources": [
+            "a522-koecher-eldorado",
+            "a63-koecher"
+          ],
+          "status": "erinnerung"
+        },
+        "Eldorado und spätere Übernahme": {
+          "name": "Eldorado und spätere Übernahme",
+          "period": "1987 bis ungefähr 1990 oder 1991 laut Erinnerung",
+          "statement": "Der Busfahrer R. Disch übernahm laut Andreas Köcher 1987 und benannte die Gaststätte in Eldorado um. Sie war nach seiner Erinnerung bis in die frühen Morgenstunden geöffnet und ein Kaffeetreff für Taxifahrer. H.-I. Wick arbeitete als Koch und blieb auch nach Dischs Betriebsaufgabe. Der weitere Betreiber, der genaue Übergang und der letzte Öffnungstag bleiben offen.",
+          "sources": [
+            "a522-koecher-eldorado",
+            "a63-koecher"
+          ],
+          "status": "erinnerung"
+        }
+      },
+      "related": [
+        {
+          "id": "oller-kotten",
+          "relation": "Andreas Köcher erinnert einen personellen Bezug zu einer früheren gastronomischen Tätigkeit im Oller Kotten. Wer dort in welcher Funktion arbeitete, bleibt bis zum Abgleich mit dem Original offen."
+        }
+      ]
+    },
+    "oller-kotten": {
+      "phases": [
+        {
+          "name": "Erinnerter personeller Bezug zum Eldorado",
+          "period": "Zeitliche Einordnung offen",
+          "statement": "Andreas Köcher nennt in seinen Erinnerungen zum Eldorado einen Bezug zu einer früheren gastronomischen Tätigkeit im Oller Kotten. Die vollständige Aussage zur konkreten Person und ihrer Funktion fehlt. Die Gaststätten werden als unterschiedliche Standorte dokumentiert.",
+          "sources": [
+            "a63-koecher"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-koecher"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "related": [
+        {
+          "id": "eldorado",
+          "relation": "Erinnerter personeller Bezug. Die Gaststätten lagen an verschiedenen Standorten."
+        }
+      ]
+    },
+    "mister-x": {
+      "phases": [
+        {
+          "name": "Erinnerte Übernahme und Betriebsform",
+          "period": "Nach dem Miami Beach; genaue Daten offen",
+          "statement": "Heinz Gauger erinnert, dass Yahya Ergün sein Miami Beach übernahm und als Mister X weiterführte. Nach der Standortkorrektur war Mister X kein Club. Sonja Wendts Erinnerung an Karaoke bleibt erhalten. Der gegenüberliegende Time Club war eine eigenständige Einrichtung. Die genaue Betriebsform und der historische Eingang von Mister X bleiben offen.",
+          "sources": [
+            "a63-gauger",
+            "a63-korrektur"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-gauger",
+        "a63-korrektur"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "address": "Weberade 21 im Umfeld des Einkaufszentrums an der Mendelstraße (erinnerter historischer Standort; Hausnummer für den Betrieb noch zu prüfen)",
+      "kind": "Gastronomisches Lokal",
+      "additionalAliases": [
+        "Mr. X",
+        "Yahya Ergün",
+        "Yachja Ergün"
+      ],
+      "replaceRelated": [
+        "time",
+        "miami-beach"
+      ],
+      "related": [
+        {
+          "id": "miami-beach",
+          "relation": "Laut Gauger Vorgängerbetrieb in denselben Räumen."
+        },
+        {
+          "id": "time",
+          "relation": "Eigenständiger Club auf der gegenüberliegenden Seite."
+        }
+      ]
+    },
+    "miami-beach": {
+      "phases": [
+        {
+          "name": "Erinnerte Betriebsfolge an der Weberade",
+          "period": "Betriebswechsel und genaue Hausnummer offen",
+          "statement": "Überliefert ist die Folge Treff Exklusiv, Miami Beach und Mister X. Heinz Gauger erinnert die Übernahme seines Miami Beach durch Yahya Ergün und die anschließende Umbenennung. Der Club Time lag gegenüber. Der Bezug zu Weberade 21 beschreibt das erinnerte Einkaufszentrumsumfeld. Die heutige Anschrift ersetzt keinen historischen Gewerbe- oder Eingangsbeleg.",
+          "sources": [
+            "a63-gauger",
+            "a63-korrektur"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-gauger",
+        "a63-korrektur"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "address": "Weberade 21 im Umfeld des Einkaufszentrums an der Mendelstraße (erinnerter historischer Standort; Hausnummer für den Betrieb noch zu prüfen)",
+      "replaceRelated": [
+        "mister-x",
+        "time"
+      ],
+      "related": [
+        {
+          "id": "exclusiv",
+          "relation": "Überlieferte frühere Betriebsphase im Einkaufszentrumsumfeld."
+        },
+        {
+          "id": "mister-x",
+          "relation": "Als nachfolgender Betrieb nach der Übernahme durch Yahya Ergün erinnert."
+        },
+        {
+          "id": "time",
+          "relation": "Räumlich eigenständiger Club gegenüber."
+        }
+      ]
+    },
+    "exclusiv": {
+      "phases": [
+        {
+          "name": "Hinweis auf nachfolgende Betriebsnamen",
+          "period": "Genaue Übergangsdaten offen",
+          "statement": "Die überlieferte Folge am Standort Weberade 21 lautet Treff Exklusiv, Miami Beach und Mister X. Die Erinnerung von Heinz Gauger bezieht sich ausdrücklich auf den Übergang von Miami Beach zu Mister X. Für den Übergang von Treff Exklusiv zu Miami Beach fehlen weitere datierte Belege.",
+          "sources": [
+            "a63-gauger",
+            "a63-korrektur"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-gauger",
+        "a63-korrektur"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "related": [
+        {
+          "id": "miami-beach",
+          "relation": "Als spätere Nutzungsphase überliefert. Der Übergang ist noch zu belegen."
+        }
+      ]
+    },
+    "time": {
+      "phases": [
+        {
+          "name": "Eigenständiger Time Club",
+          "period": "Zeitpunkt der Beschränkung auf den Club offen",
+          "statement": "Heinz Gauger erinnert, dass er nach der Übernahme des Miami Beach durch Yahya Ergün nur noch den Time Club führte. Die Diskothek lag gegenüber und ist im historischen Verzeichnis B002 als Time, Mendelstraße 26g, aufgeführt. Eine Clubkarte kann erst nach Prüfung des Originals und seiner Aufschrift zugeordnet werden.",
+          "sources": [
+            "a63-gauger",
+            "a63-korrektur",
+            "a48-b002"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-gauger",
+        "a63-korrektur",
+        "a48-b002"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "additionalAliases": [
+        "Time Club",
+        "Time-Club"
+      ],
+      "replaceRelated": [
+        "mister-x",
+        "miami-beach"
+      ],
+      "related": [
+        {
+          "id": "mister-x",
+          "relation": "Gegenüberliegender eigenständiger Gastronomiebetrieb."
+        },
+        {
+          "id": "miami-beach",
+          "relation": "Gegenüberliegendes Lokal, das Gauger zuvor führte."
+        }
+      ]
+    },
+    "barcks-weinstuben": {
+      "phases": [
+        {
+          "name": "Barcks Weinstuben im ehemaligen Eiskeller",
+          "period": "Mindestens 1950 bis 1981 laut Industriekultur-Station",
+          "statement": "Die Metropolregion Hamburg nennt Barcks Weinstuben als Nachnutzung des erhaltenen Brauerei-Eiskellers an der Chrysanderstraße 142. Die Quelle stützt die Schreibweise Barcks und die Nutzung selbst. Der genaue Eingang, die Aufteilung der Gewölbe und der genaue Betriebsbeginn bleiben offen.",
+          "sources": [
+            "a63-keller",
+            "a63-brauerei"
+          ],
+          "status": "dokumentiert"
+        },
+        {
+          "name": "Erinnerte Verlegung an den Brookdeich",
+          "period": "Zeitpunkt und Hausnummer offen",
+          "statement": "Mathias Zaum erinnert den Namen Bax Weinstuben, zunächst im alten Brauereikeller, später am Brookdeich. Der spätere Standort und die Betriebsfolge am Brookdeich wurden bisher nicht unabhängig nachgewiesen.",
+          "sources": [
+            "a63-zaum"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Sanssouci an der Chrysanderstraße",
+          "period": "1960er-Jahre bis Anfang der 1970er-Jahre laut Erinnerung",
+          "statement": "Heinz Gauger erinnert Sanssouci an der Chrysanderstraße. Hausnummer, konkrete Räume, Betriebsform und Betreiber sind offen. Die erinnerte Zeit überlappt den für Barcks Weinstuben dokumentierten Zeitraum. Identische Räume und eine Vorgänger- oder Nachfolgerbeziehung sind daher als offene Fragen dokumentiert.",
+          "sources": [
+            "a63-sanssouci"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-keller",
+        "a63-brauerei",
+        "a63-zaum",
+        "a63-sanssouci"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "address": "Chrysanderstraße 142, ehemaliger Brauerei-Eiskeller; erinnerter späterer Standort am Brookdeich ungeklärt",
+      "additionalAliases": [
+        "Bax Weinstuben"
+      ],
+      "additionalQuestions": [
+        "Wo am Brookdeich befanden sich die erinnerten Weinstuben? Welche Räume nutzte Sanssouci und wer führte es?"
+      ]
+    },
+    "bei-alex": {
+      "phases": [
+        {
+          "name": "Udo 70 in denselben Räumen",
+          "period": "Anfang bis Mitte der 1980er-Jahre laut Familienerinnerung",
+          "statement": "Der frühere Eintrag Nr. 130 „Udo 70“ wird als Betriebsphase am selben Standort geführt. Das Facebook-Profil „Quarkbällchen Kann Das“ erinnert Udo Evert und die Tante der auskunftgebenden Person als gemeinsame Betreiber von Udo 70. Die Wohnung gehörte nach der Erinnerung zum Betrieb und lag oberhalb. Die ergänzende Familienerinnerung ordnet Udo 70 denselben Räumen am Reetwerder 9 zu, in denen heute Niko’s Treff liegt. Der linke Raum, heute Dartbereich, war früher ein Büro. Die genaue Verwandtschaftsbeziehung wird nicht weiter bestimmt.",
+          "sources": [
+            "a63-familie"
+          ],
+          "status": "erinnerung"
+        },
+        {
+          "name": "Erinnerte Nutzungsfolge und heutiger Betrieb",
+          "period": "Übergänge und mögliche Zwischenphasen offen",
+          "statement": "Die Familienerinnerung nennt Udo 70 vor Alex Treff 90. Ein Verzeichniseintrag führt Alex Treff 90 am Reetwerder 9. Dort ist heute Niko’s Treff dokumentiert. Die genaue Übergabe, mögliche Zwischenbetriebe und eine direkte Betriebsübernahme sind nicht nachgewiesen. Eine spätere Verbindung von Udo Evert zu Cala Ratjada auf Mallorca ist als Familienerinnerung überliefert und zeitlich offen.",
+          "sources": [
+            "a63-familie"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-familie"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "additionalAliases": [
+        "Udo 70",
+        "Bei Alex",
+        "Niko’s Treff",
+        "Nikos Treff"
+      ],
+      "replaceRelated": [
+        "udo-70"
+      ],
+      "related": [
+        {
+          "id": "rappolt-stuebchen",
+          "relation": "Familienerinnerung nennt Udo Evert und die Tante auch für Udos Stübchen am Rappoltweg. Ein Umzug oder eine Identität der Räume ist daraus nicht abzuleiten."
+        }
+      ],
+      "additionalQuestions": [
+        "Wann endete Udo 70 und wann wurde Alex Treff 90 eröffnet? Welche Zwischenbetriebe gab es vor Niko’s Treff?"
+      ],
+      "phaseEdits": {
+        "Udo 70 als erinnerter Vorgänger": {
+          "name": "Erste Aussage zur Betriebsfolge",
+          "period": "Zeitpunkt des Wechsels offen",
+          "statement": "Die erste Familienerinnerung nennt Udo 70 vor Alex Treff 90. Die spätere Aussage konkretisiert die Lage am Reetwerder. Ein Übergabedatum ist in beiden Aussagen nicht überliefert.",
+          "sources": [
+            "a63-familie",
+            "a52-quarkbaellchen"
+          ],
+          "status": "erinnerung"
+        }
+      }
+    },
+    "rappolt-stuebchen": {
+      "phases": [
+        {
+          "name": "Neue Familienerinnerung an Udos Stübchen",
+          "period": "Mitte bis Ende der 1980er-Jahre laut Familienerinnerung",
+          "statement": "Udo Evert und die Tante führten nach Familienerinnerung neben Udo 70 auch Udos Stübchen. Es lag der Erinnerung nach weiter hinten rechts im Einkaufszentrum am Rappoltweg. Das konkrete Ladenlokal und das Verhältnis zu Zum Stübchen bleiben offen. Die Tante arbeitete der Erinnerung nach früher auch in Zum Stübchen und Die 13. Daraus folgt keine Identität der Betriebe.",
+          "sources": [
+            "a63-familie"
+          ],
+          "status": "erinnerung"
+        }
+      ],
+      "sources": [
+        "a63-familie"
+      ],
+      "editorialUpdate": "2026-12-17",
+      "replaceRelated": [
+        "udo-70"
+      ],
+      "related": [
+        {
+          "id": "bei-alex",
+          "relation": "Erinnerter personeller Bezug zu Udo 70 am Reetwerder 9."
+        },
+        {
+          "id": "die-13",
+          "relation": "Erinnerter weiterer Arbeitsplatz der Tante; eigener historischer Eintrag."
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "a63-koecher",
+      "publisher": "Andreas Köcher",
+      "title": "Ergänzende Erinnerungen zu Eldorado und Oller Kotten",
+      "locator": "Arbeitsauftrag 52.4, überlieferte Angaben",
+      "limitations": "Vollständiger Originalkommentar zur Verbindung mit Oller Kotten und direkt verlinkte Fundstelle fehlen.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-gauger",
+      "publisher": "Heinz Gauger",
+      "title": "Erinnerung an Miami Beach, Mister X und Time Club",
+      "locator": "Arbeitsauftrag 52.4, überlieferter Ausschnitt",
+      "limitations": "Zeitzeugenangabe. Vollständiger Kommentar, Originale der Clubkarte und Werbemittel fehlen.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-korrektur",
+      "publisher": "Mark Petersen",
+      "title": "Abgrenzung von Mister X und Time Club",
+      "locator": "Nachträgliche Korrektur zu Arbeitsauftrag 52.4",
+      "limitations": "Präzisiert zwei räumlich getrennte Betriebe. Keine unabhängige Bestätigung der historischen Hausnummer von Mister X.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-keller",
+      "publisher": "Metropolregion Hamburg",
+      "title": "Eiskeller Bergedorf",
+      "locator": "Abschnitt zur Nachnutzung der Eiskellergewölbe",
+      "limitations": "Belegt die Kellernutzung für Barcks Weinstuben mindestens 1950–1981. Genaue Gasträume, Brookdeich und Sanssouci werden nicht zugeordnet.",
+      "url": "https://metropolregion.hamburg.de/natur-und-kultur-erleben/industriekultur-am-wasser/fabriken/eiskeller-bergedorf-10932",
+      "checked": "2026-12-17",
+      "type": "historical-or-official-source",
+      "verificationStatus": "researched",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-brauerei",
+      "publisher": "Staats- und Universitätsbibliothek Hamburg",
+      "title": "Historischer Beitrag zur Bergedorfer Brauerei",
+      "locator": "Bergedorf-Blog, Beitrag 176",
+      "limitations": "Quelle zum Brauereiumfeld; kein Beleg für die Identität von Sanssouci oder eine Verlegung an den Brookdeich.",
+      "url": "https://blogs.sub.uni-hamburg.de/bergedorf/?p=176",
+      "checked": "2026-12-17",
+      "type": "historical-or-official-source",
+      "verificationStatus": "researched",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-zaum",
+      "publisher": "Mathias Zaum",
+      "title": "Erinnerung an Bax Weinstuben",
+      "locator": "14. Dezember 2026",
+      "limitations": "Persönliche Erinnerung zum Keller und späteren Standort. Hausnummer und Zeitpunkte der Verlegung fehlen.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-sanssouci",
+      "publisher": "Heinz Gauger",
+      "title": "Erinnerungen an Sanssouci",
+      "locator": "15. Dezember 2026",
+      "limitations": "Straße und ungefähre Betriebszeit erinnert. Konkrete Räumlichkeiten, Betreiber und Reihenfolge ungeklärt.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    },
+    {
+      "id": "a63-familie",
+      "publisher": "Facebook-Profil „Quarkbällchen Kann Das“",
+      "title": "Familienerinnerungen zu Udo 70 und Udos Stübchen",
+      "locator": "1. und 17. Dezember 2026",
+      "limitations": "Räumliche Zuordnung nach Familienerinnerung. Datierte Unterlagen zum Übergang und zur Betreiberfolge fehlen.",
+      "url": "",
+      "checked": "2026-12-17",
+      "type": "zeitzeugenaussage",
+      "verificationStatus": "witness",
+      "imageRights": "Der Quellenverweis enthält keine Bildfreigabe."
+    }
+  ]
+}

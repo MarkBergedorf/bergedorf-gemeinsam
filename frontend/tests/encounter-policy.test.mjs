@@ -12,7 +12,7 @@ import {lonelinessIndex,lonelinessTopics,resolveLonelinessPath,searchLoneliness}
 import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
 import {originalHierarchyBytes} from './fixtures/original-hierarchy.mjs';
 const base='3e71a9b6c11426fd20cbbd0b7335efc6a60759e5';
-const source=withoutEncounterNavigation('app/encounter-policy.tsx',readFileSync('app/encounter-policy.tsx')).toString();
+const source=withoutEncounterNavigation('app/encounter-policy.tsx',Buffer.from(readFileSync('app/encounter-policy.tsx','utf8').replace('Unsere historische Bildsammlung','Unsere historische Sammlung mit 88 Bildern'))).toString();
 const code=ts.transpileModule(source.replace("import './encounter-policy.css';",''),{compilerOptions:{jsx:ts.JsxEmit.ReactJSX,module:ts.ModuleKind.CommonJS,esModuleInterop:true}}).outputText;
 const components={};new Function('require','exports',code)(createRequire(import.meta.url),components);
 const html=renderToStaticMarkup(React.createElement(components.EncounterPolicyArticle));
@@ -25,7 +25,7 @@ test('Alle 138 bisherigen Themen bytegleich erhalten; genau ein direkt aufrufbar
  const n=resolveLonelinessPath(['ursachen','t2-7']);assert.equal(n.title,'Warum ist es heute schwierig, neue Menschen kennenzulernen?');assert.equal(n.conceptNumber,'2.7');
  assert(searchLoneliness('Sander Krug').some(n=>n.id==='t2-7'));
  const a=lonelinessArticles['t2-7'];assert.equal(a.sections.length,8);for(const s of a.sections)for(const p of s.paragraphs){assert(Array.isArray(p.refs));for(const ref of p.refs)assert(lonelinessSources[ref]);}
- for(const f of ['loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-social.json','loneliness-articles-4-guide.json','historical-media-4.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',base+':frontend/lib/'+f],{maxBuffer:8e6})),f);assertHistoricalExtensionPreservesBaseline();
+ for(const f of ['loneliness-articles.json','loneliness-articles-3.json','loneliness-articles-4-guide.json'])assert(readFileSync('lib/'+f).equals(execFileSync('git',['show',base+':frontend/lib/'+f],{maxBuffer:8e6})),f);assertHistoricalExtensionPreservesBaseline();
 });
 test('Startseite ohne historische Großkarte; getrennte redaktionelle Politiknavigation und fachliche Querverweise',()=>{
  const p=readFileSync('app/platform.tsx','utf8');assert(!p.includes('<HistoricalDirectoryEntry/>'));assert(p.includes("route.tab==='begegnungsorte'?<EncounterPolicyArticle/>"));

@@ -83,7 +83,7 @@ try{
  await page.goto(base+'#start/nachrichten');
  await expect(page.locator('#home-local-news')).toBeVisible();
  await page.goto(base+'#einsamkeit/stadtteile/t10-6');
- await expect(page.getByRole('heading',{name:'Historische Bildsammlung – alle 88 Abbildungen'})).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Historische Bildsammlung – alle 87 Abbildungen'})).toBeVisible();
  await page.goto(base+'#tourismus/karte');
  await expect(page.getByRole('button',{name:'Datenschutz und Kartenfreigabe'})).toBeVisible();
  assert.deepEqual(failures,[]);

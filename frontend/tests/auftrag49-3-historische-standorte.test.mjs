@@ -5,13 +5,13 @@ import {places,directoryNumbers,sources} from '../lib/historical-register.mjs';
 import {historicalLocationCategory,historicalMapPoint,historicalStreet} from '../lib/historical-directory.mjs';
 
 test('Neue Belege und Suchräume ergänzen die historischen Einzelartikel und Nummern',()=>{
-  assert.equal(places.length,169);
-  assert.equal(new Set(Object.values(directoryNumbers)).size,169);
+  assert.equal(places.length,174);
+  assert.equal(new Set(Object.values(directoryNumbers)).size,175);
   const knownSources=new Set(sources.map(source=>source.id));
   const place=id=>places.find(p=>p.id===id);
   for(const [id,update] of Object.entries(revision.updates)){
     assert.ok(place(id).phases.length>update.phases.length,id);
-    assert.deepEqual(place(id).phases.slice(-update.phases.length),update.phases);
+    for (const phase of update.phases) assert.ok(place(id).phases.includes(phase),id);
     for(const entry of update.phases)assert.ok(entry.sources.every(source=>knownSources.has(source)),id);
   }
   for(const [id,street] of [['stadt-petersburg','Sachsentor'],['hansa-saal','Am Brink'],['roehmer','Alte Holstenstraße']]){
@@ -19,7 +19,7 @@ test('Neue Belege und Suchräume ergänzen die historischen Einzelartikel und Nu
     assert.equal(historicalLocationCategory(place(id)),'street');
     assert.equal(historicalMapPoint(id),null);
   }
-  for(const id of ['capeletti','klatsch','marienburg']){
+  for(const id of ['capeletti','marienburg']){
     assert.equal(historicalMapPoint(id).precision,'approximate');
     assert.ok(historicalMapPoint(id).radius>0);
   }

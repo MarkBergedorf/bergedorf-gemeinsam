@@ -264,10 +264,11 @@
     "id": "bei-alex",
     "lat": 53.49076,
     "lon": 10.2092931,
-    "basis": "Rechercheadresse aus Verzeichnisfundstelle; historische Identität nicht bestätigt. Amtlicher heutiger Adressbezug Reetwerder 9, 21029 Hamburg.",
-    "precision": "approximate",
+    "basis": "Stadtleben führt Alex Treff 90 am Reetwerder 9. Der amtliche heutige Adresspunkt dient zur Orientierung. Heute befindet sich dort Niko’s Treff, eine Dart- und Fußballkneipe. Die historischen Gasträume und die unmittelbare Betriebsfolge sind offen.",
+    "precision": "address",
     "source": "https://api.hamburg.de/datasets/v1/gages_vereinfacht/collections/hauskoordinaten/items/02%3B6%3B02%3B602%3B0602%3BR0920%3B9",
-    "referenceAddress": "Reetwerder 9, 21029 Hamburg"
+    "referenceAddress": "Reetwerder 9, 21029 Hamburg",
+    "historicalSource": "https://stadtleben.de/schwarzenbek/branchen/essen-und-trinken/kneipen/"
   },
   {
     "id": "bierboerse",
@@ -319,7 +320,7 @@
     "id": "eldorado",
     "lat": 53.48756,
     "lon": 10.20329,
-    "basis": "Erinnerter Bereich gegenüber Stuhlrohrstraße. Annäherung anhand der OSM-Abschnitte 265305017 und 152462757. Hausnummer und Räume offen.",
+    "basis": "Erinnerter Bereich gegenüber der Stuhlrohrstraße. Annäherung anhand der OSM-Abschnitte 265305017 und 152462757. Nr. 36 ist als Gaststättenanschrift erinnert; die genaue Gebäudezuordnung bleibt offen.",
     "precision": "approximate",
     "source": "https://www.openstreetmap.org/way/152462757",
     "radius": 45

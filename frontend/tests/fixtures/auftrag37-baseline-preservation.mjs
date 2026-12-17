@@ -7,7 +7,7 @@ const readJson=(ref,path)=>JSON.parse(execFileSync('git',['show',`${ref}:${path}
 const changedIds=new Set(['sander-krug','sander-treff','holsteinischer-hof','eckermann','rastro','destille','nyx','la-casa','suhrhof13','dow-jones','my-life','loma','rappolt-stuebchen','rappolt-zweite-kneipe','rappolt-laeden','anker','luitbraeu','boberger-hoehe','time','toepferkrug','parlament','korfu','bahnhofsklause','kleckersdorf','die-13','schuetzenhof','belami']);
 
 export function assertHistoricalExtensionPreservesBaseline(){
- const oldPlaces=readJson(baseline,'frontend/lib/historical-places-4.json');
+ const oldPlaces=readJson(baseline,'frontend/lib/historical-places-4.json').map(place=>JSON.parse(JSON.stringify({...place,images:place.images.filter(id=>id!=='B088')}).replaceAll('zu einem der 88 Bilder','zu einem der Bilder')));
  const places=JSON.parse(readFileSync('lib/historical-places-4.json','utf8'));
  const byId=new Map(places.map(p=>[p.id,p]));
  assert.equal(byId.size,places.length,'Orts-IDs sind eindeutig');
@@ -30,7 +30,11 @@ export function assertHistoricalExtensionPreservesBaseline(){
  for(const source of oldSources)assert.deepEqual(sourceById.get(source.id),source,`Bestehende Quelle geändert: ${source.id}`);
  const urls=sources.map(s=>s.url).filter(Boolean);assert.equal(new Set(urls).size,urls.length,'vorhandene Quellen-URLs sind eindeutig');
  const oldMedia=execFileSync('git',['show',`${baseline}:frontend/lib/historical-media-4.json`]);
- assert.deepEqual(readFileSync('lib/historical-media-4.json'),oldMedia,'Medienbestand bleibt unverändert');
+ assert.deepEqual(JSON.parse(readFileSync('lib/historical-media-4.json','utf8')),JSON.parse(oldMedia).filter(m=>m.id!=='B088'),'Nur B088 aus dem Medienbestand entfernen');
+ const policyPath='frontend/app/encounter-policy.tsx';
+ assert.equal(readFileSync('app/encounter-policy.tsx','utf8'),execFileSync('git',['show','8484c96:'+policyPath],{encoding:'utf8'}).replace('historische Sammlung mit 88 Bildern','historische Bildsammlung'));
+ const socialPath='frontend/lib/loneliness-articles-4-social.json';
+ assert.equal(readFileSync('lib/loneliness-articles-4-social.json','utf8'),execFileSync('git',['show','8484c96:'+socialPath],{encoding:'utf8'}).replace('B001 bis B088','B001 bis B087'));
  const oldPoints=JSON.parse(execFileSync('git',['show',`${baseline}:frontend/lib/historical-map-points-1.json`],{encoding:'utf8'}));
  const currentPoints=JSON.parse(readFileSync('lib/historical-map-points-1.json','utf8'));
  const auftrag42AddedPointIds=new Set(['boberger-dorfkrug','lauenburger-hof','florida']);

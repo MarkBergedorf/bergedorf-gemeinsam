@@ -33,11 +33,11 @@ test('historic landmarks stay separate from business records and exclude the mod
 test('map integration keeps the original archive view and exposes direct and reverse links',()=>{
  const page=readFileSync('app/loneliness.tsx','utf8'),archive=readFileSync('app/loneliness-local.tsx','utf8');
  assert.ok(page.includes('<HistoricalCollection key={pathKey+route.query} place={place||undefined} params={route.params}/>'));
- assert.ok(page.includes('<HistoricalCollectionMapView selectedId={route.params.ort||\'\'}/>'));
- assert.ok(page.includes('historicalMapHref(place.id)'));
+ assert.ok(page.includes('<HistoricalCollectionMapView selectedId={historicalCanonicalId(route.params.ort||\'\')}/>'));
+ assert.ok(archive.includes('historicalMapHref(place.id)'));
  assert.ok(page.includes('historicalMapHref()'));
  assert.ok(archive.includes('historicalPlaces.length'));
- assert.ok(archive.includes('Historische Bildsammlung – alle 88 Abbildungen'));
+ assert.ok(archive.includes('Historische Bildsammlung – alle {historicalMedia.reduce'));
 });
 
 test('historical map consent can be rejected or granted and the loaded map can be unloaded',()=>{
@@ -48,12 +48,13 @@ test('historical map consent can be rejected or granted and the loaded map can b
 });
 
 
-test('cluster marker summaries and historic map tooltips remain readable and open within the viewport',()=>{
+test('Kartenbeschriftung bleibt einzeilig, Standortdetails öffnen nur nach Auswahl',()=>{
  const component=readFileSync('app/historical-encounters-map.tsx','utf8'),css=readFileSync('app/historical-encounters-map.css','utf8');
- assert.match(component,/cluster\.entries\.length\+' Kartenbezüge|\$\{cluster\.entries\.length\} Kartenbezüge/);
- assert.match(component,/tip\.append\(summary,count\)/);
- assert.match(component,/maxHeight:Math\.max\(140,Math\.min\(Math\.round\(window\.innerHeight\*\.42\),Math\.round\(map\.getSize\(\)\.y\*\.35\)\)\),autoPan:!selectedCluster/);
- assert.match(css,/\.historic-map-tooltip\{[^}]*width:min\(260px,calc\(100vw - 48px\)\)[^}]*min-width:min\(190px,calc\(100vw - 48px\)\)/);
+ assert.match(component,/cluster\.entries\.length\} Kartenbezüge/);
+ assert.match(component,/marker\.on\('click'/);
+ assert.doesNotMatch(component,/openPopup|bindPopup|sticky:true/);
+ assert.match(component,/shortNames\[place.id\] \?\? place.name/);
+ assert.match(css,/\.historic-place-name\s*\{[^}]*width: max-content;[^}]*white-space: nowrap;[^}]*writing-mode: horizontal-tb;/);
  const fullMapPage=readFileSync('app/history-map.tsx','utf8');
  assert.doesNotMatch(fullMapPage,/Straßenkarte: OpenFreeMap Liberty mit entlang der Straßen gesetzten Namen/);
  assert.match(fullMapPage,/<details><summary>Kartenquellen und Datenschutz/);

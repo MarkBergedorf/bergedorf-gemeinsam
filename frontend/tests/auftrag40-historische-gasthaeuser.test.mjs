@@ -10,7 +10,7 @@ const byId=new Map(places.map(x=>[x.id,x]));
 const sourceById=new Map(sources.map(x=>[x.id,x]));
 test('Auftrag 40 erhält Bestands-IDs und Medien, ergänzt nur Stadt Hamburg und den Hansa-Recherchehinweis',()=>{
  assert.equal(places.length,149);assert.equal(new Set(places.map(x=>x.id)).size,149);
- assert.equal(media.length,85);assert.equal(media.flatMap(x=>x.numbers).length,88);assert.equal(points.length, 27);
+ assert.equal(media.length,84);assert.equal(media.flatMap(x=>x.numbers).length,87);assert.equal(points.length, 27);
  assert.deepEqual(byId.get('anker').images,['B082','B083','B084','B085']);
  for(const id of ['stadt-luebeck','stadt-schwerin','vierlaender-hof','stadt-schleswig','stadt-petersburg','stadt-hamburg','hansa-saal']) assert(byId.has(id),id);
  assert.equal(byId.get('stadt-hamburg').coordinates,null);assert.equal(byId.get('hansa-saal').coordinates,null);

@@ -47,3 +47,11 @@ Ein Chromium-Test nutzt ein passwortloses Konto in zwei Browserkontexten und ein
 Schritt 8.4 im selben Testkonto und ursprünglichen Chrome-Profil fortsetzen. Den aktualisierten Kontotab vollständig neu laden, im Abschnitt **Konto löschen** einen neuen Link anfordern und den Kontotab offen lassen. Im Linktab erst **Anmeldedienst öffnen**, dann **Bestätigungslink verwenden** wählen. Auf die erfolgreiche Bestätigung im ursprünglichen Kontotab warten und dort nach der Sicherheitsabfrage **Konto endgültig löschen** wählen. Es erfolgt keine Löschung allein durch Linkklick. Bei einem Fehler nur den angezeigten Firebase-Code und den Verfahrensschritt festhalten.
 
 Die 65 Minuten beginnen erst mit dem serverseitig bestätigten Fehlen des Auth-Kontos. Der Sperrvermerk bleibt bestehen, solange dieser Nachweis fehlt. Eine manuelle Auth-Löschung in Firebase ersetzt den Nachweis nicht. PR #126 bleibt bis zur erfolgreichen Abnahme im Entwurf.
+
+## 17. Dezember 2026 · Abschluss der produktiven Löschprüfung
+
+Der Plattformbetreiber hat den Sperrvermerk nach Ablauf der serverseitig bestimmten Mindestwartezeit mit dem vorgesehenen Betreiberverfahren bereinigt. Der vorherige Leseaufruf bestätigte das Fehlen des Auth-Kontos und der Benachrichtigungseinstellungen bei vorhandenem Sperrvermerk. Das Betreiberverfahren meldete `cleaned`. Der anschließende Leseaufruf bestätigte das Fehlen aller drei Objekte. Der Nachweis liegt im internen Projektarchiv. Der historische Prüfstand weiter oben dokumentiert den damaligen Zwischenstand.
+
+Die Konflikte mit dem veröffentlichten Hauptzweig betrafen die generierten HTML-Einstiege und das Integritätsmanifest. Die Pages-Dateien wurden aus dem zusammengeführten Quellstand neu erstellt. Der Pull Request bleibt bis zur ausdrücklichen Betreiberfreigabe zur Zusammenführung offen. Die Veröffentlichung des Clients und die produktive Aktivierung der persönlichen Benachrichtigungen sind getrennte Schritte. Die Freischaltung erfordert die unter 45.7 dokumentierten Betreiberentscheidungen und die gesonderte angemeldete Funktionsabnahme.
+
+Mailjet bleibt Gegenstand von Arbeitsauftrag 45.10. Die vorhandene Vorschaufunktion erstellt ausschließlich eine Anfragevorschau ohne Transport.

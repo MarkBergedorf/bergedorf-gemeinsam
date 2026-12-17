@@ -1046,8 +1046,7 @@
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [
       "B002",
-      "B087",
-      "B088"
+      "B087"
     ],
     "sources": [],
     "openQuestions": [
@@ -5544,12 +5543,12 @@
       {
         "name": "Krämerladen Bohlens",
         "period": "Betriebszeit nicht vollständig gesichert.",
-        "statement": "Krämerladen erinnert, alte Fotos gesucht; keine Zuordnung zu einem der 88 Bilder belegt.",
+        "statement": "Krämerladen erinnert, alte Fotos gesucht; keine Zuordnung zu einem der Bilder belegt.",
         "status": "erinnerung",
         "sources": []
       }
     ],
-    "socialFunction": "Krämerladen erinnert, alte Fotos gesucht; keine Zuordnung zu einem der 88 Bilder belegt.",
+    "socialFunction": "Krämerladen erinnert, alte Fotos gesucht; keine Zuordnung zu einem der Bilder belegt.",
     "transition": "Schließung, Umzug oder Nutzungswechsel nur im ausdrücklich belegten Umfang; keine pauschale Schließungsbehauptung.",
     "currentUse": "Heutige Nutzung nicht unabhängig bestätigt, soweit oben nicht ausdrücklich anders angegeben.",
     "images": [],

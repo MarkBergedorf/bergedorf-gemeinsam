@@ -1,4 +1,4 @@
-import {places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
+import {historicalCanonicalId,places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
 import {historicalLocationPoints as pointRows} from './historical-map-points.mjs';
 import {historicalStreets as streetReferenceRows} from './historical-streets.mjs';
@@ -25,6 +25,7 @@ export const locationCategoryLabels={
  documented:{symbol:'●',label:'Standort gut belegt',shape:'circle',description:'Adresse und heutiger Kartenbezug sind belegt; die historische Gebäudefläche kann davon abweichen.'},
  address:{symbol:'■',label:'Anschrift bekannt',shape:'square',description:'Straße und Hausnummer liegen vor; die historische Gebäudeposition ist noch nicht sicher zugeordnet.'},
  street:{symbol:'▲',label:'Straße bekannt',shape:'triangle',description:'Der Straßenbezug ist bekannt, eine Hausnummer oder genaue Stelle fehlt.'},
+ witness:{symbol:'●',label:'Standort durch Zeitzeugenaussage bestätigt',shape:'circle',description:'Die Position ist aus persönlicher Erinnerung bestätigt. Die historische Hausnummer kann offen sein.'},
  approximate:{symbol:'◆',label:'Ungefährer Bereich bekannt',shape:'diamond',description:'Ein Bereich oder Orientierungspunkt ist überliefert; er ist keine genaue historische Standortmarke.'},
  conflicting:{symbol:'?',label:'Standortangaben widersprüchlich',shape:'question',description:'Konkrete, voneinander abweichende Standortangaben müssen geklärt werden.'},
  unknown:{symbol:'○',label:'Standort unbekannt',shape:'empty',description:'Es liegt keine ausreichende geografische Zuordnung für eine Kartenmarke vor.'}
@@ -91,19 +92,20 @@ export const historicalDirectoryKinds=[...new Set(places.map(p=>p.kind))].sort((
 export const historicalDirectoryStreets=[...new Set(places.map(p=>historicalStreet(p)).filter(Boolean))].sort((a,b)=>collator.compare(a,b));
 export const historicalDirectoryNumberById=new Map(Object.entries(directoryNumberRows));
 export const historicalDirectoryNumber=id=>historicalDirectoryNumberById.get(id)||'—';
-export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false}={}){
+export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false,includeHistoricalNames=false}={}){
  const number=String(query).trim().match(/^(?:Nr\.?\s*)?(\d{3})$/i)?.[1];
+ const numericId=number ? historicalCanonicalId(Object.keys(directoryNumberRows).find(id=>directoryNumberRows[id]===number)) : undefined;
  const q=String(query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de').trim();
  return historicalDirectoryEntries.filter(p=>{
   const placeStreet=historicalStreet(p),category=historicalLocationCategory(p),placeNeeds=historicalResearchNeeds(p);
-  const hay=[p.name,...(p.aliases||[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
-  return (!q||(number?historicalDirectoryNumber(p.id)===number:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
+  const hay=[p.name,...(p.aliases||[]),...(includeHistoricalNames?[placeStreet,...(p.priorAddresses??[p.priorAddress]),...p.phases.map(phase=>phase.name)]:[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
+  return (!q||(number?p.id===numericId:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
  });
 }
 export function historicalDirectoryStats(){
- const counts={documented:0,address:0,street:0,approximate:0,conflicting:0,unknown:0};
+ const counts={documented:0,address:0,street:0,witness:0,approximate:0,conflicting:0,unknown:0};
  for(const p of places)counts[historicalLocationCategory(p)]++;
- const pointCounts={documented:0,address:0,approximate:0,conflicting:0};
+ const pointCounts={documented:0,address:0,witness:0,approximate:0,conflicting:0};
  for(const place of places.filter(p=>exactPointById.has(p.id))){const point=exactPointById.get(place.id);pointCounts[point.precision||'documented']++}
  const roads=new Set(streetReferenceRows.filter(s=>(s.results||[]).length).map(s=>s.name));
  const streetReferenced=places.filter(p=>!exactPointById.has(p.id)&&roads.has(historicalStreetReferenceName(historicalStreet(p)))&&['street','address','conflicting','approximate'].includes(historicalLocationCategory(p)));
