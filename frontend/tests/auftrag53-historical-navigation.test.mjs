@@ -12,7 +12,7 @@ test('Historische Darstellung erhält sämtliche Phasenquellen und ordnet Nr. 10
  const entry=historicalDirectoryEntries.find(entry=>entry.id==='eldorado');
  const view=historicalArticlePresentation(entry);
  assert.deepEqual(view.phases.map(phase=>phase.name),[
-  'Post, Luftpost und Café Kabuff','Übernahme durch T. Corleis','Eldorado und spätere Übernahme',
+  'Post, Luftpost und Café Kabuff','Übernahme durch T. Korleis','Eldorado und spätere Übernahme',
   'Spätere Wohnnutzung des Gebäudes','Abgleich der erinnerten Anschrift',
  ]);
  assert.equal(entry.phases.length,9);

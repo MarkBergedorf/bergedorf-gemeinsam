@@ -24,23 +24,23 @@ export function historicalArticlePresentation(place) {
   if (place.id !== 'eldorado') return {summary, phases, questions};
 
   const post = phases.find(phase => phase.name === 'Post, Luftpost und Café Kabuff');
-  const corleis = phases.find(phase => phase.name === 'Übernahme durch T. Corleis');
+  const korleis = phases.find(phase => phase.name === 'Übernahme durch T. Korleis');
   const eldorado = phases.find(phase => phase.name === 'Eldorado und spätere Übernahme');
   const residential = phases.find(phase => phase.name === 'Spätere Wohnnutzung des Gebäudes');
   const address = phases.find(phase => phase.name === 'Abgleich der erinnerten Anschrift');
-  if (![post, corleis, eldorado, residential, address].every(Boolean)) return {summary, phases, questions};
+  if (![post, korleis, eldorado, residential, address].every(Boolean)) return {summary, phases, questions};
 
   const superseded = new Set(['Post / Luftpost', 'Café Kabuff', 'Eldorado', 'Erinnerte Betriebsfolge von der Post zum Eldorado']);
   const earlierAccounts = phases.filter(phase => superseded.has(phase.name));
   const additionalPhases = phases.filter(phase =>
-    !superseded.has(phase.name) && ![post, corleis, eldorado, residential, address].includes(phase));
+    !superseded.has(phase.name) && ![post, korleis, eldorado, residential, address].includes(phase));
   const mergedPhases = [
     {
       ...post,
       statement: post.statement + ' In einer früheren Schilderung verwendete Köcher für Post beziehungsweise Luftpost die Bezeichnung „Kifferkneipe“.',
       sources: unique([...post.sources, ...earlierAccounts.flatMap(phase => phase.sources)]),
     },
-    corleis,
+    korleis,
     eldorado,
     residential,
     address,

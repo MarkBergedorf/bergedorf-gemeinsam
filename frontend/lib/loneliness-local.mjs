@@ -1,4 +1,4 @@
-import {places,sources as sourceRows} from './historical-register.mjs';
+import {historicalCanonicalId,places,sources as sourceRows} from './historical-register.mjs';
 import mediaRows from './historical-media-4.json' with {type:'json'};
 import imageProvenance from './historical-image-provenance.json' with {type:'json'};
 import districts from './loneliness-districts-4.json' with {type:'json'};
@@ -12,7 +12,7 @@ export const historicalPlaceHref=id=>historicalBase+'?'+new URLSearchParams({ort
 export const historicalMapHref=id=>historicalBase+'?'+new URLSearchParams({ansicht:'karte',...(id?{ort:id}:{})});
 export const hasHistoricalMapPoint=id=>mapPoints.some(p=>p.id===id);
 export const districtHref=id=>districtBase+'?'+new URLSearchParams({stadtteil:id});
-export const historicalPlaceById=id=>places.find(p=>p.id===id)||null;
+export const historicalPlaceById=id=>places.find(p=>p.id===historicalCanonicalId(id))||null;
 export const districtById=id=>districts.find(p=>p.id===id)||null;
 export const mediaByNumber=n=>media.find(m=>m.numbers.includes(n))||null;
 const verifiedImageUse=new Set(['rightsholder_permission','public_domain','licensed','other_documented_basis']);

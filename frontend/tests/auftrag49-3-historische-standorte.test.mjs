@@ -5,7 +5,7 @@ import {places,directoryNumbers,sources} from '../lib/historical-register.mjs';
 import {historicalLocationCategory,historicalMapPoint,historicalStreet} from '../lib/historical-directory.mjs';
 
 test('Neue Belege und Suchräume ergänzen die historischen Einzelartikel und Nummern',()=>{
-  assert.equal(places.length,175);
+  assert.equal(places.length,174);
   assert.equal(new Set(Object.values(directoryNumbers)).size,175);
   const knownSources=new Set(sources.map(source=>source.id));
   const place=id=>places.find(p=>p.id===id);
