@@ -33,7 +33,7 @@ test('historic landmarks stay separate from business records and exclude the mod
 test('map integration keeps the original archive view and exposes direct and reverse links',()=>{
  const page=readFileSync('app/loneliness.tsx','utf8'),archive=readFileSync('app/loneliness-local.tsx','utf8');
  assert.ok(page.includes('<HistoricalCollection key={pathKey+route.query} place={place||undefined} params={route.params}/>'));
- assert.ok(page.includes('<HistoricalCollectionMapView selectedId={route.params.ort||\'\'}/>'));
+ assert.ok(page.includes('<HistoricalCollectionMapView selectedId={historicalCanonicalId(route.params.ort||\'\')}/>'));
  assert.ok(archive.includes('historicalMapHref(place.id)'));
  assert.ok(page.includes('historicalMapHref()'));
  assert.ok(archive.includes('historicalPlaces.length'));

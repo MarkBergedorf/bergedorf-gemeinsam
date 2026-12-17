@@ -17,8 +17,8 @@ test('Auftrag 42: alle 149 Orts-IDs erhalten und alphabetisch mit eigenen persis
 });
 
 test('Standortkategorien sind vollständig, automatisch gezählt und geografische Unsicherheit bleibt sichtbar',()=>{
- const stats=historicalDirectoryStats();assert.equal(stats.total,175);assert.equal(stats.mapped,96);assert.equal(stats.mapEntries,158);assert.equal(stats.streetReferenced,62);assert.equal(stats.unlocated,17);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),175);
- assert.deepEqual(stats.counts,{documented:5,address:50,street:60,witness:2,approximate:39,conflicting:8,unknown:11});
+ const stats=historicalDirectoryStats();assert.equal(stats.total,174);assert.equal(stats.mapped,96);assert.equal(stats.mapEntries,157);assert.equal(stats.streetReferenced,61);assert.equal(stats.unlocated,17);assert.equal(Object.values(stats.counts).reduce((a,b)=>a+b,0),174);
+ assert.deepEqual(stats.counts,{documented:5,address:50,street:59,witness:2,approximate:39,conflicting:8,unknown:11});
  assert.deepEqual(stats.pointCounts,{documented:5,address:47,witness:2,approximate:37,conflicting:5});
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='korfu')),'conflicting');
  assert.equal(historicalLocationCategory(places.find(p=>p.id==='destille')),'street');
@@ -40,7 +40,7 @@ test('Straßenhinweise verwenden aktuelle OSM-Linien statt erfundener Standortpu
 });
 
 test('Vollständiges Verzeichnis, offene Recherchefilter und Kartendarstellung sind erreichbar',()=>{
- assert.equal(filterHistoricalDirectory().length,175);
+ assert.equal(filterHistoricalDirectory().length,174);
  assert.ok(filterHistoricalDirectory({query:'Destille'}).some(p=>p.id==='destille'));
  assert.ok(filterHistoricalDirectory({needs:['house-number']}).every(p=>historicalResearchNeeds(p).some(n=>n.id==='house-number')));
  assert.ok(filterHistoricalDirectory({accuracy:'conflicting'}).every(p=>historicalLocationCategory(p)==='conflicting'));

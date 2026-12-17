@@ -1,4 +1,4 @@
-import {places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
+import {historicalCanonicalId,places,directoryNumbers as directoryNumberRows} from './historical-register.mjs';
 import media from './historical-media-4.json' with {type:'json'};
 import {historicalLocationPoints as pointRows} from './historical-map-points.mjs';
 import {historicalStreets as streetReferenceRows} from './historical-streets.mjs';
@@ -94,11 +94,12 @@ export const historicalDirectoryNumberById=new Map(Object.entries(directoryNumbe
 export const historicalDirectoryNumber=id=>historicalDirectoryNumberById.get(id)||'—';
 export function filterHistoricalDirectory({query='',district='',street='',kind='',accuracy='',needs=[],includePhotosMissing=false,includeHistoricalNames=false}={}){
  const number=String(query).trim().match(/^(?:Nr\.?\s*)?(\d{3})$/i)?.[1];
+ const numericId=number ? historicalCanonicalId(Object.keys(directoryNumberRows).find(id=>directoryNumberRows[id]===number)) : undefined;
  const q=String(query).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de').trim();
  return historicalDirectoryEntries.filter(p=>{
   const placeStreet=historicalStreet(p),category=historicalLocationCategory(p),placeNeeds=historicalResearchNeeds(p);
   const hay=[p.name,...(p.aliases||[]),...(includeHistoricalNames?[placeStreet,...(p.priorAddresses??[p.priorAddress]),...p.phases.map(phase=>phase.name)]:[]),p.address,p.district,p.kind,p.socialFunction,...(p.phases||[]).map(x=>x.period)].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase('de');
-  return (!q||(number?historicalDirectoryNumber(p.id)===number:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
+  return (!q||(number?p.id===numericId:q.split(/\s+/).every(word=>hay.includes(word))))&&(!district||p.district===district)&&(!street||placeStreet===street)&&(!kind||p.kind===kind)&&(!accuracy||category===accuracy)&&needs.every(id=>placeNeeds.some(n=>n.id===id))&&(!includePhotosMissing||placeNeeds.some(n=>n.id==='photos'));
  });
 }
 export function historicalDirectoryStats(){
