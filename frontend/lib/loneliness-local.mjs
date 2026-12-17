@@ -3,7 +3,11 @@ import mediaRows from './historical-media-4.json' with {type:'json'};
 import imageProvenance from './historical-image-provenance.json' with {type:'json'};
 import districts from './loneliness-districts-4.json' with {type:'json'};
 import {historicalLocationPoints as mapPoints} from './historical-map-points.mjs';
-const media=mediaRows.map(item=>({...item,variants:item.variants.map(variant=>({...variant,provenance:imageProvenance[variant.number]}))}));
+const media=mediaRows.map(item=>({
+ ...item,
+ source:'Historische Bildsammlung Ronald Hartmann.',
+ credit:'Sammlung Ronald Hartmann',
+ variants:item.variants.map(variant=>({...variant,provenance:imageProvenance[variant.number]}))}));
 const comparisonParts=['B035a','B035b'].map(number=>{
  const provenance=imageProvenance[number];
  return {number,provenance,publicFile:provenance.publicFile,thumbnail:provenance.thumbnail,alt:provenance.alt};
