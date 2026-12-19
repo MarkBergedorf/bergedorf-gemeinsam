@@ -35,6 +35,14 @@ export function publicationKey(entry) {
   return `${entry.id}:${entry.version}`;
 }
 
+export function canSaveNotificationSelection(expected, actual, explicitConsent) {
+  if (!actual) return !expected && explicitConsent === true;
+  if (!expected || expected.mode !== actual.mode || expected.since !== actual.since) return false;
+  const topics = Object.entries(expected.topicSince);
+  return topics.length === Object.keys(actual.topicSince).length &&
+    topics.every(([topic, since]) => Object.hasOwn(actual.topicSince, topic) && actual.topicSince[topic] === since);
+}
+
 export function subscriptionDates(mode, topics, previous, now) {
   const sameMode = previous?.mode === mode;
   const since = sameMode ? previous.since : now;

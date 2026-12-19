@@ -12,8 +12,7 @@ if (process.env.GCLOUD_PROJECT !== projectId || !process.env.FIRESTORE_EMULATOR_
   throw new Error('Der Test erfordert die lokalen Auth- und Firestore-Emulatoren.');
 }
 const app = initializeApp({projectId});
-const password = 'synthetic-notification-password';
-const {uid, email} = await getAuth(app).createUser({email:'notification-browser@example.test', password, emailVerified:true});
+const {uid, email} = await getAuth(app).createUser({email:'notification-browser@example.test', emailVerified:true});
 const account = getFirestore(app).doc('notificationAccounts/'+uid);
 const origin = 'http://127.0.0.1:5175';
 const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js','--base','/','--host','127.0.0.1','--port','5175','--strictPort'], {
@@ -34,17 +33,38 @@ try {
     await delay(250);
   }
   browser = await chromium.launch({executablePath:process.env.CHROMIUM_PATH || await chromiumBinary.executablePath(), args:chromiumBinary.args});
-  const first = await browser.newPage();
+  const firstProfile=await browser.newContext();
+  const first=await firstProfile.newPage();
   const second = await browser.newPage();
   const errors = [];
-  async function signIn(page) {
-    page.on('pageerror', error => errors.push(error.message));
-    await page.goto(origin+'/#konto',{waitUntil:'domcontentloaded'});
+  const authOrigin='http://'+process.env.FIREBASE_AUTH_EMULATOR_HOST;
+  const authTimes=[];
+  async function latestEmailLink(){
+    const response=await fetch(authOrigin+'/emulator/v1/projects/'+projectId+'/oobCodes');
+    assert.ok(response.ok);
+    const {oobCodes}=await response.json();
+    const action=oobCodes.filter(item=>item.email===email&&item.requestType==='EMAIL_SIGNIN').at(-1);
+    assert.ok(action);
+    const emulatorUrl=new URL(action.oobLink);
+    const target=new URL(emulatorUrl.searchParams.get('continueUrl')||origin+'/#konto');
+    for(const key of ['mode','apiKey','oobCode','continueUrl']){
+      const value=emulatorUrl.searchParams.get(key);
+      if(value)target.searchParams.set(key,value);
+    }
+    return target.href;
+  }
+  async function signIn(page){
+    page.on('pageerror', error=>errors.push(error.message));
+    const response=await fetch(authOrigin+'/identitytoolkit.googleapis.com/v1/accounts:sendOobCode?key=demo-only-not-a-secret',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({requestType:'EMAIL_SIGNIN',email,continueUrl:origin+'/#konto',canHandleCodeInApp:true})
+    });
+    assert.ok(response.ok);
+    await page.goto(await latestEmailLink(),{waitUntil:'domcontentloaded'});
     await page.getByLabel(/möchte den Anmeldedienst jetzt öffnen/).check();
     await page.getByRole('button',{name:'Anmeldedienst öffnen'}).click();
     await page.locator('form.auth-form input[type=email]').fill(email);
-    await page.locator('form.auth-form input[type=password]').fill(password);
-    await page.getByRole('button',{name:'Mit E-Mail und Passwort anmelden'}).click();
+    await page.getByRole('button',{name:'Mit E-Mail-Link anmelden'}).click();
     await expect(page.getByRole('heading',{name:'Mein Konto'})).toBeVisible();
   }
   const publishedAt = new Date(Date.now()-1000).toISOString();
@@ -88,12 +108,82 @@ try {
   await first.getByRole('button',{name:'Aus meiner Übersicht entfernen'}).click();
   await expect(second.getByRole('link',{name:'Benachrichtigungen',exact:true})).toBeVisible();
   await first.getByRole('link',{name:'Persönliche Einstellungen öffnen'}).click();
+  await second.getByRole('checkbox',{name:'Die Rente ist sicher'}).check();
   await first.getByRole('button',{name:'Alle Themen abwählen'}).click();
   await first.getByRole('button',{name:'Einstellungen speichern'}).click();
+  const freshConsent = second.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/});
+  await expect(freshConsent).toBeVisible();
+  await expect(second.getByRole('button',{name:'Einstellungen speichern'})).toBeDisabled();
+  await freshConsent.check();
+  await second.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByText('Die Themenauswahl wurde in einer anderen Sitzung geändert.',{exact:false})).toBeVisible();
   await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
   assert.equal((await account.get()).exists,false);
+  await first.getByRole('checkbox',{name:'Gäste und Tourismus'}).check();
+  await first.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/}).check();
+  await first.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).toBeChecked();
+  assert.equal((await account.get()).exists,true);
+  await first.getByText('Konto löschen',{exact:true}).click();
+  await first.getByLabel('Ich möchte mein Konto löschen.').check();
+  const lock = getFirestore(app).doc('notificationDeletionLocks/'+uid);
+  let releaseAuthDelete;
+  const authDeletePaused = new Promise(resolve=>{releaseAuthDelete=resolve;});
+  let observeAuthDelete;
+  const authDeleteStarted = new Promise(resolve=>{observeAuthDelete=resolve;});
+  function authTime(request){
+    const jwt=request.postDataJSON().idToken;
+    return JSON.parse(Buffer.from(jwt.split('.')[1],'base64url')).auth_time;
+  }
+  await first.route('**/accounts:delete?*',async route=>{
+    authTimes.push(authTime(route.request()));
+    observeAuthDelete();
+    await authDeletePaused;
+    await route.fulfill({status:400,json:{error:{message:'CREDENTIAL_TOO_OLD_LOGIN_AGAIN'}}});
+  },{times:1});
+  await first.getByRole('button',{name:'Konto endgültig löschen'}).click();
+  await Promise.race([authDeleteStarted,delay(8000).then(()=>{throw Error('Auth-Löschaufruf wurde nicht erreicht.')})]);
+  assert.equal((await account.get()).exists,false);
+  assert.deepEqual((await lock.get()).data(),{locked:true});
+  assert.equal((await getAuth(app).getUser(uid)).uid,uid);
+  await expect(second.getByRole('checkbox',{name:'Gäste und Tourismus'})).not.toBeChecked();
+  await second.getByRole('checkbox',{name:'Gäste und Tourismus'}).check();
+  await second.getByRole('checkbox',{name:/Ich willige ausdrücklich ein/}).check();
+  await second.getByRole('button',{name:'Einstellungen speichern'}).click();
+  await expect(second.getByText('Die Einstellungen konnten nicht gespeichert werden.')).toBeVisible();
+  assert.equal((await account.get()).exists,false);
+  releaseAuthDelete();
+  await expect(first.getByText(/auth\/requires-recent-login/)).toBeVisible();
+  await delay(1100);
+  const deletion=first.locator('details').filter({has:first.getByText('Konto löschen',{exact:true})});
+  await deletion.getByRole('button',{name:'Erneut per E-Mail-Link bestätigen'}).click();
+  await expect(first.getByText(/Ein Bestätigungslink wurde angefordert/)).toBeVisible();
+  const link=await latestEmailLink();
+  let requests=0;
+  first.on('request',request=>{
+    if(request.url().includes('accounts:signInWithEmailLink?'))requests++;
+    if(request.url().includes('accounts:delete?'))authTimes.push(authTime(request));
+  });
+  const confirmation=await firstProfile.newPage();
+  await confirmation.goto(link,{waitUntil:'domcontentloaded'});
+  await expect(confirmation.getByRole('heading',{name:'Kontoaktion per E-Mail bestätigen'})).toBeVisible();
+  await confirmation.getByRole('button',{name:'Anmeldedienst öffnen'}).click();
+  await confirmation.getByRole('button',{name:'Bestätigungslink verwenden'}).click();
+  await expect(confirmation.getByText(/Wechseln Sie zur Fortsetzung/)).toBeVisible();
+  await expect(first.getByText(/Sie können die endgültige Kontolöschung jetzt fortsetzen/)).toBeVisible();
+  assert.equal((await getAuth(app).getUser(uid)).uid,uid);
+  assert.deepEqual((await lock.get()).data(),{locked:true});
+  await first.getByRole('button',{name:'Konto endgültig löschen'}).click();
+  await expect.poll(async()=> (await account.get()).exists).toBe(false);
+  await expect.poll(async()=> {
+    try { await getAuth(app).getUser(uid); return 'exists'; }
+    catch (error) { return error.code; }
+  }).toBe('auth/user-not-found');
+  assert.deepEqual((await lock.get()).data(),{locked:true});
+  assert.equal(requests,1);
+  assert.ok(authTimes[1]>authTimes[0],'Delete must use a later auth_time');
   assert.deepEqual(errors,[]);
-  console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
+  console.log('Plattform-Einwilligung, Synchronisierung, Lesestatus, Entfernung, Widerruf, Kontolöschung, Tastaturbedienung und 1440/768/390 Pixel geprüft.');
 } finally {
   await browser?.close();
   server.kill();

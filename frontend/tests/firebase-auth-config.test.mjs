@@ -103,8 +103,10 @@ test('Firebase wird erst nach bewusster Aktivierung initialisiert und erhält ke
  assert.match(account,/checked=\{!!serviceConfirmed\}/);
  assert.match(account,/disabled=\{busy\|\|!serviceConfirmed\|\|\(requiresAccountConsent&&!confirmed\)\}/);
  assert(account.includes('requiresAccountConsent=mode===\'register\'||mode===\'emailLink\''));
- assert.match(account,/if\(!auth\.configured\|\|!auth\.ready\|\|!emailActionLink\.current\|\|handledEmailLink\.current\)return/);
- assert(!/await auth\.begin\(\)/.test(account));
+ assert.match(account,/if\(!auth\.configured\|\|!auth\.ready\|\|!emailActionLink\.current\|\|handledEmailLink\.current\|\|reauthId\)return/);
+ assert.equal([...account.matchAll(/await auth\.begin\(\)/g)].length,1);
+ assert.match(account,/async function confirmAccountLink\(\)[\s\S]*?if\(!reauthId\|\|!link\)return;[\s\S]*?if\(!auth\.ready\)\{await auth\.begin\(\);return\}/);
+ assert.match(account,/onClick=\{confirmAccountLink\}/);
 });
 
 test('Öffentliche Datenschutzhinweise beschreiben Firebase, Sitzungsablage und aktuelle Kartenanbieter',()=>{
@@ -112,4 +114,23 @@ test('Öffentliche Datenschutzhinweise beschreiben Firebase, Sitzungsablage und 
  for(const text of ['ausschließlich in US-Rechenzentren','Google LLC','EU-US Data Privacy Framework','Sitzungsspeicher','lokale Browserspeicherung','Firebase wird erst nach dem ausdrücklichen Öffnen des Dienstes initialisiert','bis zu 180 Tagen','IP-Protokolle einige Wochen','OpenFreeMap','Cloudflare'])assert(privacy.includes(text),text);
  assert(!privacy.includes('Frühere Organisationskarte bis Arbeitsauftrag 15: OpenStreetMap Foundation'));
  assert(privacy.includes('Die Website speichert die Auswahl für die laufende Sitzung lokal'));
+});
+
+test('Sensitive E-Mail-Links werden an Vorgang, Browser-Origin, Konto und Gültigkeit gebunden', async()=>{
+ const {reauthenticationRequestId,matchesReauthenticationRequest}=await import('../lib/firebase-auth-flow.mjs');
+ const origin='https://preview.example.test';
+ const id='6b6cb6f0-81d1-47ae-8b5e-45bd1d7af5f3';
+ const destination=origin+'/bergedorf-gemeinsam/?bgReauth='+id+'#konto';
+ const action='https://auth.example.test/action?mode=signIn&continueUrl='+encodeURIComponent(destination);
+ assert.equal(reauthenticationRequestId(action,origin),id);
+ assert.equal(reauthenticationRequestId(destination,origin),id);
+ assert.equal(reauthenticationRequestId('https://auth.example.test/?link='+encodeURIComponent(action),origin),id);
+ assert.equal(reauthenticationRequestId(action,'https://different.example.test'),null);
+ assert.equal(reauthenticationRequestId(origin+'/?mode=signIn#konto',origin),null);
+ assert.equal(reauthenticationRequestId(origin+'/?bgReauth=deleteAccount',origin),null);
+ const request={id,uid:'first',purpose:'deleteAccount',createdAt:1000};
+ assert.equal(matchesReauthenticationRequest(request,id,'first',2000),true);
+ assert.equal(matchesReauthenticationRequest(request,id,'second',2000),false);
+ assert.equal(matchesReauthenticationRequest(request,'different','first',2000),false);
+ assert.equal(matchesReauthenticationRequest(request,id,'first',1000+15*60*1000+1),false);
 });

@@ -4,6 +4,10 @@ import type {Auth,User} from 'firebase/auth';
 // @ts-ignore shared configuration validator
 import {hasFirebaseAuthConfig} from '../lib/firebase-auth-config.mjs';
 
+import {matchesReauthenticationRequest,reauthenticationRequestId} from '../lib/firebase-auth-flow.mjs';
+
+type ReauthenticationPurpose='changePassword'|'changeEmail'|'deleteAccount';
+type ReauthenticationRequest={id:string;uid:string;purpose:ReauthenticationPurpose;createdAt:number};
 type AuthValue={
  configured:boolean;ready:boolean;user:User|null;error:string;
  begin:(rememberOnDevice?:boolean)=>Promise<void>;
@@ -13,8 +17,8 @@ type AuthValue={
  isEmailSignInLink:(emailLink:string)=>Promise<boolean>;
  completeEmailLink:(email:string,emailLink:string)=>Promise<User>;
  requestReauthenticationLink:(user:User,purpose:'changePassword'|'changeEmail'|'deleteAccount')=>Promise<void>;
- pendingReauthenticationPurpose:(user?:User|null)=>'changePassword'|'changeEmail'|'deleteAccount'|null;
- reauthenticateWithEmailLink:(user:User,email:string,emailLink:string)=>Promise<'changePassword'|'changeEmail'|'deleteAccount'>;
+ pendingReauthentication:(user:User,id?:string)=>ReauthenticationRequest|null;
+ reauthenticateWithEmailLink:(user:User,emailLink:string)=>Promise<ReauthenticationPurpose>;
  resetPassword:(email:string)=>Promise<void>;
  changePassword:(user:User,password:string)=>Promise<void>;
  changeEmail:(user:User,email:string,password:string)=>Promise<void>;
@@ -64,6 +68,24 @@ async function clientAuth(rememberOnDevice?:boolean){
 }
 
 function actionUrl(hash:string){return location.origin+location.pathname+hash}
+function pendingReauthentication(account:User,id?:string):ReauthenticationRequest|null{
+ try{
+  const request=JSON.parse(sessionStorage.getItem(reauthenticationKey)||'null');
+  return matchesReauthenticationRequest(request,id??request?.id,account.uid)?request:null;
+ }catch{return null}
+}
+
+async function deleteAuthenticatedAccount(account:User){
+ const sdk=await import('firebase/auth');
+ try{await (await import('./notification-store')).lockAndDeleteNotificationPreferences(account)}
+ catch(error){throw Object.assign(new Error('Löschsperre konnte nicht bestätigt werden.'),{code:(error as {code?:string})?.code,stage:'delete-notifications'})}
+ try{await sdk.deleteUser(account)}
+ catch(error){
+  const code=(error as {code?:string})?.code;
+  throw Object.assign(new Error('Firebase-Authentifizierungskonto konnte nicht gelöscht werden.'),{code,stage:'delete-auth-account'});
+ }
+}
+
 export function useFirebaseAuth(){const value=useContext(AuthContext);if(!value)throw new Error('AuthProvider missing');return value}
 export function AuthProvider({children}:{children:React.ReactNode}){
  const [ready,setReady]=useState(false),[user,setUser]=useState<User|null>(null),[error,setError]=useState('');
@@ -79,15 +101,39 @@ export function AuthProvider({children}:{children:React.ReactNode}){
   sendEmailLink:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendSignInLinkToEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:true});try{sessionStorage.setItem(emailLinkKey,email)}catch{}},
   isEmailSignInLink:async emailLink=>{const a=await clientAuth(),sdk=await import('firebase/auth');return sdk.isSignInWithEmailLink(a,emailLink)},
   completeEmailLink:async(email,emailLink)=>{const a=await clientAuth(),sdk=await import('firebase/auth');if(!sdk.isSignInWithEmailLink(a,emailLink))throw Error('Der Anmeldelink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.');const credential=await sdk.signInWithEmailLink(a,email,emailLink);try{sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey)}catch{}return credential.user},
-  requestReauthenticationLink:async(account,purpose)=>{if(!account.email)throw Error('Für dieses Konto ist keine bestätigte E-Mail-Adresse verfügbar.');const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendSignInLinkToEmail(a,account.email,{url:actionUrl('#konto'),handleCodeInApp:true});try{sessionStorage.setItem(emailLinkKey,account.email);sessionStorage.setItem(reauthenticationKey,JSON.stringify({uid:account.uid,purpose}))}catch{}},
-  pendingReauthenticationPurpose:account=>{try{const value=JSON.parse(sessionStorage.getItem(reauthenticationKey)||'null');if(!value||!['changePassword','changeEmail','deleteAccount'].includes(value.purpose))return null;if(account&&value.uid!==account.uid)return null;return value.purpose}catch{return null}},
-  reauthenticateWithEmailLink:async(account,email,emailLink)=>{const value=JSON.parse(sessionStorage.getItem(reauthenticationKey)||'null');if(!value||value.uid!==account.uid||!['changePassword','changeEmail','deleteAccount'].includes(value.purpose))throw Error('Die erneute Anmeldung wurde nicht in diesem Browserfenster angefordert.');if(!account.email||email.trim().toLowerCase()!==account.email.trim().toLowerCase())throw Error('Die E-Mail-Adresse muss mit der Adresse dieses Benutzerkontos übereinstimmen.');const a=await clientAuth(),sdk=await import('firebase/auth');if(!sdk.isSignInWithEmailLink(a,emailLink))throw Error('Der Bestätigungslink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.');const credential=sdk.EmailAuthProvider.credentialWithLink(email.trim(),emailLink);await sdk.reauthenticateWithCredential(account,credential);try{sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey)}catch{}return value.purpose},
+  requestReauthenticationLink:async(account,purpose)=>{
+   if(!account.email)throw Error('Für dieses Konto ist keine bestätigte E-Mail-Adresse verfügbar.');
+   const a=await clientAuth(),sdk=await import('firebase/auth');
+   if(a.currentUser?.uid!==account.uid)throw Object.assign(new Error('Account changed'),{code:'auth/user-mismatch'});
+   const id=crypto.randomUUID();
+   const request={id,uid:account.uid,purpose,createdAt:Date.now()};
+   sessionStorage.setItem(reauthenticationKey,JSON.stringify(request));
+   try{
+    await sdk.sendSignInLinkToEmail(a,account.email,{url:actionUrl('?bgReauth='+id+'#konto'),handleCodeInApp:true});
+   }catch(error){
+    if(pendingReauthentication(account,id))sessionStorage.removeItem(reauthenticationKey);
+    throw error;
+   }
+  },
+  pendingReauthentication,
+  reauthenticateWithEmailLink:async(account,emailLink)=>{
+   const id=reauthenticationRequestId(emailLink,location.origin);
+   const request=id?pendingReauthentication(account,id):null;
+   const a=await clientAuth(),sdk=await import('firebase/auth');
+   if(!request||!account.email||a.currentUser?.uid!==account.uid)throw Object.assign(new Error('Account or request changed'),{code:'auth/user-mismatch'});
+   if(!sdk.isSignInWithEmailLink(a,emailLink))throw Object.assign(new Error('Invalid email action'),{code:'auth/invalid-action-code'});
+   const credential=sdk.EmailAuthProvider.credentialWithLink(account.email,emailLink);
+   const result=await sdk.reauthenticateWithCredential(account,credential);
+   await sdk.getIdTokenResult(result.user,true);
+   if(pendingReauthentication(account,request.id))sessionStorage.removeItem(reauthenticationKey);
+   return request.purpose;
+  },
   resetPassword:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendPasswordResetEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:false})},
   changePassword:async(account,password)=>{const sdk=await import('firebase/auth');await sdk.updatePassword(account,password)},
   changeEmail:async(account,email,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
   changeEmailWithCurrentSession:async(account,email)=>{const sdk=await import('firebase/auth');await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
-  deleteAccount:async(account,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await (await import('./notification-store')).deleteNotificationPreferences(account);await sdk.deleteUser(account)},
-  deleteAccountWithCurrentSession:async account=>{const sdk=await import('firebase/auth');await (await import('./notification-store')).deleteNotificationPreferences(account);await sdk.deleteUser(account)},
+  deleteAccount:async(account,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await deleteAuthenticatedAccount(account)},
+  deleteAccountWithCurrentSession:deleteAuthenticatedAccount,
   signOut:async()=>{await signOutFn?.();try{sessionStorage.removeItem(rememberChoiceKey);sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey);localStorage.removeItem(localSessionKey)}catch{}setUser(null);setRequested(false);setReady(false)},
   sendVerification:async account=>{const sdk=await import('firebase/auth');await sdk.sendEmailVerification(account,{url:actionUrl('#anmelden'),handleCodeInApp:false})},
   refreshUser:async account=>{const sdk=await import('firebase/auth');await sdk.reload(account);setUser(account)}

@@ -1,3 +1,5 @@
+export const newsletterPrivacyUrl = 'https://markbergedorf.github.io/bergedorf-gemeinsam/#datenschutz';
+
 const berlinDay = new Intl.DateTimeFormat('en-CA', {
   year: 'numeric', month: '2-digit', day: '2-digit', timeZone: 'Europe/Berlin'
 });
@@ -31,7 +33,8 @@ export function renderNewsletter({rows, topicLabels, logoUrl, period, settingsUr
   const link = href => new URL(href, settingsUrl).href;
   const actions = [
     ['Persönliche Einstellungen verwalten', settingsUrl],
-    ['Newsletter abbestellen', unsubscribeUrl]
+    ['Newsletter abbestellen', unsubscribeUrl],
+    ['Datenschutzerklärung', newsletterPrivacyUrl]
   ];
   return {
     subject,

@@ -1,3 +1,4 @@
+import {lockNotificationDeletion} from '../server/notification-deletion.mjs';
 import { FieldValue } from 'firebase-admin/firestore';
 import { createHash } from 'node:crypto';
 
@@ -167,6 +168,7 @@ export async function processAccountDeletion({ db, auth, requestId, choices, fai
     throw new Error(`Löschung pausiert: ${unsafeLeftovers.length} Verknüpfungen sind noch vorhanden (${unsafeLeftovers.slice(0, 10).map(doc => doc.ref.path).join(', ')}); Auth-Konto bleibt bestehen.`);
   }
   await jobRef.set({ status: 'auth-pending', updatedAt: FieldValue.serverTimestamp() }, { merge: true });
+  await lockNotificationDeletion(db,uid);
   try {
     await auth.getUser(uid);
     await auth.updateUser(uid, { disabled: true });
