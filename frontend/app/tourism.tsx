@@ -300,6 +300,12 @@ export function TourismPage(){
  const [focus,setFocus]=useState({id:'',categoryId:'',sequence:0});
  const [showBackToTopics,setShowBackToTopics]=useState(false);
  const focusId=focus.categoryId===categoryId?focus.id:'';
+ useEffect(()=>{
+  if(route.tab!=='karte')return;
+  const target=tourismMapReference(route.params.ort);
+  setFocus(current=>({id:target?.id||'',categoryId,sequence:current.sequence+1}));
+ },[route.tab,route.params.ort,categoryId]);
+
  const filtering=Boolean(query.trim()||freeOnly||bikeFriendlyOnly||selected.size!==allCategoryIds.length);
  const matches=useMemo(()=>filterTourismItems({query,freeOnly,bikeFriendlyOnly}).filter(entry=>relatedIds(entry).some(id=>selected.has(id))),[query,selected,freeOnly,bikeFriendlyOnly]);
  const mapItems=useMemo(()=>{

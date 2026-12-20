@@ -5,6 +5,11 @@ const patches=JSON.parse(readFileSync(new URL('./topic-navigation-authorized-cha
 export function withoutTopicNavigation(path,value){
  const isBuffer=Buffer.isBuffer(value);
  let text=String(value);
+ if(path.replace(/^frontend\//,'')==='app/platform.tsx'){
+  // Auftrag 66 adds one import and a route-gated control. Keep checking all other bytes.
+  text=text.replace("import {EditorialShare} from './editorial-share';\n",'')
+    .replace('{!retained&&<EditorialShare route={route} state={state}/>}\n','');
+ }
  for(const {before,after} of patches[path.replace(/^frontend\//,'')]||[]){
   if(text.split(after).length===2)text=text.replace(after,()=>before);
  }
