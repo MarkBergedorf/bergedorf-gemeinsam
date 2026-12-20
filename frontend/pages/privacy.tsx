@@ -27,6 +27,9 @@ const sections=[
 const ExternalLink=({href,children}:{href:string;children:React.ReactNode})=><a href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
 
 export function PagesPrivacy(){return <>
+    <h2>Redaktionelle Inhalte teilen</h2>
+    <p>Für freigegebene Seiten können Sie den öffentlichen Direktlink kopieren oder eine Beitragsgrafik herunterladen. Die Plattform bindet dafür keine Social-Media-Skripte oder Trackingpixel ein. Ein ausgewählter externer Dienst wird erst geöffnet, wenn Sie ausdrücklich auf seinen Teilen-Link klicken. Dabei wird der öffentliche Beitragslink und je nach Dienst auch ein redaktioneller Titel übergeben. Persönliche Einstellungen, Kontodaten und Eingaben werden von der Plattform dabei nicht übermittelt. Für die Verarbeitung beim ausgewählten Dienst gelten dessen Datenschutzbestimmungen. Der QR-Code verweist direkt auf unsere Startseite und verwendet keinen Tracking- oder Weiterleitungsdienst.</p>
+
   <p>Diese Hinweise beschreiben die aktuell erreichbare öffentliche Website. Öffentliche Inhalte sind ohne Benutzerkonto zugänglich. Ein Konto ist freiwillig und schaltet keine Schreib-, Moderations- oder Verwaltungsrechte frei.</p>
   <nav className="privacy-toc" aria-label="Inhaltsverzeichnis der Datenschutzerklärung"><h2>Inhaltsverzeichnis</h2><ol>{sections.map(([id,title])=><li key={id}><a href={`#datenschutz-${id}`}>{title}</a></li>)}</ol></nav>
 
