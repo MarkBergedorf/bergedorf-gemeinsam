@@ -35,6 +35,8 @@ function ShareDialog({entry}:{entry:Entry}) {
   const linkField=useRef<HTMLInputElement>(null);
   const titleId=useId();
   const [message,setMessage]=useState('');
+  const [graphicsOpen,setGraphicsOpen]=useState(false);
+  const [qrOpen,setQrOpen]=useState(false);
   const url=shareUrl(entry), title=entry.title;
   const text=title+' · Bergedorf gemeinsam';
   const encode=encodeURIComponent;
@@ -72,8 +74,9 @@ function ShareDialog({entry}:{entry:Entry}) {
       </ul>
       <label className="editorial-share-link">Direktlink zum Beitrag<input ref={linkField} value={url} readOnly onFocus={event=>event.currentTarget.select()}/></label>
       <button className="outline small" type="button" onClick={copyLink}>Direktlink kopieren</button>
-      <details>
-        <summary>Beitragsgrafik herunterladen</summary>
+      <div className="editorial-share-disclosure">
+        <button type="button" aria-expanded={graphicsOpen} aria-controls={titleId+'-graphics'} onClick={()=>setGraphicsOpen(open=>!open)}>Beitragsgrafik herunterladen</button>
+        <div id={titleId+'-graphics'} hidden={!graphicsOpen}>
         <p>Für Instagram, TikTok oder Storys die Grafik herunterladen und in der App auswählen. Den Direktlink kannst du separat hinzufügen, wenn die App es zulässt.</p>
         <ul className="editorial-share-formats">
           {(Object.keys(formats) as Format[]).map(format=>{
@@ -87,10 +90,11 @@ function ShareDialog({entry}:{entry:Entry}) {
               </>}
             </li>;
           })}
-        </ul>
-      </details>
-      <details>
-        <summary>QR-Code anzeigen und herunterladen</summary>
+        </ul></div>
+      </div>
+      <div className="editorial-share-disclosure">
+        <button type="button" aria-expanded={qrOpen} aria-controls={titleId+'-qr'} onClick={()=>setQrOpen(open=>!open)}>QR-Code anzeigen und herunterladen</button>
+        <div id={titleId+'-qr'} hidden={!qrOpen}>
         <div className="editorial-share-qr">
           <a href={platformUrl}><img src={qr+'.svg'} width="132" height="132" loading="lazy" alt="QR-Code zur Startseite von Bergedorf gemeinsam"/></a>
           <div><a href={platformUrl}>markbergedorf.github.io/bergedorf-gemeinsam/</a><div className="editorial-share-options">
@@ -98,7 +102,8 @@ function ShareDialog({entry}:{entry:Entry}) {
             <a href={qr+'.svg'} download aria-label="QR-Code als SVG herunterladen">SVG</a>
           </div></div>
         </div>
-      </details>
+        </div>
+      </div>
       <p className="editorial-share-status" role="status">{message}</p>
     </dialog>
   </div>;

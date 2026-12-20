@@ -1,0 +1,54 @@
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {test} from 'node:test';
+import sharp from 'sharp';
+import jsQR from 'jsqr';
+import publicState from '../pages/public-state.json' with {type:'json'};
+import {editorialShareCatalog,formats,platformUrl,shareAsset,shareEntryForRoute,sharePath} from '../lib/editorial-sharing.mjs';
+import {parseRoute} from '../lib/navigation.mjs';
+
+const catalog=editorialShareCatalog(publicState);
+const resolve=href=>shareEntryForRoute(parseRoute(href),catalog,publicState);
+const root=new URL('../../',import.meta.url);
+const history='#einsamkeit/stadtteile/t10-6?ort=eldorado';
+const market='#tourismus/wochenmaerkte/biomarkt-bergedorf';
+test('Explizite redaktionelle Freigaben enthalten Hauptseiten und veröffentlichte Einzelziele',()=>{
+  for(const href of ['#start','#einsamkeit/stadtteile/t10-6',history,market,'#tourismus/karte?ort=schloss','#rente/rechner','#geschichte/artikel/ueberblick']) {
+    assert.equal(resolve(href)?.href,href);
+  }
+  assert.equal(resolve(history+'&q=persoenlich').href,history);
+  assert.equal(resolve('#rente/rechner?einkommen=2400').href,'#rente/rechner');
+  assert.equal(new Set([...catalog.values()].map(sharePath)).size,catalog.size);
+});
+test('Rechtliches, Konten, Nutzerinhalte, unbekannte Orte und private Eingaben sind keine Teilen-Ziele',()=>{
+  for(const href of ['#datenschutz','#impressum','#ueber','#kontakt','#anmelden','#registrieren','#konto/benachrichtigungen',
+    '#verwaltung','#werkstatt','#beitrag/nutzerentwurf','#meine/neu/geschichte','#geschichte?historyType=memory',
+    '#nachrichten/pressediskussion','#organisation/eintrag/document-123','#tourismus/karte?ort=unbekannt','#rente/private-ergebnisse']) {
+    assert.equal(resolve(href),undefined);
+  }
+  const entry=[...catalog.values()].find(record=>record.href.startsWith('#organisation/eintrag/editorial-')&&!record.href.includes('?'));
+  const runtime={...publicState,documents:[{published:{catalogRef:entry.href.split('editorial-')[1]}}]};
+  assert.equal(shareEntryForRoute(parseRoute(entry.href),catalog,runtime),undefined);
+});
+test('Jede redaktionelle Vorschauseite hat ihr statisches Ziel und ein vorhandenes Querformat',async()=>{
+  for(const entry of catalog.values()){
+    const html=await readFile(new URL(sharePath(entry)+'index.html',root),'utf8');
+    assert.match(html,/<meta property="og:title" content="[^"]+">/);
+    assert.ok(html.includes('content="'+platformUrl+shareAsset(entry)+'"'),entry.href);
+    const png=await readFile(new URL(shareAsset(entry),root));
+    assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20)],formats.quer);
+  }
+});
+test('Dauerhafter QR-Code in PNG, SVG und allen Kartenformaten decodiert zur öffentlichen Startseite',async()=>{
+  const entry=resolve(history);
+  for(const file of ['assets/social/bergedorf-gemeinsam-qr.png','assets/social/bergedorf-gemeinsam-qr.svg',...Object.keys(formats).map(format=>shareAsset(entry,format))]){
+    const image=sharp(await readFile(new URL(file,root)));
+    const {width,height}=await image.metadata();
+    const extract=file.includes('/teilen/')||file.startsWith('teilen/')?{
+      left:Math.floor(width*.53),top:Math.floor(height*.65),width:Math.ceil(width*.47),height:height-Math.floor(height*.65)
+    }:{left:0,top:0,width,height};
+    const pixels=await image.extract(extract).ensureAlpha().raw().toBuffer({resolveWithObject:true});
+    const result=jsQR(new Uint8ClampedArray(pixels.data),pixels.info.width,pixels.info.height);
+    assert.equal(result?.data,platformUrl,file);
+  }
+});

@@ -92,5 +92,5 @@ export function shareEntryForRoute(route,catalog,state) {
 }
 
 export const sharePath = entry => 'teilen/'+entry.slug+'/';
-export const shareUrl = entry => entry.href==='#start' ? platformUrl : platformUrl+sharePath(entry);
+export const shareUrl = entry => platformUrl+sharePath(entry);
 export const shareAsset = (entry,format='quer') => sharePath(entry)+format+(format==='quer'?'.png':'.svg');
