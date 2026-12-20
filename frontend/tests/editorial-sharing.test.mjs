@@ -41,12 +41,20 @@ test('Jede redaktionelle Vorschauseite hat ihr statisches Ziel und ein vorhanden
 });
 test('Dauerhafter QR-Code in PNG, SVG und allen Kartenformaten decodiert zur öffentlichen Startseite',async()=>{
   const entry=resolve(history);
-  for(const file of ['assets/social/bergedorf-gemeinsam-qr.png','assets/social/bergedorf-gemeinsam-qr.svg',...Object.keys(formats).map(format=>shareAsset(entry,format))]){
+  const files=['assets/social/bergedorf-gemeinsam-qr.png','assets/social/bergedorf-gemeinsam-qr.svg',...Object.keys(formats).map(format=>shareAsset(entry,format))];
+  const standalone=await sharp(await readFile(new URL(files[0],root))).metadata();
+  const modules=standalone.width/32;
+  const placements={
+    'quer.png':{margin:66,top:456,unit:3},
+    'quadrat.svg':{margin:76,top:822,unit:4},
+    'hoch.svg':{margin:76,top:1472,unit:7},
+  };
+  for(const file of files){
     const image=sharp(await readFile(new URL(file,root)));
     const {width,height}=await image.metadata();
-    const extract=file.includes('/teilen/')||file.startsWith('teilen/')?{
-      left:Math.floor(width*.53),top:Math.floor(height*.65),width:Math.ceil(width*.47),height:height-Math.floor(height*.65)
-    }:{left:0,top:0,width,height};
+    const placement=placements[file.split('/').at(-1)];
+    const size=placement?modules*placement.unit:0;
+    const extract=placement?{left:width-placement.margin-size,top:placement.top,width:size,height:size}:{left:0,top:0,width,height};
     const pixels=await image.extract(extract).ensureAlpha().raw().toBuffer({resolveWithObject:true});
     const result=jsQR(new Uint8ClampedArray(pixels.data),pixels.info.width,pixels.info.height);
     assert.equal(result?.data,platformUrl,file);
