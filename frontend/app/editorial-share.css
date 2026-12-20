@@ -1,6 +1,6 @@
 .editorial-share { width:min(100% - 2rem, 76rem); margin:.6rem auto 0; display:flex; justify-content:flex-end; }
 .editorial-share > button { display:inline-flex; align-items:center; gap:.45rem; }
-.editorial-share-dialog { width:min(34rem,calc(100% - 2rem)); max-height:calc(100% - 2rem); box-sizing:border-box; overflow:auto; border:1px solid #90ab9d; border-radius:1rem; padding:1.15rem; color:#16392d; background:#fffefa; }
+.editorial-share-dialog { inset:0; margin:auto; width:min(34rem,calc(100% - 2rem)); max-height:calc(100% - 2rem); box-sizing:border-box; overflow:auto; border:1px solid #90ab9d; border-radius:1rem; padding:1.15rem; color:#16392d; background:#fffefa; }
 .editorial-share-dialog::backdrop { background:#142a23a6; }
 .editorial-share-header { display:flex; align-items:baseline; gap:.5rem; justify-content:space-between; }
 .editorial-share-header h2,.editorial-share-title { margin:.25rem 0; }
