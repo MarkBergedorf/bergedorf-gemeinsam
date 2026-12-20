@@ -63,7 +63,7 @@ function ShareDialog({entry}:{entry:Entry}) {
     }
   }
   return <div className="editorial-share">
-    <button className="outline small" type="button" onClick={()=>{setMessage('');dialog.current?.showModal()}}><Share2 size={17} aria-hidden="true"/> Teilen</button>
+    <button className="outline small" type="button" onClick={()=>{setMessage('');setGraphicsOpen(false);setQrOpen(false);dialog.current?.showModal()}}><Share2 size={17} aria-hidden="true"/> Teilen</button>
     <dialog ref={dialog} className="editorial-share-dialog" aria-labelledby={titleId}>
       <div className="editorial-share-header"><h2 id={titleId}>Diesen Inhalt teilen</h2><form method="dialog"><button className="outline small">Schließen</button></form></div>
       <p className="editorial-share-title">{title}</p>
