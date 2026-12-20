@@ -1,6 +1,9 @@
 import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import {setTimeout as delay} from 'node:timers/promises';
+import sharp from 'sharp';
+import {decodeShareQr} from '../tests/fixtures/share-qr.mjs';
+import {platformUrl} from '../lib/editorial-sharing.mjs';
 import {chromium,expect} from '@playwright/test';
 import chromiumBinary from '@sparticuz/chromium';
 
@@ -20,6 +23,9 @@ try {
   const errors=[];
   page.on('request',request=>{if(/facebook|threads|telegram|wa\.me|tiktok|instagram/.test(new URL(request.url()).hostname)) external.push(request.url())});
   page.on('pageerror',error=>errors.push(error.message));
+  const standalone=await sharp('../assets/social/bergedorf-gemeinsam-qr.png').metadata();
+  const modules=standalone.width/32;
+  const placements={'Querformat':[1200,630,66,456,3],'Quadrat':[1080,1080,76,822,4],'Hochformat':[1080,1920,76,1472,7]};
   const historical='#einsamkeit/stadtteile/t10-6?ort=eldorado';
   const launch=page.getByRole('button',{name:'Teilen',exact:true});
   for(const width of [390,768,1440]){
@@ -37,7 +43,14 @@ try {
     for(const format of ['Querformat','Quadrat','Hochformat']){
       const download=page.waitForEvent('download');
       await dialog.getByLabel(format+' als PNG herunterladen',{exact:true}).click();
-      assert.match((await download).suggestedFilename(),/\.png$/);
+      const file=await download;
+      assert.match(file.suggestedFilename(),/\.png$/);
+      const downloaded=await file.path();
+      const [w,h,margin,top,unit]=placements[format];
+      const size=modules*unit;
+      const decoded=await sharp(downloaded).metadata();
+      assert.deepEqual([decoded.width,decoded.height],[w,h]);
+      assert.equal(await decodeShareQr(downloaded,{left:w-margin-size,top,width:size,height:size},modules),platformUrl,format);
     }
     await page.keyboard.press('Escape');
     await expect(dialog).not.toBeVisible();

@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {test} from 'node:test';
 import sharp from 'sharp';
-import jsQR from 'jsqr';
+import {decodeShareQr} from './fixtures/share-qr.mjs';
 import publicState from '../pages/public-state.json' with {type:'json'};
 import {editorialShareCatalog,formats,platformUrl,shareAsset,shareEntryForRoute,sharePath} from '../lib/editorial-sharing.mjs';
 import {parseRoute} from '../lib/navigation.mjs';
@@ -50,13 +50,19 @@ test('Dauerhafter QR-Code in PNG, SVG und allen Kartenformaten decodiert zur öf
     'hoch.svg':{margin:76,top:1472,unit:7},
   };
   for(const file of files){
-    const image=sharp(await readFile(new URL(file,root)));
-    const {width,height}=await image.metadata();
+    let input=await readFile(new URL(file,root));
+    const {width,height}=await sharp(input).metadata();
     const placement=placements[file.split('/').at(-1)];
     const size=placement?modules*placement.unit:0;
-    const extract=placement?{left:width-placement.margin-size,top:placement.top,width:size,height:size}:{left:0,top:0,width,height};
-    const pixels=await image.extract(extract).ensureAlpha().raw().toBuffer({resolveWithObject:true});
-    const result=jsQR(new Uint8ClampedArray(pixels.data),pixels.info.width,pixels.info.height);
-    assert.equal(result?.data,platformUrl,file);
+    let crop=placement?{left:width-placement.margin-size,top:placement.top,width:size,height:size}:{left:0,top:0,width,height};
+    if(placement && file.endsWith('.svg')){
+      // Decode the exact embedded glyph at its native module scale.
+      // Chromium separately checks the fully composed image after PNG export.
+      const match=input.toString().match(/<g transform="translate\((\d+) (\d+)\) scale\((\d+)\)" shape-rendering="crispEdges">([\s\S]*?)<\/g>/u);
+      assert.deepEqual(match?.slice(1,4).map(Number),[crop.left,crop.top,placement.unit],file);
+      input=Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${modules*4}" height="${modules*4}" viewBox="0 0 ${modules} ${modules}" shape-rendering="crispEdges">${match[4]}</svg>`);
+      crop={left:0,top:0,width:modules*4,height:modules*4};
+    }
+    assert.equal(await decodeShareQr(input,crop,modules),platformUrl,file);
   }
 });
