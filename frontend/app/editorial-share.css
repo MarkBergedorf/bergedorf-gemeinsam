@@ -8,7 +8,7 @@
 .editorial-share-options,.editorial-share-formats { display:flex; flex-wrap:wrap; gap:.35rem .7rem; list-style:none; padding:0; margin:.6rem 0; }
 .editorial-share-options a,.editorial-share-options button,.editorial-share-formats a,.editorial-share-formats button { display:inline-flex; align-items:center; min-height:2.55rem; padding:.25rem .55rem; box-sizing:border-box; border:1px solid #90ab9d; border-radius:.4rem; color:inherit; background:#f6faf5; font:inherit; }
 .editorial-share-link { display:block; font-size:.94rem; }
-.editorial-share-link input { width:100%; box-sizing:border-box; margin:.25rem 0 .45rem; }
+.editorial-share-link input,.editorial-share-link textarea { width:100%; box-sizing:border-box; margin:.25rem 0 .45rem; }
 .editorial-share-disclosure { margin-top:.8rem; border-top:1px solid #bdcec3; padding-top:.55rem; }
 .editorial-share-disclosure > button { cursor:pointer; padding:.25rem 0; font:inherit; font-weight:650; border:0; color:inherit; background:none; text-decoration:underline; text-underline-offset:.2em; }
 .editorial-share-formats { flex-direction:column; }
@@ -17,3 +17,6 @@
 .editorial-share-qr { display:flex; gap:.6rem; flex-wrap:wrap; align-items:center; overflow-wrap:anywhere; }
 .editorial-share-status:empty { display:none; }
 .editorial-share-dialog :focus-visible { outline:3px solid #256247; outline-offset:3px; }
+
+.editorial-share-content { color:#405b50; margin:.75rem 0; }
+.editorial-share-link textarea { resize:vertical; display:block; }
