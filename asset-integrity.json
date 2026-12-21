@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "5766e137ab820a8dcdce53fd2f39c8c6d3dec9bd134d39c510a41c5f7bc8550e"
+      "sha256": "47a005fbfcfd47a76162eae282dd7f42db0bf7fa4d8cf542b08c014eaf8dc8c8"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -147,9 +147,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-CitNxtbS.js",
+      "path": "assets/history-tiles-BbbDcxw1.js",
       "bytes": 558642,
-      "sha256": "d48c5472f97c468f27e47e1b1644da2554a441a104d6a7e5e76c0c2f0558e605"
+      "sha256": "158b413e4e52a314f44e23b4b7ae534778d712c7f17c90eaf3911009317638b5"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -182,9 +182,9 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-BzzYU7S7.js",
-      "bytes": 4170927,
-      "sha256": "5cba1eaf0e1a7ffa786772edbf9b8d0a6091e3212b1a1427234c0616378dd859"
+      "path": "assets/index-B79rmtBC.js",
+      "bytes": 4172707,
+      "sha256": "75cf54b486e77366101d3c721d8986ed98cdd78a554e531629ac5034d36cb607"
     },
     {
       "path": "assets/index-CfqObxZH.css",
@@ -212,9 +212,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-DFdcwGmw.js",
+      "path": "assets/leaflet-src-zm_vG5OS.js",
       "bytes": 148818,
-      "sha256": "abdd5e110cb573e7ca27aef073f08ec3c4d70f748e623116123d90a71e27dd95"
+      "sha256": "210593a7839a811a4c9279edbb47e0f690219f1d258bcfb6f4696c63a46e9b2c"
     },
     {
       "path": "assets/leaflet.css",
@@ -604,7 +604,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "5766e137ab820a8dcdce53fd2f39c8c6d3dec9bd134d39c510a41c5f7bc8550e"
+      "sha256": "47a005fbfcfd47a76162eae282dd7f42db0bf7fa4d8cf542b08c014eaf8dc8c8"
     },
     {
       "path": "manifest.webmanifest",
@@ -15818,8 +15818,8 @@
     },
     {
       "path": "teilen/rente/index.html",
-      "bytes": 30902,
-      "sha256": "a293c0adc2f15e2aee5dc66ccdce0228768ae83fef5adba25400c670e6b05cbc"
+      "bytes": 53269,
+      "sha256": "1db451cd84467c9bd1025decf98ac5c13c9cff5b218dcfd4af1cdbd36d8263d0"
     },
     {
       "path": "teilen/rente/quadrat.svg",
@@ -15843,8 +15843,8 @@
     },
     {
       "path": "teilen/rente-abgabe/index.html",
-      "bytes": 5761,
-      "sha256": "5610aa04a5173d776d6c9f93a4f665c0780442a84d10c0865eac967023b676cb"
+      "bytes": 9690,
+      "sha256": "9cd64486b87f0aae20e8e7c904c0db74916b36f038a32defeefe6991ab3a8040"
     },
     {
       "path": "teilen/rente-abgabe/quadrat.svg",
@@ -15868,8 +15868,8 @@
     },
     {
       "path": "teilen/rente-demografie/index.html",
-      "bytes": 24532,
-      "sha256": "a504162689fbae53f4d34b3a662320b3834963543501009eb7e8e6ca68ca1243"
+      "bytes": 26806,
+      "sha256": "c9bed905596cc5adfa477f0218dab032517943abe1536ae9e2be97cb351ba751"
     },
     {
       "path": "teilen/rente-demografie/quadrat.svg",
@@ -15893,8 +15893,8 @@
     },
     {
       "path": "teilen/rente-drv/index.html",
-      "bytes": 5801,
-      "sha256": "bc27ff9f93bfc6c07533e49c5a9f4b11fb56b4667e672dcfd1ea039faf28db19"
+      "bytes": 9782,
+      "sha256": "67619ecad47d005d2346ed591ae5d2c6f5afe67013628a2dff5b34cf7639436e"
     },
     {
       "path": "teilen/rente-drv/quadrat.svg",
@@ -15918,8 +15918,8 @@
     },
     {
       "path": "teilen/rente-forderungen/index.html",
-      "bytes": 4315,
-      "sha256": "f8285a3500ccd7b439a530a8b955eab7a3b9a5cab6f46cb0de3fa3e0719e0c7f"
+      "bytes": 4361,
+      "sha256": "21304bf245c87cc25afed81753784874484a78ff3a0a429e3352f5dac9c60138"
     },
     {
       "path": "teilen/rente-forderungen/quadrat.svg",
@@ -15943,8 +15943,8 @@
     },
     {
       "path": "teilen/rente-historie/index.html",
-      "bytes": 9105,
-      "sha256": "c1fef88b38cfb0f91fd20c49bb8f5f7637768b7b415d638368ad63129e774e7a"
+      "bytes": 9799,
+      "sha256": "e83433987cf851c9ac8b9c4058caab88c66373c92af449ea96f088d8995c8d4a"
     },
     {
       "path": "teilen/rente-historie/quadrat.svg",
@@ -15968,8 +15968,8 @@
     },
     {
       "path": "teilen/rente-leistungen/index.html",
-      "bytes": 4767,
-      "sha256": "dae73f09bc035bf168fb0a2428cd732b630025fd371552efd9acc25f4a4d54d2"
+      "bytes": 6698,
+      "sha256": "7d3a01c39ebc74f498d5acc374553953df7ef1f1048b315a1b8478c1e7186b6e"
     },
     {
       "path": "teilen/rente-leistungen/quadrat.svg",
@@ -15993,8 +15993,8 @@
     },
     {
       "path": "teilen/rente-modell/index.html",
-      "bytes": 4132,
-      "sha256": "4b219e52c8cc871ce941139c876e4ccf51561cf44774a8cda3c7b474817ea535"
+      "bytes": 4622,
+      "sha256": "fa411268d0dfa07226f65cbdf249f3a2576833d8bb7f85ef63c2d4085a39f131"
     },
     {
       "path": "teilen/rente-modell/quadrat.svg",
@@ -16018,8 +16018,8 @@
     },
     {
       "path": "teilen/rente-quellen/index.html",
-      "bytes": 2857,
-      "sha256": "76a370749c247e6601c1262fcdc7bcce1df5ce765d584065b2d684f9e6648497"
+      "bytes": 6319,
+      "sha256": "8cf7b7fa057b39431cbbc5231e75f828f28c942567b694604d614345a9ad668d"
     },
     {
       "path": "teilen/rente-quellen/quadrat.svg",
@@ -16068,8 +16068,8 @@
     },
     {
       "path": "teilen/rente-recht/index.html",
-      "bytes": 3830,
-      "sha256": "9a7b9b11d721769f749d385b320d37ecc891d9ef8ba30a5fc5eb5cf3e96f27fc"
+      "bytes": 4823,
+      "sha256": "8cad9865111262b054e92b90a96ac2b1ff314b0ef4b346f5c31a4c3a93627238"
     },
     {
       "path": "teilen/rente-recht/quadrat.svg",
@@ -16118,8 +16118,8 @@
     },
     {
       "path": "teilen/rente-system/index.html",
-      "bytes": 4657,
-      "sha256": "4b27c161baff59314cabdd1f65e5404dae1f171dc4a9ee5053e5098e78b105f8"
+      "bytes": 6418,
+      "sha256": "0b80284ed71ade9e7e58656d143b296463ac18d5bd5a85d207c5b674f9b15e43"
     },
     {
       "path": "teilen/rente-system/quadrat.svg",
@@ -16143,8 +16143,8 @@
     },
     {
       "path": "teilen/rente-vermoegen/index.html",
-      "bytes": 4848,
-      "sha256": "88b4f373f5ffe199898f308e8ae49cec1a58f38f700834536ef3cf98bfc06c1b"
+      "bytes": 7654,
+      "sha256": "0967652a29d88c0e02be694b57ddaebb4a9a044c9baec94da25ed75f94d4c79e"
     },
     {
       "path": "teilen/rente-vermoegen/quadrat.svg",
