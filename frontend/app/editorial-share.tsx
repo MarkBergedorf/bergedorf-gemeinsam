@@ -57,7 +57,7 @@ function ShareDialog({entry}:{entry:Entry}) {
   async function copyText() {
     try {
       await navigator.clipboard.writeText(fullText);
-      setMessage('Vollständiger Beitragstext mit Direktlink kopiert.');
+      setMessage('Beitragstext zum Teilen mit Direktlink kopiert.');
     } catch {
       bodyField.current?.focus();
       bodyField.current?.select();
@@ -102,7 +102,7 @@ function ShareDialog({entry}:{entry:Entry}) {
       <label className="editorial-share-link">Direktlink zum Beitrag<input ref={linkField} value={url} readOnly onFocus={event=>event.currentTarget.select()}/></label>
       <button className="outline small" type="button" onClick={copyLink}>Direktlink kopieren</button>
       <p className="editorial-share-content">{entry.description}</p>
-      <label className="editorial-share-link">Vollständiger Beitragstext
+      <label className="editorial-share-link">Beitragstext zum Teilen
         <textarea ref={bodyField} value={fullText} readOnly rows={5}/>
       </label>
       <div className="editorial-share-options">

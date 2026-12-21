@@ -41,7 +41,7 @@ try {
     await launch.click();
     const dialog=page.getByRole('dialog',{name:'Diesen Inhalt teilen'});
     await expect(dialog).toBeVisible();
-    await expect(dialog.getByText(/Post \/ Luftpost/)).toBeVisible();
+    await expect(dialog.locator('.editorial-share-title').filter({hasText:'Post / Luftpost'})).toBeVisible();
     const mailto=new URL(await dialog.getByRole('link',{name:'E-Mail',exact:true}).getAttribute('href'));
     assert.match(mailto.searchParams.get('body'),/Weidenbaumsweg/);
     await dialog.getByRole('button',{name:'Beitragstext kopieren'}).click();
