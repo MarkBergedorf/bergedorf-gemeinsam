@@ -1,3 +1,5 @@
+import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
+import {regionalNewsMedia} from '../lib/news-media.mjs';
 import {historicalPlaces, historicalPlaceHref, historicalSources} from '../lib/loneliness-local.mjs';
 import {historicalArticlePresentation} from '../lib/historical-article-presentation.mjs';
 import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
@@ -57,7 +59,7 @@ export function editorialDetails(entry,escape,links) {
     let html=full||route==='#mietkosten/einleitung'?put('Einleitung',blocks(guide.intro)):'';
     if(full)html+=put('Einzelkapitel',list(sections.map(item=>anchor(rentHref.chapter(item.number),item.number+'. '+item.title))));
     if(full||topic||route.startsWith('#mietkosten/abschnitt/')){
-      html+=sections.map(item=>put(item.number+'. '+item.title,blocks(item.blocks))).join('');
+      html+=sections.map(item=>put(item.number+'. '+item.title,blocks(item.blocks)+'<h3>Rechtsgrundlagen und Nachweise</h3>'+list(rentChapterSources(item.number).map(source=>external(source.url,source.title)))+'<p>'+anchor(rentHref.sources,'Prüfumfang und vollständiges Quellenverzeichnis')+'</p>')).join('');
     }
     if(full||route==='#mietkosten/redaktion'||route==='#mietkosten/quellen'||route==='#mietkosten/fragen'){
       html+=put('Zusammenfassung, Fragen und Quellen',blocks(guide.tail));
@@ -65,7 +67,13 @@ export function editorialDetails(entry,escape,links) {
     if(full||route==='#mietkosten/richtwerte'){
       html+=put('Hamburger Richtwerte',table('Bruttokaltmiete',['Haushalt','Euro'],rentValues.map(([label,value])=>[label,number(value,2)])));
     }
+    if(route==='#mietkosten/quellen')html+=put('Rechtsquellen und Entscheidungen',[...Map.groupBy(rentSources,source=>source.category)].map(([category,sources])=>
+      '<h3>'+clean(category)+'</h3>'+list(sources.map(source=>external(source.url,source.title)+paragraphs([source.status])))).join(''));
     return html;
+  }
+
+  if(route==='#nachrichten/medien'){
+    return put('Regionale Medien und Veröffentlichungen',list(regionalNewsMedia.map(item=>external(item.url,item.label)+paragraphs([item.note]))));
   }
 
   if(route==='#rente'||route.startsWith('#rente/')){

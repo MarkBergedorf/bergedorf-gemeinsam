@@ -1,3 +1,6 @@
+import {guide} from '../lib/rent-guide.mjs';
+import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
+import {escape} from './editorial-index.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { cp, mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
@@ -95,6 +98,22 @@ if (png.subarray(0, 8).toString('hex') !== '89504e470d0a1a0a' || png.readUInt32B
 const state = JSON.parse(await readFile('pages/public-state.json', 'utf8'));
 for (const key of ['documents', 'comments', 'reactions', 'audit', 'cases', 'files']) if (state[key].length) throw Error(`Kein Live-Datenexport erlaubt: ${key}`);
 if (state.permissions.canAdmin || state.permissions.canAuthor || state.permissions.canReact) throw Error('Schreibrechte in Pages');
+
+// A chapter must carry each source used by the interactive presentation.
+for (const {number} of guide.sections) {
+  const chapter=await readFile(join(dist,'teilen','mietkosten-abschnitt-'+number,'index.html'),'utf8');
+  for(const source of rentChapterSources(number)){
+    if(!chapter.includes('href="'+escape(source.url)+'">'+escape(source.title)+'</a>')){
+      throw Error('Mietratgeber: Quellenbeleg '+source.id+' fehlt in Kapitel '+number);
+    }
+  }
+}
+const rentSourcePage=await readFile(join(dist,'teilen','mietkosten-quellen','index.html'),'utf8');
+for(const source of rentSources){
+  if(!rentSourcePage.includes('href="'+escape(source.url)+'">'+escape(source.title)+'</a>')){
+    throw Error('Mietratgeber: Quellenbeleg '+source.id+' fehlt im Quellenverzeichnis');
+  }
+}
 
 // Record byte counts and SHA-256 digests for every file copied for Pages.
 const integrity = [];
