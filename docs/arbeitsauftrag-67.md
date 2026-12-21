@@ -18,6 +18,14 @@ Die Website liegt unter `/bergedorf-gemeinsam/`. Eine für diesen Host wirksame 
 
 Eine URL-Präfix-Property für das Projekt und die spätere Sitemap-Einreichung sind in Google Search Console und Bing Webmaster Tools zu prüfen. Kontoeinstellungen und Website-Verifizierung konnten durch die öffentliche Prüfung nicht bestätigt werden. IndexNow setzt einen zugeordneten Schlüssel und eine gültige Schlüsseldatei voraus. Es wird hier kein Schlüssel erzeugt und keine URL an einen Dienst gesendet. Das HTML-Verzeichnis und die Sitemap sind die standardisierten Einstiegspunkte. Das ergänzende JSON ist ein maschinenlesbares Projektformat. Ein weiteres unstandardisiertes `llms.txt` wird für diesen Entwurf nicht benötigt.
 
+## Technischer Prüfstand
+
+Der Entwurf erzeugt 826 statische Teilen-Seiten. 654 kanonische Beiträge und der Verzeichniseinstieg stehen in der Sitemap. Der lokale Produktionsbuild verifizierte 4.259 Dateien. Chromium prüfte die interaktiven Teilen-Funktionen bei 390, 768 und 1440 Pixeln und nach deaktiviertem JavaScript den Weg vom Verzeichnis zu „Die Reit“, einschließlich Geografie und Quellenlink.
+
+Vor Veröffentlichung lieferten zehn HTTP-Proben mit Browser- und Suchcrawler-Kennungen für „Die Reit“ dieselbe Bytelänge und Status 200. Das setzt keine echte Crawler-Identität voraus und belegt weder Anbieter-Crawls noch Indexierung. Die sieben Suchproben lieferten in den jeweils angezeigten Treffern keine Adresse der Bürgerplattform. Eine Sichtbarkeitsprüfung nach Veröffentlichung und einer erneuten Verarbeitung durch die Anbieter steht aus.
+
+Vor der Veröffentlichungsfreigabe sind die Vollständigkeit des statischen Katalogs und die nötigen hostweiten Regeln für die selektive Steuerung von Such- und Trainingscrawlern zu klären. Der Projektentwurf allein kann keine hostweiten Trainingssperren garantieren.
+
 ## Prüfplan und Quellen
 
 - Automatisiert sind Sitemap-Eindeutigkeit, kanonische Ziele, statischer Inhalt und Metadaten jeder redaktionellen Seite sowie die Sperre von App-Hülle und Fehlerseite zu prüfen.
