@@ -1,11 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {readFile} from 'node:fs/promises';
+import {readFile,readdir} from 'node:fs/promises';
 import state from '../pages/public-state.json' with {type:'json'};
-import {editorialShareCatalog, platformUrl, sharePath, shareUrl} from '../lib/editorial-sharing.mjs';
+import {platformUrl, sharePath, shareUrl} from '../lib/editorial-sharing.mjs';
 import {buildEditorialIndex} from '../scripts/editorial-index.mjs';
 
-const entries=[...editorialShareCatalog(state).values()];
+import {editorialBuildEntries, publicGeometry} from '../scripts/editorial-coverage.mjs';
+import {guide} from '../lib/rent-guide.mjs';
+
+const entries=editorialBuildEntries(state);
 const records=buildEditorialIndex(entries);
 const root=new URL('../../',import.meta.url);
 const read=path=>readFile(new URL(path,root),'utf8');
@@ -59,4 +62,23 @@ test('Fachansichten enthalten Tabellen und vollständige Kataloglisten aus den r
   assert.match(map,/Kirche St. Petri und Pauli zu Bergedorf/u);
   const places=await read('teilen/einsamkeit-stadtteile-t10-6/index.html');
   assert.match(places,/href="[^"]+ort-sander-krug\/"/u);
+});
+
+test('Öffentliche Geometrien und sämtliche Kapitel sind direkt verlinkt und bytegetreu verfügbar',async()=>{
+  const directory=await read('wissen/index.html');
+  const assetDir=new URL('../public/assets/',import.meta.url);
+  const files=(await readdir(assetDir)).filter(file=>file.endsWith('.geojson')).sort();
+  assert.deepEqual(publicGeometry.map(([file])=>file).sort(),files);
+  for(const file of files){
+    assert.ok(directory.includes('/assets/'+file),file);
+    const original=await readFile(new URL(file,assetDir),'utf8');
+    assert.equal(await read('assets/'+file),original,file);
+    assert.ok(JSON.parse(original).features.length,file);
+  }
+  const rental=await read('teilen/mietkosten/index.html');
+  for(const {number} of guide.sections){
+    const path='teilen/mietkosten-abschnitt-'+number+'/';
+    assert.ok(rental.includes('/'+path),path);
+    assert.match(await read(path+'index.html'),new RegExp('<h2>'+number+'\\. '));
+  }
 });

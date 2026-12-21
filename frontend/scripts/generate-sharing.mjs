@@ -1,10 +1,11 @@
+import {editorialBuildEntries} from './editorial-coverage.mjs';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import QRCode from 'qrcode';
 import sharp from 'sharp';
 import opentype from 'opentype.js';
 import state from '../pages/public-state.json' with {type:'json'};
-import {editorialShareCatalog, platformUrl, shareAsset, formats, sharePath, shareUrl, shareExcerpt} from '../lib/editorial-sharing.mjs';
+import {platformUrl, shareAsset, formats, sharePath, shareUrl, shareExcerpt} from '../lib/editorial-sharing.mjs';
 
 import {buildEditorialIndex, editorialPage, escape, writeEditorialIndex} from './editorial-index.mjs';
 
@@ -77,7 +78,7 @@ function artwork(entry,format) {
 }
 
 const meta=(attr,key,value)=>`<meta ${attr}="${key}" content="${escape(value)}">`;
-const entries=[...editorialShareCatalog(state).values()];
+const entries=editorialBuildEntries(state);
 const records=buildEditorialIndex(entries);
 const home=entries.find(entry=>entry.href==='#start');
 const links=new Map(entries.map(entry=>[entry.href,new URL(shareUrl(entry)).pathname]));

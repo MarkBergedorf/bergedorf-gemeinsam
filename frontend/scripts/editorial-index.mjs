@@ -1,3 +1,4 @@
+import {publicGeometry} from './editorial-coverage.mjs';
 import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -103,7 +104,8 @@ export async function writeEditorialIndex(dist,records) {
     [platformUrl+'wissen/',...primary.map(shareUrl)].map(url=>'<url><loc>'+escape(url)+'</loc></url>').join('\n')+'\n</urlset>\n';
   const sections=[...groups].sort(([a],[b])=>a.localeCompare(b,'de')).map(([group,entries])=>
     '<section><h2>'+escape(group)+'</h2><ul>'+entries.map(entry=>'<li><a href="'+pathOf(entry)+'">'+escape(entry.title)+'</a></li>').join('\n')+'</ul></section>');
-  const index='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index, follow"><title>Redaktionelles Verzeichnis · Bergedorf gemeinsam</title><link rel="canonical" href="'+platformUrl+'wissen/"></head><body><main><h1>Redaktionelles Verzeichnis Bergedorf gemeinsam</h1>'+sections.join('\n')+'</main></body></html>\n';
+  const geometry='<section><h2>Öffentliche Kartendaten und Routen</h2><p>Die GeoJSON-Dateien enthalten die Koordinaten und Eigenschaften der Kartenebenen.</p><ul>'+publicGeometry.map(([file,label])=>'<li><a href="'+base+'assets/'+escape(file)+'">'+escape(label)+' (GeoJSON)</a></li>').join('')+'</ul></section>';
+  const index='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index, follow"><title>Redaktionelles Verzeichnis · Bergedorf gemeinsam</title><link rel="canonical" href="'+platformUrl+'wissen/"></head><body><main><h1>Redaktionelles Verzeichnis Bergedorf gemeinsam</h1>'+sections.join('\n')+geometry+'</main></body></html>\n';
   const data=primary.map(entry=>({title:entry.title,description:entry.description,topic:entry.area,url:shareUrl(entry),image:platformUrl+shareAsset(entry)}));
   await Promise.all([
     writeFile(resolve(dist,'sitemap.xml'),xml),

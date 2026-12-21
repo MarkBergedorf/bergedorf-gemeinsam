@@ -43,3 +43,9 @@ Die Redaktionstexte sind weiterhin ungekürzt aus dem freigegebenen Teilen-Katal
 Die Hostwurzel `https://markbergedorf.github.io/robots.txt` lieferte HTTP 404. Es wurde deshalb keine wirksame Sperre an dieser Stelle nachgewiesen. Dieser Projekt-PR liefert keine hostweite robots.txt. Registrierung, Übermittlungen und Suchergebnisprüfungen sind nicht Bestandteil der Fortsetzung.
 
 Offen bleibt ein nachweisbarer vollständiger Abgleich sämtlicher redaktioneller Felder mit ihren interaktiven Ansichten. Dazu zählen insbesondere weitere Fachtexte, im UI separat angelegte Tabellen, vollständige geografische Routengeometrien und einzelne Aufklappinformationen. Die Ergänzungen sind geprüfte Teilabdeckung und noch keine technische Gesamtabnahme nach 67.1.
+
+## Fortsetzung 67.2
+
+Alle Kapitel des Hamburger Mietratgebers sind aus derselben Datenquelle wie die interaktive Ansicht als einzeln adressierbare HTML-Seiten verfügbar. Das Inhaltsverzeichnis verlinkt sie direkt. Der Teilen-Katalog der interaktiven Ansicht bleibt unverändert. Das redaktionelle HTML-Verzeichnis verlinkt alle acht vorhandenen GeoJSON-Dateien direkt. Der Build kopiert die Originaldateien einschließlich der Koordinaten und Eigenschaften bytegetreu. Ein Regressionstest vergleicht den veröffentlichten Dateibestand mit den Dateien der interaktiven Ansicht und prüft jeden Kapitelpfad.
+
+Die neue Prüfung deckt Kapitel und lokale GeoJSON-Dateien vollständig ab. Sie ersetzt keinen feldweisen Abgleich sämtlicher öffentlicher Inhalte. Insbesondere separat im JSX redigierte Fachtexte, dynamisch bezogene öffentliche Inhalte und Informationen innerhalb individueller UI-Zustände sind noch nicht vollständig inventarisiert und gegen HTML-Äquivalente geprüft. Gesamtvollständigkeit ist daher weiterhin offen. Der Entwurf ist noch nicht zur Veröffentlichungsfreigabe vorgesehen.

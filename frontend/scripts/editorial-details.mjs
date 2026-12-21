@@ -7,7 +7,7 @@ import {tourismItemHref} from '../lib/tourism-navigation.mjs';
 import {lonelinessHelpOffers} from '../lib/loneliness-help.mjs';
 import {eventOccurrences, eventHref, eventSeriesById, eventPrice, eventTimeLabel} from '../lib/events.mjs';
 import {directoryCatalog} from '../lib/directory.mjs';
-import {guide, rentTopics, rentValues} from '../lib/rent-guide.mjs';
+import {guide, rentHref, rentTopics, rentValues} from '../lib/rent-guide.mjs';
 import pension from '../lib/pension-data.json' with {type:'json'};
 import population from '../lib/pension-population.json' with {type:'json'};
 import {distributionYears, pensionCapital, pensionDistribution} from '../lib/pension-model.mjs';
@@ -55,6 +55,7 @@ export function editorialDetails(entry,escape,links) {
       :route.startsWith('#mietkosten/abschnitt/')?guide.sections.filter(item=>item.number===requested):guide.sections;
     const full=route==='#mietkosten'||route==='#mietkosten/uebersicht';
     let html=full||route==='#mietkosten/einleitung'?put('Einleitung',blocks(guide.intro)):'';
+    if(full)html+=put('Einzelkapitel',list(sections.map(item=>anchor(rentHref.chapter(item.number),item.number+'. '+item.title))));
     if(full||topic||route.startsWith('#mietkosten/abschnitt/')){
       html+=sections.map(item=>put(item.number+'. '+item.title,blocks(item.blocks))).join('');
     }
