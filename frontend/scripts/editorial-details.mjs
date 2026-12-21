@@ -1,3 +1,4 @@
+import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
 import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
 import {regionalNewsMedia} from '../lib/news-media.mjs';
 import {historicalPlaces, historicalPlaceHref, historicalSources} from '../lib/loneliness-local.mjs';
@@ -80,6 +81,16 @@ export function editorialDetails(entry,escape,links) {
     const topic=route.slice('#rente/'.length);
     const full=route==='#rente'||topic==='gesamt';
     let html='';
+    const sections=full?Object.entries(pensionEditorialSections):[[topic,pensionEditorialSections[topic]]];
+    for(const [id,section] of sections){
+      if(!section)continue;
+      const tables=id==='abgabe'?[...section.tables,wealthAssessmentTable]:section.tables;
+      html+=paragraphs(section.paragraphs)+(section.definitions?facts(section.definitions):'')+tables.map(item=>table(item.title,item.headers,item.rows)).join('')+
+        (section.sources.length?put('Redaktionelle Quellen',list(section.sources.map(key=>{
+          const [label,url]=pensionEditorialSources[key];
+          return external(url,label);
+        }))):'');
+    }
     if(full||topic==='historie'){
       html+=put('Jahresdaten der ADG',table('Nominale Beträge in Mrd. Euro',['Jahr','Rentenausgaben','Bundesmittel','Versicherungsfremde Leistungen','Jahresfehlbetrag','Kumulierter Fehlbetrag'],
         pension.adg.map(([year,...values])=>[year,...values.map(value=>value==null?'–':number(value/1000))])));

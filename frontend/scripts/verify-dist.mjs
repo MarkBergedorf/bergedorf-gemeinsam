@@ -1,3 +1,4 @@
+import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
 import {guide} from '../lib/rent-guide.mjs';
 import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
 import {escape} from './editorial-index.mjs';
@@ -112,6 +113,27 @@ const rentSourcePage=await readFile(join(dist,'teilen','mietkosten-quellen','ind
 for(const source of rentSources){
   if(!rentSourcePage.includes('href="'+escape(source.url)+'">'+escape(source.title)+'</a>')){
     throw Error('Mietratgeber: Quellenbeleg '+source.id+' fehlt im Quellenverzeichnis');
+  }
+}
+
+// Verify actual HTML output against the source shared with the interactive pension page.
+for(const [topic,section] of Object.entries(pensionEditorialSections)){
+  const page=await readFile(join(dist,'teilen','rente-'+topic,'index.html'),'utf8');
+  const tables=topic==='abgabe'?[...section.tables,wealthAssessmentTable]:section.tables;
+  for(const item of tables){
+    if(!page.includes('<caption>'+escape(item.title)+'</caption>'))throw Error('Rententabelle fehlt: '+item.title);
+    for(const cell of [...item.headers,...item.rows.flat()]){
+      if(!['<td>','<th scope="row">','<th scope="col">'].some(tag=>page.includes(tag+escape(cell)+'</'+tag.slice(1,3)+'>'))){
+        throw Error('Rententabellenfeld fehlt: '+topic+' · '+cell);
+      }
+    }
+  }
+  for(const text of [...section.paragraphs,...(section.definitions??[]).flat()]){
+    if(!page.includes(escape(text)))throw Error('Rentenerläuterung fehlt: '+topic+' · '+text);
+  }
+  for(const id of section.sources){
+    const [label,url]=pensionEditorialSources[id];
+    if(!page.includes('href="'+escape(url)+'">'+escape(label)+'</a>'))throw Error('Rentenquelle fehlt: '+topic+' · '+id);
   }
 }
 

@@ -8,6 +8,7 @@ const read = path => readFileSync(new URL(path, import.meta.url), 'utf8');
 const data = JSON.parse(read('../lib/pension-data.json'));
 const population = JSON.parse(read('../lib/pension-population.json'));
 const page = read('../app/pension-page.tsx');
+const editorial = read('../lib/pension-editorial.json');
 
 test('Rententhema und Abschnitte haben eigene Hash-Adressen und einen Menüeintrag', () => {
   assert.equal(parseRoute('#rente').page, 'rente');
@@ -20,9 +21,9 @@ test('ADG- und DRV-Beträge bleiben unterscheidbar', () => {
   assert.equal(pensionCapital, 1110832000000);
   assert.deepEqual(data.adg.slice(-6).map(row => row[4]), [37044,36195,38594,39903,43769,45605]);
   assert.deepEqual(data.adg.at(-1), [2025,363303,93177,138782,45605,1110832]);
-  assert.match(page, /39,903 Mrd\. €/);
-  assert.match(page, /39,8 Mrd\. €/);
-  assert.match(page, /Weitere zweckgebundene Bundesmittel, insbesondere Beiträge des Bundes für Kindererziehungszeiten und zweckgebundene Erstattungen, bleiben bei dieser Gegenüberstellung unberücksichtigt\./);
+  assert.match(editorial, /39,903 Mrd\. €/);
+  assert.match(editorial, /39,8 Mrd\. €/);
+  assert.match(editorial, /Weitere zweckgebundene Bundesmittel, insbesondere Beiträge des Bundes für Kindererziehungszeiten und zweckgebundene Erstattungen, bleiben bei dieser Gegenüberstellung unberücksichtigt\./);
 });
 
 test('Modellrechnung verwendet den ungerundeten Gesamtbetrag', () => {
@@ -48,6 +49,6 @@ test('Politische Stellungnahme, Forderungen und Originalquellen sind eingebunden
   assert.match(data.statement.join(' '), /lässt die Bundesregierung nach meiner Auffassung unsere Rentenversicherung finanziell ausbluten/);
   assert.match(page, /data\.statement\.map/);
   assert.match(page, /data\.demands\.map/);
-  assert.match(page, /download=465/);
+  assert.match(editorial, /download=465/);
   assert.match(page, /quellen/);
 });
