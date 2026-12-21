@@ -1,0 +1,46 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import state from '../pages/public-state.json' with {type:'json'};
+import {editorialShareCatalog, platformUrl, sharePath, shareUrl} from '../lib/editorial-sharing.mjs';
+import {buildEditorialIndex} from '../scripts/editorial-index.mjs';
+
+const entries=[...editorialShareCatalog(state).values()];
+const records=buildEditorialIndex(entries);
+const root=new URL('../../',import.meta.url);
+const read=path=>readFile(new URL(path,root),'utf8');
+
+test('Die Sitemap enthält jede indexierbare Redaktionsseite genau einmal und keine geschützten Routen',async()=>{
+  const sitemap=await read('sitemap.xml');
+  const locations=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/gu)].map(match=>match[1]);
+  const canonical=records.filter(record=>record.indexable).map(record=>shareUrl(record.entry));
+  assert.deepEqual(locations,[platformUrl+'wissen/',...canonical]);
+  assert.equal(new Set(locations).size,locations.length);
+  assert.ok(canonical.length>0&&canonical.length<records.length);
+  assert.doesNotMatch(sitemap,/teilen\/(?:konto|datenschutz|impressum|anmelden|verwaltung|firebase)(?:-|\/)/u);
+  const index=await read('wissen/index.html');
+  for(const entry of records.filter(record=>record.indexable).map(record=>record.entry)){
+    assert.ok(index.includes('href="'+new URL(shareUrl(entry)).pathname+'"'),entry.href);
+  }
+  assert.equal(JSON.parse(await read('wissen/inhalte.json')).length,canonical.length);
+});
+
+test('Alle Teilen-Adressen liefern Artikeltext, sinnvolle Regeln und sichere Metadaten ohne JavaScript',async()=>{
+  for(const {entry,canonical,indexable} of records){
+    const html=await read(sharePath(entry)+'index.html');
+    assert.match(html,/<article><h1>.+<\/h1><p>.+<\/p>/u,entry.href);
+    assert.ok(html.includes('content="'+(indexable?'index':'noindex')+', follow"'),entry.href);
+    assert.ok(html.includes('rel="canonical" href="'+shareUrl(canonical)+'"'),entry.href);
+    assert.doesNotMatch(html,/location\.replace|<meta http-equiv="refresh"|\[object Object\]/u,entry.href);
+    const scripts=[...html.matchAll(/<script\b[^>]*>(.*?)<\/script>/gsu)];
+    assert.equal(scripts.length,1,entry.href);
+    assert.equal(JSON.parse(scripts[0][1]).url,shareUrl(canonical),entry.href);
+  }
+  const reit=await read('teilen/geschichte-orte-die-reit/index.html');
+  assert.match(reit,/seit 1973 und wurde 2011 erweitert/u);
+  assert.match(reit,/Gemarkung Allermöhe/u);
+  assert.match(reit,/Pflege- und Entwicklungsplan/u);
+  const site=await read('index.html');
+  const fallback=await read('404.html');
+  for(const html of [site,fallback])assert.match(html,/noindex, nofollow, noarchive/u);
+});

@@ -26,6 +26,7 @@ const requireAsset = async (reference, fromFile) => {
   const candidate = localPath(reference, fromFile);
   if (!candidate) return;
   const info = await stat(candidate).catch(() => null);
+  if (info?.isDirectory() && reference.endsWith('/')) return requireAsset(reference+'index.html',fromFile);
   if (!info?.isFile() || info.size === 0) throw Error(`Fehlende oder leere Produktionsdatei: ${reference} (in ${relative(dist, fromFile)})`);
 };
 
@@ -55,7 +56,10 @@ for (const file of files) {
 // All files named by HTML and CSS must exist in the artifact and contain bytes.
 for (const file of files.filter(file => file.endsWith('.html'))) {
   const page = await readFile(file, 'utf8');
-  if (!page.includes('noindex')) throw Error(`noindex fehlt ${relative(dist, file)}`);
+  const path=relative(dist,file).split(sep).join('/');
+  const editorial=/^(?:wissen|teilen\/[a-z0-9-]+)\/index\.html$/u.test(path);
+  if (!editorial && !page.includes('noindex')) throw Error(`noindex fehlt ${path}`);
+  if (editorial && !/<meta name="robots" content="(?:index|noindex), follow">/u.test(page)) throw Error(`Indexierungsregel fehlt ${path}`);
   for (const match of page.matchAll(/(?:src|href)="([^"#]+)"/g)) await requireAsset(match[1], file);
 }
 for (const file of files.filter(file => file.endsWith('.css'))) {
@@ -99,4 +103,4 @@ for (const file of files) {
   integrity.push({ path: relative(dist, file).split(sep).join('/'), bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex') });
 }
 await writeFile(join(dist, 'asset-integrity.json'), `${JSON.stringify({algorithm: 'sha256', assets: integrity}, null, 2)}\n`);
-console.log(JSON.stringify({ files: files.length + 1, checkedJavaScript: javascript.length, integrityManifest: integrity.length, base, htmlNoindex: true, examples: state.exampleDocuments.length, editorialEntries: state.editorialEntries.length, liveRecords: 0 }));
+console.log(JSON.stringify({ files: files.length + 1, checkedJavaScript: javascript.length, integrityManifest: integrity.length, base, appShellNoindex: true, examples: state.exampleDocuments.length, editorialEntries: state.editorialEntries.length, liveRecords: 0 }));
