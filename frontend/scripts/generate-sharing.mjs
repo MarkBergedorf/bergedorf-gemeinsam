@@ -103,7 +103,7 @@ for (const entry of entries) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${tags}
-<title>${escape(entry.href==='#start'?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
+<title>${escape(entry.title.includes('Bergedorf gemeinsam')?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
 <link rel="canonical" href="${escape(url)}">
 <style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}</style>
 </head>
