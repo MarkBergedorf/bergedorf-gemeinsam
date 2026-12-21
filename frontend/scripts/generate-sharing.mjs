@@ -93,7 +93,7 @@ for (const entry of entries) {
     ['property','og:type','website'],['property','og:locale','de_DE'],['property','og:site_name','Bergedorf gemeinsam'],
     ['property','og:title',entry.title],['property','og:description',entry.description],['property','og:url',url],
     ['property','og:image',image],['property','og:image:secure_url',image],['property','og:image:type','image/png'],
-    ['property','og:image:width','1200'],['property','og:image:height','630'],['property','og:image:alt',entry.href==='#start'?entry.title:entry.title+' · Bergedorf gemeinsam'],
+    ['property','og:image:width','1200'],['property','og:image:height','630'],['property','og:image:alt',entry.title.includes('Bergedorf gemeinsam')?entry.title:entry.title+' · Bergedorf gemeinsam'],
     ['name','twitter:card','summary_large_image'],['name','twitter:title',entry.title],
     ['name','twitter:description',entry.description],['name','twitter:image',image],
   ].map(fields=>meta(...fields)).join('\n');
