@@ -73,7 +73,8 @@ test('Öffentliche Geometrien und sämtliche Kapitel sind direkt verlinkt und by
     assert.ok(directory.includes('/assets/'+file),file);
     const original=await readFile(new URL(file,assetDir),'utf8');
     assert.equal(await read('assets/'+file),original,file);
-    assert.ok(JSON.parse(original).features.length,file);
+    const data=JSON.parse(original);
+    assert.ok(data.type==='FeatureCollection'?data.features.length:data.type==='Feature'&&data.geometry,file);
   }
   const rental=await read('teilen/mietkosten/index.html');
   for(const {number} of guide.sections){
