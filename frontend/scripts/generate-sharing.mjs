@@ -60,7 +60,7 @@ function artwork(entry,format) {
   const brandY=wide?65:tall?133:100;
   const unit=wide?3:tall?7:4;
   const contentWidth=width-2*x;
-  const title=layout(entry.title,bold,wide?51:tall?82:65,contentWidth,wide?3:4);
+  const title=layout(entry.href==='#start'?'Bergedorf entdecken':entry.title,bold,wide?51:tall?82:65,contentWidth,wide?3:4);
   const titleGap=title.size*1.14;
   const textLimit=wide?360:tall?1250:670;
   const desc=layout(shareExcerpt(entry.body,textLimit),regular,wide?31:tall?48:38,contentWidth,wide?4:tall?15:9);
@@ -93,7 +93,7 @@ for (const entry of entries) {
     ['property','og:type','website'],['property','og:locale','de_DE'],['property','og:site_name','Bergedorf gemeinsam'],
     ['property','og:title',entry.title],['property','og:description',entry.description],['property','og:url',url],
     ['property','og:image',image],['property','og:image:secure_url',image],['property','og:image:type','image/png'],
-    ['property','og:image:width','1200'],['property','og:image:height','630'],['property','og:image:alt',entry.title+' · Bergedorf gemeinsam'],
+    ['property','og:image:width','1200'],['property','og:image:height','630'],['property','og:image:alt',entry.href==='#start'?entry.title:entry.title+' · Bergedorf gemeinsam'],
     ['name','twitter:card','summary_large_image'],['name','twitter:title',entry.title],
     ['name','twitter:description',entry.description],['name','twitter:image',image],
   ].map(fields=>meta(...fields)).join('\n');
@@ -103,7 +103,7 @@ for (const entry of entries) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${tags}
-<title>${escape(entry.title)} | Bergedorf gemeinsam</title>
+<title>${escape(entry.href==='#start'?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
 <link rel="canonical" href="${escape(url)}">
 <style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}</style>
 </head>

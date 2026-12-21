@@ -78,7 +78,8 @@ export function editorialShareCatalog(publicState) {
   for (const district of lonelinessDistricts) add(districtHref(district.id),district.title,[district.intro,district.sections],'Bergedorfer Stadtteile');
   for (const place of historicalPlaces) {
     const area = 'Historische Begegnungsorte';
-    const content=[place.socialFunction,place.address,place.phases.map(phase=>[phase.name,phase.period,phase.statement,phase.status]),place.description,place.researchNotes];
+    const phases=place.phases.filter(phase=>phase.statement);
+    const content=[place.address,phases.map(phase=>[phase.name,phase.period,phase.statement]),phases.length?null:[place.description,place.socialFunction]];
     add(historicalPlaceHref(place.id),place.name,content,area);
     if (hasHistoricalMapPoint(place.id)) add(historicalMapHref(place.id),place.name+' auf der historischen Karte',content,area);
   }
