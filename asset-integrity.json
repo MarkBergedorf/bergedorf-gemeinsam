@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "3547e8c5f476f8f853132b562cb835ffce919c406d59acb135fe5fa0447a756c"
+      "sha256": "5766e137ab820a8dcdce53fd2f39c8c6d3dec9bd134d39c510a41c5f7bc8550e"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -147,9 +147,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-Dc3sCjNX.js",
+      "path": "assets/history-tiles-CitNxtbS.js",
       "bytes": 558642,
-      "sha256": "ef02ad11067228fd5a31d16ecba05df6c0090fee37067a53d45e079cbe7458ad"
+      "sha256": "d48c5472f97c468f27e47e1b1644da2554a441a104d6a7e5e76c0c2f0558e605"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -182,9 +182,9 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-CAF4bLzh.js",
-      "bytes": 4170791,
-      "sha256": "72c75c753f4d257630216c7ba770f8d2fdedfd68766fb3a064cd853108e8ea5f"
+      "path": "assets/index-BzzYU7S7.js",
+      "bytes": 4170927,
+      "sha256": "5cba1eaf0e1a7ffa786772edbf9b8d0a6091e3212b1a1427234c0616378dd859"
     },
     {
       "path": "assets/index-CfqObxZH.css",
@@ -212,9 +212,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-Dc5G6AzV.js",
+      "path": "assets/leaflet-src-DFdcwGmw.js",
       "bytes": 148818,
-      "sha256": "f6cee5135cdb1c53aec086f7a1d54dc40f20fc98da9c2479303b730b613dfb68"
+      "sha256": "abdd5e110cb573e7ca27aef073f08ec3c4d70f748e623116123d90a71e27dd95"
     },
     {
       "path": "assets/leaflet.css",
@@ -604,7 +604,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "3547e8c5f476f8f853132b562cb835ffce919c406d59acb135fe5fa0447a756c"
+      "sha256": "5766e137ab820a8dcdce53fd2f39c8c6d3dec9bd134d39c510a41c5f7bc8550e"
     },
     {
       "path": "manifest.webmanifest",
@@ -12018,8 +12018,8 @@
     },
     {
       "path": "teilen/mietkosten/index.html",
-      "bytes": 160863,
-      "sha256": "bb6843fd43f6ff01a213fd3c2ed3a06469a1b1c1708a0e3eeb12fd17dd37958c"
+      "bytes": 193746,
+      "sha256": "19f2b1aaf4a6176e2d6b50c7235fefd66214b02149394d7beb096ca3f2a726d4"
     },
     {
       "path": "teilen/mietkosten/quadrat.svg",
@@ -12068,8 +12068,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-1/index.html",
-      "bytes": 4457,
-      "sha256": "d2933ae54f2f53081ddc7bef67fef6bea34dc883bc31a67dc7e89d0be1c017a2"
+      "bytes": 5107,
+      "sha256": "d35de574a446da288af77d0c880cf300e45eff76ff9a29b004c2d67b9edd4818"
     },
     {
       "path": "teilen/mietkosten-abschnitt-1/quadrat.svg",
@@ -12093,8 +12093,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-10/index.html",
-      "bytes": 5834,
-      "sha256": "2ca02a972e1612555f20ae402dd307523af7db87446d33101c684128b821c99c"
+      "bytes": 6511,
+      "sha256": "350a0aceb384c4e024eba030fa6f9efdcd8c62ea9ec10884a0dbfcc441bfd9c0"
     },
     {
       "path": "teilen/mietkosten-abschnitt-10/quadrat.svg",
@@ -12118,8 +12118,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-11/index.html",
-      "bytes": 6646,
-      "sha256": "01eb3c14fd45bd0e051ab4b20fe540377b79c6ef7df58953500619c8605d6521"
+      "bytes": 7323,
+      "sha256": "c81b447617dba758b175174cc75aa85fd2ebfc27e7671ffc40bcb8c2b28a026b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-11/quadrat.svg",
@@ -12143,8 +12143,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-12/index.html",
-      "bytes": 9487,
-      "sha256": "feca6ba82eeb2090dc68b75fac2f7945183abcd9ddf38a04f2f1dfda41957298"
+      "bytes": 10164,
+      "sha256": "2468c408001bb306ada71f07d57ea0fd23042aff1eb91f180368a39edd0e5369"
     },
     {
       "path": "teilen/mietkosten-abschnitt-12/quadrat.svg",
@@ -12168,8 +12168,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-13/index.html",
-      "bytes": 7019,
-      "sha256": "8ed5ad7505e3cc267f612d20c7f10df00a1156d0f37641453c2f492fccfbc335"
+      "bytes": 7696,
+      "sha256": "0db2bdabd1a4fc021581f99b947c5c7e7635760651aa3dc6aa5eb429e02ff57e"
     },
     {
       "path": "teilen/mietkosten-abschnitt-13/quadrat.svg",
@@ -12193,8 +12193,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-14/index.html",
-      "bytes": 8216,
-      "sha256": "9c2428d2e4c6c35fb2ba70bfc7897ac42e585f7979ab128af3f4b8505c4ded31"
+      "bytes": 8893,
+      "sha256": "e5380ab820ef4009cb5f51fb7ca220c30454fa411168ff8541ef10645864931b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-14/quadrat.svg",
@@ -12218,8 +12218,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-15/index.html",
-      "bytes": 7693,
-      "sha256": "ee2c2709eb2d2d8ee938d512416f18fabeb8e336c7b75784b384761d4867c6c5"
+      "bytes": 8370,
+      "sha256": "046b64e42596f05178ff2554b27d4152683574bb9831e3ec723c62308a09f767"
     },
     {
       "path": "teilen/mietkosten-abschnitt-15/quadrat.svg",
@@ -12243,8 +12243,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-16/index.html",
-      "bytes": 6019,
-      "sha256": "3dcda78ddf430123d846b061690ad1828a00f3ade46e74f7361bef6bcffd9ac8"
+      "bytes": 6696,
+      "sha256": "79f34cba1700cde98835778dae8c185d188aceb886c43b5d07c36e3629cd7b55"
     },
     {
       "path": "teilen/mietkosten-abschnitt-16/quadrat.svg",
@@ -12268,8 +12268,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-17/index.html",
-      "bytes": 8038,
-      "sha256": "29f3eebb52eea37428850fb4dd406e29cf86eadb5b29979ce86860a4798651b0"
+      "bytes": 8490,
+      "sha256": "815c53fbc5e1fee8fdc5f53479d9a73de463eacc7d839a2325881cc73adc277a"
     },
     {
       "path": "teilen/mietkosten-abschnitt-17/quadrat.svg",
@@ -12293,8 +12293,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-18/index.html",
-      "bytes": 7372,
-      "sha256": "ba3611bae90731643418260cb3c73659a42407394d34779fd46af72a032dff30"
+      "bytes": 7811,
+      "sha256": "96b548e21720f81be61cfb58db3f83f73fca747b75ee42f4bacc75eefcd789a1"
     },
     {
       "path": "teilen/mietkosten-abschnitt-18/quadrat.svg",
@@ -12318,8 +12318,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-19/index.html",
-      "bytes": 8501,
-      "sha256": "2bee22ab9f5536fbabf1b9bedf9ee0c30db3389e9887b1e1265831f49d3b8d1b"
+      "bytes": 9178,
+      "sha256": "84af743315223d9517f72f31e8550126f080ff605e8de0db4989eaeda1f09840"
     },
     {
       "path": "teilen/mietkosten-abschnitt-19/quadrat.svg",
@@ -12343,8 +12343,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-2/index.html",
-      "bytes": 4695,
-      "sha256": "5df630aee4af994a1ed42552508257011db4b9856a6babc5d0250f45cd21d20c"
+      "bytes": 5345,
+      "sha256": "25d18bf566281e040905e5dd22203277cbde68e7f9a23443719379db21d08c39"
     },
     {
       "path": "teilen/mietkosten-abschnitt-2/quadrat.svg",
@@ -12368,8 +12368,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-20/index.html",
-      "bytes": 8245,
-      "sha256": "048b315f93aa232e08f9f85f12f8ac85a99832e64bc5d0fbe59010188fab7842"
+      "bytes": 8922,
+      "sha256": "820ecf2baac354012136434d5ceb2952e729673450e3921c94afbfa69a23de65"
     },
     {
       "path": "teilen/mietkosten-abschnitt-20/quadrat.svg",
@@ -12393,8 +12393,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-21/index.html",
-      "bytes": 5346,
-      "sha256": "6f450ccd79e34fd9efbea6e775f8d660a40134c4826c18d3855a232d2121c885"
+      "bytes": 6023,
+      "sha256": "ca9c569fb81b5b062d4a7329f29a3bbcfcfac94d17b0173b5f3f639817cfee21"
     },
     {
       "path": "teilen/mietkosten-abschnitt-21/quadrat.svg",
@@ -12418,8 +12418,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-22/index.html",
-      "bytes": 4364,
-      "sha256": "a8cd6b323b869bebc7956a240339569efb9f69418ee1043378708581729250a4"
+      "bytes": 5041,
+      "sha256": "01d522720e1611ff420763d0be220b3f8f930e64a26a5f81e4d8827306f78df7"
     },
     {
       "path": "teilen/mietkosten-abschnitt-22/quadrat.svg",
@@ -12443,8 +12443,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-23/index.html",
-      "bytes": 8567,
-      "sha256": "4280969f315201f6952f8e4488e7d8a3dc02b2a4b7f9451750d3b749f2aa836d"
+      "bytes": 9244,
+      "sha256": "4d82194014ad24beb38c25224f999b3cfb47394fc9bb95abad4b91840b27c2d4"
     },
     {
       "path": "teilen/mietkosten-abschnitt-23/quadrat.svg",
@@ -12468,8 +12468,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-24/index.html",
-      "bytes": 6137,
-      "sha256": "4907b448df371a5650bbf49affa31c389e908b17e8ed334245540e381c101470"
+      "bytes": 6814,
+      "sha256": "420928bed8451c31d2bbb903908221ffc76367a49337f8b51bbbb74cbc379c4b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-24/quadrat.svg",
@@ -12493,8 +12493,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-25/index.html",
-      "bytes": 6203,
-      "sha256": "a719944e381947805b1b0453f40d8b6107fb7c7301492342b5437d4167e758e4"
+      "bytes": 6880,
+      "sha256": "a0692ba77b3eb8031cb1970d5c4f57f0426e571186d177ff976dc3fdbf8ab104"
     },
     {
       "path": "teilen/mietkosten-abschnitt-25/quadrat.svg",
@@ -12518,8 +12518,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-26/index.html",
-      "bytes": 5171,
-      "sha256": "1bd76a46ab42ed2db0991bb432464b3342c664dea1594623d8a6a9f4594b19dd"
+      "bytes": 5652,
+      "sha256": "c2f380ba21ef3aa33eccc4844de919ee6bf707420e4e4e90ccc5c6d75ba4ee8d"
     },
     {
       "path": "teilen/mietkosten-abschnitt-26/quadrat.svg",
@@ -12543,8 +12543,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-27/index.html",
-      "bytes": 5771,
-      "sha256": "405b9268df20c3b204bdad6fa3b68ff7dddbba3ea51407fb4eb640547a990b38"
+      "bytes": 6229,
+      "sha256": "ec760aa8003361f2e8cdbaf35a2eceee95b60ae9ecb77929d9b4f3055d0a22ec"
     },
     {
       "path": "teilen/mietkosten-abschnitt-27/quadrat.svg",
@@ -12568,8 +12568,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-28/index.html",
-      "bytes": 7981,
-      "sha256": "b4a4a9555e5434795835ed95aaf1795edf0c9003a790e1ba64bf6e6ef6efd599"
+      "bytes": 8714,
+      "sha256": "f97ddca6861f4d77a5cf83e2e5f94dad4cda3851b80c76f1ab2f3671fab54058"
     },
     {
       "path": "teilen/mietkosten-abschnitt-28/quadrat.svg",
@@ -12593,8 +12593,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-29/index.html",
-      "bytes": 6152,
-      "sha256": "73e951136600d751e87a64a8f4b59fd5594c89e68d4c907da1b8800f6ad2ea7f"
+      "bytes": 6464,
+      "sha256": "f96e4ae6cf671f537868b95f33e3dd0a4fcfc8d3d887c9a211bc67651124f56f"
     },
     {
       "path": "teilen/mietkosten-abschnitt-29/quadrat.svg",
@@ -12618,8 +12618,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-3/index.html",
-      "bytes": 4906,
-      "sha256": "cbc7fa163a5be38c878cf681c3f8257a5c09fe025236b864c67435a04cb476fe"
+      "bytes": 5556,
+      "sha256": "3391b62043f0d7881e704de1b3284dab342506f7625fdba3f490cfd4c22f3882"
     },
     {
       "path": "teilen/mietkosten-abschnitt-3/quadrat.svg",
@@ -12643,8 +12643,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-30/index.html",
-      "bytes": 8149,
-      "sha256": "1357ab0a31d3552b8352e4217f4fd896ebc9108d7f0569fb8a95726e6b3ef6f6"
+      "bytes": 8899,
+      "sha256": "b82af8cfe731f2770dc64cba8883c241bc791451c02c9e712367123648a9463b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-30/quadrat.svg",
@@ -12668,8 +12668,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-31/index.html",
-      "bytes": 6689,
-      "sha256": "aa365936a8ad5ea2f23240b542215223b56b31d79a7e7000f2904ded16ab3802"
+      "bytes": 7339,
+      "sha256": "6c4d1e8ffe99a76d415c13a18c93b87ed0a4dbf8dd88ec8911701bebda0b2bb8"
     },
     {
       "path": "teilen/mietkosten-abschnitt-31/quadrat.svg",
@@ -12693,8 +12693,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-32/index.html",
-      "bytes": 4692,
-      "sha256": "712a2ab14458d2c7ff0c76dd96bcfb82a30be69ef0f2d669462965dac85e363e"
+      "bytes": 5342,
+      "sha256": "ebd49c756d35daf2a166a9b24ea17d5a7af2caea871af1c7da36c9061f37af61"
     },
     {
       "path": "teilen/mietkosten-abschnitt-32/quadrat.svg",
@@ -12718,8 +12718,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-33/index.html",
-      "bytes": 4459,
-      "sha256": "96f85e00888b55a42d5978cc9fc2cdfe60847245b7ed6d6e8cb23c9a4ae3e06c"
+      "bytes": 5109,
+      "sha256": "0bbe672a21a83249283def8d8420dac21c3a3cd61b2a4f2a712453917ca56a5b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-33/quadrat.svg",
@@ -12743,8 +12743,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-34/index.html",
-      "bytes": 4596,
-      "sha256": "4ef9d45cc3e3577d9b6ee5f1eae8672ce42dffc1d47e3c39d0ae6645440ba7fb"
+      "bytes": 5246,
+      "sha256": "c98779e513b364e30687664abe0fbd36792c52bbc9f04e06e086787fe98bd5c2"
     },
     {
       "path": "teilen/mietkosten-abschnitt-34/quadrat.svg",
@@ -12768,8 +12768,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-35/index.html",
-      "bytes": 7945,
-      "sha256": "c5d21e8f26e0e805b0cdcf65c6c8af4488fc2c564c78972c87a9b48f85bc1c39"
+      "bytes": 8673,
+      "sha256": "9a7cc0604f4ea3aefaf56505f53a6867ee8b8353c18f06ac3a0e33b8a277d926"
     },
     {
       "path": "teilen/mietkosten-abschnitt-35/quadrat.svg",
@@ -12793,8 +12793,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-36/index.html",
-      "bytes": 4610,
-      "sha256": "c1b5dff6684c22f65f9e58e1afd11d9636c407566a215e70290235666a101861"
+      "bytes": 5338,
+      "sha256": "43c5f8192bb835fd4f9fdef8c6927bd9b8b09a5cb45aa4905eff4efe5d82a62b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-36/quadrat.svg",
@@ -12818,8 +12818,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-37/index.html",
-      "bytes": 7259,
-      "sha256": "141657e2aa2632fbfb932b3ebad1ca1d7b9e412e6a34c6ce4f3c11f46341f5c3"
+      "bytes": 8033,
+      "sha256": "a1e4be2d3568ce730f029c49fa01858fa33473af8b09d0977676a531a9b959a1"
     },
     {
       "path": "teilen/mietkosten-abschnitt-37/quadrat.svg",
@@ -12843,8 +12843,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-38/index.html",
-      "bytes": 3548,
-      "sha256": "ea1e5933c57252dcead9eeb96712ebeebdcb50c00ad018fb295677c7d26e231c"
+      "bytes": 4198,
+      "sha256": "19525a7f23194c3de1beffefa757e2519bb940bd0cf2e2b783dee706549ef740"
     },
     {
       "path": "teilen/mietkosten-abschnitt-38/quadrat.svg",
@@ -12868,8 +12868,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-39/index.html",
-      "bytes": 4094,
-      "sha256": "d972052c185bdf0ae29066d40dc1aab053b8ac062582607ca646a9953703d0e5"
+      "bytes": 4744,
+      "sha256": "fff8808bab2dc8f90c664ef95ea91aa5e6026cdc1f3406723b58de11cbdd1b2f"
     },
     {
       "path": "teilen/mietkosten-abschnitt-39/quadrat.svg",
@@ -12893,8 +12893,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-4/index.html",
-      "bytes": 7570,
-      "sha256": "10272c1205f7d9b522b1f75e757c36ee3a022858bec36e63c8eb4535784df1b8"
+      "bytes": 8220,
+      "sha256": "99d55abbf2326a61a9eddb0c10824398340a83745a0f9cfd94107646d8a3d0da"
     },
     {
       "path": "teilen/mietkosten-abschnitt-4/quadrat.svg",
@@ -12918,8 +12918,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-40/index.html",
-      "bytes": 3942,
-      "sha256": "b8ecc8f3f9b4583b91b2e8e1c41575b4b54713d4249787db39e7d18478b8bf31"
+      "bytes": 4592,
+      "sha256": "02d45be1e1aecede48180f7cbaa29cbdd2358c22a0a08b00762862c1c959fac6"
     },
     {
       "path": "teilen/mietkosten-abschnitt-40/quadrat.svg",
@@ -12943,8 +12943,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-41/index.html",
-      "bytes": 4680,
-      "sha256": "db10c998f508224ca12499cbb2d97a38d840be56795cfa9e54a708bb478d2e35"
+      "bytes": 5330,
+      "sha256": "5e64d455f2df18e3c792a51d9cbcf364f66676d99459b603780dd68580cd876b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-41/quadrat.svg",
@@ -12968,8 +12968,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-42/index.html",
-      "bytes": 5492,
-      "sha256": "547d68f420eb12f537d9a778733f1c773d57f90695f62444f69dd2d038f8768c"
+      "bytes": 6142,
+      "sha256": "4622d6cf40921cff7a4ed246d195f63df5a59113af2737e2a066a8090fb7d51f"
     },
     {
       "path": "teilen/mietkosten-abschnitt-42/quadrat.svg",
@@ -12993,8 +12993,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-43/index.html",
-      "bytes": 2989,
-      "sha256": "8d74c154c7a3a8c0d777c6b8eb833fb05db1ff2e1e88214f9af714f6dbfc1ddd"
+      "bytes": 3639,
+      "sha256": "60f09b86308c47163a5f19c2e75d74ba0e97bc3db35bef8c281d3b9391d9a00d"
     },
     {
       "path": "teilen/mietkosten-abschnitt-43/quadrat.svg",
@@ -13018,8 +13018,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-44/index.html",
-      "bytes": 3974,
-      "sha256": "232572af2a2c92dadbbc7da618dee22403a14f03b159fcb9e1aea27a548c102d"
+      "bytes": 4624,
+      "sha256": "548dd9f779d3aac2939a6a2e7e2f7b131d97f2a7c9e2bf409bad183f132bc329"
     },
     {
       "path": "teilen/mietkosten-abschnitt-44/quadrat.svg",
@@ -13043,8 +13043,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-45/index.html",
-      "bytes": 4369,
-      "sha256": "d89a43cb33cfb448d1d5e52547a68b4feb37b6d43eceee3b23a8650cf3d3df3a"
+      "bytes": 5019,
+      "sha256": "78739e284e49e924fb3a5e6ab52b010c144747b676c53b46836b412ec11319fd"
     },
     {
       "path": "teilen/mietkosten-abschnitt-45/quadrat.svg",
@@ -13068,8 +13068,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-46/index.html",
-      "bytes": 3744,
-      "sha256": "c930428f4f24140d47d5993bc6656bb750d361d9f3ce03b5d379bcf1859d20e6"
+      "bytes": 4394,
+      "sha256": "c5ba26955b97452d61b4123c92b1b8e195859bed5c0c1957f207ec5b8b092ae8"
     },
     {
       "path": "teilen/mietkosten-abschnitt-46/quadrat.svg",
@@ -13093,8 +13093,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-47/index.html",
-      "bytes": 3626,
-      "sha256": "3fed613af2e054eccf083b9da0895ccd59d9a5f851952e214f907c1498a87216"
+      "bytes": 4276,
+      "sha256": "9075c083a429f7940d0e0eaf27c7d2ef05d582514c8cfad81133c45c1dcad412"
     },
     {
       "path": "teilen/mietkosten-abschnitt-47/quadrat.svg",
@@ -13118,8 +13118,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-48/index.html",
-      "bytes": 5002,
-      "sha256": "7353bc0e81e01c150cbfc1493f7965a769991e36c8ac5656c33265889548a5dc"
+      "bytes": 5652,
+      "sha256": "285c385ec0561be2b0c53a47a8008b5a438fb57042aa07d0de9f53679de93d6e"
     },
     {
       "path": "teilen/mietkosten-abschnitt-48/quadrat.svg",
@@ -13143,8 +13143,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-49/index.html",
-      "bytes": 4889,
-      "sha256": "6429b5c461c4a456f9b12cd3c1c2c2c33d4796ce87ed59b8e7b7a81d41a6fa19"
+      "bytes": 5539,
+      "sha256": "b397adcbfe6c68a68e6940b3d8d1b961995192140d08ce992334b294787ea6fb"
     },
     {
       "path": "teilen/mietkosten-abschnitt-49/quadrat.svg",
@@ -13168,8 +13168,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-5/index.html",
-      "bytes": 5088,
-      "sha256": "2a2a5fd766bb8eeb9d85048c79c6e6450b2f2af43f90dcdf5f6b0416d5df753f"
+      "bytes": 5738,
+      "sha256": "4e6ab4dc56090314200c8e936a14d0b68ff724ba9030747f3104ef214d225bbc"
     },
     {
       "path": "teilen/mietkosten-abschnitt-5/quadrat.svg",
@@ -13193,8 +13193,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-50/index.html",
-      "bytes": 4584,
-      "sha256": "d4288f5ae0c10ac764fdb9e061fa162a379df36dc3184edb3391f5265070ef48"
+      "bytes": 5234,
+      "sha256": "9db2a891f67ff926a321f4aaa8054ecfacde13a7262c56aa6501e8b561725c56"
     },
     {
       "path": "teilen/mietkosten-abschnitt-50/quadrat.svg",
@@ -13218,8 +13218,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-51/index.html",
-      "bytes": 3304,
-      "sha256": "b66a440559d228b8c6b40b65b7b450c7f85fcc91cc6a8f10541053350737cdd2"
+      "bytes": 3954,
+      "sha256": "95d7e96348b51adc3a0f9043fbea3644df92e194b6907177da149610dd32e0ca"
     },
     {
       "path": "teilen/mietkosten-abschnitt-51/quadrat.svg",
@@ -13243,8 +13243,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-6/index.html",
-      "bytes": 11537,
-      "sha256": "44421841660cc6016fd200cdd88a9d925ce9ffe8c35749aecc2219ebc1bd2d57"
+      "bytes": 12187,
+      "sha256": "427775f35797357eee9049af28408a2d804ad67a961170fd939ccdce7a660f6f"
     },
     {
       "path": "teilen/mietkosten-abschnitt-6/quadrat.svg",
@@ -13268,8 +13268,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-7/index.html",
-      "bytes": 6732,
-      "sha256": "06d31b8f21fbd05996b7227eebd2b79c3ef87c44f0d489b65a1c69945b0aa583"
+      "bytes": 7382,
+      "sha256": "25570e783bb2bfc88fde3e07ca17810813056490e9901e8361a58d2bbf8d231b"
     },
     {
       "path": "teilen/mietkosten-abschnitt-7/quadrat.svg",
@@ -13293,8 +13293,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-8/index.html",
-      "bytes": 6022,
-      "sha256": "3086091fec24788162fa73a4dd7abc5b490b3cfa3bf2734c8d0928c858c7a1e3"
+      "bytes": 6672,
+      "sha256": "cba18bab8117d5970556f611e7f75a73d47640846ba796bdb9bacc1276ca5a6e"
     },
     {
       "path": "teilen/mietkosten-abschnitt-8/quadrat.svg",
@@ -13318,8 +13318,8 @@
     },
     {
       "path": "teilen/mietkosten-abschnitt-9/index.html",
-      "bytes": 4016,
-      "sha256": "d47e45da90e83a943ed255163c2bc9de28ec931dfc0c6fb3f616d84f30280444"
+      "bytes": 4666,
+      "sha256": "b1fa69c16101cc775fd7884d20f1f919028dd4a47264b66779a413c33d1a360a"
     },
     {
       "path": "teilen/mietkosten-abschnitt-9/quadrat.svg",
@@ -13418,8 +13418,8 @@
     },
     {
       "path": "teilen/mietkosten-quellen/index.html",
-      "bytes": 14572,
-      "sha256": "c09b93a5804b1b479399fb3c3c0010974af039a55dda787c1f8d129342a11fc4"
+      "bytes": 24526,
+      "sha256": "d2145aad5b21f085ff032b199888db5ec5992e4a938d37d25bdc13dcf985760d"
     },
     {
       "path": "teilen/mietkosten-quellen/quadrat.svg",
@@ -13493,8 +13493,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-bleiben/index.html",
-      "bytes": 16815,
-      "sha256": "2b5f340f7d0d371524d63674f2f1d9a0ba5b76eeafebc968aaa678265ab0ed41"
+      "bytes": 18819,
+      "sha256": "405df821dae516fd8662933f987defa878b6b8f739fb8b7a17d747e0237a81ec"
     },
     {
       "path": "teilen/mietkosten-thema-bleiben/quadrat.svg",
@@ -13518,8 +13518,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-handeln/index.html",
-      "bytes": 35739,
-      "sha256": "605014cae47b53970dd2fd2c56ff7479e4e8a91134089bf4449781ef97b72af0"
+      "bytes": 40569,
+      "sha256": "fff02fb38f19db229eb06957d6b240d8063b8092a7abeb77aea05c025d36966f"
     },
     {
       "path": "teilen/mietkosten-thema-handeln/quadrat.svg",
@@ -13543,8 +13543,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-karenzzeit/index.html",
-      "bytes": 33286,
-      "sha256": "0cad86c8cb93b6e2c57c5f7597d7f70b6b9a5dd959e2118a19b97b499af658ae"
+      "bytes": 35236,
+      "sha256": "a5387778e1deecb1e364a43ae3e9b558933d94df627b82eace761569085ad7ae"
     },
     {
       "path": "teilen/mietkosten-thema-karenzzeit/quadrat.svg",
@@ -13568,8 +13568,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-miete/index.html",
-      "bytes": 25173,
-      "sha256": "2affbf883d5096bb26b3e23738508e8117042cd4188339b9199def74e65c0bae"
+      "bytes": 28423,
+      "sha256": "c9d1bf206f958a2554f3ac9cda5c00dcf07bacc3459feaa4e45144dbf88cf065"
     },
     {
       "path": "teilen/mietkosten-thema-miete/quadrat.svg",
@@ -13593,8 +13593,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-renovierung/index.html",
-      "bytes": 41864,
-      "sha256": "827f907087e91a74ad7557336bfb450aae8b3e1988b267c30b72e42333f1d080"
+      "bytes": 45926,
+      "sha256": "d34f18b16157af177a3b45f6bf42d7b3bca630efa7e5e8d2189044b7d1eeef7f"
     },
     {
       "path": "teilen/mietkosten-thema-renovierung/quadrat.svg",
@@ -13618,8 +13618,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-umzug/index.html",
-      "bytes": 44507,
-      "sha256": "d79973d2ddc0f59f842cd4dff3ad93a1f4f87195f0b177b13ad7e6a6b9fcdf9a"
+      "bytes": 47429,
+      "sha256": "0ce7f05e17451338f7062b575f93c8206f0c3246e0493ada4e1b18a27cb08386"
     },
     {
       "path": "teilen/mietkosten-thema-umzug/quadrat.svg",
@@ -13643,8 +13643,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-urteile/index.html",
-      "bytes": 39736,
-      "sha256": "e53e12dbf072532f58f16bec50ee9206c800550fcc932d83de36d0b84993e3a2"
+      "bytes": 42470,
+      "sha256": "361b3ca7c516d14086de969fc154a79490220aa6abfc931ccc280d24b30aa498"
     },
     {
       "path": "teilen/mietkosten-thema-urteile/quadrat.svg",
@@ -13668,8 +13668,8 @@
     },
     {
       "path": "teilen/mietkosten-thema-wirtschaftlichkeit/index.html",
-      "bytes": 31862,
-      "sha256": "9d047d7cafdcfa48dfb3605b9cf138c891fb54614b42cf695a4a1407ea15ed22"
+      "bytes": 33893,
+      "sha256": "c7eb8afbe782723027209ec2ba7c66a01669b42071052209da698e2e7ae92424"
     },
     {
       "path": "teilen/mietkosten-thema-wirtschaftlichkeit/quadrat.svg",
@@ -13768,8 +13768,8 @@
     },
     {
       "path": "teilen/nachrichten-medien/index.html",
-      "bytes": 4405,
-      "sha256": "9724f9f7a7583bfb2e99db4e3850391d76f3c0c0ebfda106b6b03a42f17572c9"
+      "bytes": 5647,
+      "sha256": "474849a3e0ceab20a854b735ec8134b3953132607751542363bf0aab970cefdf"
     },
     {
       "path": "teilen/nachrichten-medien/quadrat.svg",
