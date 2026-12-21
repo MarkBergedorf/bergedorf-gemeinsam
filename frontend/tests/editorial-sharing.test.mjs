@@ -67,8 +67,8 @@ test('Dauerhafter QR-Code in PNG, SVG und allen Kartenformaten decodiert zur öf
   }
 });
 
-test('Alle 826 Freigaben enthalten redaktionellen Text ohne serialisierte Objekte',()=>{
-  assert.equal(catalog.size,826);
+test('Alle redaktionellen Freigaben enthalten redaktionellen Text ohne serialisierte Objekte',()=>{
+  assert.ok(catalog.size>=826, 'Der veröffentlichte Bestand von 826 Teilen-Adressen ist vollständig');
   for(const entry of catalog.values()){
     assert.ok(entry.body.length >= 45,entry.href);
     assert.doesNotMatch(entry.body,/\[object Object\]|Bergedorf gemeinsam · Bergedorf gemeinsam/u,entry.href);
@@ -78,4 +78,17 @@ test('Alle 826 Freigaben enthalten redaktionellen Text ohne serialisierte Objekt
   assert.match(reit.body,/Gemarkung Allermöhe/);
   assert.match(resolve(history).body,/Büsselmann/);
   assert.match(resolve(market).body,/Donnerstag/);
+});
+
+test('Neue freigegebene Redaktionseinträge sind beim nächsten Build automatisch teilbar',()=>{
+  const entry={id:'regression-neuer-eintrag',title:'Neuer Redaktionseintrag',
+    description:'Ein neu angelegter und öffentlich freigegebener redaktioneller Beitrag.',readerStatus:'released'};
+  const state={...publicState,editorialEntries:[...publicState.editorialEntries,entry]};
+  const next=editorialShareCatalog(state);
+  const added=next.get('#organisation/eintrag/editorial-'+entry.id);
+  assert.equal(next.size,catalog.size+1);
+  assert.equal(added.title,entry.title);
+  assert.ok(added.body.includes(entry.description));
+  assert.ok(sharePath(added).endsWith('/'));
+  assert.ok(shareAsset(added).endsWith('/quer.png'));
 });
