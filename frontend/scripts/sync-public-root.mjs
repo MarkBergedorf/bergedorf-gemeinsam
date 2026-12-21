@@ -26,7 +26,7 @@ for(const asset of manifest.assets){
   if(copiedBytes.length!==asset.bytes||digest(copiedBytes)!==asset.sha256)throw Error(`Kopierte Pages-Datei weicht von dist ab: ${asset.path}`);
 }
 for(const {path} of previous.assets){
-  if(/^teilen\/[a-z0-9-]+\/(?:index\.html|quer\.png|quadrat\.svg|hoch\.svg)$/.test(path)&&!current.has(path)){
+  if(/^teilen\/[a-z0-9-]+\/(?:index\.html|quer\.(?:png|svg)|quadrat\.svg|hoch\.svg)$/.test(path)&&!current.has(path)){
     await unlink(join(target,path)).catch(error=>{if(error.code!=='ENOENT')throw error});
   }
 }

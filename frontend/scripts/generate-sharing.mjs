@@ -4,7 +4,7 @@ import QRCode from 'qrcode';
 import sharp from 'sharp';
 import opentype from 'opentype.js';
 import state from '../pages/public-state.json' with {type:'json'};
-import {editorialShareCatalog, platformUrl, shareAsset, formats, sharePath, shareUrl} from '../lib/editorial-sharing.mjs';
+import {editorialShareCatalog, platformUrl, shareAsset, formats, sharePath, shareUrl, shareExcerpt} from '../lib/editorial-sharing.mjs';
 
 const escape = text => String(text).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const dist = resolve('dist');
@@ -51,25 +51,28 @@ function layout(text,face,initial,width,maxLines) {
 function artwork(entry,format) {
   const [width,height]=formats[format];
   const wide=format==='quer', tall=format==='hoch';
+  const panel=entry.area.includes('Tourismus')?'#305b66':/histor|Geschichte/iu.test(entry.area)?'#765032':green;
   const drawText=wide?textPath:(text,x,y,size,face,fill)=>
     `<text x="${x}" y="${y}" font-size="${size}" font-family="system-ui,sans-serif" font-weight="${face===bold?700:400}" fill="${fill}">${escape(text)}</text>`;
   const x=wide?66:76;
-  const titleY=wide?210:tall?535:290;
+  const titleY=wide?190:tall?310:241;
   const footer=wide?444:tall?1460:810;
-  const brandY=wide?78:tall?285:120;
+  const brandY=wide?65:tall?133:100;
   const unit=wide?3:tall?7:4;
   const contentWidth=width-2*x;
   const title=layout(entry.title,bold,wide?51:tall?82:65,contentWidth,wide?3:4);
   const titleGap=title.size*1.14;
-  const desc=layout(entry.description,regular,wide?25:tall?41:31,contentWidth,wide?2:5);
+  const textLimit=wide?360:tall?1250:670;
+  const desc=layout(shareExcerpt(entry.body,textLimit),regular,wide?31:tall?48:38,contentWidth,wide?4:tall?15:9);
   const descY=titleY+(title.lines.length-1)*titleGap+(wide?43:67);
   const titlePaths=title.lines.map((line,i)=>drawText(line,x,titleY+i*titleGap,title.size,bold,ink)).join('');
-  const descPaths=desc.lines.map((line,i)=>drawText(line,x,descY+i*desc.size*1.33,desc.size,regular,ink)).join('');
+  const descStep=Math.min(desc.size*1.35,(footer-26-descY)/Math.max(1,desc.lines.length-1));
+  const descPaths=desc.lines.map((line,i)=>drawText(line,x,descY+i*descStep,desc.size,regular,ink)).join('');
   const publicId=shareUrl(entry).replace(platformUrl,'');
   const shortLink=platformUrl.replace('https://','').slice(0,-1);
   const link=layout(publicId?'Beitrag: '+publicId:'Startseite der Bürgerplattform',regular,wide?19:22,width-2*x-qrSize*unit-28,3);
   const linkPaths=link.lines.map((line,i)=>drawText(line,x,footer+(wide?90:152)+i*link.size*1.2,link.size,regular,ink)).join('');
-  return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><title>${escape(entry.title)}</title><rect width="${width}" height="${height}" fill="${cream}"/><rect width="${width}" height="${brandY+52}" fill="${green}"/>${drawText('Bergedorf gemeinsam',x,brandY,wide?43:58,bold,'#fff')}${drawText('Unabhängige Bürgerplattform',x,brandY+35,wide?21:28,regular,pale)}${titlePaths}${descPaths}<path d="M${x} ${footer}H${width-x}" stroke="${green}" stroke-width="2"/><g transform="translate(${width-x-qrSize*unit} ${footer+12}) scale(${unit})" shape-rendering="crispEdges">${qr}</g>${drawText(shortLink,x,footer+(wide?49:94),wide?21:27,bold,ink)}${linkPaths}</svg>`);
+  return Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}"><title>${escape(entry.title)}</title><rect width="${width}" height="${height}" fill="${cream}"/><rect width="${width}" height="${brandY+52}" fill="${panel}"/><path d="M${x} ${brandY+52}h132v4H${x}z" fill="#c7a361"/>${drawText('Bergedorf gemeinsam',x,brandY,wide?43:58,bold,'#fff')}${drawText('Unabhängige Bürgerplattform',x,brandY+35,wide?21:28,regular,pale)}${titlePaths}${descPaths}<path d="M${x} ${footer}H${width-x}" stroke="${green}" stroke-width="2"/><g transform="translate(${width-x-qrSize*unit} ${footer+12}) scale(${unit})" shape-rendering="crispEdges">${qr}</g>${drawText(shortLink,x,footer+(wide?49:94),wide?21:27,bold,ink)}${linkPaths}</svg>`);
 }
 
 const meta=(attr,key,value)=>`<meta ${attr}="${key}" content="${escape(value)}">`;
@@ -79,6 +82,7 @@ for (const entry of entries) {
   await mkdir(resolve(dist,path),{recursive:true});
   await Promise.all(Object.keys(formats).map(async format=>{
     const graphic=artwork(entry,format);
+    if(format==='quer')await write(path+'quer.svg',graphic);
     await write(shareAsset(entry,format),format==='quer'?await sharp(graphic).png({palette:true,colours:48,effort:3}).toBuffer():graphic);
   }));
   const image=platformUrl+shareAsset(entry);

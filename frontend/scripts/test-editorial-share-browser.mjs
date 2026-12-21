@@ -18,6 +18,13 @@ try {
   }
   browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH||await chromiumBinary.executablePath(),args:chromiumBinary.args});
   const context=await browser.newContext({serviceWorkers:'block',acceptDownloads:true});
+  await context.grantPermissions(['clipboard-read','clipboard-write']);
+  await context.addInitScript(()=>{
+    Object.defineProperty(navigator,'canShare',{value:payload=>Boolean(payload.files?.length),configurable:true});
+    Object.defineProperty(navigator,'share',{value:async payload=>{
+      window.lastShare={title:payload.title,text:payload.text,files:payload.files?.map(file=>[file.type,file.size])};
+    },configurable:true});
+  });
   const page=await context.newPage();
   const external=[];
   const errors=[];
@@ -35,6 +42,15 @@ try {
     const dialog=page.getByRole('dialog',{name:'Diesen Inhalt teilen'});
     await expect(dialog).toBeVisible();
     await expect(dialog.getByText(/Post \/ Luftpost/)).toBeVisible();
+    const mailto=new URL(await dialog.getByRole('link',{name:'E-Mail',exact:true}).getAttribute('href'));
+    assert.match(mailto.searchParams.get('body'),/Weidenbaumsweg/);
+    await dialog.getByRole('button',{name:'Beitragstext kopieren'}).click();
+    assert.match(await page.evaluate(()=>navigator.clipboard.readText()),/Büsselmann/);
+    await dialog.getByRole('button',{name:'Text und Bild per App teilen'}).click();
+    const native=await page.evaluate(()=>window.lastShare);
+    assert.match(native.text,/Weidenbaumsweg/);
+    assert.equal(native.files[0][0],'image/png');
+    assert.ok(native.files[0][1]>1000);
     assert.ok(await dialog.evaluate(el=>el.scrollWidth<=el.clientWidth+1), 'Dialog überläuft bei '+width);
     await dialog.getByRole('button',{name:'QR-Code anzeigen und herunterladen',exact:true}).press('Enter');
     await expect(dialog.getByRole('img',{name:/QR-Code zur Startseite/})).toBeVisible();

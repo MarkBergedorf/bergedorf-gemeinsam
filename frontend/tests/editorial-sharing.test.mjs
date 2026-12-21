@@ -66,3 +66,16 @@ test('Dauerhafter QR-Code in PNG, SVG und allen Kartenformaten decodiert zur öf
     assert.equal(await decodeShareQr(input,crop,modules),platformUrl,file);
   }
 });
+
+test('Alle 826 Freigaben enthalten redaktionellen Text ohne serialisierte Objekte',()=>{
+  assert.equal(catalog.size,826);
+  for(const entry of catalog.values()){
+    assert.ok(entry.body.length >= 45,entry.href);
+    assert.doesNotMatch(entry.body,/\[object Object\]|Bergedorf gemeinsam · Bergedorf gemeinsam/u,entry.href);
+  }
+  const reit=resolve('#geschichte/orte/die-reit');
+  assert.match(reit.body,/seit 1973 und wurde 2011 erweitert/);
+  assert.match(reit.body,/Gemarkung Allermöhe/);
+  assert.match(resolve(history).body,/Büsselmann/);
+  assert.match(resolve(market).body,/Donnerstag/);
+});
