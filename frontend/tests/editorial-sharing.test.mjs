@@ -33,6 +33,7 @@ test('Rechtliches, Konten, Nutzerinhalte, unbekannte Orte und private Eingaben s
 test('Jede redaktionelle Vorschauseite hat ihr statisches Ziel und ein vorhandenes Querformat',async()=>{
   for(const entry of catalog.values()){
     const html=await readFile(new URL(sharePath(entry)+'index.html',root),'utf8');
+    assert.doesNotMatch(html,/Bergedorf gemeinsam [·|] Bergedorf gemeinsam/u,entry.href);
     assert.match(html,/<meta property="og:title" content="[^"]+">/);
     assert.ok(html.includes('content="'+platformUrl+shareAsset(entry)+'"'),entry.href);
     const png=await readFile(new URL(shareAsset(entry),root));
