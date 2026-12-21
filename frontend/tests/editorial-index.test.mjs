@@ -26,10 +26,10 @@ test('Die Sitemap enthält jede indexierbare Redaktionsseite genau einmal und ke
 });
 
 test('Alle Teilen-Adressen liefern Artikeltext, sinnvolle Regeln und sichere Metadaten ohne JavaScript',async()=>{
-  for(const {entry,canonical,indexable} of records){
+  for(const {entry,canonical} of records){
     const html=await read(sharePath(entry)+'index.html');
     assert.match(html,/<article><h1>.+<\/h1><p>.+<\/p>/u,entry.href);
-    assert.ok(html.includes('content="'+(indexable?'index':'noindex')+', follow"'),entry.href);
+    assert.ok(html.includes('content="index, follow"'),entry.href);
     assert.ok(html.includes('rel="canonical" href="'+shareUrl(canonical)+'"'),entry.href);
     assert.doesNotMatch(html,/location\.replace|<meta http-equiv="refresh"|\[object Object\]/u,entry.href);
     const scripts=[...html.matchAll(/<script\b[^>]*>(.*?)<\/script>/gsu)];
@@ -43,4 +43,20 @@ test('Alle Teilen-Adressen liefern Artikeltext, sinnvolle Regeln und sichere Met
   const site=await read('index.html');
   const fallback=await read('404.html');
   for(const html of [site,fallback])assert.match(html,/noindex, nofollow, noarchive/u);
+});
+
+test('Fachansichten enthalten Tabellen und vollständige Kataloglisten aus den redaktionellen Daten',async()=>{
+  const rent=await read('teilen/mietkosten/index.html');
+  assert.match(rent,/51\. /u);
+  assert.match(rent,/<table>/u);
+  const calculator=await read('teilen/rente-rechner/index.html');
+  for(const period of [10,15,20,25,30])assert.match(calculator,new RegExp('<th scope="row">'+period+' Jahre</th>','u'));
+  assert.match(calculator,/Monatsbetrag = Jahresbetrag ÷ 12/u);
+  const history=await read('teilen/rente-historie/index.html');
+  assert.match(history,/<th scope="row">1957<\/th>/u);
+  assert.match(history,/<th scope="row">2025<\/th>/u);
+  const map=await read('teilen/tourismus-karte/index.html');
+  assert.match(map,/Kirche St. Petri und Pauli zu Bergedorf/u);
+  const places=await read('teilen/einsamkeit-stadtteile-t10-6/index.html');
+  assert.match(places,/href="[^"]+ort-sander-krug\/"/u);
 });

@@ -1,3 +1,4 @@
+import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {platformUrl, shareAsset, shareUrl} from '../lib/editorial-sharing.mjs';
@@ -72,8 +73,8 @@ export function buildEditorialIndex(entries) {
   });
 }
 
-export function editorialPage(record,home) {
-  const {entry,canonical,indexable}=record;
+export function editorialPage(record,home,links) {
+  const {entry,canonical}=record;
   const {notes,sources,about}=details(canonical);
   const schema={
     '@context':'https://schema.org','@type':'WebPage',name:entry.title,
@@ -86,9 +87,9 @@ export function editorialPage(record,home) {
   const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   const navigation='<nav aria-label="Redaktionelles Verzeichnis"><a href="'+base+'wissen/index.html">Alle öffentlichen Themen und Beiträge</a>'+(entry===home?'':' · <a href="'+pathOf(home)+'">Bergedorf gemeinsam</a>')+'</nav>';
   return {
-    robots:indexable?'index, follow':'noindex, follow',
+    robots:'index, follow',
     canonical:shareUrl(canonical),
-    html:navigation+'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+'</article>',
+    html:navigation+'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+'</article>',
     schema:JSON.stringify(schema).replace(/</gu,'\\u003c'),
   };
 }

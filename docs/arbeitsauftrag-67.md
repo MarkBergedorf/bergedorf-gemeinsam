@@ -33,3 +33,13 @@ Vor der Veröffentlichungsfreigabe sind die Vollständigkeit des statischen Kata
 - Suchproben für Wiesnerring, historische Kneipen, Diskotheken, Die Reit, Wanderwege, Einsamkeitsangebote und Wochenmärkte prüfen tatsächliche Erwähnungen getrennt vom technischen Zugriff. Die Ranking- oder Zitierentscheidung liegt beim Suchanbieter.
 
 [Google zum Indexierungsschutz](https://developers.google.com/search/docs/crawling-indexing/block-indexing) · [Geltungsbereich der robots.txt](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec) · [OpenAI zu Such- und Trainingscrawlern](https://developers.openai.com/api/docs/bots) · [Google zur Sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap)
+
+## Fortsetzung 67.1 – Technischer Abruf
+
+Die Redaktionstexte sind weiterhin ungekürzt aus dem freigegebenen Teilen-Katalog verfügbar. Ergänzende HTML-Ansichten verwenden direkt dieselben Datenquellen für historische Betriebsphasen und Quellen, Einrichtungen und Hilfsangebote, touristische Kartenlisten und Routenstationen, Veranstaltungstermine einschließlich Kosten sowie Miet- und Rententabellen. Der Rentenrechner gibt alle angebotenen Laufzeiten mit Jahres- und Monatswerten aus. Der Mietratgeber stellt seine 51 Abschnitte im HTML bereit. Links zur interaktiven Ansicht bleiben erhalten.
+
+Öffentliche Kartenvarianten verwenden `index, follow` und einen Canonical-Verweis. Ihre tatsächliche Indexierung steht hier nicht zur Prüfung. App-Hülle und Fehlerseite bleiben außerhalb der Indexfreigabe. Private Daten werden bei der Erzeugung nicht aus Laufzeit- oder Benutzerdokumenten geladen. Die Erweiterung fügt keine gesperrten Fotos hinzu.
+
+Die Hostwurzel `https://markbergedorf.github.io/robots.txt` lieferte HTTP 404. Es wurde deshalb keine wirksame Sperre an dieser Stelle nachgewiesen. Dieser Projekt-PR liefert keine hostweite robots.txt. Registrierung, Übermittlungen und Suchergebnisprüfungen sind nicht Bestandteil der Fortsetzung.
+
+Offen bleibt ein nachweisbarer vollständiger Abgleich sämtlicher redaktioneller Felder mit ihren interaktiven Ansichten. Dazu zählen insbesondere weitere Fachtexte, im UI separat angelegte Tabellen, vollständige geografische Routengeometrien und einzelne Aufklappinformationen. Die Ergänzungen sind geprüfte Teilabdeckung und noch keine technische Gesamtabnahme nach 67.1.

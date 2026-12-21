@@ -1,0 +1,148 @@
+import {historicalPlaces, historicalPlaceHref, historicalSources} from '../lib/loneliness-local.mjs';
+import {historicalArticlePresentation} from '../lib/historical-article-presentation.mjs';
+import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
+import {tourismMarkers} from '../lib/tourism-data.mjs';
+import {tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
+import {tourismItemHref} from '../lib/tourism-navigation.mjs';
+import {lonelinessHelpOffers} from '../lib/loneliness-help.mjs';
+import {eventOccurrences, eventHref, eventSeriesById, eventPrice, eventTimeLabel} from '../lib/events.mjs';
+import {directoryCatalog} from '../lib/directory.mjs';
+import {guide, rentTopics, rentValues} from '../lib/rent-guide.mjs';
+import pension from '../lib/pension-data.json' with {type:'json'};
+import population from '../lib/pension-population.json' with {type:'json'};
+import {distributionYears, pensionCapital, pensionDistribution} from '../lib/pension-model.mjs';
+import state from '../pages/public-state.json' with {type:'json'};
+
+const historicByHref=new Map(historicalPlaces.map(place=>[historicalPlaceHref(place.id),place]));
+const events=new Map(eventOccurrences.map(event=>[eventHref(event),event]));
+const directory=directoryCatalog({...state,documents:[]});
+const directoryByHref=new Map(directory.flatMap(item=>[item,...item.offers]).map(item=>[item.href,item]));
+const number=(value,digits=3)=>new Intl.NumberFormat('de-DE',{maximumFractionDigits:digits}).format(value);
+const billion=value=>number(value/1e9)+' Mrd. €';
+
+export function editorialDetails(entry,escape,links) {
+  const clean=value=>escape(String(value??'').replace(/\*\*/gu,''));
+  const anchor=(href,label)=>links.has(href)?'<a href="'+escape(links.get(href))+'">'+clean(label)+'</a>':clean(label);
+  const external=(url,label)=>typeof url==='string'&&url.startsWith('https://')?
+    '<a href="'+escape(url)+'">'+clean(label)+'</a>':clean(label);
+  const paragraphs=values=>values.filter(Boolean).map(value=>'<p>'+clean(value)+'</p>').join('');
+  const facts=pairs=>'<dl>'+pairs.filter(([,value])=>value!==null&&value!==undefined&&value!=='').map(([label,value])=>
+    '<dt>'+clean(label)+'</dt><dd>'+clean(value)+'</dd>').join('')+'</dl>';
+  const list=(items,tag='ul')=>'<'+tag+'>'+items.map(item=>'<li>'+item+'</li>').join('')+'</'+tag+'>';
+  const table=(title,headers,rows)=>'<table><caption>'+clean(title)+'</caption><thead><tr>'+
+    headers.map(cell=>'<th scope="col">'+clean(cell)+'</th>').join('')+'</tr></thead><tbody>'+
+    rows.map(([first,...rest])=>'<tr><th scope="row">'+clean(first)+'</th>'+rest.map(cell=>'<td>'+clean(cell)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+  const markdown=value=>String(value??'').split(/(\[[^\]]+\]\(https:\/\/[^\s)]+\))/gu).map(part=>{
+    const link=part.match(/^\[([^\]]+)\]\((https:\/\/[^\s)]+)\)$/u);
+    return link?external(link[2],link[1]):clean(part);
+  }).join('');
+  const blocks=items=>items.map(block=>{
+    switch(block.type){
+      case 'p':return '<p>'+markdown(block.text)+'</p>';
+      case 'heading':return '<h3>'+markdown(block.text)+'</h3>';
+      case 'ol':case 'ul':return list(block.items.map(markdown),block.type);
+      case 'table':return table('',block.rows[0],block.rows.slice(1));
+      default:throw Error('Nicht unterstützter redaktioneller Block: '+block.type);
+    }
+  }).join('');
+  const [route,query]=entry.href.split('?');
+  const put=(title,html)=>'<section><h2>'+clean(title)+'</h2>'+html+'</section>';
+
+  if(route.startsWith('#mietkosten')){
+    const topic=rentTopics.find(topic=>route==='#mietkosten/thema/'+topic.id);
+    const requested=Number(route.split('/')[2]);
+    const sections=topic?guide.sections.filter(item=>topic.sections.includes(item.number))
+      :route.startsWith('#mietkosten/abschnitt/')?guide.sections.filter(item=>item.number===requested):guide.sections;
+    const full=route==='#mietkosten'||route==='#mietkosten/uebersicht';
+    let html=full||route==='#mietkosten/einleitung'?put('Einleitung',blocks(guide.intro)):'';
+    if(full||topic||route.startsWith('#mietkosten/abschnitt/')){
+      html+=sections.map(item=>put(item.number+'. '+item.title,blocks(item.blocks))).join('');
+    }
+    if(full||route==='#mietkosten/redaktion'||route==='#mietkosten/quellen'||route==='#mietkosten/fragen'){
+      html+=put('Zusammenfassung, Fragen und Quellen',blocks(guide.tail));
+    }
+    if(full||route==='#mietkosten/richtwerte'){
+      html+=put('Hamburger Richtwerte',table('Bruttokaltmiete',['Haushalt','Euro'],rentValues.map(([label,value])=>[label,number(value,2)])));
+    }
+    return html;
+  }
+
+  if(route==='#rente'||route.startsWith('#rente/')){
+    const topic=route.slice('#rente/'.length);
+    const full=route==='#rente'||topic==='gesamt';
+    let html='';
+    if(full||topic==='historie'){
+      html+=put('Jahresdaten der ADG',table('Nominale Beträge in Mrd. Euro',['Jahr','Rentenausgaben','Bundesmittel','Versicherungsfremde Leistungen','Jahresfehlbetrag','Kumulierter Fehlbetrag'],
+        pension.adg.map(([year,...values])=>[year,...values.map(value=>value==null?'–':number(value/1000))])));
+    }
+    if(full||topic==='demografie'){
+      const groups=['Ab 67 Jahren · Mio.','67 bis 79 Jahre · Mio.','Ab 80 Jahren · Mio.','20 bis 66 Jahre · Mio.','Altenquotient je 100 Personen von 20 bis 66'];
+      const variants=['G1L3W1','G2L2W2','G3L1W3'];
+      html+=put('Bevölkerungsdaten',groups.map((label,i)=>table(label,['Jahr',...variants],
+        population.map(([year,...values])=>[year===2024?'2024 · Ist':year,...variants.map((_,variant)=>values[variant*5+i]).map(value=>value==null?'–':number(value))]))).join(''));
+    }
+    if(full||['modell','rechner'].includes(topic)){
+      html+=put('Modellrechnung für alle angebotenen Laufzeiten',paragraphs([
+        'Gesamtbetrag: '+number(pensionCapital,0)+' Euro. Jahresbetrag = Gesamtbetrag ÷ Laufzeit. Monatsbetrag = Jahresbetrag ÷ 12.',
+        'Die Modellrechnung verteilt einen rechnerischen Ausgangsbetrag gleichmäßig. Sie berücksichtigt weder Verzinsung, Inflation, Verwaltungskosten noch künftige Änderungen der Rentenausgaben.',
+      ])+table('Modellwerte',['Laufzeit','Pro Jahr','Pro Monat','Abweichung zum DRV-Fehlbetrag 2023','Anteil am Fehlbetrag 2023'],
+        distributionYears.map(years=>{const model=pensionDistribution(years);return [years+' Jahre',billion(model.annual),billion(model.monthly),billion(model.difference),number(model.percentage,1)+' %'];})));
+    }
+    return html;
+  }
+
+  const historic=historicByHref.get(entry.href)??historicByHref.get(route+'?ort='+encodeURIComponent(new URLSearchParams(query).get('ort')??''));
+  if(historic){
+    const detail=historicalArticlePresentation(historic);
+    const points=historicalMapPointsFor(historic.id);
+    const sources=historic.sources.map(id=>historicalSources[id]).filter(source=>source?.url?.startsWith('https://'));
+    return put('Historische Einordnung',facts([
+      ['Bezeichnungen',historic.aliases.join(' · ')],['Bezirk oder Stadtteil',historic.district],['Art',historic.kind],
+      ['Standortstatus',historic.geolocationStatus],['Spätere Nutzung',historic.currentUse],['Übergang',historic.transition],
+    ])+paragraphs([detail.summary])+detail.phases.map(phase=>'<h3>'+clean(phase.name)+'</h3>'+paragraphs([phase.period,phase.statement])).join('')+
+    (points.length?'<h3>Kartenbezug</h3>'+list(points.map(point=>clean(point.basis)+' · '+external(point.osm,'Kartenbeleg'))):'')+
+    (detail.questions.length?'<h3>Offene Recherchefragen</h3>'+list(detail.questions.map(clean)):'')+
+    (sources.length?'<h3>Öffentliche Quellen</h3>'+list(sources.map(source=>external(source.url,source.title)+(source.locator?' · '+clean(source.locator):''))):''));
+  }
+
+  const event=events.get(entry.href);
+  if(event){
+    return put('Termin und Teilnahme',facts([
+      ['Veranstalter',eventSeriesById(event.seriesId)?.organizer],['Zeit',eventTimeLabel(event)+' · Europe/Berlin'],
+      ['Gebiet',event.location],['Treffpunkt',event.meetingPoint],['Wegstrecke',event.route],
+      ['Preis',eventPrice(event)],['Weitere Kosten',event.additionalCosts],['Anmeldefrist',event.registrationDeadline],
+      ['Freie Plätze',event.availability],['Barrierefreiheit',event.accessibility],['Altersvorgaben',event.ageRequirements],
+    ])+external(event.sourceUrl,'Offizielle Veranstaltungsinformationen und Anmeldung'));
+  }
+
+  const organisation=directoryByHref.get(entry.href);
+  if(organisation){
+    const fields=Object.entries(organisation.details??{}).filter(([label])=>/^(?:Zeiten|Kapazität|Ausstattung|Zugänglichkeit|Bedingungen|Vermietung|Angebot)/iu.test(label));
+    return put('Öffentliche Einrichtungsangaben',facts([
+      ['Kategorie',organisation.category],['Ort',organisation.place],['Anschrift',organisation.address],...fields,
+    ])+external(organisation.source,'Quelle der redaktionellen Angaben')+
+      (organisation.offers.length?list(organisation.offers.map(item=>anchor(item.href,item.title))):''));
+  }
+
+  if(route==='#einsamkeit/hilfe'||route==='#einsamkeit/wegweiser/t7-5'||entry.href.endsWith('/t7-5')){
+    return put('Redaktionelles Verzeichnis der Beratungsangebote',lonelinessHelpOffers.map(offer=>
+      '<h3>'+clean(offer.name)+'</h3>'+facts([
+        ['Träger',offer.provider],['Angebot',offer.support],['Ort',offer.address],['Gebiet',offer.area],['Zeiten',offer.hours],
+        ['Kosten',offer.cost],['Zugang',offer.registration],['Barrierefreiheit',offer.accessibility],
+      ])+list(offer.sources.map(source=>external(source.url,source.label)))).join(''));
+  }
+
+  if(route==='#einsamkeit/stadtteile/t10-6'){
+    return put('Historisches Verzeichnis',list(historicalPlaces.map(place=>anchor(historicalPlaceHref(place.id),place.name)+' · '+clean(place.address))));
+  }
+  if(route==='#tourismus/karte'){
+    return put('Touristische Karteneinträge und Routenstationen',list([
+      ...tourismMarkers.filter(item=>!item.hidden).map(item=>anchor(tourismItemHref(item.id),item.name)+' · '+clean(item.address)),
+      ...tourismRouteMapPoints.map(point=>clean(point.name)+' · '+external(point.coordinateSource,'Kartenbeleg')),
+    ]));
+  }
+  if(['#verzeichnis/karte','#organisation/karte','#verzeichnis/liste','#organisation/liste'].includes(route)){
+    return put('Redaktionelle Einrichtungen',list(directory.map(item=>anchor(item.href,item.title)+' · '+clean(item.address))));
+  }
+  return '';
+}

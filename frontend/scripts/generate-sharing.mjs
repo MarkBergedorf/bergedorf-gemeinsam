@@ -80,9 +80,10 @@ const meta=(attr,key,value)=>`<meta ${attr}="${key}" content="${escape(value)}">
 const entries=[...editorialShareCatalog(state).values()];
 const records=buildEditorialIndex(entries);
 const home=entries.find(entry=>entry.href==='#start');
+const links=new Map(entries.map(entry=>[entry.href,new URL(shareUrl(entry)).pathname]));
 for (const record of records) {
   const {entry}=record;
-  const page=editorialPage(record,home);
+  const page=editorialPage(record,home,links);
   const path=sharePath(entry);
   await mkdir(resolve(dist,path),{recursive:true});
   await Promise.all(Object.keys(formats).map(async format=>{
