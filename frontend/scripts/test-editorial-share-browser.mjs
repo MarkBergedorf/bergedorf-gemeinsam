@@ -95,7 +95,6 @@ try {
   await expect(plain.getByRole('heading',{name:'Die Reit',exact:true})).toBeVisible();
   await expect(plain.getByText(/Gemarkung Allermöhe/).first()).toBeVisible();
   await expect(plain.getByRole('link',{name:/Pflege- und Entwicklungsplan/})).toBeVisible();
-  await readonly.close();
   console.log('Chromium: 390, 768, 1440 px, Tastatur, Downloads, QR-Ziel, Direktlink, Ausschlüsse und externe Anfragen geprüft.');
 } finally {
   await browser?.close();
