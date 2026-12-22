@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile,readdir} from 'node:fs/promises';
 import state from '../pages/public-state.json' with {type:'json'};
 import {platformUrl, sharePath, shareUrl} from '../lib/editorial-sharing.mjs';
-import {buildEditorialIndex} from '../scripts/editorial-index.mjs';
+import {buildEditorialIndex, buildDirectoryTree, escape} from '../scripts/editorial-index.mjs';
 
 import {editorialBuildEntries, publicGeometry} from '../scripts/editorial-coverage.mjs';
 import {guide} from '../lib/rent-guide.mjs';
@@ -23,7 +23,8 @@ test('Die Sitemap enthält jede indexierbare Redaktionsseite genau einmal und ke
   assert.doesNotMatch(sitemap,/teilen\/(?:konto|datenschutz|impressum|anmelden|verwaltung|firebase)(?:-|\/)/u);
   const index=await read('wissen/index.html');
   for(const entry of records.filter(record=>record.indexable).map(record=>record.entry)){
-    assert.ok(index.includes('href="'+new URL(shareUrl(entry)).pathname+'"'),entry.href);
+    assert.ok(index.includes('href="'+escape('/bergedorf-gemeinsam/'+entry.href)+'">'+escape(entry.title)+'</a>'),entry.href);
+    assert.ok(index.includes('href="'+new URL(shareUrl(entry)).pathname+'" aria-label="'+escape('Leseansicht: '+entry.title)+'"'),entry.href);
   }
   assert.equal(JSON.parse(await read('wissen/inhalte.json')).length,canonical.length);
 });
@@ -82,5 +83,19 @@ test('Öffentliche Geometrien und sämtliche Kapitel sind direkt verlinkt und by
     const path='teilen/mietkosten-abschnitt-'+number+'/';
     assert.ok(rental.includes('/'+path),path);
     assert.match(await read(path+'index.html'),new RegExp('<h2>'+number+'\\. '));
+  }
+});
+
+test('Themenbaum ordnet Ortsartikel und historische Gaststätten ihrem Originalbereich zu',()=>{
+  const tree=buildDirectoryTree(records.filter(record=>record.indexable).map(record=>record.entry));
+  const flatten=nodes=>nodes.flatMap(node=>[node,...flatten(node.children)]);
+  const all=flatten([...tree.values()].flat());
+  assert.equal(new Set(all.map(({entry})=>entry.href)).size,all.length);
+  for(const [parent,child] of [
+    ['#geschichte/orte','#geschichte/orte/die-reit'],
+    ['#einsamkeit/stadtteile/t10-6','#einsamkeit/stadtteile/t10-6?ort=kogge'],
+    ['#rente','#rente/rechner'],
+  ]){
+    assert.ok(all.find(node=>node.entry.href===parent).children.some(node=>node.entry.href===child),child);
   }
 });

@@ -1,3 +1,4 @@
+import {historyTopics} from '../lib/history-overview.mjs';
 import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
@@ -24,8 +25,8 @@ function details(entry) {
   if(geo)return {
     about:{'@type':'Place',name:geo.name},
     sources:geo.sources.filter(source=>safeUrl(source.url))
-      .map(source=>({url:source.url,label:source.label,locator:source.locator})),
-    notes:[geo.ambiguity,...(geo.openQuestions??[])].filter(Boolean)
+      .map(source=>({url:source.url,label:source.label,locator:[source.publisher,source.locator].filter(Boolean).join(' · ')})),
+    notes:[geo.kindLabel,geo.districts.length?'Stadtteile: '+geo.districts.join(', '):'',geo.aliases.length?'Weitere Namen: '+geo.aliases.join(', '):'',geo.ambiguity,...(geo.openQuestions??[])].filter(Boolean)
   };
   const offer=tourism.get(entry.href);
   if(offer){
@@ -76,6 +77,42 @@ export function buildEditorialIndex(entries) {
   });
 }
 
+const originalPath = entry => base+entry.href;
+const routeParent = href => {
+  const split=href.indexOf('?');
+  if(split!==-1)return href.slice(0,split);
+  const slash=href.lastIndexOf('/');
+  return slash===-1?'':href.slice(0,slash);
+};
+const rootRoute = href => href.split(/[/?]/u,1)[0];
+
+function editorialLink(entry) {
+  return '<a href="'+escape(originalPath(entry))+'">'+escape(entry.title)+'</a> '+
+    '<a class="reading-version" href="'+escape(pathOf(entry))+'" aria-label="'+escape('Leseansicht: '+entry.title)+'">Leseansicht</a>';
+}
+
+export function buildDirectoryTree(entries) {
+  const byHref=new Map(entries.map(entry=>[entry.href,{entry,children:[]}]));
+  const roots=new Map();
+  for(const node of byHref.values()){
+    let parent=routeParent(node.entry.href);
+    while(parent&&!byHref.has(parent))parent=routeParent(parent);
+    if(parent)byHref.get(parent).children.push(node);
+    else {
+      const root=rootRoute(node.entry.href);
+      if(!roots.has(root))roots.set(root,[]);
+      roots.get(root).push(node);
+    }
+  }
+  return roots;
+}
+
+function renderDirectoryBranch(nodes) {
+  return '<ul class="directory-branches">'+nodes.map(({entry,children})=>
+    '<li><div class="directory-entry">'+editorialLink(entry)+'</div>'+
+    (children.length?renderDirectoryBranch(children):'')+'</li>').join('')+'</ul>';
+}
+
 export function editorialPage(record,links) {
   const {entry,canonical}=record;
   const {notes,sources,about}=details(canonical);
@@ -85,7 +122,22 @@ export function editorialPage(record,links) {
     isPartOf:{'@type':'WebSite',name:'Bergedorf gemeinsam',url:platformUrl},
     ...(about?{about}:{}),...(sources.length?{citation:sources.map(source=>source.url)}:{}),
   };
-  const content=entry.body.split(/\n\n/u).map(text=>'<p>'+escape(text)+'</p>').join('\n');
+  const mapLayers=entry.href==='#geschichte?view=map' ?
+    publicGeometry.filter(([file])=>['bergedorf-boundary.geojson','history-infrastructure.geojson'].includes(file)) : null;
+  const placeIndex=entry.href==='#geschichte/orte';
+  const historyIndex=entry.href==='#geschichte?historyType=historical';
+  const contextual=mapLayers ?
+    '<h2>Kartendaten</h2><ul>'+mapLayers.map(([file,label])=>'<li><a href="'+base+'assets/'+escape(file)+'">'+escape(label)+' (GeoJSON)</a></li>').join('')+'</ul>'
+    : placeIndex ? '<h2>Orte im Verzeichnis</h2><ul>'+gazetteerEntries.map(place=>{
+      const href=placePageHref(place.id);
+      return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(place.name)+'</a> · <a href="'+escape(base+href)+'">Originalansicht</a></li>';
+    }).join('')+'</ul>'
+    : historyIndex ? '<h2>Historische Beiträge</h2><ul>'+historyTopics.map(topic=>{
+      const href='#geschichte/artikel/'+topic.id;
+      return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(topic.title)+'</a></li>';
+    }).join('')+'</ul>'
+    : '';
+  const content=mapLayers||placeIndex||historyIndex ? contextual : entry.body.split(/\n\n/u).map(text=>'<p>'+escape(text)+'</p>').join('\n');
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
   const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
@@ -103,12 +155,21 @@ export async function writeEditorialIndex(dist,records) {
   await mkdir(folder,{recursive:true});
   const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
     [platformUrl+'wissen/',...primary.map(shareUrl)].map(url=>'<url><loc>'+escape(url)+'</loc></url>').join('\n')+'\n</urlset>\n';
-  const sections=[...groups].sort(([a],[b])=>a.localeCompare(b,'de')).map(([group,entries])=>
-    '<section><h2>'+escape(group)+'</h2><ul>'+entries.map(entry=>'<li><a href="'+pathOf(entry)+'">'+escape(entry.title)+'</a></li>').join('\n')+'</ul></section>');
+  const tree=[...buildDirectoryTree(primary)].map(([route,nodes])=>({
+    route,nodes,label:nodes.find(node=>node.entry.href===route)?.entry.title??nodes[0].entry.area,
+  })).sort((a,b)=>a.label.localeCompare(b.label,'de'));
+  // Keep the former public topic anchors usable after regrouping entries by their actual route.
+  const legacy=new Map();
+  [...groups.keys()].sort((a,b)=>a.localeCompare(b,'de')).forEach((label,i)=>{
+    const route=rootRoute(groups.get(label)[0].href);
+    if(!legacy.has(route))legacy.set(route,[]);
+    legacy.get(route).push('thema-'+(i+1));
+  });
   const geometry='<section><h2>Öffentliche Kartendaten und Routen</h2><p>Die GeoJSON-Dateien enthalten die Koordinaten und Eigenschaften der Kartenebenen.</p><ul>'+publicGeometry.map(([file,label])=>'<li><a href="'+base+'assets/'+escape(file)+'">'+escape(label)+' (GeoJSON)</a></li>').join('')+'</ul></section>';
-  const headings=[...groups.keys()].sort((a,b)=>a.localeCompare(b,'de'));
-  const jumps=headings.map((label,i)=>'<li><a href="#thema-'+(i+1)+'">'+escape(label)+'</a></li>').join('');
-  const grouped=sections.map((section,i)=>section.replace('<section>','<section id="thema-'+(i+1)+'">')).join('\n');
+  const jumps=tree.map(({route,label})=>'<li><a href="#bereich-'+escape(route.slice(1))+'">'+escape(label)+'</a></li>').join('');
+  const grouped=tree.map(({route,nodes,label})=>'<section id="bereich-'+escape(route.slice(1))+'">'+
+    (legacy.get(route)??[]).map(id=>'<span class="directory-legacy-anchor" id="'+id+'"></span>').join('')+
+    '<h2>'+escape(label)+'</h2>'+renderDirectoryBranch(nodes)+'</section>').join('\n');
   const index=`<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><title>${editorialIndexLabel} · Bergedorf gemeinsam</title>
@@ -116,6 +177,7 @@ export async function writeEditorialIndex(dist,records) {
 <body class="editorial-directory" id="oben">
 ${editorialNavigation(escape)}
 <main class="page-width"><h1>${editorialIndexLabel}</h1>
+<p>Der Titel öffnet den gewählten Inhalt der Bürgerplattform. Über „Leseansicht“ ist der Inhalt auch als HTML ohne JavaScript zugänglich.</p>
 <nav id="themen" aria-label="Themen im Inhaltsverzeichnis"><ul>${jumps}<li><a href="#kartendaten">Kartendaten und Routen</a></li></ul></nav>
 ${grouped}${geometry.replace('<section>','<section id="kartendaten">')}</main>
 <footer><div class="page-width"><a href="${base}">Zur Bürgerplattform</a><a href="${base+editorialIndexPath}" aria-current="page">${editorialIndexLabel}</a></div></footer></body></html>\n`;
