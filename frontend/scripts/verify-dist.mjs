@@ -1,3 +1,4 @@
+import {politicalExample} from '../lib/political-example.mjs';
 import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
 import {lonelinessIndex} from '../lib/loneliness.mjs';
 import editorialState from '../pages/public-state.json' with {type:'json'};
@@ -149,6 +150,11 @@ async function editorialHtml(href){
   const entry=byRoute.get(href);
   if(!entry)throw Error('Öffentliche Leseansicht fehlt: '+href);
   return readFile(join(dist,'teilen',entry.slug,'index.html'),'utf8');
+}
+const decisionPage=await editorialHtml('#politik/beschluesse');
+for(const field of [politicalExample.title,politicalExample.summary,...politicalExample.facts.flat(),
+  ...politicalExample.sources.flatMap(source=>[source.url,source.label])]){
+  if(!decisionPage.includes(escape(field)))throw Error('Feld im Sitzungsbeispiel fehlt: '+field);
 }
 for(const item of tourismItems.filter(item=>!item.hidden)){
   const page=await editorialHtml(tourismItemHref(item.id));
