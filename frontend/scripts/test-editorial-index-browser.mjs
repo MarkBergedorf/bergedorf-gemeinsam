@@ -38,6 +38,9 @@ try {
     await sticky.getByRole('link',{name:'Nach oben'}).click();
     await expect(page).toHaveURL(base+'wissen/#oben');
     await page.getByRole('link',{name:'Die Reit',exact:true}).click();
+    await expect(page).toHaveURL(base+'#geschichte/orte/die-reit');
+    await page.goto(base+'wissen/#oben');
+    await page.getByRole('link',{name:'Leseansicht: Die Reit',exact:true}).click();
     await expect(sticky.getByRole('link',{name:'Interaktive Ansicht öffnen'})).toBeVisible();
     await sticky.getByRole('button',{name:'Zurück',exact:true}).click();
     await expect(page).toHaveURL(base+'wissen/#oben');
@@ -48,12 +51,23 @@ try {
     await expect(page).toHaveURL(base+'wissen/');
     console.log('Hauptnavigation, Fußbereich und Sprunglinks geprüft:',width);
   }
+  for(const [label,hash] of [
+    ['Geschichtskarte','#geschichte?view=map'],['Tourismuskarte','#tourismus/karte'],
+    ['Orte und ihre Geschichte','#geschichte/orte'],['Kogge / Hiev-In','#einsamkeit/stadtteile/t10-6?ort=kogge'],
+    ['Interaktiver Finanzierungsrechner','#rente/rechner'],
+    ['51. Kann man einen Mietkürzungsbescheid gerichtlich überprüfen lassen?','#mietkosten/abschnitt/51'],
+  ]){
+    await page.goto(base+'wissen/');
+    await page.getByRole('link',{name:label,exact:true}).click();
+    await expect(page).toHaveURL(base+hash);
+  }
+  console.log('Die sechs beauftragten Originalziele per Browser geprüft.');
   const offline=await browser.newContext({javaScriptEnabled:false,serviceWorkers:'block'});
   const plain=await offline.newPage();
   await plain.goto(base);
   await plain.getByRole('link',{name:/Redaktionelle Inhalte ohne JavaScript lesen/}).click();
   await expect(plain.getByRole('heading',{name:'Inhaltsverzeichnis',exact:true})).toBeVisible();
-  await plain.getByRole('link',{name:'Die Reit',exact:true}).click();
+  await plain.getByRole('link',{name:'Leseansicht: Die Reit',exact:true}).click();
   await expect(plain.getByRole('heading',{name:'Die Reit',exact:true})).toBeVisible();
   const plainNav=plain.getByRole('navigation',{name:'Seitennavigation'});
   await expect(plainNav.getByRole('link',{name:'Zur Startseite'})).toBeVisible();

@@ -53,8 +53,8 @@
     },
     {
       "path": "assets/editorial-index.css",
-      "bytes": 2971,
-      "sha256": "0c0554a27d2fbae22ec0ec31be5a558dc92b0e0d32da9ecbffdd78a853fb8661"
+      "bytes": 3519,
+      "sha256": "8a9817bd3fbbbc41475e80a498ba3ccfd8bda2966aa32e7b34028ef02d7ba47e"
     },
     {
       "path": "assets/goep-naturwege-boberg.geojson",
@@ -11403,8 +11403,8 @@
     },
     {
       "path": "teilen/geschichte-history-ype-historical/index.html",
-      "bytes": 5460,
-      "sha256": "027fb3df21f65ea3a77d712af702a94384b58d3d1d804c5a3c34245c9126a32f"
+      "bytes": 4490,
+      "sha256": "ca517957f1747001c054fc679a166f5cda2a3395bf37f9b1384c3ad56ea16d46"
     },
     {
       "path": "teilen/geschichte-history-ype-historical/quadrat.svg",
@@ -11428,8 +11428,8 @@
     },
     {
       "path": "teilen/geschichte-orte/index.html",
-      "bytes": 5644,
-      "sha256": "2a875358cc1bc70a2ddbe31ef8cfeb390ba1ab9362c2708d10a31ac42d64c7e1"
+      "bytes": 7861,
+      "sha256": "6cc729f4f62861f32ae5fb37e6094ce53aa71e8c7974a1190ded443763c8ce6a"
     },
     {
       "path": "teilen/geschichte-orte/quadrat.svg",
@@ -11453,8 +11453,8 @@
     },
     {
       "path": "teilen/geschichte-orte-achterdeich/index.html",
-      "bytes": 5110,
-      "sha256": "1e3d085523ee7e6498f9de53402b503cf1e34a0fdec5de012607dea2da15b700"
+      "bytes": 5375,
+      "sha256": "a673630d054b41e16204d0a75941c4a6a0db921775635f30d57e32ddf1cd02da"
     },
     {
       "path": "teilen/geschichte-orte-achterdeich/quadrat.svg",
@@ -11478,8 +11478,8 @@
     },
     {
       "path": "teilen/geschichte-orte-bille-siedlung/index.html",
-      "bytes": 5423,
-      "sha256": "6b95f668e388fb7b0126614bee2dcc608713d974f8cc06f85a4b72f8a89cc696"
+      "bytes": 5501,
+      "sha256": "ecb29af89383dade824037686693c89273b6ab816f11ba11f971fb0353ad1218"
     },
     {
       "path": "teilen/geschichte-orte-bille-siedlung/quadrat.svg",
@@ -11503,8 +11503,8 @@
     },
     {
       "path": "teilen/geschichte-orte-billwerder/index.html",
-      "bytes": 5328,
-      "sha256": "7e0af3d7097975f83743f8a24b3ed5e5e4a4b83cb74e6a10d2e980ba4662da9f"
+      "bytes": 5537,
+      "sha256": "7e3451501c84edd50febe1278d3716a3bf8bf0cf8243071148f432c1235ca44f"
     },
     {
       "path": "teilen/geschichte-orte-billwerder/quadrat.svg",
@@ -11528,8 +11528,8 @@
     },
     {
       "path": "teilen/geschichte-orte-borghorst/index.html",
-      "bytes": 5470,
-      "sha256": "c4af77acf8e8a59fd1431fe71c6d608d47dd166265f72d3552c74921a562df07"
+      "bytes": 5589,
+      "sha256": "d1a5182b215644fe08805992bdc5ac2f9eb4addff78c193afb8d944bdd3e6dd9"
     },
     {
       "path": "teilen/geschichte-orte-borghorst/quadrat.svg",
@@ -11553,8 +11553,8 @@
     },
     {
       "path": "teilen/geschichte-orte-die-hohe/index.html",
-      "bytes": 6479,
-      "sha256": "6030b7c05889f9aa08c113a03732d6dc21c997c940c31a58de1401567b77cc94"
+      "bytes": 6804,
+      "sha256": "0b34c9ad4b9d418c4501567bec4f27bd58f90ee3017a1d0b5514a91351c2ff22"
     },
     {
       "path": "teilen/geschichte-orte-die-hohe/quadrat.svg",
@@ -11578,8 +11578,8 @@
     },
     {
       "path": "teilen/geschichte-orte-die-reit/index.html",
-      "bytes": 6532,
-      "sha256": "a91c8976a9f0b005228ca5e3e53c739e2560288f210ae2b6ce77a36077f2a114"
+      "bytes": 6863,
+      "sha256": "23674047c9626e5a50bd72ae49f6c390109e827f2c956a7aed52b646fe1ba8d5"
     },
     {
       "path": "teilen/geschichte-orte-die-reit/quadrat.svg",
@@ -11603,8 +11603,8 @@
     },
     {
       "path": "teilen/geschichte-orte-fuenfhausen/index.html",
-      "bytes": 5650,
-      "sha256": "e3944b4545ffc69ca9280e180d9b9d1e3ae604ececb8c87a438793c62d03367b"
+      "bytes": 5919,
+      "sha256": "34303a8f2cb5db67546f3c3d8d43ae965f77abb11fc61810a3dfee6e01f5ef6a"
     },
     {
       "path": "teilen/geschichte-orte-fuenfhausen/quadrat.svg",
@@ -11628,8 +11628,8 @@
     },
     {
       "path": "teilen/geschichte-orte-gauert/index.html",
-      "bytes": 5867,
-      "sha256": "8bf6cabb2dd4aae935fe94e034a578785effa4bb7f4ad54abae4ae3fde4f086c"
+      "bytes": 6134,
+      "sha256": "eaa5c9da2c79616135a29d4da0ff2a7da8be900f22f49fc5e54511f77c9dc2ae"
     },
     {
       "path": "teilen/geschichte-orte-gauert/quadrat.svg",
@@ -11653,8 +11653,8 @@
     },
     {
       "path": "teilen/geschichte-orte-howe/index.html",
-      "bytes": 5238,
-      "sha256": "0ec8791c7cdf2086f01ea7b8a629c306a1d0ca1a4f90d6289fb24b861068c216"
+      "bytes": 5530,
+      "sha256": "6f8dc2457f18604a2ee64b61be01c21a67fd0415ca244752706372e9ac7832b7"
     },
     {
       "path": "teilen/geschichte-orte-howe/quadrat.svg",
@@ -11678,8 +11678,8 @@
     },
     {
       "path": "teilen/geschichte-orte-kaelbersteert/index.html",
-      "bytes": 5687,
-      "sha256": "209890d8434cb83f18695429d79aa577f37ace0ed5183f48259c191a03bb4740"
+      "bytes": 5978,
+      "sha256": "9bd1cffa7b6ebefaf3881bf6aa90b3b1938a4a3e20c2660740e252b19f61e120"
     },
     {
       "path": "teilen/geschichte-orte-kaelbersteert/quadrat.svg",
@@ -11703,8 +11703,8 @@
     },
     {
       "path": "teilen/geschichte-orte-krauel/index.html",
-      "bytes": 5239,
-      "sha256": "5b98e97f28fb5d12c201171ccdab25576bda68e3a65a2db4a639d95fb6acc637"
+      "bytes": 5390,
+      "sha256": "9729b4b5a763639ab09fa3fe70b44e3f05ce452bd2562d6509b5046642ea4d4e"
     },
     {
       "path": "teilen/geschichte-orte-krauel/quadrat.svg",
@@ -11728,8 +11728,8 @@
     },
     {
       "path": "teilen/geschichte-orte-lange-grove/index.html",
-      "bytes": 4752,
-      "sha256": "9bdc6958f2d13d3ec33f525a1776126da25b1f1168629160256629ac8f593230"
+      "bytes": 4905,
+      "sha256": "e83ae28712b469f118542b3cedb02968a216b5f1e9051f559772976a05855173"
     },
     {
       "path": "teilen/geschichte-orte-lange-grove/quadrat.svg",
@@ -11753,8 +11753,8 @@
     },
     {
       "path": "teilen/geschichte-orte-oortkaten/index.html",
-      "bytes": 4983,
-      "sha256": "5d390f2084464cdbb1d5b459bde27c101726b504d6e515701fe57299e4db4d3d"
+      "bytes": 5102,
+      "sha256": "9767bb8e681d055dee34f7e9b04732f97d8078a46aee3beed76d110957306dda"
     },
     {
       "path": "teilen/geschichte-orte-oortkaten/quadrat.svg",
@@ -11778,8 +11778,8 @@
     },
     {
       "path": "teilen/geschichte-orte-ost-krauel/index.html",
-      "bytes": 5193,
-      "sha256": "da1edb1f148efbb0b3edf5cc099f48681ad04280d91fd572804f60f6d4ce9346"
+      "bytes": 5377,
+      "sha256": "0b03f8a7ed808e20c6d31e157a94b6211dbeda251d8be8cfd04be610c7665c00"
     },
     {
       "path": "teilen/geschichte-orte-ost-krauel/quadrat.svg",
@@ -11803,8 +11803,8 @@
     },
     {
       "path": "teilen/geschichte-orte-overhaken/index.html",
-      "bytes": 5432,
-      "sha256": "18a19e4e99335cd2c1cbd08799db77d594490b55072a4080744df977e673c6df"
+      "bytes": 5560,
+      "sha256": "cc2d82723cc80009892a43282d0e50768b4d04f7325d7bd1b8c2fb8fd653c6df"
     },
     {
       "path": "teilen/geschichte-orte-overhaken/quadrat.svg",
@@ -11828,8 +11828,8 @@
     },
     {
       "path": "teilen/geschichte-orte-overwerder/index.html",
-      "bytes": 5617,
-      "sha256": "0cd6614f1f85fb71c3f4de0dc147ea292bef06197d841786f894f29d861a0db8"
+      "bytes": 5783,
+      "sha256": "6e8587f0570032be1285dc5a1638dc7367df1c83ab9c443353a8bbfe9f094809"
     },
     {
       "path": "teilen/geschichte-orte-overwerder/quadrat.svg",
@@ -11853,8 +11853,8 @@
     },
     {
       "path": "teilen/geschichte-orte-reitbrook/index.html",
-      "bytes": 5224,
-      "sha256": "eabbe9bc031a76a4f687bde1680f7ed2c3e8273eb97752789c788c26f3001ace"
+      "bytes": 5403,
+      "sha256": "330af6779a0042d93dbf8f2c67ffcf665264074b7c5b801ca34b90a601b3c39d"
     },
     {
       "path": "teilen/geschichte-orte-reitbrook/quadrat.svg",
@@ -11878,8 +11878,8 @@
     },
     {
       "path": "teilen/geschichte-orte-riepenburg/index.html",
-      "bytes": 5937,
-      "sha256": "2db7d156452e896e9b251c1dd7dea2068496d763d5e7014c8e1a5696214a8a50"
+      "bytes": 6258,
+      "sha256": "14d9113c35614a07345bda8bbe2fdb47dd81a3a4d4638d88d0c3bc580cc1fbad"
     },
     {
       "path": "teilen/geschichte-orte-riepenburg/quadrat.svg",
@@ -11903,8 +11903,8 @@
     },
     {
       "path": "teilen/geschichte-orte-tatenberg/index.html",
-      "bytes": 5161,
-      "sha256": "de29f8fffa9478f90dea247a70458d910fc48126fe591c3eecb41945e31489af"
+      "bytes": 5348,
+      "sha256": "4a0c8ccfd6d818fa8344aa49154067ab5eac1c1ae078a51cfec7d641d640457c"
     },
     {
       "path": "teilen/geschichte-orte-tatenberg/quadrat.svg",
@@ -11928,8 +11928,8 @@
     },
     {
       "path": "teilen/geschichte-orte-warwisch/index.html",
-      "bytes": 5556,
-      "sha256": "15a6ac3612a06b414f32e906efbc9e67dc837db8989eb0f6dd5b9939d911befc"
+      "bytes": 5848,
+      "sha256": "685344cb567ef56a228224b4e3ff849be149796e2aca06ccee4cf50c57984ad2"
     },
     {
       "path": "teilen/geschichte-orte-warwisch/quadrat.svg",
@@ -11953,8 +11953,8 @@
     },
     {
       "path": "teilen/geschichte-orte-west-krauel/index.html",
-      "bytes": 5271,
-      "sha256": "f131540b97de09cb299dfb54519578394e5a056c4c7e7ae9f4fce241cf1769e9"
+      "bytes": 5456,
+      "sha256": "182366a97c48edac0abb09310e958277cb62aa98ec549b10bc825204a2abfbed"
     },
     {
       "path": "teilen/geschichte-orte-west-krauel/quadrat.svg",
@@ -11978,8 +11978,8 @@
     },
     {
       "path": "teilen/geschichte-orte-wraust/index.html",
-      "bytes": 5351,
-      "sha256": "6c04cbeff9a6cd2bc5a58d923cf3d9e521384f6bedb0a935211d49e304bdddc0"
+      "bytes": 5643,
+      "sha256": "4500071c59e885b4fbd8f58dce8b95a150f42601c7a4169ccb3deb701ddb5943"
     },
     {
       "path": "teilen/geschichte-orte-wraust/quadrat.svg",
@@ -12003,8 +12003,8 @@
     },
     {
       "path": "teilen/geschichte-view-map/index.html",
-      "bytes": 5663,
-      "sha256": "1e5fd857cab1618f6b8c13f3b9d9ca37164ea2b07f6af30ee099cf19e58e0c5f"
+      "bytes": 4253,
+      "sha256": "deb3e434ea91f7e66372898e427052d1041d41be60f0ca362224a85ba7b90bd9"
     },
     {
       "path": "teilen/geschichte-view-map/quadrat.svg",
@@ -22573,8 +22573,8 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 90297,
-      "sha256": "d0f58a5747af0cce6316418cdb9895c6a67f4c1120aa87e3ac62b092a706af60"
+      "bytes": 232943,
+      "sha256": "4b77e1b8adca23d91216c7c2542717437d64bc367a3b54ca46810f58bf72e6e8"
     },
     {
       "path": "wissen/inhalte.json",
