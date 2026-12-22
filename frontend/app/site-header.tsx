@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useId,useRef,useState} from 'react';
 import {Menu,X,ArrowLeft,ArrowRight} from 'lucide-react';
+import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {mainNavigation} from '../lib/site-topics';
 import {topicMenus} from '../lib/topic-navigation.mjs';
 import {NotificationBell} from './notifications';
@@ -10,6 +11,7 @@ import {navigationTabLayout} from '../lib/navigation-tab-layout.mjs';
 import {backInAppHistory,forwardInAppHistory,useBrowserHistory} from './navigation';
 import {useFirebaseAuth} from './firebase-auth';
 import Crest from '../components/crest';
+import './editorial-index-nav.css';
 
 export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{page:string,tab?:string,permissions?:any,districtId?:string}){
  const account=useFirebaseAuth();
@@ -92,6 +94,7 @@ export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{
 
     })}
    </div>
+   <div className="editorial-index-nav"><a href={import.meta.env.BASE_URL+editorialIndexPath}>{editorialIndexLabel}</a></div>
   </nav>
  </header>;
 }

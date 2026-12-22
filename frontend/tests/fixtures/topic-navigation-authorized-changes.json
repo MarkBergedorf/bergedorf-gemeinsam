@@ -15,6 +15,14 @@
     {
       "before": "export function CitizenArea({area,canAuthor}:{area:string,canAuthor:boolean}){const route=useRoute(),info=sections.find(s=>s.id===area);if(!['anliegen','erfahrung','geschichte'].includes(area)||!info)return null;return <div className=\"citizen-area\" data-area={area}><section className=\"section page-content citizen-area-intro\"><div className=\"eyebrow\">BEITRÄGE AUS DEM BEZIRK</div><h1>{info.label}</h1><p>{areaRules[area]}</p>{area==='geschichte'&&<p>Auch ungeschriebene Geschichte verdient Raum. Unterschiedliche Sichtweisen bleiben als solche erkennbar.</p>}<AreaNotice area={area}/>{canAuthor&&<a className=\"primary small\" href={area==='geschichte'?historyCreateHref('#geschichte'+(route.query?'?'+route.query:'')):'#meine/neu/'+area}>Beitrag erstellen</a>}</section><WorkspaceEntries area={area}/>{area!=='geschichte'&&<ResearchSection area={area}/>}</div>}\n",
       "after": "export function CitizenArea({area,canAuthor}:{area:string,canAuthor:boolean}){const route=useRoute(),info=sections.find(s=>s.id===area);if(!['anliegen','erfahrung','geschichte'].includes(area)||!info)return null;return <div className=\"citizen-area\" data-area={area}><section className=\"section page-content citizen-area-intro\"><div className=\"eyebrow\">BEITRÄGE AUS DEM BEZIRK</div><h1>{info.label}</h1><p>{areaRules[area]}</p>{area==='geschichte'&&<p>Auch ungeschriebene Geschichte verdient Raum. Unterschiedliche Sichtweisen bleiben als solche erkennbar.</p>}<AreaNotice area={area}/>{canAuthor&&<a className=\"primary small\" href={area==='geschichte'?historyCreateHref('#geschichte'+(route.query?'?'+route.query:'')):'#meine/neu/'+area}>Beitrag erstellen</a>}</section>{route.tab!=='hinweise'&&<WorkspaceEntries area={area}/>}  {area!=='geschichte'&&route.tab!=='beitraege'&&<ResearchSection area={area}/>}</div>}\n"
+    },
+    {
+      "before": "",
+      "after": "import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';\n"
+    },
+    {
+      "before": "<div className=\"footer-links\">",
+      "after": "<div className=\"footer-links\"><a href={import.meta.env.BASE_URL+editorialIndexPath}>{editorialIndexLabel}</a>"
     }
   ],
   "app/news.tsx": [

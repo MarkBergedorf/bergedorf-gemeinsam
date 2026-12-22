@@ -1,3 +1,4 @@
+import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {editorialBuildEntries} from './editorial-coverage.mjs';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -113,10 +114,11 @@ ${tags}
 <title>${escape(entry.title.includes('Bergedorf gemeinsam')?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
 <link rel="canonical" href="${escape(page.canonical)}">
 <script type="application/ld+json">${page.schema}</script>
-<style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}</style>
+<style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}footer{max-width:48rem;margin:0 auto 2rem;padding:1.5rem;border-top:1px solid #dce3dc}</style>
 </head>
 <body><main>${page.html}
 <p><a id="editorial-target" href="${escape(target)}">Interaktive Ansicht öffnen</a></p></main>
+<footer><a href="/bergedorf-gemeinsam/${editorialIndexPath}">${editorialIndexLabel}</a></footer>
 </body></html>
 `);
 }
