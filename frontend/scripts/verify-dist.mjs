@@ -1,3 +1,10 @@
+import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
+import {lonelinessIndex} from '../lib/loneliness.mjs';
+import editorialState from '../pages/public-state.json' with {type:'json'};
+import {editorialBuildEntries} from './editorial-coverage.mjs';
+import {historicalMedia,historicalPlaces,historicalPlaceHref,publishableGalleryVariants} from '../lib/loneliness-local.mjs';
+import {tourismItems} from '../lib/tourism-data.mjs';
+import {tourismItemHref,tourismPrimarySource,additionalTourismSources} from '../lib/tourism-navigation.mjs';
 import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
 import {guide} from '../lib/rent-guide.mjs';
 import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
@@ -134,6 +141,59 @@ for(const [topic,section] of Object.entries(pensionEditorialSections)){
   for(const id of section.sources){
     const [label,url]=pensionEditorialSources[id];
     if(!page.includes('href="'+escape(url)+'">'+escape(label)+'</a>'))throw Error('Rentenquelle fehlt: '+topic+' · '+id);
+  }
+}
+
+const byRoute=new Map(editorialBuildEntries(editorialState).map(entry=>[entry.href,entry]));
+async function editorialHtml(href){
+  const entry=byRoute.get(href);
+  if(!entry)throw Error('Öffentliche Leseansicht fehlt: '+href);
+  return readFile(join(dist,'teilen',entry.slug,'index.html'),'utf8');
+}
+for(const item of tourismItems.filter(item=>!item.hidden)){
+  const page=await editorialHtml(tourismItemHref(item.id));
+  const required=[item.place,item.address,item.barrier,item.outside,item.free,item.status,item.checkedOn,
+    item.supplementalDescription,item.routeGeometryStatus,...(item.bikeFeatures??[]),
+    ...[tourismPrimarySource(item),...additionalTourismSources(item)].map(source=>source.url),
+    ...(item.routeStations??[]).flatMap(station=>typeof station==='string'?[station]:[station.name,station.description])];
+  for(const field of required.filter(Boolean)){
+    if(!page.includes(escape(String(field).replace(/\*\*/gu,''))))throw Error('Tourismusfeld fehlt in '+item.id+': '+field);
+  }
+}
+const mediaById=new Map(historicalMedia.map(item=>[item.id,item]));
+for(const place of historicalPlaces){
+  const page=await editorialHtml(historicalPlaceHref(place.id));
+  for(const id of place.images??[]){
+    const image=mediaById.get(id);
+    if(!image)continue;
+    for(const variant of publishableGalleryVariants(image)){
+      const alt=String(variant.alt??image.alt).replace(/\*\*/gu,'');
+      if(!page.includes(escape(variant.number+' · '+image.title))||!page.includes(escape(alt))){
+        throw Error('Freigegebener Bildnachweis fehlt: '+place.id+' · '+variant.number);
+      }
+    }
+  }
+}
+
+for(const node of lonelinessIndex){
+  const article=lonelinessArticles[node.id];
+  if(!article||node.href==='#einsamkeit/stadtteile/t10-6')continue;
+  const page=await editorialHtml(node.href);
+  for(const section of article.sections){
+    if(!page.includes('<h2>'+escape(section.title.replace(/\*\*/gu,''))+'</h2>')){
+      throw Error('Redaktioneller Abschnitt fehlt: '+node.href+' · '+section.title);
+    }
+    for(const paragraph of section.paragraphs){
+      if(!page.includes('<p>'+escape(paragraph.text.replace(/\*\*/gu,'')))){
+        throw Error('Redaktioneller Absatz fehlt: '+node.href+' · '+section.title);
+      }
+      for(const id of paragraph.refs){
+        const source=lonelinessSources[id];
+        if(!page.includes('href="'+escape(source.url)+'"')||!page.includes(escape(source.title.replace(/\*\*/gu,'')))){
+          throw Error('Redaktioneller Nachweis fehlt: '+node.href+' · '+id);
+        }
+      }
+    }
   }
 }
 
