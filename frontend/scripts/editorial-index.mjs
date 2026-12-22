@@ -1,3 +1,4 @@
+import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
 import {editorialDetails} from './editorial-details.mjs';
@@ -75,7 +76,7 @@ export function buildEditorialIndex(entries) {
   });
 }
 
-export function editorialPage(record,home,links) {
+export function editorialPage(record,links) {
   const {entry,canonical}=record;
   const {notes,sources,about}=details(canonical);
   const schema={
@@ -87,11 +88,10 @@ export function editorialPage(record,home,links) {
   const content=entry.body.split(/\n\n/u).map(text=>'<p>'+escape(text)+'</p>').join('\n');
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
   const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
-  const navigation='<nav aria-label="Redaktionelles Verzeichnis"><a href="'+base+'wissen/index.html">Alle öffentlichen Themen und Beiträge</a>'+(entry===home?'':' · <a href="'+pathOf(home)+'">Bergedorf gemeinsam</a>')+'</nav>';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),
-    html:navigation+'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+'</article>',
+    html:'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+'</article>',
     schema:JSON.stringify(schema).replace(/</gu,'\\u003c'),
   };
 }
@@ -112,11 +112,11 @@ export async function writeEditorialIndex(dist,records) {
   const index=`<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><title>${editorialIndexLabel} · Bergedorf gemeinsam</title>
-<link rel="canonical" href="${platformUrl+editorialIndexPath}"><link rel="stylesheet" href="${base}assets/editorial-index.css"></head>
-<body class="editorial-directory">
-<header><div class="page-width"><a class="brand-name" href="${base}">Bergedorf gemeinsam</a><p>Unabhängige Bürgerplattform</p></div></header>
+<link rel="canonical" href="${platformUrl+editorialIndexPath}"><link rel="stylesheet" href="${editorialStylesheet}"><script src="${editorialHistoryScript}" defer></script></head>
+<body class="editorial-directory" id="oben">
+${editorialNavigation(escape)}
 <main class="page-width"><h1>${editorialIndexLabel}</h1>
-<nav aria-label="Themen im Inhaltsverzeichnis"><ul>${jumps}<li><a href="#kartendaten">Kartendaten und Routen</a></li></ul></nav>
+<nav id="themen" aria-label="Themen im Inhaltsverzeichnis"><ul>${jumps}<li><a href="#kartendaten">Kartendaten und Routen</a></li></ul></nav>
 ${grouped}${geometry.replace('<section>','<section id="kartendaten">')}</main>
 <footer><div class="page-width"><a href="${base}">Zur Bürgerplattform</a><a href="${base+editorialIndexPath}" aria-current="page">${editorialIndexLabel}</a></div></footer></body></html>\n`;
   const data=primary.map(entry=>({title:entry.title,description:entry.description,topic:entry.area,url:shareUrl(entry),image:platformUrl+shareAsset(entry)}));

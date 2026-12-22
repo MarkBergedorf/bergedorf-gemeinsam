@@ -35,7 +35,8 @@ test('Alle Teilen-Adressen liefern Artikeltext, sinnvolle Regeln und sichere Met
     assert.ok(html.includes('content="index, follow"'),entry.href);
     assert.ok(html.includes('rel="canonical" href="'+shareUrl(canonical)+'"'),entry.href);
     assert.doesNotMatch(html,/location\.replace|<meta http-equiv="refresh"|\[object Object\]/u,entry.href);
-    const scripts=[...html.matchAll(/<script\b[^>]*>(.*?)<\/script>/gsu)];
+    const scripts=[...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gsu)];
+    assert.match(html,/<nav class="editorial-sticky"[^>]*>[\s\S]*?Zurück zum Inhaltsverzeichnis[\s\S]*?Interaktive Ansicht öffnen[\s\S]*?<\/nav>\s*<main/u,entry.href);
     assert.equal(scripts.length,1,entry.href);
     assert.equal(JSON.parse(scripts[0][1]).url,shareUrl(canonical),entry.href);
   }

@@ -1,3 +1,4 @@
+import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {editorialBuildEntries} from './editorial-coverage.mjs';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
@@ -81,11 +82,10 @@ function artwork(entry,format) {
 const meta=(attr,key,value)=>`<meta ${attr}="${key}" content="${escape(value)}">`;
 const entries=editorialBuildEntries(state);
 const records=buildEditorialIndex(entries);
-const home=entries.find(entry=>entry.href==='#start');
 const links=new Map(entries.map(entry=>[entry.href,new URL(shareUrl(entry)).pathname]));
 for (const record of records) {
   const {entry}=record;
-  const page=editorialPage(record,home,links);
+  const page=editorialPage(record,links);
   const path=sharePath(entry);
   await mkdir(resolve(dist,path),{recursive:true});
   await Promise.all(Object.keys(formats).map(async format=>{
@@ -114,11 +114,11 @@ ${tags}
 <title>${escape(entry.title.includes('Bergedorf gemeinsam')?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
 <link rel="canonical" href="${escape(page.canonical)}">
 <script type="application/ld+json">${page.schema}</script>
-<style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}footer{max-width:48rem;margin:0 auto 2rem;padding:1.5rem;border-top:1px solid #dce3dc}</style>
+<link rel="stylesheet" href="${editorialStylesheet}"><script src="${editorialHistoryScript}" defer></script>
 </head>
-<body><main>${page.html}
-<p><a id="editorial-target" href="${escape(target)}">Interaktive Ansicht öffnen</a></p></main>
-<footer><a href="/bergedorf-gemeinsam/${editorialIndexPath}">${editorialIndexLabel}</a></footer>
+<body class="editorial-article" id="oben">${editorialNavigation(escape,target)}
+<main class="page-width reading-width">${page.html}</main>
+<footer><div class="page-width"><a href="/bergedorf-gemeinsam/${editorialIndexPath}">${editorialIndexLabel}</a></div></footer>
 </body></html>
 `);
 }

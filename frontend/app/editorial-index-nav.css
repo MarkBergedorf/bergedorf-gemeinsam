@@ -1,3 +1,13 @@
-.site-header .editorial-index-nav{display:flex;justify-content:flex-end;padding:0 clamp(16px,3vw,48px);background:#edf1eb}
-.site-header .editorial-index-nav>a{display:inline-flex;align-items:center;min-height:44px;color:var(--green);font-weight:650;text-decoration:underline;text-underline-offset:.2em}
-.site-header .editorial-index-nav>a:focus-visible{outline:3px solid #d49438;outline-offset:3px}
+.site-header .header-actions > .editorial-index-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--green);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.site-header .header-actions > .editorial-index-link:focus-visible {
+  outline: 3px solid #d49438;
+  outline-offset: 3px;
+}

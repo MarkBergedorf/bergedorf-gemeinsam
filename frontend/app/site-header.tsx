@@ -62,6 +62,7 @@ export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{
    <a className="brand" href={districtId==='bergedorf'?'#start':'#bezirk/'+districtId} aria-label={(boroughById(districtId)?.name||'Bergedorf')+' gemeinsam – Unabhängige Bürgerplattform'}>{districtId==='bergedorf'&&<Crest/>}<span>{boroughById(districtId)?.name||'Bergedorf'} <strong>gemeinsam</strong><small>Unabhängige Bürgerplattform</small></span></a>
    <div className="header-actions">
     <a href={districtId==='bergedorf'?'#beitraege':'#bezirk/'+districtId+'/anliegen'}>{districtId==='bergedorf'?'Alle Beiträge':'Beiträge im Bezirk'}</a>
+    <a className="editorial-index-link" href={import.meta.env.BASE_URL+editorialIndexPath}>{editorialIndexLabel}</a>
     <div className="history-nav" role="group" aria-label="Seitenverlauf">
      <button type="button" aria-label="Zur vorherigen Seite" title="Zur vorherigen Seite" disabled={!historyNavigation.canGoBack} onClick={backInAppHistory}><ArrowLeft aria-hidden="true" size={21}/></button>
      <button type="button" aria-label="Zur nächsten Seite" title="Zur nächsten Seite" disabled={!historyNavigation.canGoForward} onClick={forwardInAppHistory}><ArrowRight aria-hidden="true" size={21}/></button>
@@ -94,7 +95,6 @@ export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{
 
     })}
    </div>
-   <div className="editorial-index-nav"><a href={import.meta.env.BASE_URL+editorialIndexPath}>{editorialIndexLabel}</a></div>
   </nav>
  </header>;
 }
