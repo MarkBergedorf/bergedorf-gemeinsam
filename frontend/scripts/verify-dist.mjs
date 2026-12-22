@@ -1,3 +1,5 @@
+import {lonelinessFundingSources,projectStatus} from '../lib/loneliness-projects.mjs';
+import {historyMapEditorialHref,historyMapLegendHtml} from './editorial-history-map.mjs';
 import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
 import {lonelinessIndex} from '../lib/loneliness.mjs';
 import editorialState from '../pages/public-state.json' with {type:'json'};
@@ -149,6 +151,12 @@ async function editorialHtml(href){
   const entry=byRoute.get(href);
   if(!entry)throw Error('Öffentliche Leseansicht fehlt: '+href);
   return readFile(join(dist,'teilen',entry.slug,'index.html'),'utf8');
+}
+const mapEditorialPage=await editorialHtml(historyMapEditorialHref);
+if(!mapEditorialPage.includes(historyMapLegendHtml))throw Error('Vollständige Legende der Geschichtskarte fehlt in der Leseansicht.');
+const projectOverview=await editorialHtml('#einsamkeit/mitwirkung');
+for(const field of [...lonelinessFundingSources.flatMap(({name,detail,url,status})=>[name,detail,url,status]),...projectStatus.flat()]){
+  if(!projectOverview.includes(escape(field)))throw Error('Förder- oder Statusangabe in der Mitwirkungsübersicht fehlt: '+field);
 }
 for(const item of tourismItems.filter(item=>!item.hidden)){
   const page=await editorialHtml(tourismItemHref(item.id));

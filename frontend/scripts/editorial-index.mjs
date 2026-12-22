@@ -1,3 +1,5 @@
+import {lonelinessFundingSources,projectStatus} from '../lib/loneliness-projects.mjs';
+import {historyMapEditorialHref,historyMapLegendHtml} from './editorial-history-map.mjs';
 import {historyTopics} from '../lib/history-overview.mjs';
 import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
@@ -138,12 +140,19 @@ export function editorialPage(record,links) {
     }).join('')+'</ul>'
     : '';
   const content=mapLayers||placeIndex||historyIndex ? contextual : entry.body.split(/\n\n/u).map(text=>'<p>'+escape(text)+'</p>').join('\n');
+  const projectReference=entry.href==='#einsamkeit/mitwirkung'?
+    '<section><h2>Förderwege und Beratung – Verfügbarkeit vor Antrag prüfen</h2><ul>'+
+      lonelinessFundingSources.map(({name,detail,url,status})=>'<li><strong>'+escape(name)+'</strong><p>'+
+        escape(detail)+'</p><p>'+escape(status)+' <a href="'+escape(url)+'">Originalquelle</a></p></li>').join('')+
+    '</ul><h2>Statussystem und Bedeutung</h2><ol>'+
+      projectStatus.map(([name,description])=>'<li><strong>'+escape(name)+'</strong> '+escape(description)+'</li>').join('')+'</ol></section>':'';
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
   const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),
-    html:'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+'</article>',
+    html:'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+
+      (entry.href===historyMapEditorialHref?historyMapLegendHtml:'')+projectReference+'</article>',
     schema:JSON.stringify(schema).replace(/</gu,'\\u003c'),
   };
 }
