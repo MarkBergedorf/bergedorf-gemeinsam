@@ -82,10 +82,19 @@ try {
     await expect(launch).toHaveCount(0);
   }
   await page.goto(base+'teilen/einsamkeit-stadtteile-t10-6-ort-eldorado/');
+  await expect(page.getByRole('heading',{name:/Post \/ Luftpost/})).toBeVisible();
+  await page.getByRole('link',{name:'Interaktive Ansicht öffnen'}).click();
   await expect(page).toHaveURL(base+historical);
   await expect(launch).toBeVisible();
   assert.deepEqual(errors,[]);
   assert.deepEqual(external,[]);
+  const readonly=await browser.newContext({javaScriptEnabled:false});
+  const plain=await readonly.newPage();
+  await plain.goto(base+'wissen/');
+  await plain.getByRole('link',{name:'Die Reit',exact:true}).click();
+  await expect(plain.getByRole('heading',{name:'Die Reit',exact:true})).toBeVisible();
+  await expect(plain.getByText(/Gemarkung Allermöhe/).first()).toBeVisible();
+  await expect(plain.getByRole('link',{name:/Pflege- und Entwicklungsplan/})).toBeVisible();
   console.log('Chromium: 390, 768, 1440 px, Tastatur, Downloads, QR-Ziel, Direktlink, Ausschlüsse und externe Anfragen geprüft.');
 } finally {
   await browser?.close();

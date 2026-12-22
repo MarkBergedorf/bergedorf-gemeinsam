@@ -1,3 +1,7 @@
+import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
+import {guide} from '../lib/rent-guide.mjs';
+import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
+import {escape} from './editorial-index.mjs';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { cp, mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
@@ -26,6 +30,7 @@ const requireAsset = async (reference, fromFile) => {
   const candidate = localPath(reference, fromFile);
   if (!candidate) return;
   const info = await stat(candidate).catch(() => null);
+  if (info?.isDirectory() && reference.endsWith('/')) return requireAsset(reference+'index.html',fromFile);
   if (!info?.isFile() || info.size === 0) throw Error(`Fehlende oder leere Produktionsdatei: ${reference} (in ${relative(dist, fromFile)})`);
 };
 
@@ -55,7 +60,10 @@ for (const file of files) {
 // All files named by HTML and CSS must exist in the artifact and contain bytes.
 for (const file of files.filter(file => file.endsWith('.html'))) {
   const page = await readFile(file, 'utf8');
-  if (!page.includes('noindex')) throw Error(`noindex fehlt ${relative(dist, file)}`);
+  const path=relative(dist,file).split(sep).join('/');
+  const editorial=/^(?:wissen|teilen\/[a-z0-9-]+)\/index\.html$/u.test(path);
+  if (!editorial && !page.includes('noindex')) throw Error(`noindex fehlt ${path}`);
+  if (editorial && !/<meta name="robots" content="(?:index|noindex), follow">/u.test(page)) throw Error(`Indexierungsregel fehlt ${path}`);
   for (const match of page.matchAll(/(?:src|href)="([^"#]+)"/g)) await requireAsset(match[1], file);
 }
 for (const file of files.filter(file => file.endsWith('.css'))) {
@@ -92,6 +100,43 @@ const state = JSON.parse(await readFile('pages/public-state.json', 'utf8'));
 for (const key of ['documents', 'comments', 'reactions', 'audit', 'cases', 'files']) if (state[key].length) throw Error(`Kein Live-Datenexport erlaubt: ${key}`);
 if (state.permissions.canAdmin || state.permissions.canAuthor || state.permissions.canReact) throw Error('Schreibrechte in Pages');
 
+// A chapter must carry each source used by the interactive presentation.
+for (const {number} of guide.sections) {
+  const chapter=await readFile(join(dist,'teilen','mietkosten-abschnitt-'+number,'index.html'),'utf8');
+  for(const source of rentChapterSources(number)){
+    if(!chapter.includes('href="'+escape(source.url)+'">'+escape(source.title)+'</a>')){
+      throw Error('Mietratgeber: Quellenbeleg '+source.id+' fehlt in Kapitel '+number);
+    }
+  }
+}
+const rentSourcePage=await readFile(join(dist,'teilen','mietkosten-quellen','index.html'),'utf8');
+for(const source of rentSources){
+  if(!rentSourcePage.includes('href="'+escape(source.url)+'">'+escape(source.title)+'</a>')){
+    throw Error('Mietratgeber: Quellenbeleg '+source.id+' fehlt im Quellenverzeichnis');
+  }
+}
+
+// Verify actual HTML output against the source shared with the interactive pension page.
+for(const [topic,section] of Object.entries(pensionEditorialSections)){
+  const page=await readFile(join(dist,'teilen','rente-'+topic,'index.html'),'utf8');
+  const tables=topic==='abgabe'?[...section.tables,wealthAssessmentTable]:section.tables;
+  for(const item of tables){
+    if(!page.includes('<caption>'+escape(item.title)+'</caption>'))throw Error('Rententabelle fehlt: '+item.title);
+    for(const cell of [...item.headers,...item.rows.flat()]){
+      if(!['<td>','<th scope="row">','<th scope="col">'].some(tag=>page.includes(tag+escape(cell)+'</'+tag.slice(1,3)+'>'))){
+        throw Error('Rententabellenfeld fehlt: '+topic+' · '+cell);
+      }
+    }
+  }
+  for(const text of [...section.paragraphs,...(section.definitions??[]).flat()]){
+    if(!page.includes(escape(text)))throw Error('Rentenerläuterung fehlt: '+topic+' · '+text);
+  }
+  for(const id of section.sources){
+    const [label,url]=pensionEditorialSources[id];
+    if(!page.includes('href="'+escape(url)+'">'+escape(label)+'</a>'))throw Error('Rentenquelle fehlt: '+topic+' · '+id);
+  }
+}
+
 // Record byte counts and SHA-256 digests for every file copied for Pages.
 const integrity = [];
 for (const file of files) {
@@ -99,4 +144,4 @@ for (const file of files) {
   integrity.push({ path: relative(dist, file).split(sep).join('/'), bytes: bytes.length, sha256: createHash('sha256').update(bytes).digest('hex') });
 }
 await writeFile(join(dist, 'asset-integrity.json'), `${JSON.stringify({algorithm: 'sha256', assets: integrity}, null, 2)}\n`);
-console.log(JSON.stringify({ files: files.length + 1, checkedJavaScript: javascript.length, integrityManifest: integrity.length, base, htmlNoindex: true, examples: state.exampleDocuments.length, editorialEntries: state.editorialEntries.length, liveRecords: 0 }));
+console.log(JSON.stringify({ files: files.length + 1, checkedJavaScript: javascript.length, integrityManifest: integrity.length, base, appShellNoindex: true, examples: state.exampleDocuments.length, editorialEntries: state.editorialEntries.length, liveRecords: 0 }));

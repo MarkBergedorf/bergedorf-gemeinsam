@@ -1,12 +1,14 @@
+import {editorialBuildEntries} from './editorial-coverage.mjs';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import QRCode from 'qrcode';
 import sharp from 'sharp';
 import opentype from 'opentype.js';
 import state from '../pages/public-state.json' with {type:'json'};
-import {editorialShareCatalog, platformUrl, shareAsset, formats, sharePath, shareUrl, shareExcerpt} from '../lib/editorial-sharing.mjs';
+import {platformUrl, shareAsset, formats, sharePath, shareUrl, shareExcerpt} from '../lib/editorial-sharing.mjs';
 
-const escape = text => String(text).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+import {buildEditorialIndex, editorialPage, escape, writeEditorialIndex} from './editorial-index.mjs';
+
 const dist = resolve('dist');
 const write = (target,data) => writeFile(resolve(dist,target),data);
 const qrPath = 'assets/social/bergedorf-gemeinsam-qr';
@@ -76,8 +78,13 @@ function artwork(entry,format) {
 }
 
 const meta=(attr,key,value)=>`<meta ${attr}="${key}" content="${escape(value)}">`;
-const entries=[...editorialShareCatalog(state).values()];
-for (const entry of entries) {
+const entries=editorialBuildEntries(state);
+const records=buildEditorialIndex(entries);
+const home=entries.find(entry=>entry.href==='#start');
+const links=new Map(entries.map(entry=>[entry.href,new URL(shareUrl(entry)).pathname]));
+for (const record of records) {
+  const {entry}=record;
+  const page=editorialPage(record,home,links);
   const path=sharePath(entry);
   await mkdir(resolve(dist,path),{recursive:true});
   await Promise.all(Object.keys(formats).map(async format=>{
@@ -89,7 +96,7 @@ for (const entry of entries) {
   const url=shareUrl(entry);
   const target='/bergedorf-gemeinsam/'+entry.href;
   const tags=[
-    ['name','robots','noindex, nofollow, noarchive'],['name','description',entry.description],
+    ['name','robots',page.robots],['name','description',entry.description],
     ['property','og:type','website'],['property','og:locale','de_DE'],['property','og:site_name','Bergedorf gemeinsam'],
     ['property','og:title',entry.title],['property','og:description',entry.description],['property','og:url',url],
     ['property','og:image',image],['property','og:image:secure_url',image],['property','og:image:type','image/png'],
@@ -104,13 +111,14 @@ for (const entry of entries) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ${tags}
 <title>${escape(entry.title.includes('Bergedorf gemeinsam')?entry.title:entry.title+' | Bergedorf gemeinsam')}</title>
-<link rel="canonical" href="${escape(url)}">
+<link rel="canonical" href="${escape(page.canonical)}">
+<script type="application/ld+json">${page.schema}</script>
 <style>body{background:#f6f5eb;color:#16392d;font:1rem/1.6 system-ui,sans-serif}main{max-width:48rem;margin:10vh auto;padding:1.5rem}a{color:inherit}</style>
 </head>
-<body><main><p>Bergedorf gemeinsam · Unabhängige Bürgerplattform</p><h1>${escape(entry.title)}</h1>
-<p>${escape(entry.description)}</p><p><a id="editorial-target" href="${escape(target)}">Redaktionellen Beitrag öffnen</a></p></main>
-<script>location.replace(document.getElementById('editorial-target').href);</script>
+<body><main>${page.html}
+<p><a id="editorial-target" href="${escape(target)}">Interaktive Ansicht öffnen</a></p></main>
 </body></html>
 `);
 }
+await writeEditorialIndex(dist,records);
 console.log(`${entries.length} redaktionelle Teilen-Einstiege und Vorlagen erstellt.`);
