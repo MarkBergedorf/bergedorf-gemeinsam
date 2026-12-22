@@ -1,3 +1,4 @@
+import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
 import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
@@ -98,14 +99,26 @@ export function editorialPage(record,home,links) {
 export async function writeEditorialIndex(dist,records) {
   const primary=records.filter(record=>record.indexable).map(record=>record.entry);
   const groups=Map.groupBy(primary,entry=>entry.area);
-  const folder=resolve(dist,'wissen');
+  const folder=resolve(dist,editorialIndexPath);
   await mkdir(folder,{recursive:true});
   const xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
     [platformUrl+'wissen/',...primary.map(shareUrl)].map(url=>'<url><loc>'+escape(url)+'</loc></url>').join('\n')+'\n</urlset>\n';
   const sections=[...groups].sort(([a],[b])=>a.localeCompare(b,'de')).map(([group,entries])=>
     '<section><h2>'+escape(group)+'</h2><ul>'+entries.map(entry=>'<li><a href="'+pathOf(entry)+'">'+escape(entry.title)+'</a></li>').join('\n')+'</ul></section>');
   const geometry='<section><h2>Öffentliche Kartendaten und Routen</h2><p>Die GeoJSON-Dateien enthalten die Koordinaten und Eigenschaften der Kartenebenen.</p><ul>'+publicGeometry.map(([file,label])=>'<li><a href="'+base+'assets/'+escape(file)+'">'+escape(label)+' (GeoJSON)</a></li>').join('')+'</ul></section>';
-  const index='<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="index, follow"><title>Redaktionelles Verzeichnis · Bergedorf gemeinsam</title><link rel="canonical" href="'+platformUrl+'wissen/"></head><body><main><h1>Redaktionelles Verzeichnis Bergedorf gemeinsam</h1>'+sections.join('\n')+geometry+'</main></body></html>\n';
+  const headings=[...groups.keys()].sort((a,b)=>a.localeCompare(b,'de'));
+  const jumps=headings.map((label,i)=>'<li><a href="#thema-'+(i+1)+'">'+escape(label)+'</a></li>').join('');
+  const grouped=sections.map((section,i)=>section.replace('<section>','<section id="thema-'+(i+1)+'">')).join('\n');
+  const index=`<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index, follow"><title>${editorialIndexLabel} · Bergedorf gemeinsam</title>
+<link rel="canonical" href="${platformUrl+editorialIndexPath}"><link rel="stylesheet" href="${base}assets/editorial-index.css"></head>
+<body class="editorial-directory">
+<header><div class="page-width"><a class="brand-name" href="${base}">Bergedorf gemeinsam</a><p>Unabhängige Bürgerplattform</p></div></header>
+<main class="page-width"><h1>${editorialIndexLabel}</h1>
+<nav aria-label="Themen im Inhaltsverzeichnis"><ul>${jumps}<li><a href="#kartendaten">Kartendaten und Routen</a></li></ul></nav>
+${grouped}${geometry.replace('<section>','<section id="kartendaten">')}</main>
+<footer><div class="page-width"><a href="${base}">Zur Bürgerplattform</a><a href="${base+editorialIndexPath}" aria-current="page">${editorialIndexLabel}</a></div></footer></body></html>\n`;
   const data=primary.map(entry=>({title:entry.title,description:entry.description,topic:entry.area,url:shareUrl(entry),image:platformUrl+shareAsset(entry)}));
   await Promise.all([
     writeFile(resolve(dist,'sitemap.xml'),xml),
