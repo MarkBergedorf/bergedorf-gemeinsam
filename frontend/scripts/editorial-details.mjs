@@ -1,4 +1,3 @@
-import {politicalExample} from '../lib/political-example.mjs';
 import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
 import {lonelinessIndex} from '../lib/loneliness.mjs';
 import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
@@ -54,13 +53,8 @@ export function editorialDetails(entry,escape,links) {
       default:throw Error('Nicht unterstützter redaktioneller Block: '+block.type);
     }
   }).join('');
-  const put=(title,html)=>'<section><h2>'+clean(title)+'</h2>'+html+'</section>';
   const [route,query]=entry.href.split('?');
-  if(['#politik','#politik/gesamt','#politik/beschluesse'].includes(route)){
-    return put(politicalExample.title,paragraphs([politicalExample.summary])+
-      facts(politicalExample.facts)+
-      '<h3>Quellen</h3>'+list(politicalExample.sources.map(source=>external(source.url,source.label))));
-  }
+  const put=(title,html)=>'<section><h2>'+clean(title)+'</h2>'+html+'</section>';
 
   if(route.startsWith('#mietkosten')){
     const topic=rentTopics.find(topic=>route==='#mietkosten/thema/'+topic.id);
@@ -122,8 +116,7 @@ export function editorialDetails(entry,escape,links) {
     return html;
   }
 
-  const tourism=tourismByHref.get(entry.href)??(route==='#tourismus/karte'?
-    tourismByHref.get(tourismItemHref(new URLSearchParams(query).get('ort'))):undefined);
+  const tourism= tourismByHref.get(entry.href)??tourismByHref.get(tourismItemHref(new URLSearchParams(query).get('ort')));
   if(tourism){
     const primary=tourismPrimarySource(tourism);
     const sources=[primary,...additionalTourismSources(tourism)];
