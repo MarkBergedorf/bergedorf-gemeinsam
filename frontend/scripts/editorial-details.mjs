@@ -1,12 +1,14 @@
+import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
+import {lonelinessIndex} from '../lib/loneliness.mjs';
 import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
 import {rentChapterSources,rentSources} from '../lib/rent-chapter-sources.mjs';
 import {regionalNewsMedia} from '../lib/news-media.mjs';
-import {historicalPlaces, historicalPlaceHref, historicalSources} from '../lib/loneliness-local.mjs';
+import {historicalPlaces, historicalPlaceHref, historicalSources, historicalMedia, publishableGalleryVariants} from '../lib/loneliness-local.mjs';
 import {historicalArticlePresentation} from '../lib/historical-article-presentation.mjs';
 import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
-import {tourismMarkers} from '../lib/tourism-data.mjs';
+import {tourismItems, tourismMarkers} from '../lib/tourism-data.mjs';
 import {tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
-import {tourismItemHref} from '../lib/tourism-navigation.mjs';
+import {tourismItemHref,tourismPrimarySource,additionalTourismSources,relatedTourismCategories,tourismCategoryHref} from '../lib/tourism-navigation.mjs';
 import {lonelinessHelpOffers} from '../lib/loneliness-help.mjs';
 import {eventOccurrences, eventHref, eventSeriesById, eventPrice, eventTimeLabel} from '../lib/events.mjs';
 import {directoryCatalog} from '../lib/directory.mjs';
@@ -16,6 +18,9 @@ import population from '../lib/pension-population.json' with {type:'json'};
 import {distributionYears, pensionCapital, pensionDistribution} from '../lib/pension-model.mjs';
 import state from '../pages/public-state.json' with {type:'json'};
 
+const tourismByHref=new Map(tourismItems.filter(item=>!item.hidden).map(item=>[tourismItemHref(item.id),item]));
+const mediaById=new Map(historicalMedia.map(item=>[item.id,item]));
+const lonelinessByRoute=new Map(lonelinessIndex.map(node=>[node.href,lonelinessArticles[node.id]]));
 const historicByHref=new Map(historicalPlaces.map(place=>[historicalPlaceHref(place.id),place]));
 const events=new Map(eventOccurrences.map(event=>[eventHref(event),event]));
 const directory=directoryCatalog({...state,documents:[]});
@@ -26,7 +31,7 @@ const billion=value=>number(value/1e9)+' Mrd. €';
 export function editorialDetails(entry,escape,links) {
   const clean=value=>escape(String(value??'').replace(/\*\*/gu,''));
   const anchor=(href,label)=>links.has(href)?'<a href="'+escape(links.get(href))+'">'+clean(label)+'</a>':clean(label);
-  const external=(url,label)=>typeof url==='string'&&url.startsWith('https://')?
+  const external=(url,label)=>typeof url==='string'&&/^https?:\/\//u.test(url)?
     '<a href="'+escape(url)+'">'+clean(label)+'</a>':clean(label);
   const paragraphs=values=>values.filter(Boolean).map(value=>'<p>'+clean(value)+'</p>').join('');
   const facts=pairs=>'<dl>'+pairs.filter(([,value])=>value!==null&&value!==undefined&&value!=='').map(([label,value])=>
@@ -111,10 +116,45 @@ export function editorialDetails(entry,escape,links) {
     return html;
   }
 
+  const tourism= tourismByHref.get(entry.href)??tourismByHref.get(tourismItemHref(new URLSearchParams(query).get('ort')));
+  if(tourism){
+    const primary=tourismPrimarySource(tourism);
+    const sources=[primary,...additionalTourismSources(tourism)];
+    const stations=tourism.routeStations??[];
+    const points=tourismRouteMapPoints.filter(point=>point.itemId===tourism.id||point.itemIds?.includes(tourism.id));
+    const categories=relatedTourismCategories(tourism);
+    return put('Angaben zum Angebot',paragraphs([tourism.supplementalDescription,tourism.routeGeometryStatus])+facts([
+      ['Ort',tourism.place],['Anschrift',tourism.address],['Barrierefreiheit',tourism.barrier],
+      ['Geografische Einordnung',tourism.outside],['Einordnung',tourism.free],['Aktualität',tourism.status],
+      ['Geprüft',tourism.checkedOn],['Fahrradangebot laut Betreiber',tourism.bikeFeatures?.join(', ')],
+      ['Kartenpunkt',Number.isFinite(tourism.lat)&&Number.isFinite(tourism.lon)&&tourism.coordinateSource?tourism.lat+', '+tourism.lon:undefined],
+    ])+(stations.length?'<h3>Stationen der Route</h3>'+list(stations.map(station=>{
+      const name=typeof station==='string'?station:station.name;
+      return (station.itemId?anchor(tourismItemHref(station.itemId),name):clean(name))+
+        (station.description?paragraphs([station.description]):'')+(station.alternative?' · Alternativstrecke':'');
+    }),'ol'):'')+
+    (points.length?'<h3>Kartenpunkte</h3>'+list(points.map(point=>clean(point.name)+' · '+clean(point.lat+', '+point.lon)+' · '+external(point.coordinateSource,'Kartenbeleg'))):'')+
+    (tourism.routePlaceIds?.length?'<h3>Orte entlang der Route</h3>'+list(tourism.routePlaceIds.flatMap(id=>{
+      const place=tourismByHref.get(tourismItemHref(id));
+      return place?[anchor(tourismItemHref(id),place.name)]:[];
+    })):'')+
+    (categories.length?'<h3>Weitere Themenbereiche</h3>'+list(categories.map(id=>anchor(tourismCategoryHref(id),id))):'')+
+    '<h3>Quellen und Downloads</h3>'+list(sources.map(source=>external(source.url,source.label)))+
+    (tourism.linkOnlyRouteUrl?'<p>'+external(tourism.linkOnlyRouteUrl,'Originalroute und GPX beim Herausgeber')+'</p>':''));
+  }
+
   const historic=historicByHref.get(entry.href)??historicByHref.get(route+'?ort='+encodeURIComponent(new URLSearchParams(query).get('ort')??''));
   if(historic){
     const detail=historicalArticlePresentation(historic);
     const points=historicalMapPointsFor(historic.id);
+    const gallery=(historic.images??[]).flatMap(id=>{
+      const image=mediaById.get(id);
+      if(!image)return [];
+      return publishableGalleryVariants(image).map(variant=>'<li><h4>'+clean(variant.number+' · '+image.title)+'</h4>'+facts([
+        ['Bildbeschreibung',variant.alt??image.alt],['Motiv',image.description],['Datierung',image.dating],
+        ['Aussagewert',image.evidence],['Quelle',image.source],['Bildnachweis',image.credit],
+      ])+'</li>');
+    }).join('');
     const sources=historic.sources.map(id=>historicalSources[id]).filter(source=>source?.url?.startsWith('https://'));
     return put('Historische Einordnung',facts([
       ['Bezeichnungen',historic.aliases.join(' · ')],['Bezirk oder Stadtteil',historic.district],['Art',historic.kind],
@@ -122,7 +162,8 @@ export function editorialDetails(entry,escape,links) {
     ])+paragraphs([detail.summary])+detail.phases.map(phase=>'<h3>'+clean(phase.name)+'</h3>'+paragraphs([phase.period,phase.statement])).join('')+
     (points.length?'<h3>Kartenbezug</h3>'+list(points.map(point=>clean(point.basis)+' · '+external(point.osm,'Kartenbeleg'))):'')+
     (detail.questions.length?'<h3>Offene Recherchefragen</h3>'+list(detail.questions.map(clean)):'')+
-    (sources.length?'<h3>Öffentliche Quellen</h3>'+list(sources.map(source=>external(source.url,source.title)+(source.locator?' · '+clean(source.locator):''))):''));
+    (sources.length?'<h3>Öffentliche Quellen</h3>'+list(sources.map(source=>external(source.url,source.title)+(source.locator?' · '+clean(source.locator):''))):'')+
+    (gallery?'<h3>Beschreibungen freigegebener Fotografien</h3><ul>'+gallery+'</ul>':''));
   }
 
   const event=events.get(entry.href);
@@ -142,6 +183,31 @@ export function editorialDetails(entry,escape,links) {
       ['Kategorie',organisation.category],['Ort',organisation.place],['Anschrift',organisation.address],...fields,
     ])+external(organisation.source,'Quelle der redaktionellen Angaben')+
       (organisation.offers.length?list(organisation.offers.map(item=>anchor(item.href,item.title))):''));
+  }
+
+  const article=lonelinessByRoute.get(entry.href);
+  if(article){
+    const refs=[...new Set(article.sections.flatMap(section=>section.paragraphs.flatMap(paragraph=>paragraph.refs)))];
+    const sources=refs.map(id=>lonelinessSources[id]);
+    const sections=article.sections.map(section=>put(section.title,section.paragraphs.map(paragraph=>
+      '<p>'+clean(paragraph.text)+paragraph.refs.map(id=>{
+        const source=lonelinessSources[id];
+        return ' '+external(source.url,'['+source.authors.split(',')[0]+', '+source.year+']');
+      }).join('')+'</p>').join(''))).join('');
+    const references=put('Quellen und Forschungsgrenzen',list(sources.map(source=>
+      external(source.url,source.title)+facts([
+        ['Verfasser und Jahr',source.authors+' ('+source.year+')'],['Publikation',source.publication],
+        ['Geprüfter Inhalt',source.method],['Grenzen des Nachweises',source.limitations],['Geprüft',source.checked],
+      ])),'ol'));
+    const additions=route==='#einsamkeit/hilfe'||entry.href.endsWith('/t7-5')?
+      put('Redaktionelles Verzeichnis der Beratungsangebote',lonelinessHelpOffers.map(offer=>
+        '<h3>'+clean(offer.name)+'</h3>'+facts([
+          ['Träger',offer.provider],['Angebot',offer.support],['Ort',offer.address],['Gebiet',offer.area],['Zeiten',offer.hours],
+          ['Kosten',offer.cost],['Zugang',offer.registration],['Barrierefreiheit',offer.accessibility],
+        ])+list(offer.sources.map(source=>external(source.url,source.label)))).join('')):'';
+    if(route!=='#einsamkeit/stadtteile/t10-6'){
+      return paragraphs(['Redaktioneller Stand: '+(article.date||'12. November 2026')])+sections+references+additions;
+    }
   }
 
   if(route==='#einsamkeit/hilfe'||route==='#einsamkeit/wegweiser/t7-5'||entry.href.endsWith('/t7-5')){
