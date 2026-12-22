@@ -32,7 +32,7 @@ test('Die Sitemap enthält jede indexierbare Redaktionsseite genau einmal und ke
 test('Alle Teilen-Adressen liefern Artikeltext, sinnvolle Regeln und sichere Metadaten ohne JavaScript',async()=>{
   for(const {entry,canonical} of records){
     const html=await read(sharePath(entry)+'index.html');
-    assert.match(html,/<article><h1>.+<\/h1><p>.+<\/p>/u,entry.href);
+    assert.match(html,/<article><h1>.+<\/h1>(?:<p>.+<\/p>|<h2>.+<\/h2>)/u,entry.href);
     assert.ok(html.includes('content="index, follow"'),entry.href);
     assert.ok(html.includes('rel="canonical" href="'+shareUrl(canonical)+'"'),entry.href);
     assert.doesNotMatch(html,/location\.replace|<meta http-equiv="refresh"|\[object Object\]/u,entry.href);

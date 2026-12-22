@@ -167,9 +167,14 @@ export async function writeEditorialIndex(dist,records) {
   });
   const geometry='<section><h2>Öffentliche Kartendaten und Routen</h2><p>Die GeoJSON-Dateien enthalten die Koordinaten und Eigenschaften der Kartenebenen.</p><ul>'+publicGeometry.map(([file,label])=>'<li><a href="'+base+'assets/'+escape(file)+'">'+escape(label)+' (GeoJSON)</a></li>').join('')+'</ul></section>';
   const jumps=tree.map(({route,label})=>'<li><a href="#bereich-'+escape(route.slice(1))+'">'+escape(label)+'</a></li>').join('');
-  const grouped=tree.map(({route,nodes,label})=>'<section id="bereich-'+escape(route.slice(1))+'">'+
-    (legacy.get(route)??[]).map(id=>'<span class="directory-legacy-anchor" id="'+id+'"></span>').join('')+
-    '<h2>'+escape(label)+'</h2>'+renderDirectoryBranch(nodes)+'</section>').join('\n');
+  const grouped=tree.map(({route,nodes,label})=>{
+    const overview=nodes.find(node=>node.entry.href===route);
+    const heading=overview?editorialLink(overview.entry):escape(label);
+    const rest=nodes.flatMap(node=>node===overview?node.children:[node]);
+    return '<section id="bereich-'+escape(route.slice(1))+'">'+
+      (legacy.get(route)??[]).map(id=>'<span class="directory-legacy-anchor" id="'+id+'"></span>').join('')+
+      '<h2 class="directory-entry">'+heading+'</h2>'+renderDirectoryBranch(rest)+'</section>';
+  }).join('\n');
   const index=`<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow"><title>${editorialIndexLabel} · Bergedorf gemeinsam</title>
