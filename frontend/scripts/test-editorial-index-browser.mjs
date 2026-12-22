@@ -75,6 +75,15 @@ try {
   await plainNav.getByRole('link',{name:'Zurück zum Inhaltsverzeichnis'}).click();
   await expect(plain).toHaveURL(base+'wissen/');
   console.log('Ohne JavaScript: Inhaltsverzeichnis, Artikel und Rückweg über den Kopfbereich geprüft.');
+  await plain.goto(base+'teilen/geschichte-view-map/');
+  const legend=plain.locator('details.history-map-legend');
+  await expect(legend).toHaveAttribute('open','');
+  await expect(legend.getByText('Weiße gestrichelte Wege',{exact:true})).toBeVisible();
+  await expect(legend.getByRole('link',{name:'Hamburger Digitaler Grünplan'})).toBeVisible();
+  await plain.goto(base+'teilen/einsamkeit-mitwirkung/');
+  await expect(plain.getByRole('heading',{name:'Förderwege und Beratung – Verfügbarkeit vor Antrag prüfen'})).toBeVisible();
+  await expect(plain.getByText('Bezirkliche Sondermittel Bergedorf',{exact:true}).first()).toBeVisible();
+  console.log('Ohne JavaScript: Kartenlegende und Förderhinweise unmittelbar lesbar.');
 } finally {
   await browser?.close();
   server.kill();
