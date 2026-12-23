@@ -1,3 +1,6 @@
+import { tourismMobilityEntries } from '../lib/tourism-mobility.mjs';
+const mobilityIds = new Set(tourismMobilityEntries.map(item => item.id));
+const newBikeMarkers = new Set(['stadtrad']);
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -25,7 +28,7 @@ test('tourism entries cover all 14 borough districts without fabricated map coor
   assert.ok(tourismMarkers.length>0);
   for(const item of tourismMarkers){
     assert.ok(Number.isFinite(item.lat)&&Number.isFinite(item.lon),item.id);
-    assert.match(item.coordinateSource,/openstreetmap\.org\/(?:node|way|relation)\//,item.id);
+    assert.match(item.coordinateSource,mobilityIds.has(item.id)?/^https:\/\/(?:www\.)?(?:openstreetmap\.org|bahnhof\.de|pr\.hamburg|buspoint-hamburg\.de)\//:/openstreetmap\.org\/(?:node|way|relation)\//,item.id);
   }
 });
 
@@ -73,7 +76,7 @@ test('all 93 original tourism records remain; Auftrag 28 revisions are limited t
   assert.deepEqual([...revised].filter(id=>!current.has(id)),[]);
   assert.ok(tourismItems.length>baseline.length,'new records must extend the directory');
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!x.marketInfo&&!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,item.id==='faehrhaus-tatenberg'?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('the ten source-selected highlights are traceable and linked to existing records',()=>{
@@ -195,7 +198,7 @@ test('Marschbahndamm and Vierländer Eisenbahndamm are separate, sourced map lin
   assert.doesNotMatch(page,/Die Linien zeigen zwei getrennte/);
   const original=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   for(const item of original)assert.ok(tourismItems.some(current=>current.id===item.id),`missing pre-existing tourism item ${item.id}`);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg').length,151,'The route overlays do not add or replace tourism directory entries');
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151,'The route overlays do not add or replace tourism directory entries');
 });
 
 test('Auftrag 27 removes the five internal tourism map explanations from the public page while preserving visitor functions and source notices',async()=>{
@@ -209,7 +212,7 @@ test('Auftrag 27 removes the five internal tourism map explanations from the pub
     'Für die Große Bergedorfer Runde liegt weiterhin keine geprüfte Liniengeometrie vor',
     'GÖP-Originalkarte visuell abgeglichen; OSM-Wanderwegrelation, keine amtliche Vermessung',
   ])assert.ok(!page.includes(internalText),`public page still contains internal explanation: ${internalText}`);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg').length,151);
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151);
   assert.equal(tourismCategories.length,13);
   assert.equal(tourismItems.filter(item=>item.natureTrail).length,4);
   assert.deepEqual(tourismRailRoutes.map(route=>route.id),['marschbahndamm','vierlaender-bahndamm']);
@@ -235,7 +238,7 @@ test('tourism map categories filter marked locations and keep coordinate evidenc
   assert.ok(tourismMapKinds(tourismItems.find(x=>x.id==='weinfass')).includes('special-stays'));
   assert.ok(tourismMapKinds(tourismItems.find(x=>x.id==='gedenkstaette')).includes('highlights'));
   assert.ok(tourismItems.filter(x=>x.geometryType==='area').every(x=>!Number.isFinite(x.lat)&&!Number.isFinite(x.lon)));
-  assert.equal(tourismMarkers.length,76);
+  assert.equal(tourismMarkers.filter(item=>!mobilityIds.has(item.id)&&!newBikeMarkers.has(item.id)).length,76);
   for(const id of ['hiamo','haus-anna-elbe','hof-eggers'])assert.ok(tourismMarkers.some(x=>x.id===id&&x.coordinateSource.startsWith('https://www.openstreetmap.org/')),id);
 });
 
@@ -294,7 +297,7 @@ test('new tourism additions preserve the 112-entry base, separate verified offer
   assert.deepEqual(tourismItems.find(x=>x.id==='hiamo').bikeFeatures,['Listung auf der Bett+Bike-Unterkunftsplattform','Fahrradverleih und E-Bike-Verleih','Kooperation mit einer Fahrradwerkstatt','Lunchpakete','kostenfreies WLAN']);
   const originals=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!x.marketInfo&&!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,item.id==='faehrhaus-tatenberg'?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('all 112 tourism entries published at the start of Ergänzungsauftrag 21.2 keep their full baseline fields',async()=>{
@@ -315,8 +318,8 @@ test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and 
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
   const byId=new Map(tourismItems.map(item=>[item.id,item]));
   assert.equal(tourismCategories.length,13);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg').length,151);
-  assert.equal(tourismMarkers.length,76);
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151);
+  assert.equal(tourismMarkers.filter(item=>!mobilityIds.has(item.id)&&!newBikeMarkers.has(item.id)).length,76);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','villenviertel','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt'])assert.ok(byId.has(id),`missing independent directory item ${id}`);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt']){
     const item=byId.get(id);

@@ -1,5 +1,6 @@
 'use client';
 import './tourism-map-guide.css';
+import {listedMobilityItems,mobilityKindFor,tourismMobilityKinds} from '../lib/tourism-mobility.mjs';
 import {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaSource,tourismProtectedAreaAttribution,tourismProtectedAreaLicense} from '../lib/tourism-protected-areas.mjs';
 import {marshlandDistricts,tourismCategorySymbols,tourismMapLegend} from '../lib/tourism-map-legend.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
@@ -34,8 +35,14 @@ function saveTourismMapConsent(accepted:boolean){
 
 function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
  const [highlightsOnly,setHighlightsOnly]=useState(false);
+ const [mobilityKinds,setMobilityKinds]=useState<Set<string>>(()=>new Set(tourismMobilityKinds.map(kind=>kind.id)));
  const highlightKinds=useMemo(()=>new Set(tourismMapCategories.map(category=>category.id)),[]);
- const items=useMemo(()=>highlightsOnly?tourismItems.filter(item=>item.highlight&&!item.hidden):scopedItems,[highlightsOnly,scopedItems]);
+ useEffect(()=>{
+  const target=scopedItems.find(item=>item.id===focusId);
+  const kind=target&&mobilityKindFor(target);
+  if(kind)setMobilityKinds(current=>current.has(kind)?current:new Set([...current,kind]));
+ },[focusId,focusSequence,scopedItems]);
+ const items=useMemo(()=>highlightsOnly?tourismItems.filter(item=>item.highlight&&!item.hidden):listedMobilityItems(scopedItems,mobilityKinds),[highlightsOnly,scopedItems,mobilityKinds]);
  useEffect(()=>{setHighlightsOnly(false)},[categoryId,focusId]);
  const root=useRef<HTMLDivElement>(null),map=useRef<any>(null),layer=useRef<any>(null),draw=useRef<()=>void>(()=>{}),itemsRef=useRef<any[]>(items),fitCategory=useRef<()=>void>(()=>{}),categoryRef=useRef(categoryId),completedFocus=useRef(0),mapKindsRef=useRef<Set<string>>(new Set()),gopRouteLayers=useRef<Map<string,any>>(new Map()),railRouteLayers=useRef<Map<string,any>>(new Map()),mapRouteLayers=useRef<Map<string,any>>(new Map()),stationLayers=useRef<Map<string,any>>(new Map()),visibleGopRoutesRef=useRef<Set<string>>(new Set()),visibleRailRoutesRef=useRef<Set<string>>(new Set()),visibleMapRoutesRef=useRef<Set<string>>(new Set());
  const protectedAreaLayers=useRef<Map<string,any>>(new Map());
@@ -148,8 +155,9 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
      const symbol=market?.marketInfo.type==='organic'?'Bio':'M';
      const isHighlight=group.some(item=>item.highlight);
      const category=primaryTourismCategory(first);
+     const mobilitySymbol=tourismMobilityKinds.find(kind=>kind.id===mobilityKindFor(first))?.symbol;
      const icon=market?L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]}):
-      L.divIcon({className:'tourism-place-marker'+(isHighlight?' tourism-place-marker--highlight':''),html:`<span style="background:${markerColor(category)}">${isHighlight?'★':(tourismCategorySymbols[category]||'•')}</span>`,iconSize:[32,32],iconAnchor:[16,16]});
+      L.divIcon({className:'tourism-place-marker'+(isHighlight?' tourism-place-marker--highlight':''),html:`<span style="background:${markerColor(category)}">${isHighlight?'★':(mobilitySymbol||tourismCategorySymbols[category]||'•')}</span>`,iconSize:[32,32],iconAnchor:[16,16]});
      const marker=L.marker([first.lat,first.lon],{alt:group.map(item=>item.name).join(' · '),icon}).addTo(markers);
      marker.bindTooltip(group.length>1?`${group.length} Orte`:(first.shortName||first.name),{direction:'top'}).bindPopup(node,{maxWidth:330});
      marker.getElement()?.setAttribute('aria-label',group.map(item=>item.name).join(' · '));
@@ -350,6 +358,14 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    <h3>Themenkürzel der Ortsmarker</h3>
    <ul>{tourismCategories.map(category=><li key={category.id}><span className="tourism-guide-symbol" style={{background:markerColor(category.id)}} aria-hidden="true">{tourismCategorySymbols[category.id]}</span><span>{tourismCategorySymbols[category.id]} · {category.label}</span></li>)}</ul>
   </details>
+  {!highlightsOnly&&scopedItems.some(item=>mobilityKindFor(item))&&
+   <details className="tourism-map-category-filter" open={categoryId==='mobilitaet'}><summary>Anreise und Parken filtern</summary>
+    <fieldset className="tourism-map-filters"><legend>Anreise und Parken auf der Karte</legend><div className="tourism-filter-chips">
+     {tourismMobilityKinds.map(kind=><label key={kind.id} className="tourism-chip"><input type="checkbox" checked={mobilityKinds.has(kind.id)} onChange={()=>{
+      setMobilityKinds(current=>{const next=new Set(current);next.has(kind.id)?next.delete(kind.id):next.add(kind.id);return next;});
+     }}/><strong aria-hidden="true">{kind.symbol}</strong> {kind.label}</label>)}
+    </div></fieldset>
+   </details>}
   {!consent?<div id="tourism-map-access" className="tourism-map-access tourism-map-placeholder"><p>Sehenswürdigkeiten, Rundgänge und Routenstationen auf der Karte entdecken. Der Kartendienst wird nach Ihrer Zustimmung geladen.</p><button className="outline small" type="button" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button></div>:<div id="tourism-map-access" className="tourism-map-access"><div className="map-toolbar"><button className="outline small" type="button" onClick={()=>{fitCategory.current()}}>Kartenausschnitt zurücksetzen</button><button className="text-button" type="button" onClick={()=>{onClearFocus();saveTourismMapConsent(false);setConsent(false);setError('')}}>Karte entladen</button></div><div ref={root} className="private-map tourism-map-canvas" role="application" tabIndex={0} aria-label="Touristische Karte für Bergedorf mit ausgewählten Orten, Routen, Stadtteilgrenzen, Bodenlehrpfad und Natur-Infowegen"/>{mapReady&&!hasMappedContent&&<p role="status">Für diese Auswahl sind keine belegten Karteninhalte eingeblendet.</p>}{error&&<p role="status">{error}</p>}</div>}
   {(mapRoutes.length>0||railRoutes.length>0||natureRoutes.length>0)&&<div className="tourism-route-selection" aria-label="Touren auf der Karte ein- oder ausblenden">
    <fieldset className="tourism-route-controls tourism-rail-route-controls"><legend>Touren einblenden</legend>

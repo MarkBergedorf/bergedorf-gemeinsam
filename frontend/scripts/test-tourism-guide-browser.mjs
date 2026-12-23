@@ -33,7 +33,25 @@ try{
  await expect(page.locator('[data-tourism-protected-area="kirchwerder-wiesen"]')).toHaveCount(0);
  await page.getByRole('button',{name:'Zurück zur Kartenauswahl'}).click();
  await expect(page.locator('[data-tourism-protected-area]')).toHaveCount(18);
+
+ for(const width of [390,768,1440]){
+  await page.setViewportSize({width,height:900});
+  await page.goto(base+'#tourismus/mobilitaet');
+  const filter=page.getByRole('checkbox',{name:/Bahnhöfe und S-Bahn/});
+  const station=page.locator('[data-tourism-map-items~="bahnhof-bergedorf"]');
+  const coach=page.locator('[data-tourism-map-items~="reisebus-frascatiplatz"]');
+  await expect(station).toHaveCount(1);
+  await expect(coach).toHaveCount(1);
+  await filter.uncheck();
+  await expect(station).toHaveCount(0);
+  await expect(coach).toHaveCount(1);
+  await filter.check();
+  await expect(station).toHaveCount(1);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
+ }
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
+ await plain.goto(base+'teilen/tourismus-mobilitaet/');
+ await expect(plain.getByRole('link',{name:'Frascatiplatz – Reisebusse mit Ausnahmegenehmigung'}).first()).toBeVisible();
  await plain.goto(base+'teilen/tourismus/');
  await expect(plain.getByRole('heading',{name:'10 Highlights in Bergedorf'})).toBeVisible();
  await expect(plain.getByRole('heading',{name:'Kartenzeichen und Kategorien'})).toBeVisible();

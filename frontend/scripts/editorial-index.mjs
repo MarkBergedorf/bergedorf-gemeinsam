@@ -1,3 +1,4 @@
+import {tourismMobilityKinds,mobilityKindFor} from '../lib/tourism-mobility.mjs';
 import {tourismMapLegend,tourismCategorySymbols} from '../lib/tourism-map-legend.mjs';
 import {tourismCategories,tourismHighlights,tourismById} from '../lib/tourism-data.mjs';
 import {lonelinessFundingSources,projectStatus} from '../lib/loneliness-projects.mjs';
@@ -160,13 +161,20 @@ export function editorialPage(record,links) {
       const href=tourismItemHref(item.id);
       return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(highlight.title)+'</a><p>'+escape(item.description)+'</p></li>';
     }).join('')+'</ul></section>':'';
+  const mobilityGuide=entry.href==='#tourismus/mobilitaet'?
+    '<section><h2>Anreise und Parken</h2>'+tourismMobilityKinds.map(kind=>
+      '<section><h3>'+escape(kind.symbol+' · '+kind.label)+'</h3><ul>'+
+      tourismItems.filter(item=>!item.hidden&&mobilityKindFor(item)===kind.id).map(item=>{
+        const href=tourismItemHref(item.id);
+        return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(item.name)+'</a></li>';
+      }).join('')+'</ul></section>').join('')+'</section>':'';
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
   const sourceHtml=sources.length&&!tourism.has(canonical.href) ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),
     html:'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+
-      (entry.href===historyMapEditorialHref?historyMapLegendHtml:'')+projectReference+tourismGuide+'</article>',
+      (entry.href===historyMapEditorialHref?historyMapLegendHtml:'')+projectReference+tourismGuide+mobilityGuide+'</article>',
     schema:JSON.stringify(schema).replace(/</gu,'\\u003c'),
   };
 }

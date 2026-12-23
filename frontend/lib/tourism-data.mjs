@@ -1,3 +1,4 @@
+import {tourismMobilityEntries,mobilityKindFor} from './tourism-mobility.mjs';
 import {marketCategory,weeklyMarkets} from './week-markets.mjs';
 
 export const tourismCheckedOn='2026-11-21';
@@ -356,6 +357,10 @@ tourismItems.push(verified('faehrhaus-tatenberg','Fährhaus Tatenberg – Gäste
  'Tatenberg','Tatenberger Deich 162, 21037 Hamburg','https://faehrhaus-tatenberg.de/','Fährhaus Tatenberg – Betreiber',
  {commercial:true,categoryLinks:['camping','gastronomie'],checkedOn:'2026-12-23',status:'Betreiberangaben am 23.12.2026 geprüft. Für Übernachtung und Frühstück vorher nachfragen.'}));
 
+tourismItems.push(...tourismMobilityEntries);
+tourismRevision('radstation',{lat:53.489905,lon:10.2073509,coordinateSource:'https://www.openstreetmap.org/way/311067522'});
+tourismRevision('stadtrad',{lat:53.4885336,lon:10.205438,coordinateSource:'https://www.openstreetmap.org/node/14320522416',supplementalDescription:'Der Kartenpunkt bezeichnet die StadtRAD-Station am Weidenbaumsweg am Bahnhof Bergedorf.'});
+
 for(const highlight of tourismHighlights){
  for(const id of highlight.itemIds){const item=tourismItems.find(entry=>entry.id===id);if(item){item.highlightIds=[...(item.highlightIds||[]),highlight.id];item.highlight=true}}
 }
@@ -382,7 +387,7 @@ export function tourismMapKinds(item){
  if(ids.includes('natur'))kinds.push('nature');
  if(item.geometryType==='area'||item.greenSpace)kinds.push('green');
  if(ids.includes('gastronomie'))kinds.push('dining');
- if(ids.includes('mobilitaet'))kinds.push('mobility');
+ if(ids.includes('mobilitaet')||mobilityKindFor(item))kinds.push('mobility');
  if(ids.includes('praktisch'))kinds.push('visitor-services');
  if(item.market)kinds.push('markets');
  if(item.mapKinds?.length)kinds.push(...item.mapKinds);
