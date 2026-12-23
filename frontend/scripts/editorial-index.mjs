@@ -1,3 +1,5 @@
+import {tourismMapLegend,tourismCategorySymbols} from '../lib/tourism-map-legend.mjs';
+import {tourismCategories,tourismHighlights,tourismById} from '../lib/tourism-data.mjs';
 import {lonelinessFundingSources,projectStatus} from '../lib/loneliness-projects.mjs';
 import {historyMapEditorialHref,historyMapLegendHtml} from './editorial-history-map.mjs';
 import {historyTopics} from '../lib/history-overview.mjs';
@@ -146,13 +148,22 @@ export function editorialPage(record,links) {
         escape(detail)+'</p><p>'+escape(status)+' <a href="'+escape(url)+'">Originalquelle</a></p></li>').join('')+
     '</ul><h2>Statussystem und Bedeutung</h2><ol>'+
       projectStatus.map(([name,description])=>'<li><strong>'+escape(name)+'</strong> '+escape(description)+'</li>').join('')+'</ol></section>':'';
+  const tourismGuide=['#tourismus','#tourismus/karte'].includes(entry.href)?
+    '<section><h2>Kartenzeichen und Kategorien</h2><dl>'+
+    tourismMapLegend.map(([symbol,label,description])=>'<dt>'+escape(symbol+' · '+label)+'</dt><dd>'+escape(description)+'</dd>').join('')+
+    tourismCategories.map(category=>'<dt>'+escape(tourismCategorySymbols[category.id])+'</dt><dd>'+escape(category.label)+'</dd>').join('')+
+    '</dl><h2>10 Highlights in Bergedorf</h2><ul>'+tourismHighlights.map(highlight=>{
+      const item=tourismById(highlight.itemIds[0]);
+      const href=tourismItemHref(item.id);
+      return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(highlight.title)+'</a><p>'+escape(item.description)+'</p></li>';
+    }).join('')+'</ul></section>':'';
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
   const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),
     html:'<article><h1>'+escape(entry.title)+'</h1>'+content+notesHtml+sourceHtml+editorialDetails(entry,escape,links)+
-      (entry.href===historyMapEditorialHref?historyMapLegendHtml:'')+projectReference+'</article>',
+      (entry.href===historyMapEditorialHref?historyMapLegendHtml:'')+projectReference+tourismGuide+'</article>',
     schema:JSON.stringify(schema).replace(/</gu,'\\u003c'),
   };
 }

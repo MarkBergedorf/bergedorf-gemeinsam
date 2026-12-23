@@ -1,4 +1,6 @@
 'use client';
+import './tourism-map-guide.css';
+import {marshlandDistricts,tourismCategorySymbols,tourismMapLegend} from '../lib/tourism-map-legend.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {berlinMarketDate,filterWeeklyMarkets,marketHolidaySource,marketHoursLabel,marketRegularLabel,marketWeekdays,upcomingMarketExceptions,weeklyMarkets} from '../lib/week-markets.mjs';
 import {MapPin,Search,ArrowUpRight} from 'lucide-react';
@@ -29,9 +31,14 @@ function saveTourismMapConsent(accepted:boolean){
  }catch{/* The mounted map still retains the user's choice. */}
 }
 
-function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
+function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
+ const [highlightsOnly,setHighlightsOnly]=useState(false);
+ const highlightKinds=useMemo(()=>new Set(tourismMapCategories.map(category=>category.id)),[]);
+ const items=useMemo(()=>highlightsOnly?tourismItems.filter(item=>item.highlight&&!item.hidden):scopedItems,[highlightsOnly,scopedItems]);
+ useEffect(()=>{setHighlightsOnly(false)},[categoryId,focusId]);
  const root=useRef<HTMLDivElement>(null),map=useRef<any>(null),layer=useRef<any>(null),draw=useRef<()=>void>(()=>{}),itemsRef=useRef<any[]>(items),fitCategory=useRef<()=>void>(()=>{}),categoryRef=useRef(categoryId),completedFocus=useRef(0),mapKindsRef=useRef<Set<string>>(new Set()),gopRouteLayers=useRef<Map<string,any>>(new Map()),railRouteLayers=useRef<Map<string,any>>(new Map()),mapRouteLayers=useRef<Map<string,any>>(new Map()),stationLayers=useRef<Map<string,any>>(new Map()),visibleGopRoutesRef=useRef<Set<string>>(new Set()),visibleRailRoutesRef=useRef<Set<string>>(new Set()),visibleMapRoutesRef=useRef<Set<string>>(new Set());
  const marketDateRef=useRef(marketDate);
+ const highlightsRef=useRef(highlightsOnly);highlightsRef.current=highlightsOnly;
  itemsRef.current=items;categoryRef.current=categoryId;marketDateRef.current=marketDate;
  const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.map(x=>x.id)));
  visibleGopRoutesRef.current=visibleGopRoutes;
@@ -61,9 +68,15 @@ function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSeque
    if([boundaries,trailGeoJSON,gopGeoJSON,...railFiles,additionalRoutesGeoJSON].some(data=>!data)){
     setError('Ein Teil der lokalen Kartendaten konnte nicht geladen werden. Die Ortsliste und die übrigen Kartenebenen bleiben nutzbar.');
    }
+   const highlightAreas=L.featureGroup().addTo(instance);
    const markers=L.featureGroup().addTo(instance),routeLabels=L.layerGroup().addTo(instance),railLines=L.featureGroup().addTo(instance),additionalRouteLines=L.featureGroup().addTo(instance);layer.current=markers;
    const repaint=()=>{
     if(!live)return;
+    highlightAreas.clearLayers();
+    if(boundaries&&highlightsRef.current)L.geoJSON(boundaries,{
+     filter:(feature:any)=>marshlandDistricts.includes(feature.properties?.stadtteil_name),
+     style:{color:'#886000',weight:2,fillColor:'#f5c84b',fillOpacity:.18,dashArray:'6 5'},
+    }).bindTooltip('Vier- und Marschlande · Stadtteile zur Orientierung').addTo(highlightAreas);
     markers.clearLayers();routeLabels.clearLayers();railLines.clearLayers();additionalRouteLines.clearLayers();railRouteLayers.current=new Map();mapRouteLayers.current=new Map();stationLayers.current=new Map();
     const mappedItems=new Map(itemsRef.current.map(item=>[item.id,item]));
     const stationGroups=new Map<string,{points:any[],items:any[]}>();
@@ -99,15 +112,20 @@ function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSeque
      appendPlaces(node,group);
      const market=group.find(item=>item.marketInfo);
      const symbol=market?.marketInfo.type==='organic'?'Bio':market?.marketInfo.type==='uncertain'?'?':'M';
-     const isHighlight=group.some(item=>item.highlight),marker=market?L.marker([first.lat,first.lon],{alt:market.name,icon:L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]})}).addTo(markers):L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(primaryTourismCategory(first)),fillOpacity:1}).addTo(markers);
+     const isHighlight=group.some(item=>item.highlight);
+     const category=primaryTourismCategory(first);
+     const icon=market?L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]}):
+      L.divIcon({className:'tourism-place-marker'+(isHighlight?' tourism-place-marker--highlight':''),html:`<span style="background:${markerColor(category)}">${isHighlight?'★':(tourismCategorySymbols[category]||'•')}</span>`,iconSize:[32,32],iconAnchor:[16,16]});
+     const marker=L.marker([first.lat,first.lon],{alt:group.map(item=>item.name).join(' · '),icon}).addTo(markers);
      marker.bindTooltip(group.length>1?`${group.length} Orte`:(first.shortName||first.name),{direction:'top'}).bindPopup(node,{maxWidth:330});
+     marker.getElement()?.setAttribute('aria-label',group.map(item=>item.name).join(' · '));
      marker.getElement()?.setAttribute('data-tourism-map-items',group.map(item=>item.id).join(' '));
     }
     for(const group of stationGroups.values()){
      const first=group.points[0].point;
      const numbers=[...new Set(group.points.map(({point})=>point.number).filter(Boolean))];
      const icon=L.divIcon({className:'tourism-station-marker'+(group.items.some(item=>item.highlight)?' tourism-station-marker--highlight':''),html:`<span>${numbers.join('/')||'•'}</span>`,iconSize:[30,30],iconAnchor:[15,15]});
-     const marker=L.marker([first.lat,first.lon],{icon,zIndexOffset:1000,riseOnHover:true}).addTo(markers);
+     const marker=L.marker([first.lat,first.lon],{icon,alt:group.points.map(({point})=>point.name).join(' · '),zIndexOffset:1000,riseOnHover:true}).addTo(markers);
      const container=document.createElement('div');
      const stationIds=group.points.map(({point})=>point.id);
      const itemIds=new Set(group.items.map(item=>item.id));
@@ -192,7 +210,7 @@ function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSeque
    draw.current=repaint;repaint();
    fitCategory.current=()=>{
     const bounds=L.latLngBounds([]);
-    for(const group of [markers,railLines,additionalRouteLines]){
+    for(const group of [markers,railLines,additionalRouteLines,highlightAreas]){
      const groupBounds=group.getBounds();
      if(groupBounds.isValid())bounds.extend(groupBounds);
     }
@@ -265,14 +283,32 @@ function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSeque
   }
   completedFocus.current=focusSequence;
  },[focusId,focusSequence,items,visibleGopRoutes,visibleRailRoutes,visibleMapRoutes,mapKinds,consent,mapReady]);
- mapKindsRef.current=mapKinds;
+ mapKindsRef.current=highlightsOnly?highlightKinds:mapKinds;
  const itemIds=new Set(items.map(item=>item.id));
  const mapRoutes=tourismMapRoutes.filter(route=>itemIds.has(route.itemId));
  const railRoutes=tourismRailRoutesForItems(items,categoryId);
  const natureRoutes=items.filter(item=>item.natureTrail);
  return <section className="tourism-map panel" aria-labelledby="tourism-map-title">
   <div className="map-heading"><div><div className="eyebrow">GEOGRAFISCHE ORIENTIERUNG</div><h2 id="tourism-map-title">Touristenkarte</h2>{categoryName&&<p>{categoryName}</p>}</div></div>
-  <p className="tourism-map-legend"><span><i className="tourism-map-swatch" aria-hidden="true"/> Farbiger Punkt: primäre Themenkategorie</span><span><i className="tourism-map-swatch highlight" aria-hidden="true"/> Goldener Ring: eines der 10 Highlights</span></p>
+  <div className="tourism-highlight-actions">
+   <button className="outline small" type="button" aria-pressed={highlightsOnly} onClick={()=>{
+    const next=!highlightsOnly;
+    setHighlightsOnly(next);
+    if(next){
+     if(!consent)privacy.ask();
+    }
+   }}>{highlightsOnly?'Zurück zur Kartenauswahl':'Alle 10 Highlights anzeigen'}</button>
+   <a href="#tourismus?highlights=1" onClick={event=>{
+    if(categoryId||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+    const target=document.getElementById('tourism-highlights-title');if(target){event.preventDefault();target.focus();}
+   }}>Liste der zehn Highlights</a>
+  </div>
+  {highlightsOnly&&<p role="status">Die Karte zeigt belegte Kartenorte und die Stadtteile der Vier- und Marschlande. Alle zehn Ziele stehen in der Liste, auch Landschafts- und Wasserziele ohne einzelne Kartenposition.</p>}
+  <details className="tourism-map-guide"><summary>Kartenzeichen und Kategorien</summary>
+   <ul>{tourismMapLegend.map(([symbol,label,description])=><li key={label}><span className="tourism-guide-symbol" aria-hidden="true">{symbol}</span><span><strong>{label}</strong> · {description}</span></li>)}</ul>
+   <h3>Themenkürzel der Ortsmarker</h3>
+   <ul>{tourismCategories.map(category=><li key={category.id}><span className="tourism-guide-symbol" style={{background:markerColor(category.id)}} aria-hidden="true">{tourismCategorySymbols[category.id]}</span><span>{tourismCategorySymbols[category.id]} · {category.label}</span></li>)}</ul>
+  </details>
   {!consent?<div id="tourism-map-access" className="tourism-map-access tourism-map-placeholder"><p>Sehenswürdigkeiten, Rundgänge und Routenstationen auf der Karte entdecken. Der Kartendienst wird nach Ihrer Zustimmung geladen.</p><button className="outline small" type="button" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button></div>:<div id="tourism-map-access" className="tourism-map-access"><div className="map-toolbar"><button className="outline small" type="button" onClick={()=>{fitCategory.current()}}>Kartenausschnitt zurücksetzen</button><button className="text-button" type="button" onClick={()=>{onClearFocus();saveTourismMapConsent(false);setConsent(false);setError('')}}>Karte entladen</button></div><div ref={root} className="private-map tourism-map-canvas" role="application" tabIndex={0} aria-label="Touristische Karte für Bergedorf mit ausgewählten Orten, Routen, Stadtteilgrenzen, Bodenlehrpfad und Natur-Infowegen"/>{mapReady&&!hasMappedContent&&<p role="status">Für diese Auswahl sind keine belegten Karteninhalte eingeblendet.</p>}{error&&<p role="status">{error}</p>}</div>}
   {(mapRoutes.length>0||railRoutes.length>0||natureRoutes.length>0)&&<div className="tourism-route-selection" aria-label="Touren auf der Karte ein- oder ausblenden">
    <fieldset className="tourism-route-controls tourism-rail-route-controls"><legend>Touren einblenden</legend>
@@ -281,7 +317,7 @@ function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSeque
     {natureRoutes.map((item:any)=><label className="tourism-route-option" key={item.id}><input type="checkbox" checked={visibleGopRoutes.has(item.id)} onChange={()=>setVisibleGopRoutes(current=>{const next=new Set(current);next.has(item.id)?next.delete(item.id):next.add(item.id);return next})}/><span>{item.name.replace(' – Natur-Infoweg Boberger Niederung','')}</span></label>)}
    </fieldset>
   </div>}
-  <details className="tourism-map-category-filter"><summary>Kartenkategorien ({mapKinds.size} von {tourismMapCategories.length})</summary><fieldset className="tourism-map-filters"><legend>Kartenkategorien</legend><div className="tourism-filter-chips">{tourismMapCategories.map(category=><label className="tourism-chip" key={category.id}><input type="checkbox" checked={mapKinds.has(category.id)} onChange={()=>setMapKinds(current=>{const next=new Set(current);next.has(category.id)?next.delete(category.id):next.add(category.id);mapKindsRef.current=next;return next})}/>{category.label}</label>)}</div></fieldset></details>
+  {!highlightsOnly&&<details className="tourism-map-category-filter"><summary>Kartenkategorien ({mapKinds.size} von {tourismMapCategories.length})</summary><fieldset className="tourism-map-filters"><legend>Kartenkategorien</legend><div className="tourism-filter-chips">{tourismMapCategories.map(category=><label className="tourism-chip" key={category.id}><input type="checkbox" checked={mapKinds.has(category.id)} onChange={()=>setMapKinds(current=>{const next=new Set(current);next.has(category.id)?next.delete(category.id):next.add(category.id);mapKindsRef.current=next;return next})}/>{category.label}</label>)}</div></fieldset></details>}
   {privacy.dialog}<p className="muted">Kartengrundlage und Datenschutz: OpenFreeMap / OpenMapTiles / OpenStreetMap. Externe Geodaten werden erst nach Zustimmung geladen; Details stehen im Zustimmungsdialog und in der Datenschutzerklärung. Koordinatenherkunft steht am jeweiligen Kartenpunkt.</p>
  </section>;
 }
@@ -326,6 +362,9 @@ export function TourismPage(){
   document.getElementById('tourism-map-title')?.scrollIntoView({behavior:'smooth',block:'start'});
  }
  useEffect(()=>{
+  if(route.params.highlights==='1')document.getElementById('tourism-highlights-title')?.focus();
+ },[route.params.highlights]);
+ useEffect(()=>{
   if(route.tab==='karte')document.getElementById('tourism-map-access')?.scrollIntoView({block:'start'});
   else if(item)document.querySelector(`[data-tourism-id="${item.id}"]`)?.scrollIntoView({block:'start'});
  },[route.tab,route.id,item]);
@@ -359,7 +398,7 @@ export function TourismPage(){
     <article className="panel"><h2>Gedenk- und Bildungsort</h2><p>Die KZ-Gedenkstätte Neuengamme ist ein eigenständiger historischer Gedenk- und Bildungsort. Sie wird hier ausdrücklich nicht als Freizeitattraktion eingeordnet.</p><a href={tourismItemHref('gedenkstaette')}>Informationen und offizielle Besuchsseite →</a></article>
     <article className="panel"><h2>Veranstaltungen</h2><p>Es gibt keinen zweiten Kalender: Für aktuelle Termine führt dieser Bereich zum bestehenden Veranstaltungskalender von Bergedorf gemeinsam.</p><a href="#veranstaltungen">Zum Veranstaltungskalender →</a></article>
    </div>
-   <section className="tourism-highlights panel" aria-labelledby="tourism-highlights-title"><div className="eyebrow">AUSWAHL VON BERGEDORF.DE</div><h2 id="tourism-highlights-title">10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href={tourismItemHref(highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}</li>)}</ul><a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Auswahl auf Bergedorf.de öffnen →</a></section>
+   <section className="tourism-highlights panel" aria-labelledby="tourism-highlights-title"><div className="eyebrow">AUSWAHL VON BERGEDORF.DE</div><h2 id="tourism-highlights-title" tabIndex={-1}>10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href={tourismItemHref(highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}<p>{tourismItems.find(item=>item.id===highlight.itemIds[0])?.description}</p></li>)}</ul><a href="https://www.bergedorf.de/10-highlights" target="_blank" rel="noopener noreferrer">Auswahl auf Bergedorf.de öffnen →</a></section>
    </>}
    {(category||filtering)&&<section id="tourismus-results" className="tourism-results" tabIndex={-1}>
     <div className="tourism-results-heading"><h2>Orte und Angebote</h2><p aria-live="polite">{sections.entries.length+sections.related.length} passende Einträge</p></div>

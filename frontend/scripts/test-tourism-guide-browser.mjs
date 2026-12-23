@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import {spawn} from 'node:child_process';
+import {setTimeout as delay} from 'node:timers/promises';
+import {chromium,expect} from '@playwright/test';
+import chromiumBinary from '@sparticuz/chromium';
+
+const base='http://127.0.0.1:5185/bergedorf-gemeinsam/';
+const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','5185','--strictPort'],{stdio:'ignore'});
+let browser;
+try{
+ for(let attempt=0;!(await fetch(base).catch(()=>null))?.ok;attempt++){
+  if(attempt===40||server.exitCode!==null)throw Error('Tourismus-Vorschau nicht erreichbar');
+  await delay(250);
+ }
+ browser=await chromium.launch({executablePath:await chromiumBinary.executablePath(),args:chromiumBinary.args});
+ const page=await browser.newPage({serviceWorkers:'block'});
+ for(const width of [390,768,1440]){
+  await page.setViewportSize({width,height:900});
+  await page.goto(base+'#tourismus');
+  const legend=page.locator('.tourism-map-guide');
+  await legend.locator('summary').click();
+  await expect(legend.getByText('G · Gastronomie, Cafés & Einkehr',{exact:true})).toBeVisible();
+  await expect(page.locator('.tourism-highlights li')).toHaveCount(10);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
+ }
+ await page.getByRole('button',{name:'Alle 10 Highlights anzeigen'}).click();
+ await expect(page.getByRole('button',{name:'Zurück zur Kartenauswahl'})).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('.tourism-map-canvas')).toHaveCount(0);
+ const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
+ await plain.goto(base+'teilen/tourismus/');
+ await expect(plain.getByRole('heading',{name:'10 Highlights in Bergedorf'})).toBeVisible();
+ await expect(plain.getByRole('heading',{name:'Kartenzeichen und Kategorien'})).toBeVisible();
+ console.log('Tourismus-Legende, Einwilligungsgrenze und zehn Highlights bei 390, 768 und 1440 Pixel sowie statische Leseansicht geprüft.');
+}finally{
+ await browser?.close();
+ server.kill();
+}

@@ -1,0 +1,11 @@
+.tourism-map-guide{margin:.75rem 0 1rem}
+.tourism-map-guide summary{cursor:pointer;padding:.55rem 0;font-weight:650}
+.tourism-map-guide ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.5rem 1rem}
+.tourism-map-guide li{display:flex;align-items:flex-start;gap:.55rem}
+.tourism-guide-symbol,.tourism-place-marker span{display:inline-grid;place-items:center;min-width:2rem;height:2rem;border:2px solid white;border-radius:50%;background:#315f52;color:white;font-size:.78rem;font-weight:800;box-shadow:0 0 0 1px #34483e}
+.tourism-guide-symbol{flex:none}
+.tourism-place-marker--highlight span{outline:2px solid #886000}
+.tourism-station-marker--highlight span:after{content:'★';position:absolute;top:-.55rem;right:-.35rem;color:#211a00;background:#ffe084;border-radius:50%;padding:0 .22rem}
+.tourism-highlight-actions{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin:.75rem 0}
+.tourism-highlight-actions button{min-height:44px}
+.tourism-highlights li{margin-bottom:.55rem}
