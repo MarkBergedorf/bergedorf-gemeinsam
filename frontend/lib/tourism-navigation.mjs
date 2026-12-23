@@ -97,3 +97,43 @@ const lastingDescriptions = {
 };
 
 export const tourismDisplayDescription = item => lastingDescriptions[item.id] ?? item.description;
+
+export function tourismLinkKey(href) {
+  const url = new URL(href,'https://markbergedorf.github.io/bergedorf-gemeinsam/');
+  url.pathname = url.pathname.replace(/\/$/u,'');
+  if (['www.openstreetmap.org','openstreetmap.org'].includes(url.hostname)) {
+    url.hostname='www.openstreetmap.org';
+    url.protocol='https:';
+    if (/^\/(node|way|relation)\/\d+$/u.test(url.pathname) && /^#map=/u.test(url.hash)) url.hash='';
+  }
+  for(const name of [...url.searchParams.keys()]){
+    if(/^utm_/iu.test(name)) url.searchParams.delete(name);
+  }
+  url.searchParams.sort();
+  return url.href;
+}
+
+export function uniqueTourismLinks(links, seen = new Set()) {
+  return links.filter(({url})=>{
+    if(!url) return false;
+    const key=tourismLinkKey(url);
+    if(seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+export function tourismStationLinks(point, seen) {
+  return uniqueTourismLinks([
+    {url:point.coordinateSource,label:'Position auf der Karte anzeigen'},
+    {url:point.officialUrl,label:'Offizielle Audio- und Informationsseite öffnen'},
+    {url:point.positionSourceUrl,label:'Offiziellen Lageplan der sieben Tafeln öffnen'},
+  ],seen);
+}
+
+export const tourismVisitPlans=[
+  {duration:'Zwei Stunden',title:'Zum ersten Mal in Bergedorf',description:'Am Serrahn beim Bahnhof beginnen und durch das Sachsentor zum Schloss gehen. Wer noch Zeit hat, verlängert den Spaziergang durch den Schlossgarten. Für eine Innenbesichtigung vorher die Museumszeiten prüfen.',itemIds:['spaziergang','altstadt','schloss']},
+  {duration:'Ein halber Tag',title:'Dünen und Landschaft in Boberg',description:'Mit dem Dünenhaus beginnen und einen markierten Rundweg wählen. Die vier Wege sind unterschiedlich lang. Bodenbeschaffenheit, mögliche Sperrungen und Rückfahrt vor der Abfahrt prüfen.',itemIds:['duenenhaus','boberg-rundwege']},
+  {duration:'Ein ganzer Tag',title:'Mit dem Rad durch die Vierlande',description:'Die rund 28 km lange Vierländer Kirchentour beginnt und endet am Bahnhof Bergedorf. Hof Eggers ist eine der Routenstationen. Öffnung der Kirchen und Einkehr vorab planen.',itemIds:['kirchentour','hof-eggers']},
+  {duration:'Ein Wochenende',title:'Stadtgeschichte und Elblandschaft',description:'Am ersten Tag den Stadtkern und das Schloss erkunden. Am zweiten Tag das Rieck Haus und den Zollenspieker besuchen. Die Wege zwischen den Zielen, Betriebszeiten der Fähre und die Übernachtung separat planen.',itemIds:['altstadt','schloss','rieckhaus','zollenspieker']},
+];

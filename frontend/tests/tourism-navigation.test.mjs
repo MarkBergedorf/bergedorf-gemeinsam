@@ -94,3 +94,17 @@ test('Kartenlegende unterscheidet Themenkategorien durch eindeutige Kürzel',asy
  assert.equal(geometry.features.filter(feature=>marshlandDistricts.includes(feature.properties.stadtteil_name)).length,marshlandDistricts.length);
  assert.ok(tourismMapLegend.some(([,label])=>label==='Tourstation'));
 });
+
+test('Touristische Positionslinks sind eindeutig und eigenständige Belege bleiben erhalten',async()=>{
+ const {tourismStationLinks,tourismVisitPlans,tourismLinkKey}=await import('../lib/tourism-navigation.mjs');
+ const {tourismRouteMapPoints}=await import('../lib/tourism-map-routes.mjs');
+ for(const point of tourismRouteMapPoints){
+  const links=tourismStationLinks(point);
+  assert.equal(links[0].label,'Position auf der Karte anzeigen');
+  assert.equal(new Set(links.map(link=>tourismLinkKey(link.url))).size,links.length);
+  assert.deepEqual(new Set(links.map(link=>tourismLinkKey(link.url))),new Set([point.coordinateSource,point.officialUrl,point.positionSourceUrl].filter(Boolean).map(tourismLinkKey)));
+ }
+ assert.equal(tourismVisitPlans.length,4);
+ for(const plan of tourismVisitPlans)for(const id of plan.itemIds)assert.ok(tourismItems.some(item=>item.id===id&&!item.hidden),id);
+ assert.notEqual(tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.2'),tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.3'));
+});

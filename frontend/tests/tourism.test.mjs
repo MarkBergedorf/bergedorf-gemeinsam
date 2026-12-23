@@ -40,7 +40,7 @@ test('tourism feature is linked into navigation and preserves map consent and ex
   assert.match(page,/if\(!consent\|\|!root\.current\)return;[\s\S]*import\('leaflet'\),import\('\.\.\/lib\/history-tiles\.mjs'\)/);
   assert.doesNotMatch(page,/Erst nach Ihrer Zustimmung/);
   assert.match(page,/privacy\.ask/);
-  assert.match(page,/Koordinatenquelle/);
+  assert.match(page,/Position auf der Karte anzeigen/);
   assert.match(platform,/page==='politik'&&route\.tab==='begegnungsorte'/);
   assert.match(platform,/page==='geschichte'&&route\.tab==='orte'/);
   assert.match(platform,/page==='veranstaltungen'\?<EventsPage\/>/);
