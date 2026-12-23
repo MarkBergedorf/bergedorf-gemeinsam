@@ -1,3 +1,4 @@
+import {mobilityKindFor} from './tourism-mobility.mjs';
 import {tourismRailRoutes} from './tourism-rail-routes.mjs';
 import {tourismById, tourismCategories, tourismItems} from './tourism-data.mjs';
 
@@ -23,7 +24,7 @@ export function resolveTourismPage(tab, id) {
 
 export function relatedTourismCategories(item) {
   const primary = primaryTourismCategory(item);
-  return [...new Set([item.category, ...(item.categoryLinks ?? [])])].filter(id => id !== primary);
+  return [...new Set([item.category, ...(item.categoryLinks ?? []), ...(mobilityKindFor(item)?['mobilitaet']:[])])].filter(id => id !== primary);
 }
 
 export function tourismCategoryItems(items, categoryId) {
