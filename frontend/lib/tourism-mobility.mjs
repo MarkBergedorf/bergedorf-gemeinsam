@@ -1,6 +1,10 @@
 const hvv='https://www.hvv.de/';
 const sbahn='https://www.hvv.de/de/ueber-uns/der-hvv/zahlen-daten-fakten/qualitaetsmonitor/s-bahn';
 const autobahn='https://www.autobahn.de/planen-bauen/projekt/a25-sanierungsarbeiten-an-vier-hamburger-anschlussstellen';
+const districtTraffic='https://bv-hh.de/bergedorf/documents/strassenverkehrsbehoerdliche-anordnungen-27644';
+const allermoeheAccess='https://bv-hh.de/bergedorf/documents/anordnungen-der-strassenverkehrsbehoerde-vum-127940';
+const localParking='https://mein-bergedorf.de/anreise-parken/';
+const chargeMap='https://www.hamburg.de/verkehr/auto-strasse/e-ladesaeulen';
 const roadIndex='https://www.autobahn-online.de/a25.html';
 const osm=(type,id)=>'https://www.openstreetmap.org/'+type+'/'+id;
 const ref=(url,label)=>({url,label});
@@ -17,6 +21,7 @@ export const tourismMobilityKinds=[
  {id:'road',symbol:'A',label:'Autobahnanschlüsse und Zufahrten'},
  {id:'parking',symbol:'PKW',label:'Parkhäuser und Parkplätze'},
  {id:'ride',symbol:'P+R',label:'Park and Ride'},
+ {id:'charging',symbol:'E',label:'Laden und Ladepunktkarten'},
  {id:'coach',symbol:'RB',label:'Reisebusse'},
  {id:'car',symbol:'CAR',label:'Autovermietung und Carsharing'},
  {id:'cycle',symbol:'RAD',label:'Fahrradverleih'},
@@ -59,6 +64,7 @@ const parkRide=[
 });
 
 const access=[
+ ['a25-allermoehe','A25 · Hamburg-Allermöhe (2)','Allermöhe',{}],
  ['a25-neuallermoehe-west','A25 · Hamburg-Neuallermöhe-West (3)','Neuallermöhe',point(53.4800291,10.1527242,osm('node',31821233))],
  ['a25-nettelnburg','A25 · Hamburg-Nettelnburg (4)','Nettelnburg',point(53.4736102,10.1770983,osm('node',29537874))],
  ['a25-bergedorf','A25 · Hamburg-Bergedorf (5)','Bergedorf',{}],
@@ -67,10 +73,26 @@ const access=[
  ['a25-geesthacht','A25 · Anschluss Geesthacht (7) / B404','Geesthacht (Umland)',{}],
 ].map(([id,name,place,position])=>row(id,name,'road',place,'Autobahnanschluss',
  'Orientierung für die Anreise mit dem Auto. Fahrtrichtung, Befahrbarkeit und Baustellen vor Fahrtbeginn anhand der aktuellen Verkehrslage prüfen.'+(position.coordinateSource?' Der Punkt markiert einen kartierten Anschlussknoten.':' Ein genauer Kartenpunkt für die Auffahrt ist hier noch nicht belegt.'),
- ref(id.endsWith('geesthacht')||id.endsWith('suedost')?roadIndex:autobahn,'A25 – Anschlussstellen'),position));
+ ref(id==='a25-allermoehe'?allermoeheAccess:id.endsWith('geesthacht')||id.endsWith('suedost')?roadIndex:autobahn,'A25 – Anschlussstellen'),position));
 
 export const tourismMobilityEntries=[
  ...stations,...parkRide,...access,
+ row('b5-b207-bergedorf','B 5 und B 207 – Zufahrten nach Bergedorf','road','Bergedorf','Bergedorfer Straße und Wentorfer Straße',
+  'Die B 5 dient der Anreise aus Richtung Hamburger Innenstadt und ist von der A 1 über Hamburg-Billstedt erreichbar. Die B 207 führt über die Wentorfer Straße aus Richtung Wentorf nach Bergedorf. Für die Anreise über die A 25 nennt das Bergedorfer Stadtmarketing die Abfahrt Hamburg-Bergedorf.',
+  ref(districtTraffic,'Bezirksamt – Straßenbezeichnungen B 5 und B 207'),{additionalSources:[ref(localParking,'Mein Bergedorf – Anreise über A 1 und A 25')]}),
+ row('elektro-ladekarte-hamburg','Öffentliche E-Ladesäulen in Bergedorf finden','charging','Bezirk Bergedorf','Standorte in der amtlichen Ladepunktkarte',
+  'Hamburg veröffentlicht eine Karte mit Standorten und Verfügbarkeiten von Ladepunkten. In der Karte nach dem Ziel in Bergedorf suchen; Stecker, Preise und Nutzungsbedingungen beim jeweiligen Betreiber prüfen.',
+  ref(chargeMap,'Stadt Hamburg – E-Ladesäulen und Verfügbarkeit')),
+ row('parkhaus-sachsentor','Parkhaus Sachsentor','parking','Bergedorf','Bergedorfer Schloßstraße 10, 21029 Hamburg',
+  'Die örtliche Parkübersicht nennt 455 Plätze und eine Rund-um-die-Uhr-Öffnung. Preise, Einfahrtshöhe und barrierefreie Stellplätze vor der Fahrt prüfen.',
+  ref(localParking,'Mein Bergedorf – Parkhäuser und Stellplätze')),
+ row('parkhaus-marktkauf','Parkhaus Marktkauf-Center','parking','Lohbrügge','Alte Holstenstraße 30–32, 21031 Hamburg',
+  'Die örtliche Übersicht nennt 550 Stellplätze, Zufahrt über den Hein-Möller-Weg, geöffnet Montag bis Freitag 7:45–21 Uhr und Samstag 6:45–21 Uhr. Feiertagsregelungen, Tarife und Einfahrtshöhe vor der Fahrt prüfen.',
+  ref(localParking,'Mein Bergedorf – Parkhäuser und Stellplätze')),
+ row('parkplatz-frascatiplatz','Frascatiplatz – Pkw-Parkplatz','parking','Bergedorf','Einfahrt Neuer Weg, 21029 Hamburg',
+  'Laut örtlicher Parkübersicht kostenloses Pkw-Parken; Sonderveranstaltungen können den Platz sperren. Beschilderung vor Ort beachten. Für Reisebusse und Fahrzeuge über 3,5 t ist eine Ausnahmegenehmigung erforderlich.',
+  ref(localParking,'Mein Bergedorf – Pkw-Parkplatz Frascatiplatz'),
+  {...point(53.4836291,10.2105254,osm('way',154286838)),additionalSources:[ref('https://www.hamburg.de/service/info/111101485/','Bezirksamt – Regeln für Reisebusse und Fahrzeuge über 3,5 t')]}),
  row('zob-bergedorf','ZOB Bergedorf','bus','Bergedorf','Weidenbaumsweg, am Bahnhof Bergedorf',
   'Zentraler Umstieg zwischen der S-Bahn und den Buslinien in den Bezirk. Abfahrtsbereich und barrierefreie Verbindung für die konkrete Fahrt im hvv prüfen. Der Kartenpunkt dient der Orientierung am Bahnhofszugang.',ref(hvv,'hvv – Haltestellen und Abfahrten'),point(53.489705,10.2065022,osm('way',130537805))),
  row('bus-allermoehe','Busknoten S Allermöhe','bus','Neuallermöhe','Fleetplatz / Stellbrinkweg',
