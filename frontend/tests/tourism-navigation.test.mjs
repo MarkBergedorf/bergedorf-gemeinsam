@@ -132,3 +132,10 @@ test('Fährhaus Tatenberg wird als Unterkunft mit belegtem Betriebsumfang gefüh
  assert.match(entry.description,/À-la-carte-Restaurant wurde .* eingestellt/u);
  assert.equal(entry.coordinateSource,undefined);
 });
+
+test('Der berechnete Abstecher ist von den eigentlichen Rundgangsstationen getrennt',()=>{
+ const walk=tourismItems.find(item=>item.id==='spaziergang');
+ assert.match(walk.supplementalDescription,/Abstecher.*Café Chrysander.*260 m.*520 m/u);
+ assert.ok(walk.additionalSources.some(source=>source.url.includes('engine=fossgis_osrm_foot')));
+ assert.ok(!walk.routeStations.some(station=>String(station.name??station).includes('Café Chrysander')));
+});

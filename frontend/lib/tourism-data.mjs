@@ -343,6 +343,14 @@ tourismRevision('wc-directory',{
  additionalSources:review36Sources(['https://www.hamburg.de/iason/apps/oeffentliche-toiletten/detail/A031050128/','Hamburger Standortübersicht – öffentliche Toilette Bahnhof Bergedorf']),
 });
 
+{
+ const walk=tourismItems.find(item=>item.id==='spaziergang');
+ tourismRevision('spaziergang',{
+  supplementalDescription:[walk.supplementalDescription,'Einkehr als Abstecher ab der Schloss-Station: Café Chrysander, Chrysanderstraße 61. Berechneter Fußweg etwa 260 m und rund 4 Minuten je Richtung. Bei Rückkehr auf demselben Weg rund 520 m und 7–8 Minuten zusätzlich, ohne Aufenthaltszeit. OSM-Fußrouting am 23.12.2026 zwischen belegten Kartenpunkten; tatsächliche Eingänge, Sperrungen und Barrierefreiheit vor Ort prüfen.'].filter(Boolean).join(' '),
+  additionalSources:[...(walk.additionalSources??[]),{url:'https://www.openstreetmap.org/directions?engine=fossgis_osrm_foot&route=53.4896553%2C10.2126303%3B53.4896203%2C10.2152816',label:'OpenStreetMap / FOSSGIS – berechneter Fußweg Schloss–Café Chrysander'}],
+ });
+}
+
 tourismItems.push(verified('faehrhaus-tatenberg','Fährhaus Tatenberg – Gästezimmer und Wohnmobile','unterkunft',
  'Die Betreiberseite führt Gästezimmer und Übernachtungen im Wohnmobil weiter. Das À-la-carte-Restaurant wurde zum 31. Dezember 2025 eingestellt. Frühstücksbuffet am letzten Sonntag im Monat laut Betreiber, weitere Termine nach Absprache. Verfügbarkeit, Preise, genaue Bedingungen, ÖPNV-Anreise und Barrierefreiheit sind hier noch nicht bestätigt.',
  'Tatenberg','Tatenberger Deich 162, 21037 Hamburg','https://faehrhaus-tatenberg.de/','Fährhaus Tatenberg – Betreiber',
