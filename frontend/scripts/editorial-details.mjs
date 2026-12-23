@@ -230,9 +230,10 @@ export function editorialDetails(entry,escape,links) {
     return put('Historisches Verzeichnis',list(historicalPlaces.map(place=>anchor(historicalPlaceHref(place.id),place.name)+' · '+clean(place.address))));
   }
   if(route==='#tourismus/karte'){
+    const seenLinks=new Set();
     return put('Touristische Karteneinträge und Routenstationen',list([
       ...tourismMarkers.filter(item=>!item.hidden).map(item=>anchor(tourismItemHref(item.id),item.name)+' · '+clean(item.address)),
-      ...tourismRouteMapPoints.map(point=>clean(point.name)+' · '+external(point.coordinateSource,'Kartenbeleg')),
+      ...tourismRouteMapPoints.map(point=>[clean(point.name),...tourismStationLinks(point,seenLinks).map(link=>external(link.url,link.label))].join(' · ')),
     ]));
   }
   if(['#verzeichnis/karte','#organisation/karte','#verzeichnis/liste','#organisation/liste'].includes(route)){

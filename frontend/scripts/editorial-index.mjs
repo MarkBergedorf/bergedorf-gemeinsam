@@ -161,7 +161,7 @@ export function editorialPage(record,links) {
       return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(highlight.title)+'</a><p>'+escape(item.description)+'</p></li>';
     }).join('')+'</ul></section>':'';
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
-  const sourceHtml=sources.length&&!tourism.has(entry.href) ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
+  const sourceHtml=sources.length&&!tourism.has(canonical.href) ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),
