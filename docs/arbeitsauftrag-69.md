@@ -1,7 +1,7 @@
 # Arbeitsauftrag 69 – Orientierung auf der Touristenkarte
 
 - Kartenzeichen erläutern Kategorien, Highlights, Stationsnummern, Markteinträge, Informationstafeln, Routenlinien und Flächen. Themenkürzel und Stern unterscheiden Kartenorte auch ohne Farberkennung.
-- Der Highlight-Modus übernimmt die zehn Ziele der bestehenden Auswahl von Bergedorf.de. Die Ortsliste erläutert die Ziele mit ihren bestehenden redaktionellen Beschreibungen. Die Flächen der Vier- und Marschlande werden aus den vorhandenen amtlichen Stadtteilgeometrien als Orientierung gezeigt. Für andere Landschafts- und Wasserziele ohne geprüfte Geometrie bleiben die Textinformationen zugänglich.
+- Der Highlight-Modus übernimmt die zehn Ziele der bestehenden Auswahl von Bergedorf.de. Die Ortsliste erläutert die Ziele mit ihren bestehenden redaktionellen Beschreibungen. Die Flächen der Vier- und Marschlande werden aus den vorhandenen amtlichen Stadtteilgeometrien als Orientierung gezeigt. Die Zuordnung der zwölf Stadtteile folgt [hamburg.de](https://www.hamburg.de/leben-in-hamburg/bezirke-hamburg/vier-und-marschlande-306216). Für andere Landschafts- und Wasserziele ohne geprüfte Geometrie bleiben die Textinformationen zugänglich.
 - Die statische Leseansicht verwendet die gleichen Legendeneinträge und Highlight-Daten. Die externe Grundkarte setzt weiterhin Zustimmung voraus.
 - Die bestehende Datengrundlage behält ihre redaktionellen Kategorien, Standorte, Quellen und Routen. Eine vorhandene Gastronomieadresse ist durch ihren Kartenmarker kein touristisches Highlight.
 
