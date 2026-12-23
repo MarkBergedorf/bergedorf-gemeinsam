@@ -32,11 +32,14 @@ try{
  await expect(page.locator('[data-tourism-protected-area="boberger-niederung"]')).toHaveCount(2);
  await expect(page.locator('[data-tourism-protected-area="kirchwerder-wiesen"]')).toHaveCount(0);
  await page.getByRole('button',{name:'Zurück zur Kartenauswahl'}).click();
- await expect(page.locator('[data-tourism-protected-area]')).toHaveCount(7);
+ await expect(page.locator('[data-tourism-protected-area]')).toHaveCount(18);
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
  await plain.goto(base+'teilen/tourismus/');
  await expect(plain.getByRole('heading',{name:'10 Highlights in Bergedorf'})).toBeVisible();
  await expect(plain.getByRole('heading',{name:'Kartenzeichen und Kategorien'})).toBeVisible();
+ await plain.goto(base+'teilen/tourismus-unterkunft-faehrhaus-tatenberg/');
+ await expect(plain.getByRole('heading',{name:'Fährhaus Tatenberg – Gästezimmer und Wohnmobile',exact:true})).toBeVisible();
+ await expect(plain.getByRole('link',{name:'Fährhaus Tatenberg – Betreiber'})).toHaveAttribute('href','https://faehrhaus-tatenberg.de/');
  console.log('Tourismus-Legende, Einwilligungsgrenze und zehn Highlights bei 390, 768 und 1440 Pixel sowie statische Leseansicht geprüft.');
 }finally{
  await browser?.close();
