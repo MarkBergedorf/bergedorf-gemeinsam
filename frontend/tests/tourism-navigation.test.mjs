@@ -108,3 +108,19 @@ test('Touristische Positionslinks sind eindeutig und eigenständige Belege bleib
  for(const plan of tourismVisitPlans)for(const id of plan.itemIds)assert.ok(tourismItems.some(item=>item.id===id&&!item.hidden),id);
  assert.notEqual(tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.2'),tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.3'));
 });
+
+test('Amtliche Schutzgebietsflächen enthalten alle sieben Teilflächen der drei touristischen Ziele',async()=>{
+ const {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaAttribution,tourismProtectedAreaSource}=await import('../lib/tourism-protected-areas.mjs');
+ const data=JSON.parse(await readFile(new URL('../public/assets/'+tourismProtectedAreaAsset,import.meta.url),'utf8'));
+ assert.deepEqual([...new Set(data.features.map(feature=>feature.properties.itemId))].sort(),[...tourismProtectedAreaIds].sort());
+ assert.equal(data.attribution,tourismProtectedAreaAttribution);
+ assert.equal(data.source,tourismProtectedAreaSource);
+ assert.equal(data.features.length,7);
+ for(const feature of data.features){
+  assert.equal(feature.geometry.type,'Polygon');
+  for(const ring of feature.geometry.coordinates){
+   assert.deepEqual(ring[0],ring.at(-1));
+   assert.ok(ring.every(([lon,lat])=>lon>10&&lon<10.5&&lat>53&&lat<54));
+  }
+ }
+});

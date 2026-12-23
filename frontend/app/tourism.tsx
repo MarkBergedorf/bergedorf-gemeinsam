@@ -1,5 +1,6 @@
 'use client';
 import './tourism-map-guide.css';
+import {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaSource,tourismProtectedAreaAttribution,tourismProtectedAreaLicense} from '../lib/tourism-protected-areas.mjs';
 import {marshlandDistricts,tourismCategorySymbols,tourismMapLegend} from '../lib/tourism-map-legend.mjs';
 import {useEffect,useMemo,useRef,useState} from 'react';
 import {berlinMarketDate,filterWeeklyMarkets,marketHolidaySource,marketHoursLabel,marketRegularLabel,marketWeekdays,upcomingMarketExceptions,weeklyMarkets} from '../lib/week-markets.mjs';
@@ -37,6 +38,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
  const items=useMemo(()=>highlightsOnly?tourismItems.filter(item=>item.highlight&&!item.hidden):scopedItems,[highlightsOnly,scopedItems]);
  useEffect(()=>{setHighlightsOnly(false)},[categoryId,focusId]);
  const root=useRef<HTMLDivElement>(null),map=useRef<any>(null),layer=useRef<any>(null),draw=useRef<()=>void>(()=>{}),itemsRef=useRef<any[]>(items),fitCategory=useRef<()=>void>(()=>{}),categoryRef=useRef(categoryId),completedFocus=useRef(0),mapKindsRef=useRef<Set<string>>(new Set()),gopRouteLayers=useRef<Map<string,any>>(new Map()),railRouteLayers=useRef<Map<string,any>>(new Map()),mapRouteLayers=useRef<Map<string,any>>(new Map()),stationLayers=useRef<Map<string,any>>(new Map()),visibleGopRoutesRef=useRef<Set<string>>(new Set()),visibleRailRoutesRef=useRef<Set<string>>(new Set()),visibleMapRoutesRef=useRef<Set<string>>(new Set());
+ const protectedAreaLayers=useRef<Map<string,any>>(new Map());
  const marketDateRef=useRef(marketDate);
  const highlightsRef=useRef(highlightsOnly);highlightsRef.current=highlightsOnly;
  itemsRef.current=items;categoryRef.current=categoryId;marketDateRef.current=marketDate;
@@ -55,8 +57,8 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
   Promise.all([
    import('leaflet'),import('../lib/history-tiles.mjs'),
    geoJson('bergedorf-stadtteile'),geoJson('bodenlehrpfad-boberg'),geoJson('goep-naturwege-boberg'),
-   geoJson('marschbahndamm-route'),geoJson('vierlaender-bahndamm-route'),geoJson('vierlaender-kirchentour')
-  ]).then(([L,tileModule,boundaries,trailGeoJSON,gopGeoJSON,marschbahn,vierlaenderBahn,additionalRoutesGeoJSON])=>{
+   geoJson('marschbahndamm-route'),geoJson('vierlaender-bahndamm-route'),geoJson('vierlaender-kirchentour'),geoJson(tourismProtectedAreaAsset.replace('.geojson',''))
+  ]).then(([L,tileModule,boundaries,trailGeoJSON,gopGeoJSON,marschbahn,vierlaenderBahn,additionalRoutesGeoJSON,natureAreas])=>{
    if(!live||!root.current)return;
    const instance=L.map(root.current,{scrollWheelZoom:true,zoomSnap:.25,zoomDelta:1,maxZoom:19});map.current=instance;
    const view=districtOverview(districtBounds,root.current.clientWidth,root.current.clientHeight,28);
@@ -68,7 +70,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    if([boundaries,trailGeoJSON,gopGeoJSON,...railFiles,additionalRoutesGeoJSON].some(data=>!data)){
     setError('Ein Teil der lokalen Kartendaten konnte nicht geladen werden. Die Ortsliste und die übrigen Kartenebenen bleiben nutzbar.');
    }
-   const highlightAreas=L.featureGroup().addTo(instance);
+   const highlightAreas=L.featureGroup().addTo(instance),protectedAreas=L.featureGroup().addTo(instance);
    const markers=L.featureGroup().addTo(instance),routeLabels=L.layerGroup().addTo(instance),railLines=L.featureGroup().addTo(instance),additionalRouteLines=L.featureGroup().addTo(instance);layer.current=markers;
    const repaint=()=>{
     if(!live)return;
@@ -79,6 +81,29 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
     }).bindTooltip('Vier- und Marschlande · Stadtteile zur Orientierung').addTo(highlightAreas);
     markers.clearLayers();routeLabels.clearLayers();railLines.clearLayers();additionalRouteLines.clearLayers();railRouteLayers.current=new Map();mapRouteLayers.current=new Map();stationLayers.current=new Map();
     const mappedItems=new Map(itemsRef.current.map(item=>[item.id,item]));
+    protectedAreas.clearLayers();
+    protectedAreaLayers.current=new Map();
+    if(natureAreas&&mapKindsRef.current.has('nature')){
+     for(const id of tourismProtectedAreaIds){
+      const item=mappedItems.get(id);
+      if(!item)continue;
+      const area=L.geoJSON(natureAreas,{
+       filter:(feature:any)=>feature.properties?.itemId===id,
+       style:{color:'#196b62',weight:2,fillColor:'#45a694',fillOpacity:.2,dashArray:'2 4'},
+       onEachFeature:(feature:any,polygon:any)=>{
+        const box=document.createElement('div'),heading=document.createElement('strong');
+        heading.textContent=feature.properties.name;box.append(heading);
+        appendPopupLinks(box,uniqueTourismLinks([
+         {url:feature.properties.source,label:'Behördliche Informationen zum Schutzgebiet'},
+         {url:tourismItemHref(id),label:'Zum Listeneintrag'},
+        ]));
+        polygon.bindTooltip(feature.properties.name).bindPopup(box);
+       },
+      }).addTo(protectedAreas);
+      area.eachLayer((polygon:any)=>polygon.getElement()?.setAttribute('data-tourism-protected-area',id));
+      protectedAreaLayers.current.set(id,area);
+     }
+    }
     const stationGroups=new Map<string,{points:any[],items:any[]}>();
     const locationKey=(lat:number,lon:number)=>`${lat.toFixed(5)}:${lon.toFixed(5)}`;
     for(const point of tourismRouteMapPoints){
@@ -217,12 +242,12 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
       }}).addTo(additionalRouteLines);route.eachLayer((feature:any)=>feature.getElement()?.setAttribute('data-tourism-map-route',routeInfo.id));mapRouteLayers.current.set(routeInfo.id,route);
      }
     }
-    setHasMappedContent(markers.getBounds().isValid()||railLines.getBounds().isValid()||additionalRouteLines.getBounds().isValid());
+    setHasMappedContent(markers.getBounds().isValid()||railLines.getBounds().isValid()||additionalRouteLines.getBounds().isValid()||protectedAreas.getBounds().isValid());
    };
    draw.current=repaint;repaint();
    fitCategory.current=()=>{
     const bounds=L.latLngBounds([]);
-    for(const group of [markers,railLines,additionalRouteLines,highlightAreas]){
+    for(const group of [markers,railLines,additionalRouteLines,highlightAreas,protectedAreas]){
      const groupBounds=group.getBounds();
      if(groupBounds.isValid())bounds.extend(groupBounds);
     }
@@ -253,6 +278,10 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    setMapKinds(current=>new Set([...current,...kinds]));
    return;
   }
+  if(!point&&tourismProtectedAreaIds.includes(item.id)&&!mapKinds.has('nature')){
+   setMapKinds(current=>new Set([...current,'nature']));
+   return;
+  }
   const routeId=point?.routeId||item.mapRouteId;
   if(routeId&&!visibleMapRoutes.has(routeId)){
    setVisibleMapRoutes(current=>new Set([...current,routeId]));
@@ -280,7 +309,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    foundMap.setView(marker.getLatLng(),Math.max(16,foundMap.getZoom()));
    marker.openPopup();
   }else if(!point){
-   const route=item.mapRouteId?mapRouteLayers.current.get(item.mapRouteId):item.railRouteId?railRouteLayers.current.get(item.railRouteId):gopRouteLayers.current.get(item.id);
+   const route=item.mapRouteId?mapRouteLayers.current.get(item.mapRouteId):item.railRouteId?railRouteLayers.current.get(item.railRouteId):gopRouteLayers.current.get(item.id)??protectedAreaLayers.current.get(item.id);
    if(route?.getBounds().isValid()){
     foundMap.fitBounds(route.getBounds(),{padding:[32,32]});
     if(route.eachLayer)route.getLayers()[0]?.openPopup();
@@ -330,7 +359,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    </fieldset>
   </div>}
   {!highlightsOnly&&<details className="tourism-map-category-filter"><summary>Kartenkategorien ({mapKinds.size} von {tourismMapCategories.length})</summary><fieldset className="tourism-map-filters"><legend>Kartenkategorien</legend><div className="tourism-filter-chips">{tourismMapCategories.map(category=><label className="tourism-chip" key={category.id}><input type="checkbox" checked={mapKinds.has(category.id)} onChange={()=>setMapKinds(current=>{const next=new Set(current);next.has(category.id)?next.delete(category.id):next.add(category.id);mapKindsRef.current=next;return next})}/>{category.label}</label>)}</div></fieldset></details>}
-  {privacy.dialog}<p className="muted">Kartengrundlage und Datenschutz: OpenFreeMap / OpenMapTiles / OpenStreetMap. Externe Geodaten werden erst nach Zustimmung geladen; Details stehen im Zustimmungsdialog und in der Datenschutzerklärung. Koordinatenherkunft steht am jeweiligen Kartenpunkt.</p>
+  {privacy.dialog}<p className="muted">Kartengrundlage und Datenschutz: OpenFreeMap / OpenMapTiles / OpenStreetMap. Externe Geodaten werden erst nach Zustimmung geladen; Details stehen im Zustimmungsdialog und in der Datenschutzerklärung. Koordinatenherkunft steht am jeweiligen Kartenpunkt. Schutzgebietsgrenzen: <a href={tourismProtectedAreaSource}>{tourismProtectedAreaAttribution}</a>, <a href={tourismProtectedAreaLicense}>dl-de/by-2-0</a>.</p>
  </section>;
 }
 
@@ -460,9 +489,10 @@ function TourismCard({item,marketDate,onFocus}:{item:any,marketDate:string,onFoc
   <p className="tourism-source"><small>Quelle: <a href={source.url} target="_blank" rel="noopener noreferrer">{source.label}</a> · geprüft {item.checkedOn}</small></p>
   {extraSources.length>0&&<details className="tourism-stations"><summary>Weitere Quellen und Downloads</summary><ul>{extraSources.map((entry:any)=><li key={entry.url}><a href={entry.url} target="_blank" rel="noopener noreferrer">{entry.label}</a></li>)}</ul></details>}
   <div className="tourism-card-actions">
+   {tourismProtectedAreaIds.includes(item.id)&&<button className="outline small" type="button" onClick={()=>onFocus()}>Schutzgebietsgrenze auf der Karte zeigen</button>}
    {(item.natureTrail||item.railRouteId||item.mapRouteId)&&<button className="outline small" type="button" onClick={()=>onFocus()}>Weg auf der Karte zeigen</button>}
    {points.length===1&&<button className="outline small" type="button" onClick={()=>onFocus(points[0].id)}>Auf der Karte zeigen</button>}
-   {!points.length&&!item.natureTrail&&!item.railRouteId&&!item.mapRouteId&&
+   {!points.length&&!item.natureTrail&&!item.railRouteId&&!item.mapRouteId&&!tourismProtectedAreaIds.includes(item.id)&&
     (Number.isFinite(item.lat)&&item.coordinateSource?<button className="outline small" type="button" onClick={()=>onFocus()}>Auf der Karte zeigen</button>:
     <span className="tourism-no-coordinate">{item.geometryType==='area'?'Flächengeometrie nicht verifiziert':'Kein belegter Kartenpunkt'}</span>)}
 

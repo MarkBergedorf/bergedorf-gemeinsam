@@ -1,3 +1,4 @@
+import {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaAttribution,tourismProtectedAreaSource,tourismProtectedAreaLicense} from '../lib/tourism-protected-areas.mjs';
 import {lonelinessArticles,lonelinessSources} from '../lib/loneliness-articles.mjs';
 import {lonelinessIndex} from '../lib/loneliness.mjs';
 import {pensionEditorialSections,pensionEditorialSources,wealthAssessmentTable} from '../lib/pension-editorial.mjs';
@@ -128,7 +129,10 @@ export function editorialDetails(entry,escape,links) {
     const stations=tourism.routeStations??[];
     const points=tourismRouteMapPoints.filter(point=>point.itemId===tourism.id||point.itemIds?.includes(tourism.id));
     const categories=relatedTourismCategories(tourism);
-    return put('Angaben zum Angebot',paragraphs([tourism.supplementalDescription,tourism.routeGeometryStatus])+facts([
+    const protection= tourismProtectedAreaIds.includes(tourism.id)?
+      '<p><a href="../../assets/'+escape(tourismProtectedAreaAsset)+'">Kartendaten der Schutzgebietsgrenzen (GeoJSON)</a> · '+
+      external(tourismProtectedAreaSource,tourismProtectedAreaAttribution)+' · '+external(tourismProtectedAreaLicense,'dl-de/by-2-0')+'</p>':'';
+    return put('Angaben zum Angebot',paragraphs([tourism.supplementalDescription,tourism.routeGeometryStatus])+protection+facts([
       ['Ort',tourism.place],['Anschrift',tourism.address],['Barrierefreiheit',tourism.barrier],
       ['Geografische Einordnung',tourism.outside],['Einordnung',tourism.free],['Aktualität',tourism.status],
       ['Geprüft',tourism.checkedOn],['Fahrradangebot laut Betreiber',tourism.bikeFeatures?.join(', ')],
