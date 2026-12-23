@@ -343,6 +343,11 @@ tourismRevision('wc-directory',{
  additionalSources:review36Sources(['https://www.hamburg.de/iason/apps/oeffentliche-toiletten/detail/A031050128/','Hamburger Standortübersicht – öffentliche Toilette Bahnhof Bergedorf']),
 });
 
+tourismItems.push(verified('faehrhaus-tatenberg','Fährhaus Tatenberg – Gästezimmer und Wohnmobile','unterkunft',
+ 'Die Betreiberseite führt Gästezimmer und Übernachtungen im Wohnmobil weiter. Das À-la-carte-Restaurant wurde zum 31. Dezember 2025 eingestellt. Frühstücksbuffet am letzten Sonntag im Monat laut Betreiber, weitere Termine nach Absprache. Verfügbarkeit, Preise, genaue Bedingungen, ÖPNV-Anreise und Barrierefreiheit sind hier noch nicht bestätigt.',
+ 'Tatenberg','Tatenberger Deich 162, 21037 Hamburg','https://faehrhaus-tatenberg.de/','Fährhaus Tatenberg – Betreiber',
+ {commercial:true,categoryLinks:['camping','gastronomie'],checkedOn:'2026-12-23',status:'Betreiberangaben am 23.12.2026 geprüft. Für Übernachtung und Frühstück vorher nachfragen.'}));
+
 for(const highlight of tourismHighlights){
  for(const id of highlight.itemIds){const item=tourismItems.find(entry=>entry.id===id);if(item){item.highlightIds=[...(item.highlightIds||[]),highlight.id];item.highlight=true}}
 }

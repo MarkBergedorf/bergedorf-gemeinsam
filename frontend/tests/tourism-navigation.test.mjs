@@ -109,13 +109,13 @@ test('Touristische Positionslinks sind eindeutig und eigenständige Belege bleib
  assert.notEqual(tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.2'),tourismLinkKey('https://www.openstreetmap.org/#map=19/53.5/10.3'));
 });
 
-test('Amtliche Schutzgebietsflächen enthalten alle sieben Teilflächen der drei touristischen Ziele',async()=>{
+test('Amtliche Schutzgebietsflächen enthalten alle 18 Teilflächen der acht touristischen Ziele',async()=>{
  const {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaAttribution,tourismProtectedAreaSource}=await import('../lib/tourism-protected-areas.mjs');
  const data=JSON.parse(await readFile(new URL('../public/assets/'+tourismProtectedAreaAsset,import.meta.url),'utf8'));
  assert.deepEqual([...new Set(data.features.map(feature=>feature.properties.itemId))].sort(),[...tourismProtectedAreaIds].sort());
  assert.equal(data.attribution,tourismProtectedAreaAttribution);
  assert.equal(data.source,tourismProtectedAreaSource);
- assert.equal(data.features.length,7);
+ assert.equal(data.features.length,18);
  for(const feature of data.features){
   assert.equal(feature.geometry.type,'Polygon');
   for(const ring of feature.geometry.coordinates){
@@ -123,4 +123,12 @@ test('Amtliche Schutzgebietsflächen enthalten alle sieben Teilflächen der drei
    assert.ok(ring.every(([lon,lat])=>lon>10&&lon<10.5&&lat>53&&lat<54));
   }
  }
+});
+
+test('Fährhaus Tatenberg wird als Unterkunft mit belegtem Betriebsumfang geführt',()=>{
+ const entry=tourismItems.find(item=>item.id==='faehrhaus-tatenberg');
+ assert.equal(entry?.category,'unterkunft');
+ assert.equal(entry?.source.url,'https://faehrhaus-tatenberg.de/');
+ assert.match(entry.description,/À-la-carte-Restaurant wurde .* eingestellt/u);
+ assert.equal(entry.coordinateSource,undefined);
 });
