@@ -84,3 +84,13 @@ test('map scope follows full entries and cross-references, including route-only 
     assert.deepEqual(routes,expected,id);
   }
 });
+
+test('Kartenlegende unterscheidet Themenkategorien durch eindeutige Kürzel',async()=>{
+ const {tourismCategorySymbols,marshlandDistricts,tourismMapLegend}=await import('../lib/tourism-map-legend.mjs');
+ const codes=tourismCategories.map(category=>tourismCategorySymbols[category.id]);
+ assert.ok(codes.every(Boolean));
+ assert.equal(new Set(codes).size,tourismCategories.length);
+ const geometry=JSON.parse(await readFile(new URL('../public/assets/bergedorf-stadtteile.geojson',import.meta.url),'utf8'));
+ assert.equal(geometry.features.filter(feature=>marshlandDistricts.includes(feature.properties.stadtteil_name)).length,marshlandDistricts.length);
+ assert.ok(tourismMapLegend.some(([,label])=>label==='Tourstation'));
+});

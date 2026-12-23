@@ -1,0 +1,62 @@
+[
+  {
+    "before": "",
+    "after": "import './tourism-map-guide.css';\nimport {marshlandDistricts,tourismCategorySymbols,tourismMapLegend} from '../lib/tourism-map-legend.mjs';\n"
+  },
+  {
+    "before": "function TourismMap({items,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){\n",
+    "after": "function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){\n const [highlightsOnly,setHighlightsOnly]=useState(false);\n const highlightKinds=useMemo(()=>new Set(tourismMapCategories.map(category=>category.id)),[]);\n const items=useMemo(()=>highlightsOnly?tourismItems.filter(item=>item.highlight&&!item.hidden):scopedItems,[highlightsOnly,scopedItems]);\n useEffect(()=>{setHighlightsOnly(false)},[categoryId,focusId]);\n"
+  },
+  {
+    "before": "",
+    "after": " const highlightsRef=useRef(highlightsOnly);highlightsRef.current=highlightsOnly;\n"
+  },
+  {
+    "before": "",
+    "after": "   const highlightAreas=L.featureGroup().addTo(instance);\n"
+  },
+  {
+    "before": "",
+    "after": "    highlightAreas.clearLayers();\n    if(boundaries&&highlightsRef.current)L.geoJSON(boundaries,{\n     filter:(feature:any)=>marshlandDistricts.includes(feature.properties?.stadtteil_name),\n     style:{color:'#886000',weight:2,fillColor:'#f5c84b',fillOpacity:.18,dashArray:'6 5'},\n    }).bindTooltip('Vier- und Marschlande · Stadtteile zur Orientierung').addTo(highlightAreas);\n"
+  },
+  {
+    "before": "     const isHighlight=group.some(item=>item.highlight),marker=market?L.marker([first.lat,first.lon],{alt:market.name,icon:L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]})}).addTo(markers):L.circleMarker([first.lat,first.lon],{radius:isHighlight?10:8,color:isHighlight?'#f5c84b':'#fff',weight:isHighlight?4:2,fillColor:markerColor(primaryTourismCategory(first)),fillOpacity:1}).addTo(markers);\n",
+    "after": "     const isHighlight=group.some(item=>item.highlight);\n     const category=primaryTourismCategory(first);\n     const icon=market?L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]}):\n      L.divIcon({className:'tourism-place-marker'+(isHighlight?' tourism-place-marker--highlight':''),html:`<span style=\"background:${markerColor(category)}\">${isHighlight?'★':(tourismCategorySymbols[category]||'•')}</span>`,iconSize:[32,32],iconAnchor:[16,16]});\n     const marker=L.marker([first.lat,first.lon],{alt:group.map(item=>item.name).join(' · '),icon}).addTo(markers);\n"
+  },
+  {
+    "before": "",
+    "after": "     marker.getElement()?.setAttribute('aria-label',group.map(item=>item.name).join(' · '));\n"
+  },
+  {
+    "before": "     const marker=L.marker([first.lat,first.lon],{icon,zIndexOffset:1000,riseOnHover:true}).addTo(markers);\n",
+    "after": "     const marker=L.marker([first.lat,first.lon],{icon,alt:group.points.map(({point})=>point.name).join(' · '),zIndexOffset:1000,riseOnHover:true}).addTo(markers);\n"
+  },
+  {
+    "before": "    for(const group of [markers,railLines,additionalRouteLines]){\n",
+    "after": "    for(const group of [markers,railLines,additionalRouteLines,highlightAreas]){\n"
+  },
+  {
+    "before": " mapKindsRef.current=mapKinds;\n",
+    "after": " mapKindsRef.current=highlightsOnly?highlightKinds:mapKinds;\n"
+  },
+  {
+    "before": "  <p className=\"tourism-map-legend\"><span><i className=\"tourism-map-swatch\" aria-hidden=\"true\"/> Farbiger Punkt: primäre Themenkategorie</span><span><i className=\"tourism-map-swatch highlight\" aria-hidden=\"true\"/> Goldener Ring: eines der 10 Highlights</span></p>\n",
+    "after": "  <div className=\"tourism-highlight-actions\">\n   <button className=\"outline small\" type=\"button\" aria-pressed={highlightsOnly} onClick={()=>{\n    const next=!highlightsOnly;\n    setHighlightsOnly(next);\n    if(next){\n     if(!consent)privacy.ask();\n    }\n   }}>{highlightsOnly?'Zurück zur Kartenauswahl':'Alle 10 Highlights anzeigen'}</button>\n   <a href=\"#tourismus?highlights=1\" onClick={event=>{\n    if(categoryId||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;\n    const target=document.getElementById('tourism-highlights-title');if(target){event.preventDefault();target.focus();}\n   }}>Liste der zehn Highlights</a>\n  </div>\n  {highlightsOnly&&<p role=\"status\">Die Karte zeigt belegte Kartenorte und die Stadtteile der Vier- und Marschlande. Alle zehn Ziele stehen in der Liste, auch Landschafts- und Wasserziele ohne einzelne Kartenposition.</p>}\n  <details className=\"tourism-map-guide\"><summary>Kartenzeichen und Kategorien</summary>\n   <ul>{tourismMapLegend.map(([symbol,label,description])=><li key={label}><span className=\"tourism-guide-symbol\" aria-hidden=\"true\">{symbol}</span><span><strong>{label}</strong> · {description}</span></li>)}</ul>\n   <h3>Themenkürzel der Ortsmarker</h3>\n   <ul>{tourismCategories.map(category=><li key={category.id}><span className=\"tourism-guide-symbol\" style={{background:markerColor(category.id)}} aria-hidden=\"true\">{tourismCategorySymbols[category.id]}</span><span>{tourismCategorySymbols[category.id]} · {category.label}</span></li>)}</ul>\n  </details>\n"
+  },
+  {
+    "before": "  <details className=\"tourism-map-category-filter\"><summary>Kartenkategorien ({mapKinds.size} von {tourismMapCategories.length})</summary><fieldset className=\"tourism-map-filters\"><legend>Kartenkategorien</legend><div className=\"tourism-filter-chips\">{tourismMapCategories.map(category=><label className=\"tourism-chip\" key={category.id}><input type=\"checkbox\" checked={mapKinds.has(category.id)} onChange={()=>setMapKinds(current=>{const next=new Set(current);next.has(category.id)?next.delete(category.id):next.add(category.id);mapKindsRef.current=next;return next})}/>{category.label}</label>)}</div></fieldset></details>\n",
+    "after": "  {!highlightsOnly&&<details className=\"tourism-map-category-filter\"><summary>Kartenkategorien ({mapKinds.size} von {tourismMapCategories.length})</summary><fieldset className=\"tourism-map-filters\"><legend>Kartenkategorien</legend><div className=\"tourism-filter-chips\">{tourismMapCategories.map(category=><label className=\"tourism-chip\" key={category.id}><input type=\"checkbox\" checked={mapKinds.has(category.id)} onChange={()=>setMapKinds(current=>{const next=new Set(current);next.has(category.id)?next.delete(category.id):next.add(category.id);mapKindsRef.current=next;return next})}/>{category.label}</label>)}</div></fieldset></details>}\n"
+  },
+  {
+    "before": "",
+    "after": "  if(route.params.highlights==='1')document.getElementById('tourism-highlights-title')?.focus();\n },[route.params.highlights]);\n useEffect(()=>{\n"
+  },
+  {
+    "before": "   <section className=\"tourism-highlights panel\" aria-labelledby=\"tourism-highlights-title\"><div className=\"eyebrow\">AUSWAHL VON BERGEDORF.DE</div><h2 id=\"tourism-highlights-title\">10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href={tourismItemHref(highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}</li>)}</ul><a href=\"https://www.bergedorf.de/10-highlights\" target=\"_blank\" rel=\"noopener noreferrer\">Auswahl auf Bergedorf.de öffnen →</a></section>\n",
+    "after": "   <section className=\"tourism-highlights panel\" aria-labelledby=\"tourism-highlights-title\"><div className=\"eyebrow\">AUSWAHL VON BERGEDORF.DE</div><h2 id=\"tourism-highlights-title\" tabIndex={-1}>10 Highlights in Bergedorf</h2><p>Die folgende Auswahl übernimmt die zehn von Bergedorf.de veröffentlichten Highlights. Sie ist keine Rangfolge und keine eigenständige Bewertung von „Bergedorf gemeinsam“.</p><ul>{tourismHighlights.map(highlight=><li key={highlight.id}><a href={tourismItemHref(highlight.itemIds[0])}>{highlight.title}</a>{highlight.kind==='area'?<span> · Landschafts-/Gebietsbezeichnung</span>:null}<p>{tourismItems.find(item=>item.id===highlight.itemIds[0])?.description}</p></li>)}</ul><a href=\"https://www.bergedorf.de/10-highlights\" target=\"_blank\" rel=\"noopener noreferrer\">Auswahl auf Bergedorf.de öffnen →</a></section>\n"
+  },
+  {
+    "before": "    {sections.related.length>0&&<section className=\"panel tourism-related-offers\"><h3>Verwandte Angebote</h3><ul>{sections.related.map(entry=><li key={entry.id}><a href={tourismItemHref(entry.id)}>{entry.name}</a> <span>· {categoryLabel(primaryTourismCategory(entry))}</span></li>)}</ul></section>}\n",
+    "after": "    {sections.related.length>0&&<section className=\"panel tourism-related-offers\"><h3>Verwandte Angebote</h3>{category?.id==='rundgaenge'&&<p>Diese Angebote ergänzen das Thema. Ein Eintrag hier belegt weder eine Station am Weg noch einen bestimmten Umweg.</p>}<ul>{sections.related.map(entry=><li key={entry.id}><a href={tourismItemHref(entry.id)}>{entry.name}</a> <span>· {categoryLabel(primaryTourismCategory(entry))}</span></li>)}</ul></section>}\n"
+  }
+]

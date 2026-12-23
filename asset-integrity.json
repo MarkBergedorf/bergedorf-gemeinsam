@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "cf8dc6e808c08ab828f4f0039e15af4214de6975bac9de253a63fe12a05d7013"
+      "sha256": "ad877f70649cc76087749115f4fa53499f36e19730b53fd9d95cd7a4b06a05b4"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -157,9 +157,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-De5IPCLW.js",
+      "path": "assets/history-tiles-C951XSYc.js",
       "bytes": 558642,
-      "sha256": "d169ceeac5f9aa8be7605e0bdb3b5468659176fa1bff2dc86c19284ba06a4a00"
+      "sha256": "ee823029958fe3ea166a08fd9eb44818690dd2463d3ebc11f6c8addad352b160"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -192,14 +192,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-CTcR4Kt4.js",
-      "bytes": 4172889,
-      "sha256": "58f5fc2d8e121963e9bf35cc03a8b6cd76c528a75c82b4a18cf8e1dbeb6842a9"
+      "path": "assets/index-4c_SB2z2.css",
+      "bytes": 268240,
+      "sha256": "71dc074c347453916a04daec74048f422736f97ae9c5c1df9b31770f36107341"
     },
     {
-      "path": "assets/index-DWCgcovr.css",
-      "bytes": 267199,
-      "sha256": "1ef1c1d4a6e059ea70e28af4a67f4c61952750f6ff1962e7e9f9c5f1b1e9ff44"
+      "path": "assets/index-BOXPOzEJ.js",
+      "bytes": 4176338,
+      "sha256": "ce194bd7a31096f3099649424fe28081eb03aa57ba942aee2509ede67d90b401"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -222,9 +222,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-DB91SrKX.js",
+      "path": "assets/leaflet-src-CW6_3A0L.js",
       "bytes": 148818,
-      "sha256": "15a45bef211e69c33c75e6febb19f1ac99075a0550e4319c22377e49ba10196c"
+      "sha256": "c768989ff116cb8f2cd62c3e2ae521ed4957a39cdb1e83055a8aa4452647823c"
     },
     {
       "path": "assets/leaflet.css",
@@ -614,7 +614,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "cf8dc6e808c08ab828f4f0039e15af4214de6975bac9de253a63fe12a05d7013"
+      "sha256": "ad877f70649cc76087749115f4fa53499f36e19730b53fd9d95cd7a4b06a05b4"
     },
     {
       "path": "manifest.webmanifest",
@@ -16278,8 +16278,8 @@
     },
     {
       "path": "teilen/tourismus/index.html",
-      "bytes": 4622,
-      "sha256": "cb62d967766101b48111f3b9b4fcf2d60b0494743a6ca1b88756214f56dba626"
+      "bytes": 10306,
+      "sha256": "4ee1c43e4705300a5de86008fd9da823b7d884148f68d45307d47b79017c05a7"
     },
     {
       "path": "teilen/tourismus/quadrat.svg",
@@ -17128,8 +17128,8 @@
     },
     {
       "path": "teilen/tourismus-karte/index.html",
-      "bytes": 18901,
-      "sha256": "de5467b15721311a4650c9e5a0a7cd8da7a0a7f6b965b23e2fb88ce952ab7d71"
+      "bytes": 24585,
+      "sha256": "79a4fc12df2d17eccede4c06c8b7b8b431eaf1234e9124fcda3ee9d660756036"
     },
     {
       "path": "teilen/tourismus-karte/quadrat.svg",

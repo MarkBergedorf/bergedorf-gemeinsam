@@ -3,7 +3,15 @@ import {readFileSync} from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {withoutPr68CopyCleanup} from './pr68-copy-cleanup.mjs';
 const changes=JSON.parse(readFileSync(new URL('./auftrag22-authorized-changes.json',import.meta.url),'utf8'));
+const tourismMapChanges=JSON.parse(readFileSync(new URL('./auftrag69-tourism-map-changes.json',import.meta.url),'utf8'));
 export function withoutAuftrag22(path,value){
+ if(path.replace(/^frontend\//,'')==='app/tourism.tsx'){
+  for(const {before,after} of tourismMapChanges.toReversed()){
+   const offset=value.indexOf(after);
+   if(offset<0||value.indexOf(after,offset+1)>=0)throw new Error('Arbeitsauftrag 69: Kartenänderung nicht eindeutig.');
+   value=value.slice(0,offset)+before+value.slice(offset+after.length);
+  }
+ }
  value=withoutTopicNavigation(path,value);
  const relative=path.replace(/^frontend\//,'');
  if(relative==='app/platform.tsx')value=value.replace("import {ParticipantAccess} from './firebase-account';","import {ParticipantAccess} from './participant-access';").replace("['anmelden','registrieren','konto'].includes(page)?<ParticipantAccess/>","page==='anmelden'?<ParticipantAccess/>");
