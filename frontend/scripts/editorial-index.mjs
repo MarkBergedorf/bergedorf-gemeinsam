@@ -12,7 +12,7 @@ import {resolve} from 'node:path';
 import {platformUrl, shareAsset, shareUrl} from '../lib/editorial-sharing.mjs';
 import {gazetteerEntries, placePageHref} from '../lib/gazetteer.mjs';
 import {tourismItems} from '../lib/tourism-data.mjs';
-import {tourismItemHref} from '../lib/tourism-navigation.mjs';
+import {tourismItemHref,tourismVisitPlans} from '../lib/tourism-navigation.mjs';
 import {eventOccurrences, eventHref} from '../lib/events.mjs';
 
 export const escape = text => String(text).replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
@@ -152,13 +152,16 @@ export function editorialPage(record,links) {
     '<section><h2>Kartenzeichen und Kategorien</h2><dl>'+
     tourismMapLegend.map(([symbol,label,description])=>'<dt>'+escape(symbol+' · '+label)+'</dt><dd>'+escape(description)+'</dd>').join('')+
     tourismCategories.map(category=>'<dt>'+escape(tourismCategorySymbols[category.id])+'</dt><dd>'+escape(category.label)+'</dd>').join('')+
-    '</dl><h2>10 Highlights in Bergedorf</h2><ul>'+tourismHighlights.map(highlight=>{
+    '</dl><h2>Besuch planen</h2>'+tourismVisitPlans.map(plan=>
+      '<section><h3>'+escape(plan.duration+' · '+plan.title)+'</h3><p>'+escape(plan.description)+'</p><ul>'+
+      plan.itemIds.map(id=>'<li><a href="'+escape(links.get(tourismItemHref(id))??base+tourismItemHref(id))+'">'+escape(tourismById(id).name)+'</a></li>').join('')+
+      '</ul></section>').join('')+'<h2>10 Highlights in Bergedorf</h2><ul>'+tourismHighlights.map(highlight=>{
       const item=tourismById(highlight.itemIds[0]);
       const href=tourismItemHref(item.id);
       return '<li><a href="'+escape(links.get(href)??base+href)+'">'+escape(highlight.title)+'</a><p>'+escape(item.description)+'</p></li>';
     }).join('')+'</ul></section>':'';
   const notesHtml=notes.length ? '<h2>Weitere Angaben</h2><ul>'+notes.map(note=>'<li>'+escape(note)+'</li>').join('')+'</ul>' : '';
-  const sourceHtml=sources.length ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
+  const sourceHtml=sources.length&&!tourism.has(entry.href) ? '<h2>Quellen</h2><ul>'+sources.map(source=>'<li><a href="'+escape(source.url)+'">'+escape(source.label??source.url)+'</a>'+ (source.locator?' · '+escape(source.locator):'')+'</li>').join('')+'</ul>' : '';
   return {
     robots:'index, follow',
     canonical:shareUrl(canonical),

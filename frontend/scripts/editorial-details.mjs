@@ -8,7 +8,7 @@ import {historicalArticlePresentation} from '../lib/historical-article-presentat
 import {historicalMapPointsFor} from '../lib/historical-map-points.mjs';
 import {tourismItems, tourismMarkers} from '../lib/tourism-data.mjs';
 import {tourismRouteMapPoints} from '../lib/tourism-map-routes.mjs';
-import {tourismItemHref,tourismPrimarySource,additionalTourismSources,relatedTourismCategories,tourismCategoryHref} from '../lib/tourism-navigation.mjs';
+import {tourismItemHref,tourismPrimarySource,additionalTourismSources,relatedTourismCategories,tourismCategoryHref,tourismStationLinks,uniqueTourismLinks} from '../lib/tourism-navigation.mjs';
 import {lonelinessHelpOffers} from '../lib/loneliness-help.mjs';
 import {eventOccurrences, eventHref, eventSeriesById, eventPrice, eventTimeLabel} from '../lib/events.mjs';
 import {directoryCatalog} from '../lib/directory.mjs';
@@ -119,7 +119,12 @@ export function editorialDetails(entry,escape,links) {
   const tourism= tourismByHref.get(entry.href)??tourismByHref.get(tourismItemHref(new URLSearchParams(query).get('ort')));
   if(tourism){
     const primary=tourismPrimarySource(tourism);
-    const sources=[primary,...additionalTourismSources(tourism)];
+    const seenLinks=new Set();
+    const sources=uniqueTourismLinks([
+      {url:tourism.coordinateSource,label:'Position auf der Karte anzeigen'},
+      primary,...additionalTourismSources(tourism),tourism.source,
+      {url:tourism.linkOnlyRouteUrl,label:'Originalroute und GPX beim Herausgeber'},
+    ],seenLinks);
     const stations=tourism.routeStations??[];
     const points=tourismRouteMapPoints.filter(point=>point.itemId===tourism.id||point.itemIds?.includes(tourism.id));
     const categories=relatedTourismCategories(tourism);
@@ -133,14 +138,13 @@ export function editorialDetails(entry,escape,links) {
       return (station.itemId?anchor(tourismItemHref(station.itemId),name):clean(name))+
         (station.description?paragraphs([station.description]):'')+(station.alternative?' · Alternativstrecke':'');
     }),'ol'):'')+
-    (points.length?'<h3>Kartenpunkte</h3>'+list(points.map(point=>clean(point.name)+' · '+clean(point.lat+', '+point.lon)+' · '+external(point.coordinateSource,'Kartenbeleg'))):'')+
+    (points.length?'<h3>Kartenpunkte</h3>'+list(points.map(point=>[clean(point.name),clean(point.lat+', '+point.lon),...tourismStationLinks(point,seenLinks).map(link=>external(link.url,link.label))].join(' · '))):'')+
     (tourism.routePlaceIds?.length?'<h3>Orte entlang der Route</h3>'+list(tourism.routePlaceIds.flatMap(id=>{
       const place=tourismByHref.get(tourismItemHref(id));
       return place?[anchor(tourismItemHref(id),place.name)]:[];
     })):'')+
     (categories.length?'<h3>Weitere Themenbereiche</h3>'+list(categories.map(id=>anchor(tourismCategoryHref(id),id))):'')+
-    '<h3>Quellen und Downloads</h3>'+list(sources.map(source=>external(source.url,source.label)))+
-    (tourism.linkOnlyRouteUrl?'<p>'+external(tourism.linkOnlyRouteUrl,'Originalroute und GPX beim Herausgeber')+'</p>':''));
+    '<h3>Quellen und Downloads</h3>'+list(sources.map(source=>external(source.url,source.label))));
   }
 
   const historic=historicByHref.get(entry.href)??historicByHref.get(route+'?ort='+encodeURIComponent(new URLSearchParams(query).get('ort')??''));
