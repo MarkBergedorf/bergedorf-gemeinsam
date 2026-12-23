@@ -132,7 +132,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
        const article=document.createElement('article'),h=document.createElement('h3'),p=document.createElement('p');
        h.textContent=item.name;p.textContent=`${categoryLabel(primaryTourismCategory(item))} · ${item.place}${item.address?' · '+item.address:''}`;
        article.append(h,p);
-       if(item.marketInfo){const hours=document.createElement('p');hours.textContent='Regulär: '+marketRegularLabel(item);article.append(hours);const exceptions=upcomingMarketExceptions(item,marketDateRef.current);if(exceptions.length){const list=document.createElement('ul');for(const entry of exceptions){const line=document.createElement('li');line.textContent=marketExceptionLabel(entry);list.append(line)}article.append(list)}if(item.marketInfo.type==='uncertain'){const status=document.createElement('p');status.textContent=item.status;article.append(status)}}
+       if(item.marketInfo){const hours=document.createElement('p');hours.textContent=(item.marketInfo.publishedHours?'Veröffentlichte Angaben: ':'Regulär: ')+marketRegularLabel(item);article.append(hours);const exceptions=upcomingMarketExceptions(item,marketDateRef.current);if(exceptions.length){const list=document.createElement('ul');for(const entry of exceptions){const line=document.createElement('li');line.textContent=marketExceptionLabel(entry);list.append(line)}article.append(list)}if(!item.marketInfo.hours){const status=document.createElement('p');status.textContent=item.status;article.append(status)}}
        appendPopupLinks(article,uniqueTourismLinks([
         {url:item.coordinateSource,label:'Position auf der Karte anzeigen'},
         {url:tourismItemHref(item.id),label:'Zum Listeneintrag'},
@@ -145,7 +145,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
      const first=group[0],node=document.createElement('div');
      appendPlaces(node,group);
      const market=group.find(item=>item.marketInfo);
-     const symbol=market?.marketInfo.type==='organic'?'Bio':market?.marketInfo.type==='uncertain'?'?':'M';
+     const symbol=market?.marketInfo.type==='organic'?'Bio':'M';
      const isHighlight=group.some(item=>item.highlight);
      const category=primaryTourismCategory(first);
      const icon=market?L.divIcon({className:'tourism-market-marker tourism-market-marker--'+market.marketInfo.type,html:'<span>'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]}):
@@ -425,11 +425,11 @@ export function TourismPage(){
     <div className="tourism-market-fields">
      <label>Stadtteil oder Gebiet <select value={marketFilters.place} onChange={event=>setMarketFilters({...marketFilters,place:event.target.value})}><option value="">Alle Gebiete</option>{[...new Set(weeklyMarkets.map(market=>market.place))].sort((a,b)=>a.localeCompare(b,'de')).map(place=><option key={place}>{place}</option>)}</select></label>
      <label>Wochentag <select value={marketFilters.weekday} onChange={event=>setMarketFilters({...marketFilters,weekday:event.target.value})}><option value="">Alle Tage</option>{marketWeekdays.map(({value,label})=><option key={value} value={value}>{label}</option>)}</select></label>
-     <label>Marktart <select value={marketFilters.type} onChange={event=>setMarketFilters({...marketFilters,type:event.target.value})}><option value="">Alle Marktarten</option><option value="weekly">Wochenmarkt</option><option value="organic">Biomarkt</option><option value="uncertain">Marktstatus offen</option></select></label>
+     <label>Marktart <select value={marketFilters.type} onChange={event=>setMarketFilters({...marketFilters,type:event.target.value})}><option value="">Alle Marktarten</option><option value="weekly">Wochenmarkt</option><option value="organic">Biomarkt</option></select></label>
      <label className="tourism-chip"><input type="checkbox" checked={marketFilters.today} onChange={event=>setMarketFilters({...marketFilters,today:event.target.checked})}/> Heute geöffnet</label>
     </div>
     <p>Der Wochentagsfilter berücksichtigt den nächsten ausgewählten Tag. „Heute geöffnet“ zeigt Märkte mit einem Termin am heutigen Tag in Hamburg, auch vor der Öffnung oder nach Marktschluss.</p>
-    <p><strong>M</strong> Wochenmarkt · <strong>Bio</strong> Biomarkt · <strong>?</strong> Marktstatus offen. <a href={marketHolidaySource} target="_blank" rel="noopener noreferrer">Amtliche Sondertermine 2026/2027</a></p>
+    <p><strong>M</strong> Wochenmarkt · <strong>Bio</strong> Biomarkt · Statushinweise stehen am jeweiligen Markt. <a href={marketHolidaySource} target="_blank" rel="noopener noreferrer">Amtliche Sondertermine 2026/2027</a></p>
    </section>:<TourismControls query={query} setQuery={setQuery} selected={selected} toggle={toggle} freeOnly={freeOnly} setFreeOnly={setFreeOnly} bikeFriendlyOnly={bikeFriendlyOnly} setBikeFriendlyOnly={setBikeFriendlyOnly} resultCount={category?sections.entries.length+sections.related.length:matches.length}/>}
    {(category||filtering)&&<p><button className="text-button" type="button" onClick={()=>document.getElementById('tourismus-results')?.focus()}>Zu den Angeboten</button></p>}
    <TourismMap items={mapItems} categoryId={categoryId} categoryName={category?.label} marketDate={marketDate} focusId={focusId} focusSequence={focus.sequence} onClearFocus={()=>setFocus(current=>({...current,id:''}))}/>
@@ -511,7 +511,7 @@ function MarketSchedule({item,date}:{item:any,date:string}){
  const special=upcomingMarketExceptions(item,date);
  return <>
   <dl className="tourism-market-details">
-   <div><dt>Reguläre Marktzeiten</dt><dd>{marketRegularLabel(item)}{item.marketInfo.hours?' · wöchentlich':''}</dd></div>
+   <div><dt>{item.marketInfo.publishedHours?'Veröffentlichte Marktzeiten':'Reguläre Marktzeiten'}</dt><dd>{marketRegularLabel(item)}{item.marketInfo.hours?' · wöchentlich':''}</dd></div>
    {Object.entries(item.marketInfo.details).map(([label,value])=><div key={label}><dt>{label}</dt><dd>{String(value)}</dd></div>)}
   </dl>
   {special.length>0&&<div className="tourism-caution"><strong>Abweichende Markttermine</strong><ul>{special.map(entry=><li key={entry.date}>{marketExceptionLabel(entry)}</li>)}</ul></div>}

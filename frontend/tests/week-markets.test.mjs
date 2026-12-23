@@ -36,3 +36,14 @@ test('holiday replacements, cancellations, unconfirmed dates and expiry',()=>{
   assert.deepEqual(filterWeeklyMarkets(weeklyMarkets,{date:'2027-01-02',today:true}),[lohbruegge,fleet]);
   assert.ok(weeklyMarkets.every(market=>upcomingMarketExceptions(market,'2027-01-02').length===0));
 });
+
+test('Nettelnburg wird als Wochenmarkt geführt, veröffentlichte Zeiten bleiben unbestätigt',()=>{
+ assert.equal(edith.name,'Wochenmarkt Nettelnburg – Edith-Stein-Platz');
+ assert.equal(edith.address,'Edith-Stein-Platz 1, 21035 Hamburg');
+ assert.deepEqual([edith.lat,edith.lon],[53.48688,10.18081]);
+ assert.equal(edith.marketInfo.type,'weekly');
+ assert.deepEqual(edith.marketInfo.publishedHours,['12:00','18:00']);
+ assert.ok(filterWeeklyMarkets(weeklyMarkets,{weekday:'5',date:'2026-12-11'}).includes(edith));
+ assert.ok(!filterWeeklyMarkets(weeklyMarkets,{today:true,date:'2026-12-11'}).includes(edith));
+ assert.equal(marketHoursOn(edith,'2026-12-11'),null);
+});

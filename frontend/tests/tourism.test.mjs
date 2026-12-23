@@ -13,7 +13,7 @@ test('tourism directory has all 13 categories and stable unique records',()=>{
   for(const item of tourismItems){
     assert.ok(item.name&&item.description&&item.place,item.id);
     assert.ok(item.source?.url?.startsWith('https://'),item.id);
-    assert.match(item.checkedOn,item.marketInfo?/^2026-12-07$/:/^2026-11-\d{2}$/,item.id);
+    assert.match(item.checkedOn,item.marketInfo?/^2026-12-(07|23)$/:/^2026-11-\d{2}$/,item.id);
   }
 });
 
