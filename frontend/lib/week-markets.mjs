@@ -35,14 +35,14 @@ const label = (url,label) => ({url,label});
 const city = label(marketOverview,'Amtliche Übersicht der Bergedorfer Wochenmärkte');
 const contacts = label(contactSource,'Bezirksamt – Marktmeister und Marktzeiten');
 const special = label(marketHolidaySource,'Bezirksamt – Sondertermine 2026/2027');
-function market({id,name,place,address,lat,lon,osm,slug,weekdays,description,type='weekly',hours=standard,exceptions=[],details={},barrier='',source,additionalSources,status}) {
+function market({id,name,place,address,lat,lon,osm,slug,weekdays,description,type='weekly',hours=standard,publishedHours=null,checkedOn='2026-12-07',exceptions=[],details={},barrier='',source,additionalSources,status}) {
   return {
     id,name,place,address,lat,lon,category:marketCategory.id,description,barrier,
     coordinateSource:'https://www.openstreetmap.org/'+osm,
     source:source??label(publicSource(slug),'Hamburg.de – Marktprofil'),
     additionalSources:additionalSources??[city,contacts,...(exceptions.length&&type!=='organic'?[special]:[])],
-    checkedOn:'2026-12-07',status:status??'Quelle am 07.12.2026 geprüft',mapKinds:['weekly-markets'],
-    marketInfo:{type,weekdays,hours,exceptions,details},
+    checkedOn,status:status??'Quelle am 07.12.2026 geprüft',mapKinds:['weekly-markets'],
+    marketInfo:{type,weekdays,hours,publishedHours,exceptions,details},
   };
 }
 export const weeklyMarkets = [
@@ -72,13 +72,14 @@ export const weeklyMarkets = [
    slug:'fleetplatz-339478',weekdays:[6],exceptions:christmas,barrier:'Der Marktplatz ist laut Hamburg.de barrierefrei.',
    description:'Samstagsmarkt am Fleetplatz mit Lebensmitteln, Pflanzen und Imbiss.',
    details:{Warenangebot:'Obst, Gemüse, Fleisch, Fisch, Käse, Backwaren, Feinkost, Blumen und Grillhähnchen.',Marktstände:'14 laut Marktprofil.',ÖPNV:'S Allermöhe (S2, S7); Busse 32, 329, 335 und 629 im Umfeld.',Parken:'Keine Kundenparkplätze laut Marktprofil.',Ansprechpartner:'Bezirksamt Bergedorf, Marktmeister Rathmann.'}}),
- market({id:'marktstandort-edith-stein-platz',name:'Marktstandort Edith-Stein-Platz',place:'Neuallermöhe',
-   address:'Edith-Stein-Platz, 21035 Hamburg',lat:53.48688,lon:10.18081,osm:'way/84985242',
-   type:'uncertain',weekdays:[],hours:null,
+ market({id:'marktstandort-edith-stein-platz',name:'Wochenmarkt Nettelnburg – Edith-Stein-Platz',place:'Neuallermöhe',
+   address:'Edith-Stein-Platz 1, 21035 Hamburg',lat:53.48688,lon:10.18081,osm:'way/84985242',
+   type:'weekly',weekdays:[5],hours:null,publishedHours:['12:00','18:00'],checkedOn:'2026-12-23',
    description:'2019 war hier ein privater Freitagsmarkt dokumentiert. Ein Lokalbericht vom Juli 2026 nennt die früheren Zeiten Freitag 11:00–17:00 Uhr, weniger Stände und das Ende der bisherigen Nutzungserlaubnis. Die Blumenhändlerin meldete im September ihre Rückkehr zum 18. September 2026.',
-   status:'Rückkehr eines Blumenstands im September berichtet. Regelmäßiger Gesamtmarkt, aktuelle Zeiten und Organisation offen.',
+   status:'Der Blumenstand ist seit dem 18. September 2026 wieder dokumentiert. Die veröffentlichten Zeiten 12:00–18:00 Uhr, die Zahl der Stände und die Organisation sind nicht abschließend bestätigt.',
    source:label('https://bv-hh.de/bergedorf/documents/wochenmaerkte-13645','Bezirksversammlung – Kleine Anfrage 21-0197.01'),
-   additionalSources:[label(localArticle,'Lokalbericht vom 11. Juli 2026 und Rückmeldung vom 28. September')]}),
+   details:{'Veröffentlichter Markttag':'Freitag','Veröffentlichte Zeiten':'12:00–18:00 Uhr, nicht abschließend bestätigt. Aktueller Umfang und verbindliche Zeiten offen.'},
+   additionalSources:[label(localArticle,'Lokalbericht vom 11. Juli 2026 und Rückmeldung vom 28. September'),label('https://www.biunsinnorden.de/veranstaltungen/hamburg-wochenmarkt-hamburg-nettelnburg-13005','Veröffentlichte Freitagszeiten – Veranstaltungskalender'),label('https://www.happycow.net/reviews/wochenmarkt-hamburg-207670/719355','Verzeichniseintrag zur Anschrift'),label('https://www.hamburg.de/branchenbuch/hamburg/eintrag/101301131/','Hamburg.de – Branchenbuch (vom Betreiber genannter Verweis)'),contacts]}),
 ];
 
 export function marketHoursOn(item,date) {
@@ -91,11 +92,12 @@ export function filterWeeklyMarkets(items,{place='',weekday='',type='',today=fal
   const picked=weekday===''?null:nextMarketWeekday(date,weekday);
   return items.filter(item=>
     (!place||item.place===place)&&(!type||item.marketInfo.type===type)&&
-    (!picked||marketHoursOn(item,picked))&&(!today||(!picked||picked===date)&&marketHoursOn(item,date)));
+    (!picked||marketHoursOn(item,picked)||(!today&&!item.marketInfo.hours&&item.marketInfo.publishedHours&&item.marketInfo.weekdays.includes(Number(weekday))))&&(!today||(!picked||picked===date)&&marketHoursOn(item,date)));
 }
 export const marketHoursLabel = hours => hours ? hours.join('–')+' Uhr' : 'Keine bestätigten aktuellen Marktzeiten';
 export function marketRegularLabel(item) {
-  const {weekdays,hours}=item.marketInfo;
+  const {weekdays,hours,publishedHours}=item.marketInfo;
+  if(!hours&&publishedHours)return weekdays.map(day=>days[day]).join(' und ')+', '+marketHoursLabel(publishedHours)+' (veröffentlicht, nicht abschließend bestätigt)';
   return hours ? weekdays.map(day=>days[day]).join(' und ')+', '+marketHoursLabel(hours) : marketHoursLabel(null);
 }
 export const upcomingMarketExceptions = (item,date=berlinMarketDate()) => item.marketInfo.exceptions.filter(entry=>entry.date>=date);
