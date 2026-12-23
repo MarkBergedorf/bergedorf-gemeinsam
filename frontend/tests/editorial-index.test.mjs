@@ -99,3 +99,14 @@ test('Themenbaum ordnet Ortsartikel und historische Gaststätten ihrem Originalb
     assert.ok(all.find(node=>node.entry.href===parent).children.some(node=>node.entry.href===child),child);
   }
 });
+
+test('Touristische Leseansichten verlinken jedes externe Ziel höchstens einmal',async()=>{
+  const {editorialPage}=await import('../scripts/editorial-index.mjs');
+  const {tourismLinkKey}=await import('../lib/tourism-navigation.mjs');
+  const links=new Map(entries.map(entry=>[entry.href,'/bergedorf-gemeinsam/'+sharePath(entry)]));
+  for(const record of records.filter(record=>record.entry.href.startsWith('#tourismus'))){
+    const hrefs=[...editorialPage(record,links).html.matchAll(/<a href="(https?:[^"]+)"/gu)]
+      .map(([,href])=>tourismLinkKey(href.replaceAll('&amp;','&')));
+    assert.equal(new Set(hrefs).size,hrefs.length,record.entry.href);
+  }
+});

@@ -13,5 +13,6 @@ export const tourismMapLegend=[
  ['M','Markt','Wochenmarkt. Bio kennzeichnet einen Biomarkt. Ein Fragezeichen kennzeichnet einen Eintrag mit ungeklärtem Status.'],
  ['━','Routenlinie','Geprüfte Kartengeometrie. Den Namen zeigt die Karte an der Linie oder beim Auswählen. Gestrichelte Linien unterscheiden einzelne Radrouten.'],
  ['▧','Fläche mit gestricheltem Rand','Stadtteile der Vier- und Marschlande zur Orientierung. Die Fläche beschreibt keine Zugangsrechte.'],
+ ['▩','Grüne Fläche mit gepunktetem Rand','Amtliche Grenze eines Naturschutzgebiets. Hinweise zu erlaubten Wegen und Betretung stehen bei der zuständigen Behörde.'],
  ['□','Dünne grüne Grenze','Amtliche Stadtteilgrenzen. Wasser, Straßen und weitere Hintergrundzeichen gehören zur Grundkarte.'],
 ];

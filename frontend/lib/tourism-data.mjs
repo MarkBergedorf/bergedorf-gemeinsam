@@ -338,6 +338,11 @@ for(const id of ['schloss','rieckhaus','berg-museumslandschaft','sternwarte-fueh
  const item=tourismItems.find(entry=>entry.id===id);if(item){item.checkedOn='2026-11-30';item.status=item.hidden?'Mit der Tourist-Information zusammengeführt':'Quellen geprüft am 30.11.2026'}
 }
 
+tourismRevision('wc-directory',{
+ supplementalDescription:'Öffentliche Toilette Bahnhof Bergedorf, Weidenbaumsweg 14. Laut Hamburger Standortübersicht, abgerufen am 23.12.2026, barrierefrei zugänglich, Euro-Schlüssel vorhanden, Entgelt 1,00 Euro. Öffnungszeiten Montag bis Freitag 05:00–21:00 Uhr, Samstag und Sonntag 07:00–21:00 Uhr. Einen genauen Toiletteneingang weist die Bürgerplattform nicht als Kartenposition aus.',
+ additionalSources:review36Sources(['https://www.hamburg.de/iason/apps/oeffentliche-toiletten/detail/A031050128/','Hamburger Standortübersicht – öffentliche Toilette Bahnhof Bergedorf']),
+});
+
 for(const highlight of tourismHighlights){
  for(const id of highlight.itemIds){const item=tourismItems.find(entry=>entry.id===id);if(item){item.highlightIds=[...(item.highlightIds||[]),highlight.id];item.highlight=true}}
 }

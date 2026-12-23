@@ -27,6 +27,12 @@ try{
  await page.getByRole('button',{name:'Alle 10 Highlights anzeigen'}).click();
  await expect(page.getByRole('button',{name:'Zurück zur Kartenauswahl'})).toHaveAttribute('aria-pressed','true');
  await expect(page.locator('.tourism-map-canvas')).toHaveCount(0);
+ await page.route('https://tiles.openfreemap.org/**',route=>route.abort());
+ await page.getByRole('button',{name:'Zustimmen',exact:true}).click();
+ await expect(page.locator('[data-tourism-protected-area="boberger-niederung"]')).toHaveCount(2);
+ await expect(page.locator('[data-tourism-protected-area="kirchwerder-wiesen"]')).toHaveCount(0);
+ await page.getByRole('button',{name:'Zurück zur Kartenauswahl'}).click();
+ await expect(page.locator('[data-tourism-protected-area]')).toHaveCount(7);
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
  await plain.goto(base+'teilen/tourismus/');
  await expect(plain.getByRole('heading',{name:'10 Highlights in Bergedorf'})).toBeVisible();

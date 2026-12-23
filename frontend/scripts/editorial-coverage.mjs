@@ -1,3 +1,4 @@
+import {tourismProtectedAreaAsset} from '../lib/tourism-protected-areas.mjs';
 import {editorialShareCatalog, shareExcerpt} from '../lib/editorial-sharing.mjs';
 import {guide, rentHref} from '../lib/rent-guide.mjs';
 
@@ -16,6 +17,7 @@ export function editorialBuildEntries(state) {
 }
 
 export const publicGeometry=[
+  [tourismProtectedAreaAsset,'Amtliche Grenzen ausgewählter Naturschutzgebiete'],
   ['bergedorf-boundary.geojson','Bezirksgrenze Bergedorf'],
   ['bergedorf-stadtteile.geojson','Stadtteilgrenzen'],
   ['history-infrastructure.geojson','Historische Karteninfrastruktur'],
