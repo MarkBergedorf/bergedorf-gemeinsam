@@ -17,6 +17,7 @@ try{
  for(const width of [390,768,1440]){
   await page.setViewportSize({width,height:900});
   await page.goto(base+'#tourismus');
+  await page.reload();
   const legend=page.locator('.tourism-map-guide');
   await legend.locator('summary').click();
   await expect(legend.getByText('G · Gastronomie, Cafés & Einkehr',{exact:true})).toBeVisible();
