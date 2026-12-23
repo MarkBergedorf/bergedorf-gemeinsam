@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "c70a8ec174368da704978d09ac535db630cdf8bdc917d131387ce45e523f4ebc"
+      "sha256": "2794c79be19a55a5b47e285af21e56d4cfd714f59b59fbb3a9466e0e8828e0d4"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -30,6 +30,11 @@
       "path": "assets/bergedorf-boundary.geojson",
       "bytes": 11417,
       "sha256": "7926776eb05ed396b2ca94c47e0ab4132478fe2718b6b0f7940376048c177561"
+    },
+    {
+      "path": "assets/bergedorf-schutzgebiete-tourismus.geojson",
+      "bytes": 182490,
+      "sha256": "baa2551b61e94451c9f34615cc01a1c1d2c1898e2b5faf52958912e6f8fd9797"
     },
     {
       "path": "assets/bergedorf-stadtteile.geojson",
@@ -157,9 +162,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-BE41BRWl.js",
+      "path": "assets/history-tiles-CR6g0E4o.js",
       "bytes": 558642,
-      "sha256": "f7c15da16c67b43cb4214828a3829551c9972dedc86c132297d14ff30df669cc"
+      "sha256": "0b0aa1e3f49d9c353b54463c05dd44f766acadb37a6a77dd3ef54f2ec2e3dd5a"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -192,14 +197,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-4c_SB2z2.css",
-      "bytes": 268240,
-      "sha256": "71dc074c347453916a04daec74048f422736f97ae9c5c1df9b31770f36107341"
+      "path": "assets/index-CUNMBXfi.css",
+      "bytes": 268499,
+      "sha256": "fd708a8a62bb8cc6fa3e3e8642cff2ec82d4d8604523725f9fcbec5ab638401a"
     },
     {
-      "path": "assets/index-CpObnJdV.js",
-      "bytes": 4178240,
-      "sha256": "c7bcf3c855cadc6b8f076d8d924fd6a91c0c3b4fe76c95a9c30e9ca9aab62b74"
+      "path": "assets/index-KIvf_6HE.js",
+      "bytes": 4180495,
+      "sha256": "6925314292bb46bc9ec005192d26d20b079d0a81dbb7f12aca570a01eb71b344"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -222,9 +227,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-CIPDXSbD.js",
+      "path": "assets/leaflet-src-C_Ch_KDp.js",
       "bytes": 148818,
-      "sha256": "9641aceaaf551299eda00a1b2ec82e37f41095982619e68acd073e969b8ec4c9"
+      "sha256": "d8a968f6ef96cdb65267ffc114ce06fca2eb02cfd867f2a7da000e7157a79f8e"
     },
     {
       "path": "assets/leaflet.css",
@@ -614,7 +619,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "c70a8ec174368da704978d09ac535db630cdf8bdc917d131387ce45e523f4ebc"
+      "sha256": "2794c79be19a55a5b47e285af21e56d4cfd714f59b59fbb3a9466e0e8828e0d4"
     },
     {
       "path": "manifest.webmanifest",
@@ -16278,8 +16283,8 @@
     },
     {
       "path": "teilen/tourismus/index.html",
-      "bytes": 12739,
-      "sha256": "a1ab4b8b9eee451f16177a44de5ad987e10acff0c4cc37d7b5bb99b88d4f0b61"
+      "bytes": 12920,
+      "sha256": "e64cf4dd62e83b849293e426f7dca231ad8cb404be6e60378cbb1a6f237de62d"
     },
     {
       "path": "teilen/tourismus/quadrat.svg",
@@ -17128,8 +17133,8 @@
     },
     {
       "path": "teilen/tourismus-karte/index.html",
-      "bytes": 27018,
-      "sha256": "9adde0268c1d9286d9eed1a5c7ec87e011f2a8f7938be7d6ef4a456626312c76"
+      "bytes": 28496,
+      "sha256": "c8ef8767da695cdef782cee0ad8eb6dee4fa2dddd26874545c2922aee8f99745"
     },
     {
       "path": "teilen/tourismus-karte/quadrat.svg",
@@ -17153,8 +17158,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-alt-lohbruegger-hof/index.html",
-      "bytes": 5317,
-      "sha256": "ca4cbf8ce75baf3f55fd925d7a8b188a8cd84e9007e460b66e2f4f5374cae00d"
+      "bytes": 5220,
+      "sha256": "d376b90a573abd6768d9dc355128c96dc2f5d3412b74cfe217c4304be140c489"
     },
     {
       "path": "teilen/tourismus-karte-ort-alt-lohbruegger-hof/quadrat.svg",
@@ -17178,8 +17183,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-alte-deichkate/index.html",
-      "bytes": 5548,
-      "sha256": "afecd01e793ecb2d76b2d302e49867f96eddff974cfb7a5413dfa63239c8a747"
+      "bytes": 5460,
+      "sha256": "ca250ae0574f19dc4838b56d6ac818d208972b7ce40c75a0349e938f34b4fccd"
     },
     {
       "path": "teilen/tourismus-karte-ort-alte-deichkate/quadrat.svg",
@@ -17203,8 +17208,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-altstadt/index.html",
-      "bytes": 5844,
-      "sha256": "626723e1ae14d27ca9f9f28b250f6d9b8fc0d62d9e7abff43f0123a1bf138600"
+      "bytes": 5697,
+      "sha256": "8d46eb0ef268ff15faa2d0aaab5c1d7f0f763cf5f87cdde150d6403366e8c6ac"
     },
     {
       "path": "teilen/tourismus-karte-ort-altstadt/quadrat.svg",
@@ -17228,8 +17233,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-bahnhof-alt/index.html",
-      "bytes": 5693,
-      "sha256": "4acdbe43c7ef3eb6d8061d6e48e33137b6ad5b43656cfd985ab1cc00ab844178"
+      "bytes": 5438,
+      "sha256": "24ecfe4507d0f5ef808f81d8a7537c8e52c2a6ca70361a0351a38f6aac067e27"
     },
     {
       "path": "teilen/tourismus-karte-ort-bahnhof-alt/quadrat.svg",
@@ -17253,8 +17258,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-bettenburg/index.html",
-      "bytes": 5570,
-      "sha256": "a050a1ae12b2f5b80c7e8abbee7567ae5423a3e982ef49dcb66df1460f910079"
+      "bytes": 5463,
+      "sha256": "b048d513db6200b1b61248321fe4dd4e8e2bba87ea17d192a1407200a3ec6de8"
     },
     {
       "path": "teilen/tourismus-karte-ort-bettenburg/quadrat.svg",
@@ -17278,8 +17283,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-biohof-sommerfeld/index.html",
-      "bytes": 6210,
-      "sha256": "db1dd3c4da29aa892f5b6f00aee2dc91f9eef6a3e7caacb2cc023ff68d19555e"
+      "bytes": 6106,
+      "sha256": "473e903dd7b39a88cc7bd63a281842da5160f55af819ed56765a110cbc1dfc69"
     },
     {
       "path": "teilen/tourismus-karte-ort-biohof-sommerfeld/quadrat.svg",
@@ -17303,8 +17308,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-biomarkt-bergedorf/index.html",
-      "bytes": 6855,
-      "sha256": "6ad6531867c38e8dab6f7def77bea95e7d4ce81f16b6d291f6aa33c908e3446a"
+      "bytes": 6336,
+      "sha256": "d76c1fb4b8ac69613bf98e260c0b1b8dc754ac107a847d894c992f41b92c43eb"
     },
     {
       "path": "teilen/tourismus-karte-ort-biomarkt-bergedorf/quadrat.svg",
@@ -17328,8 +17333,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-bootshaus/index.html",
-      "bytes": 5598,
-      "sha256": "9557c991659d3313e0b8b157e5f7d2b2b879da2b7739659ce62a94a7ebea53d4"
+      "bytes": 5498,
+      "sha256": "1e9bf39cc1559dcd2eb9451920f68ac1844938a91c09f9b96d7725e08cf94580"
     },
     {
       "path": "teilen/tourismus-karte-ort-bootshaus/quadrat.svg",
@@ -17353,8 +17358,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-brunch-factory/index.html",
-      "bytes": 5523,
-      "sha256": "c58709851d61bc1a59590ae431d26513bf0313ba3906972fea4788076ac62f4f"
+      "bytes": 5435,
+      "sha256": "a3a81bb52cf5474a6552b2b7adb7c6b3d8546f4e9180ffd75a65383984e10dbf"
     },
     {
       "path": "teilen/tourismus-karte-ort-brunch-factory/quadrat.svg",
@@ -17378,8 +17383,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-chrysander/index.html",
-      "bytes": 5479,
-      "sha256": "e28c0b35070689b485d8253dead14848f2c7446dba078bc34a552073e293f7cc"
+      "bytes": 5383,
+      "sha256": "6e4c9aee940473321ca9742cb82106fc052e8f990bf572bd1e55ca9b939437ac"
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-chrysander/quadrat.svg",
@@ -17403,8 +17408,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-molina/index.html",
-      "bytes": 5380,
-      "sha256": "b320d572f21bebcf668a18ef9b3dd788df29822f306b9a5ecfd4605a91f07f77"
+      "bytes": 5293,
+      "sha256": "fc13b005857f8062fc9ccae14bfb3dcaa9b9c4e9a00a9cc69b482a89793faefe"
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-molina/quadrat.svg",
@@ -17428,8 +17433,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-nourish/index.html",
-      "bytes": 5328,
-      "sha256": "242f725ba7ce0ce3a215391a77fb2ac3d29cdae094624e2367f3bc41d8e0c657"
+      "bytes": 5238,
+      "sha256": "8d51b0644f655512b6a0baaf215efc7d0dcd526199dba21dbd5abefcf249fde8"
     },
     {
       "path": "teilen/tourismus-karte-ort-cafe-nourish/quadrat.svg",
@@ -17453,8 +17458,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-casareccio/index.html",
-      "bytes": 5396,
-      "sha256": "0658fd2f376a6753864519eca6acf76ed2cc332b9c4ee2a39aac10d213fdcc8c"
+      "bytes": 5287,
+      "sha256": "5d5d246249a7a19b61c31f2b3a381c81966a55495d70ec5b6e0f4625a54d5cf2"
     },
     {
       "path": "teilen/tourismus-karte-ort-casareccio/quadrat.svg",
@@ -17478,8 +17483,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-drachenlabyrinth/index.html",
-      "bytes": 6792,
-      "sha256": "1800eba922ad433563183d0643041dd9ecae6fd1953e14b872ab9955b0fa43c0"
+      "bytes": 6300,
+      "sha256": "64e8460fcc30691ea62dd474b7a1ebf6feed1dce784823c88430f3d9223701cf"
     },
     {
       "path": "teilen/tourismus-karte-ort-drachenlabyrinth/quadrat.svg",
@@ -17503,8 +17508,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-duenenhaus/index.html",
-      "bytes": 6000,
-      "sha256": "9b45a3704ed26651238a9881a455fb594890bf8353574872fa97d3fb594f2d87"
+      "bytes": 5833,
+      "sha256": "195ff3f2fdc521e7ecb966e93153ef6df137a65d16bfca518be03d116355ddc6"
     },
     {
       "path": "teilen/tourismus-karte-ort-duenenhaus/quadrat.svg",
@@ -17528,8 +17533,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-elbperle94/index.html",
-      "bytes": 5506,
-      "sha256": "fb9cee76e45c33cd1265879c774d6541c66116be42be7f7c27e8bdc52d0aa903"
+      "bytes": 5425,
+      "sha256": "3427a11581c22bd9ba502d49d6956caecc1d7d92af3781a349356b5675a266a1"
     },
     {
       "path": "teilen/tourismus-karte-ort-elbperle94/quadrat.svg",
@@ -17553,8 +17558,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-erlebnisbauernhof-burmester-reiten/index.html",
-      "bytes": 6191,
-      "sha256": "d7042a6b37cdfc9c30830b084f9bfc2c9b419713a20fd0c2183ba8b486b7370e"
+      "bytes": 6065,
+      "sha256": "9b0760a32872ea9527f77426e46fc26d5072e6e206da323427d804c85ea72f2d"
     },
     {
       "path": "teilen/tourismus-karte-ort-erlebnisbauernhof-burmester-reiten/quadrat.svg",
@@ -17578,8 +17583,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-ferienwohnung-curslack/index.html",
-      "bytes": 5751,
-      "sha256": "5a314bb6ac914fc1ccec56c4b05abc90c6d2a7c41b61af48df1f9325b4aeef62"
+      "bytes": 5644,
+      "sha256": "a47112a0321993495bb206c1bee621c301c0b420e57f37ec575c444ceb089e7d"
     },
     {
       "path": "teilen/tourismus-karte-ort-ferienwohnung-curslack/quadrat.svg",
@@ -17603,8 +17608,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-filia/index.html",
-      "bytes": 5573,
-      "sha256": "cc619434607a09a1bf0bf7a99b32d49918021530fef5379a716b6b5a1962dc3d"
+      "bytes": 5417,
+      "sha256": "1bc88c5ca8852c1edb47dca04c0370b5237ef1712e53b1f9ae50e32aca9b77a1"
     },
     {
       "path": "teilen/tourismus-karte-ort-filia/quadrat.svg",
@@ -17628,8 +17633,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-gedenkstaette/index.html",
-      "bytes": 5792,
-      "sha256": "e39aafa497f7cdbf84add334338811e28a811aa465757a56344fdda9f0fe1f60"
+      "bytes": 5657,
+      "sha256": "fde990ddf0c4b9df187e14e3509e68de0131ba890ff14491abf88dcdc9b079b6"
     },
     {
       "path": "teilen/tourismus-karte-ort-gedenkstaette/quadrat.svg",
@@ -17653,8 +17658,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-geschichtskontor/index.html",
-      "bytes": 11121,
-      "sha256": "b50d42f32f40cb6b58e84fe2ae689d3568ac83359df7d13b63a15a6d5687999b"
+      "bytes": 10150,
+      "sha256": "a47c793c4e827d5006febcdd8432e64fa7c4ba486157bd010e7510da2243bf19"
     },
     {
       "path": "teilen/tourismus-karte-ort-geschichtskontor/quadrat.svg",
@@ -17678,8 +17683,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-gokart-hof/index.html",
-      "bytes": 5635,
-      "sha256": "345954fb10866f063dac93a98f0eba1229e86ff56ab5fe2a67c88808818540b4"
+      "bytes": 5552,
+      "sha256": "41cbb51bfba9effd4ca3fc0b8f050d8d927da150d5b6cf1d412d275b8ba3b53b"
     },
     {
       "path": "teilen/tourismus-karte-ort-gokart-hof/quadrat.svg",
@@ -17703,8 +17708,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-golf-lounge-moorfleet/index.html",
-      "bytes": 6549,
-      "sha256": "659ddebb5167e706c3c7ff6ed5baf5066881a65b302b1dbf39f8776eab556ab4"
+      "bytes": 6213,
+      "sha256": "2115265e70be5c95f035ad3f86a87d6f760d1b89218f5e240db6f53e6f559599"
     },
     {
       "path": "teilen/tourismus-karte-ort-golf-lounge-moorfleet/quadrat.svg",
@@ -17728,8 +17733,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-h4-hotel/index.html",
-      "bytes": 5423,
-      "sha256": "f0d8ead20d8a9fd5fc73aab2e9e4d08288de4f6cc91f959ee66de4d8b9e0e337"
+      "bytes": 5302,
+      "sha256": "ab9ee08d712227b9118d2bf975d2e6714953b938815ee67d41b534215133fbe7"
     },
     {
       "path": "teilen/tourismus-karte-ort-h4-hotel/quadrat.svg",
@@ -17753,8 +17758,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hamburgboats/index.html",
-      "bytes": 6248,
-      "sha256": "eeb384046e50798602c2b46e36eab744e44b446c3a4d8993d4f195f5626abfa6"
+      "bytes": 6081,
+      "sha256": "6db0a30b32cf4bf59855941feb535fdcac5dc1426254617110f695d671cff0df"
     },
     {
       "path": "teilen/tourismus-karte-ort-hamburgboats/quadrat.svg",
@@ -17778,8 +17783,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hansa-filmstudio/index.html",
-      "bytes": 5936,
-      "sha256": "207d30205fa36724a204d64986551bd096e32cd80bac09604101edcc83f8681b"
+      "bytes": 5621,
+      "sha256": "3f827193eb25770d8da9f5d0b9afee6aa528d545538155860cb8d9e00ffa5299"
     },
     {
       "path": "teilen/tourismus-karte-ort-hansa-filmstudio/quadrat.svg",
@@ -17803,8 +17808,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hassehaus/index.html",
-      "bytes": 5531,
-      "sha256": "3334ce95ab0f719bbaf58d19891984a7526750da3ad1c5a2e2c88cf6d3c2c49a"
+      "bytes": 5415,
+      "sha256": "4d13446ef50517d242022b61d953a0e7f63ce799175a53d9421df29226c9ca45"
     },
     {
       "path": "teilen/tourismus-karte-ort-hassehaus/quadrat.svg",
@@ -17828,8 +17833,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-haus-anna-elbe/index.html",
-      "bytes": 6986,
-      "sha256": "49a610b13f03106f23d77109dc7dd5553b9cb79a3ba5d529925c280f0af3880b"
+      "bytes": 6551,
+      "sha256": "ffcc86ce4e6b5932233e3523e23ccca12d15ef1080d5b34918c6317769db1f7b"
     },
     {
       "path": "teilen/tourismus-karte-ort-haus-anna-elbe/quadrat.svg",
@@ -17853,8 +17858,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hiamo/index.html",
-      "bytes": 6163,
-      "sha256": "f69b0db5323979fda0f7142c99b7bee02e2ce61e9388671b86c9aa93d30e690b"
+      "bytes": 5939,
+      "sha256": "c8edc5a5ddbdd8fd7e251676956f095e56fbaa8c8f551075ccf8df22be7622c6"
     },
     {
       "path": "teilen/tourismus-karte-ort-hiamo/quadrat.svg",
@@ -17878,8 +17883,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hof-eggers/index.html",
-      "bytes": 5772,
-      "sha256": "777df52bd233a76bb16f9578597fab4ddad4b3820dd4a132aafb5d97c6e83d3d"
+      "bytes": 5687,
+      "sha256": "27a7a8cf3bf45020ea4d474cbe9232d6593127bc55cbe8554395ee778f5e9e45"
     },
     {
       "path": "teilen/tourismus-karte-ort-hof-eggers/quadrat.svg",
@@ -17903,8 +17908,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-hanseat/index.html",
-      "bytes": 5604,
-      "sha256": "ead8199e411d2479a28afbcaa9ce96eabf7544b8b836789943dff3c65065f3c2"
+      "bytes": 5450,
+      "sha256": "91b1e317e6633969934cc66ce017cc09d83b798de3cfa4b8b08c44ee3ee7e194"
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-hanseat/quadrat.svg",
@@ -17928,8 +17933,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-mediterran/index.html",
-      "bytes": 5448,
-      "sha256": "6671da30455c90299eaf28107252b862c310bb058609d5e90e26819ecf9b38fc"
+      "bytes": 5355,
+      "sha256": "b0481122c7e4730d8e123e8c6ab6d9387de8dd0280f3ed83e002d49723091561"
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-mediterran/quadrat.svg",
@@ -17953,8 +17958,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-sachsentor/index.html",
-      "bytes": 5411,
-      "sha256": "446be187176dc4e48df56d30cf6466365d059dca55b5872f690435c96bb72b64"
+      "bytes": 5319,
+      "sha256": "eb822c4251ee1d2e1027fcaeeec6eb68f9951671e4522a7a4a4e666b783f6347"
     },
     {
       "path": "teilen/tourismus-karte-ort-hotel-sachsentor/quadrat.svg",
@@ -17978,8 +17983,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-koerberhaus/index.html",
-      "bytes": 5744,
-      "sha256": "ede3e1fa1c51b424cbf68904ceceb7b77104c30be10a4fbc905b08ebe4648800"
+      "bytes": 5626,
+      "sha256": "5a1bc2923d3dc6282239fd953fabfa733e096352787d5ebafbc1f44f3e723575"
     },
     {
       "path": "teilen/tourismus-karte-ort-koerberhaus/quadrat.svg",
@@ -18003,8 +18008,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-krauler-kroog/index.html",
-      "bytes": 5536,
-      "sha256": "2261bc0ee3895b7a8b654d076d4725eb4ce2774be0eec849420ab8f70b4dd304"
+      "bytes": 5404,
+      "sha256": "379505844338109803ade6638ad280717e309a9e00d983996c4deb38eece2d66"
     },
     {
       "path": "teilen/tourismus-karte-ort-krauler-kroog/quadrat.svg",
@@ -18028,8 +18033,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-kuenstlerhaus-bergedorf/index.html",
-      "bytes": 6599,
-      "sha256": "14a17938bb0cac3dc09a493bcbcc1aad3f46e69f7ac05df611a336667cae52ac"
+      "bytes": 6247,
+      "sha256": "b327124d23612c40b4a8831066ef92a33cbc5db03535f4217caa4f8706a3e89e"
     },
     {
       "path": "teilen/tourismus-karte-ort-kuenstlerhaus-bergedorf/quadrat.svg",
@@ -18053,8 +18058,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-kupferhofterrassen/index.html",
-      "bytes": 6785,
-      "sha256": "4712f71b478ee5ef1aef52cc479dc94672d688d21fafc41ca3bd9623e32f8f66"
+      "bytes": 6234,
+      "sha256": "46e38a6f45da0a34cd4d0401731f6ccb0ea2d53c39d99358e812b672c61b63b2"
     },
     {
       "path": "teilen/tourismus-karte-ort-kupferhofterrassen/quadrat.svg",
@@ -18078,8 +18083,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-kutschfahrten-burmester/index.html",
-      "bytes": 5838,
-      "sha256": "fb854c956f9282758c76bc90faccd006546e65be25c0eef61b4aa89f80da7f23"
+      "bytes": 5719,
+      "sha256": "43c9a762631fdd4dd29b5c90b6ec1ad873a2c7ec0e0e1f24978b590fada32d40"
     },
     {
       "path": "teilen/tourismus-karte-ort-kutschfahrten-burmester/quadrat.svg",
@@ -18103,8 +18108,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-landhaus-voigt/index.html",
-      "bytes": 5556,
-      "sha256": "93c2ec2bf90d025c94c4c16dce7bd5d4f8113be9276e6acf6e88491a5d32cb80"
+      "bytes": 5463,
+      "sha256": "fc8b48caddfc14f4600cda43c4b4cbe538aace09947f0fa9e59a0df349345f0f"
     },
     {
       "path": "teilen/tourismus-karte-ort-landhaus-voigt/quadrat.svg",
@@ -18128,8 +18133,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-lola/index.html",
-      "bytes": 5307,
-      "sha256": "e2b0651a70c2295716ad6d69ca0ca3eb3cf51ebb37c2bc9aff01f474f1b0c2af"
+      "bytes": 5221,
+      "sha256": "1829ba41f17c88ca7b2f5c46c025324eb4fff2db36945cfe904901621daf70d4"
     },
     {
       "path": "teilen/tourismus-karte-ort-lola/quadrat.svg",
@@ -18153,8 +18158,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-maler-lackierer-museum/index.html",
-      "bytes": 6194,
-      "sha256": "e46ab6d08c6fd8d09f835e0384cc2f3a8015e5360690f907d76a7b39f08767ea"
+      "bytes": 5855,
+      "sha256": "28d48fe30318dc63f540e199a033dcc9b9d2710b5fc10c7e31107b1e9cf979bb"
     },
     {
       "path": "teilen/tourismus-karte-ort-maler-lackierer-museum/quadrat.svg",
@@ -18178,8 +18183,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-marktstandort-edith-stein-platz/index.html",
-      "bytes": 6428,
-      "sha256": "c28e95a7910bc028e6ca932d4cb91d75b448f1896d18b2829038b61e49be4596"
+      "bytes": 6086,
+      "sha256": "14f9b54646c26c63bb8638f5aeb4534cbbd0070b9f523b2c4ced5d55c9497929"
     },
     {
       "path": "teilen/tourismus-karte-ort-marktstandort-edith-stein-platz/quadrat.svg",
@@ -18203,8 +18208,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-milchhof-reitbrook/index.html",
-      "bytes": 5774,
-      "sha256": "a974ef5b2293daa3830540e6d786b9a9b2836b5742193fc76e2901b20f5acbc2"
+      "bytes": 5578,
+      "sha256": "793bb4e6888b244a6fd80cd4592b25d532b904eb8a2e046f0ee870236763826e"
     },
     {
       "path": "teilen/tourismus-karte-ort-milchhof-reitbrook/quadrat.svg",
@@ -18228,8 +18233,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-muehlen-fuehrungen/index.html",
-      "bytes": 6842,
-      "sha256": "1aa40897c523f91929d6291c4f19907e3d49d97d41d78af7cf559d56b48ffb19"
+      "bytes": 6347,
+      "sha256": "d59b071042302b4f2a0e1505a1bcb07449fad0d891d3926ecf87583444635de3"
     },
     {
       "path": "teilen/tourismus-karte-ort-muehlen-fuehrungen/quadrat.svg",
@@ -18253,8 +18258,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-paddel-meier/index.html",
-      "bytes": 5514,
-      "sha256": "82e48a503ecf8244257c70e00ee4b25b554d8e6c2fccf34fa866ccd8db3755f5"
+      "bytes": 5425,
+      "sha256": "1978308ca1aec7c3dbf5fb11f0d3c715e962eb94e4d9a09881772ceab00c8138"
     },
     {
       "path": "teilen/tourismus-karte-ort-paddel-meier/quadrat.svg",
@@ -18278,8 +18283,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-pension-moinmoin/index.html",
-      "bytes": 5354,
-      "sha256": "12461d6f1af904523656e9e008be6cff40531d3ac5e16acb1b4983c6d7803c8a"
+      "bytes": 5256,
+      "sha256": "f23a0b8298139576ea9dded6d2b94915f4c7b94c96ed4ad5cb63bab456a97b63"
     },
     {
       "path": "teilen/tourismus-karte-ort-pension-moinmoin/quadrat.svg",
@@ -18303,8 +18308,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-radstation/index.html",
-      "bytes": 5447,
-      "sha256": "55748193db1014733880f982ecd8b1cf37ef9ad1dae3468e760b47426662bd6d"
+      "bytes": 5330,
+      "sha256": "1726979b125d8673b25f05f4bc0dd93b5ba53c52aa63bb98f9c4f20b0595330b"
     },
     {
       "path": "teilen/tourismus-karte-ort-radstation/quadrat.svg",
@@ -18328,8 +18333,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-rathaus/index.html",
-      "bytes": 5811,
-      "sha256": "7c4ef4148e592fd433fa7643c3cc5c770bcd26f81e84b9ae6f29940e64288a63"
+      "bytes": 5560,
+      "sha256": "67ff3cd76b89db1d804a884ff3ae69006b936669330f84e909b3d7006a2ea73c"
     },
     {
       "path": "teilen/tourismus-karte-ort-rathaus/quadrat.svg",
@@ -18353,8 +18358,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-reitbrooker-muehle/index.html",
-      "bytes": 6299,
-      "sha256": "2997e56c0f3397d74171b0dc952d6f0f39308cdf54718e9518c0a2e5abd1c5a3"
+      "bytes": 6040,
+      "sha256": "7075b19e08dd110a8ce971b4441249a9b52af2a0c326917e4bea223d5d5b0471"
     },
     {
       "path": "teilen/tourismus-karte-ort-reitbrooker-muehle/quadrat.svg",
@@ -18378,8 +18383,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-rieck-fuehrungen/index.html",
-      "bytes": 7027,
-      "sha256": "88b427e5cff3d2038c22cd455deced6779379700b144be3495d18086e93a02a7"
+      "bytes": 6465,
+      "sha256": "84286f789fa2e1d145a7ebc9f34ccac6429137d1c0fdd5c1a86da502112ef487"
     },
     {
       "path": "teilen/tourismus-karte-ort-rieck-fuehrungen/quadrat.svg",
@@ -18403,8 +18408,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-rieckhaus/index.html",
-      "bytes": 7238,
-      "sha256": "7f293cb114d9099cc3014cc0cb5625bc3b808e4dc7d6f625a2781e354c98ae66"
+      "bytes": 6625,
+      "sha256": "b670549ce78248fd8099bcf8acef92e43dd06921963c5f030c878fb6783a4955"
     },
     {
       "path": "teilen/tourismus-karte-ort-rieckhaus/quadrat.svg",
@@ -18428,8 +18433,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-riepenburger-muehle/index.html",
-      "bytes": 5797,
-      "sha256": "0e815ca246f222892f605cbfb6fe7e385970f0dcd4ffd9b92e474b02a9cb6cca"
+      "bytes": 5566,
+      "sha256": "de848e1227413551a8ebe4f9d3016777a237b0a0f45000e210aee4d90e38a2a7"
     },
     {
       "path": "teilen/tourismus-karte-ort-riepenburger-muehle/quadrat.svg",
@@ -18453,8 +18458,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-schloss/index.html",
-      "bytes": 7104,
-      "sha256": "a7269f9b35f8fc76f1e1af064441a61c6869d9341517e2f6459367a60283d399"
+      "bytes": 6491,
+      "sha256": "3cfdae20fe355442799cf1142710d33f7c59e49524c168f1c99675bd5f2111b7"
     },
     {
       "path": "teilen/tourismus-karte-ort-schloss/quadrat.svg",
@@ -18478,8 +18483,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-serrahn/index.html",
-      "bytes": 7482,
-      "sha256": "b543a05feec4ad45a9fb0230e4f3a6beae6cc0ea1653b95ca99a13417a80d90c"
+      "bytes": 6567,
+      "sha256": "3f7ac24f008b6a73ac03339e19f86a710761717189f322a1565b23151f513a2d"
     },
     {
       "path": "teilen/tourismus-karte-ort-serrahn/quadrat.svg",
@@ -18503,8 +18508,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-sixt-bergedorf/index.html",
-      "bytes": 5901,
-      "sha256": "a16d12533b26a1935558114e4539c9248af0899945cfceab5e148409fe4d628f"
+      "bytes": 5780,
+      "sha256": "7f8448a519b00c2e5167a6f337979a22fd08b65a83ff612ded559f31ca62b0cc"
     },
     {
       "path": "teilen/tourismus-karte-ort-sixt-bergedorf/quadrat.svg",
@@ -18528,8 +18533,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-spielscheune/index.html",
-      "bytes": 5503,
-      "sha256": "3aa91caac22ed3ca33c5cccfce798588656e50a9bc263ee125e1e710f2a5922d"
+      "bytes": 5366,
+      "sha256": "5778af2406fc287fdf910e3d588360507ed320a945627b3a0025261f508991cb"
     },
     {
       "path": "teilen/tourismus-karte-ort-spielscheune/quadrat.svg",
@@ -18553,8 +18558,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-sportboothafen-moeller/index.html",
-      "bytes": 5797,
-      "sha256": "c2105117e133535c4fd2314c9b7f31932c6902be822ef21d1135de332079ee00"
+      "bytes": 5688,
+      "sha256": "35a887b3387e44179f5691fe11f175484687c88b806202f3d598c819214f6b62"
     },
     {
       "path": "teilen/tourismus-karte-ort-sportboothafen-moeller/quadrat.svg",
@@ -18578,8 +18583,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-st-johannis-curslack/index.html",
-      "bytes": 5839,
-      "sha256": "9a7c45deb06f0fa645ddd44605d2b23f82e83f8baa383bd8747426d2c2ab8379"
+      "bytes": 5563,
+      "sha256": "f0a38fde668b441bf7d21061ea26c9c7733916210f3d0f3eea1355c5d4732adf"
     },
     {
       "path": "teilen/tourismus-karte-ort-st-johannis-curslack/quadrat.svg",
@@ -18603,8 +18608,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-st-johannis-neuengamme/index.html",
-      "bytes": 6172,
-      "sha256": "744b4f076c6719e5b113b55b0cc829eefe0bb908ddc9d1c9c3fcf55a3275677f"
+      "bytes": 5762,
+      "sha256": "3b9970067bb198dda8fbc1387480b2cf4f06b19e7b2f349a7f152771968753a1"
     },
     {
       "path": "teilen/tourismus-karte-ort-st-johannis-neuengamme/quadrat.svg",
@@ -18628,8 +18633,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-st-nicolai-altengamme/index.html",
-      "bytes": 5706,
-      "sha256": "80f44bdeae12fb42090cf9109a097432b30ec5e2bfbe22948c51a9e2e3da9cdd"
+      "bytes": 5443,
+      "sha256": "9f0d19ddec255afe8f3782575b5a0035b0dd9fb7d083bec65d7ba0d76c4bfb05"
     },
     {
       "path": "teilen/tourismus-karte-ort-st-nicolai-altengamme/quadrat.svg",
@@ -18653,8 +18658,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-st-petri/index.html",
-      "bytes": 6431,
-      "sha256": "a2120a2db457217b2715c1a22ad35801f9bedb618afb5ca4c9a44c7529409395"
+      "bytes": 5921,
+      "sha256": "15468752d0023f2b61d9b8e2588e637114857f19bc4f09a703151c90ed153e8a"
     },
     {
       "path": "teilen/tourismus-karte-ort-st-petri/quadrat.svg",
@@ -18678,8 +18683,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-st-severini-kirchwerder/index.html",
-      "bytes": 5809,
-      "sha256": "d7c473d9421a6bbe4ddb83cbec83f4b79d920b51f110b5330488e1d3ec304e9f"
+      "bytes": 5524,
+      "sha256": "583d750ea66044b8ee3c61db6d6a8c7ee311fb062e637d07c02169c41290e8c8"
     },
     {
       "path": "teilen/tourismus-karte-ort-st-severini-kirchwerder/quadrat.svg",
@@ -18703,8 +18708,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-sternwarte/index.html",
-      "bytes": 6117,
-      "sha256": "faf0804bd536c97dd3892e0ee437ef9a372a35fa3dc0266900adc266f584eded"
+      "bytes": 5856,
+      "sha256": "6732357e6941fedfadfc50fa9facd07f597812c0195176f83259de33d4bcaade"
     },
     {
       "path": "teilen/tourismus-karte-ort-sternwarte/quadrat.svg",
@@ -18728,8 +18733,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-swingolf-hamburg/index.html",
-      "bytes": 6308,
-      "sha256": "fbd42c8381d66e3278b117376c1376702f11e3bd09c40649a4d4d9de35125291"
+      "bytes": 6027,
+      "sha256": "0fc27e5043360283eb0a9e35428f9a8c2494748b816de2185fc1531474c41a4c"
     },
     {
       "path": "teilen/tourismus-karte-ort-swingolf-hamburg/quadrat.svg",
@@ -18753,8 +18758,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-tourist-info/index.html",
-      "bytes": 6228,
-      "sha256": "5a5188138855c6bc6fc51ac77c71a0eb0e5fba2e5af7103ea6444a7f1071536a"
+      "bytes": 5898,
+      "sha256": "1a9e0d295e252e3f6caad52fe725cf426447cfa2d8ec14a04503eeebaaa61a86"
     },
     {
       "path": "teilen/tourismus-karte-ort-tourist-info/quadrat.svg",
@@ -18778,8 +18783,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-vierlaenderei-unterkunft/index.html",
-      "bytes": 5487,
-      "sha256": "a6208ca3f251fd6f6e62831b792ade1dd0f47e9f5966e0b5bad1c8a8a13af6d5"
+      "bytes": 5391,
+      "sha256": "7529721cf31d59cb19f0f545b5f9c706941c04eb1e489209fa9b6fa6779fb782"
     },
     {
       "path": "teilen/tourismus-karte-ort-vierlaenderei-unterkunft/quadrat.svg",
@@ -18803,8 +18808,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-weinfass/index.html",
-      "bytes": 6652,
-      "sha256": "34eacc4bc8ce0f7af4081a79c933621b06bd4f1fa861c98d06a0746e4870d37d"
+      "bytes": 6399,
+      "sha256": "1d7f4f3b7e81dbc9d70699574d012c988b961d658d94934d4753729987cf4b4f"
     },
     {
       "path": "teilen/tourismus-karte-ort-weinfass/quadrat.svg",
@@ -18828,8 +18833,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-white-cube-bergedorf/index.html",
-      "bytes": 6071,
-      "sha256": "6c3b3e8fbb4dae2477266e48e55b032aaf347ff619ee98490cd9573ff6c0fb07"
+      "bytes": 5756,
+      "sha256": "83f3ea4692e21788b4fbdf64529fcf7fd783cf4baad8f56466d138854abd6226"
     },
     {
       "path": "teilen/tourismus-karte-ort-white-cube-bergedorf/quadrat.svg",
@@ -18853,8 +18858,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-windmuehle/index.html",
-      "bytes": 5461,
-      "sha256": "005357e5b1c15aa7b41abadd327fedfcb7ec8734494a9c60d847cd6d17b05646"
+      "bytes": 5314,
+      "sha256": "4971ba8df6c8a9ee2a04bb9a1769985e064dd1155672844c22262da5305bb5bb"
     },
     {
       "path": "teilen/tourismus-karte-ort-windmuehle/quadrat.svg",
@@ -18878,8 +18883,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-windsurfing-hamburg/index.html",
-      "bytes": 5707,
-      "sha256": "2fb31881d612531112befc691659ee083c54ac464b72084af8f3ad5d73094931"
+      "bytes": 5604,
+      "sha256": "3932d756cee5e8f1cc82cee7ea4813388d44c08a43a6f5c149c21e530a225392"
     },
     {
       "path": "teilen/tourismus-karte-ort-windsurfing-hamburg/quadrat.svg",
@@ -18903,8 +18908,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-fleetplatz/index.html",
-      "bytes": 7314,
-      "sha256": "02af0119769d880c53bda0c18be07e89dfcfa81af53128bc253f73a784f4a19e"
+      "bytes": 6612,
+      "sha256": "ee454532bf2441834433f4fbfb12cb68ad544c40374419c9bb678d32963649f0"
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-fleetplatz/quadrat.svg",
@@ -18928,8 +18933,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-lohbruegge/index.html",
-      "bytes": 7796,
-      "sha256": "85f65b2b1a036290cc737bb25ce6b6fba8fc2c3aa106c992b01644df36a81ebe"
+      "bytes": 7094,
+      "sha256": "ccdf401ceea8dc2c82301a7c10f81c882d7bfe9791377866d3741f11c07feab7"
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-lohbruegge/quadrat.svg",
@@ -18953,8 +18958,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-vinhagenweg/index.html",
-      "bytes": 8250,
-      "sha256": "6ab16f912f60e447d0dce403a6216e631c6da5e0278d2ae04a401c9fe18e545a"
+      "bytes": 7529,
+      "sha256": "c73e0bc96ff6d49e67d2b50d17a6ccc16f40da216812a3a3059031253b06d66a"
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-vinhagenweg/quadrat.svg",
@@ -18978,8 +18983,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-werner-neben-platz/index.html",
-      "bytes": 7527,
-      "sha256": "a4fd702234d378ea8f3a9a1f25a01b642678cdce5cf114421295747081c24c0c"
+      "bytes": 6817,
+      "sha256": "aba7d17b03507a45a7a6fa5ef27885dfcc0be998e9775244bfd863d8e7b5424f"
     },
     {
       "path": "teilen/tourismus-karte-ort-wochenmarkt-werner-neben-platz/quadrat.svg",
@@ -19003,8 +19008,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-yachtclub/index.html",
-      "bytes": 5558,
-      "sha256": "7b3660273dfc54e72e30651f1b39fc902be940fdb95534d5af3bc3f2e49213ed"
+      "bytes": 5453,
+      "sha256": "42c1ef17326a83397cee3f57cdf4f29ed69156410ef45007c96d8e38716cf1fc"
     },
     {
       "path": "teilen/tourismus-karte-ort-yachtclub/quadrat.svg",
@@ -19028,8 +19033,8 @@
     },
     {
       "path": "teilen/tourismus-karte-ort-zollenspieker/index.html",
-      "bytes": 6153,
-      "sha256": "90e0281135d0b506e28233bc7476b97d3bea6a9a6c0b8f2f94404a52ccc21c4d"
+      "bytes": 6006,
+      "sha256": "000dcb787e1d25c358cd2e39f883fda85b4c264b2f79c57de032d3e12a4f061f"
     },
     {
       "path": "teilen/tourismus-karte-ort-zollenspieker/quadrat.svg",
@@ -19703,8 +19708,8 @@
     },
     {
       "path": "teilen/tourismus-natur-boberger-niederung/index.html",
-      "bytes": 5551,
-      "sha256": "af5ce6c65d0f8a75ed11d3f6f02c77366dd99671fb4f85339ff4ae19b979e08a"
+      "bytes": 5896,
+      "sha256": "25a3b495bec4a0598e2ec4e1098898181a47658a5290c788373d9db71ea4792b"
     },
     {
       "path": "teilen/tourismus-natur-boberger-niederung/quadrat.svg",
@@ -19728,8 +19733,8 @@
     },
     {
       "path": "teilen/tourismus-natur-borghorster/index.html",
-      "bytes": 4968,
-      "sha256": "b4982592fbadb8ea0b5ed8830d166c9dd5bdac639ed3e483dde9dca6b53fe6cb"
+      "bytes": 5313,
+      "sha256": "86d09e01df7226bbb49d3f8e6cfa51372e47c4a133c27d6b7afaaccd6a62d2fe"
     },
     {
       "path": "teilen/tourismus-natur-borghorster/quadrat.svg",
@@ -19928,8 +19933,8 @@
     },
     {
       "path": "teilen/tourismus-natur-kirchwerder-wiesen/index.html",
-      "bytes": 5244,
-      "sha256": "eddff55f3e26753ca86cf5e00891082ce218381bb1dff5712ba6f25321b84e3c"
+      "bytes": 5589,
+      "sha256": "78294ad8c074a7d448bbe8f10be31b9a52329eabc22fe0c0537d453bc634e7ed"
     },
     {
       "path": "teilen/tourismus-natur-kirchwerder-wiesen/quadrat.svg",
@@ -20178,8 +20183,8 @@
     },
     {
       "path": "teilen/tourismus-praktisch-wc-directory/index.html",
-      "bytes": 5040,
-      "sha256": "94a913eea5888aae4683f3f98fdde21e97ba0bc1d0506432ebb513cf7f6b8853"
+      "bytes": 5668,
+      "sha256": "b17ea6b0e675d455341551df34844a4d0f2d33dd6ecccd1000b14f77a82d5171"
     },
     {
       "path": "teilen/tourismus-praktisch-wc-directory/quadrat.svg",
@@ -22573,8 +22578,8 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 232943,
-      "sha256": "4b77e1b8adca23d91216c7c2542717437d64bc367a3b54ca46810f58bf72e6e8"
+      "bytes": 233095,
+      "sha256": "63f31a662802b712da81d4bfb6250fae2ca68215902c6f743646b525b08d8ef1"
     },
     {
       "path": "wissen/inhalte.json",
