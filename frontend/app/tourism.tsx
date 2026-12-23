@@ -139,6 +139,11 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
        const article=document.createElement('article'),h=document.createElement('h3'),p=document.createElement('p');
        h.textContent=item.name;p.textContent=`${categoryLabel(primaryTourismCategory(item))} · ${item.place}${item.address?' · '+item.address:''}`;
        article.append(h,p);
+       if(item.arrivalDirections){
+        const directions=document.createElement('p');
+        directions.textContent=item.arrivalDirections;
+        article.append(directions);
+       }
        if(item.marketInfo){const hours=document.createElement('p');hours.textContent=(item.marketInfo.publishedHours?'Veröffentlichte Angaben: ':'Regulär: ')+marketRegularLabel(item);article.append(hours);const exceptions=upcomingMarketExceptions(item,marketDateRef.current);if(exceptions.length){const list=document.createElement('ul');for(const entry of exceptions){const line=document.createElement('li');line.textContent=marketExceptionLabel(entry);list.append(line)}article.append(list)}if(!item.marketInfo.hours){const status=document.createElement('p');status.textContent=item.status;article.append(status)}}
        appendPopupLinks(article,uniqueTourismLinks([
         {url:item.coordinateSource,label:'Position auf der Karte anzeigen'},

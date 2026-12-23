@@ -42,6 +42,19 @@ try{
   const coach=page.locator('[data-tourism-map-items~="reisebus-frascatiplatz"]');
   await expect(station).toHaveCount(1);
   await expect(coach).toHaveCount(1);
+  const roadFilter=page.getByRole('checkbox',{name:/Autobahnanschlüsse und Zufahrten/});
+  for(const id of ['a25-neuallermoehe-west','a25-nettelnburg','a25-bergedorf','a25-curslack',
+   'parkhaus-sachsentor','parkhaus-marktkauf','ccb-parkhaus','pr-bergedorf','s-allermoehe','zob-bergedorf','bus-allermoehe']){
+   await expect(page.locator(`[data-tourism-map-items~="${id}"]`)).toHaveCount(1);
+  }
+  const exit=page.locator('[data-tourism-map-items~="a25-bergedorf"]');
+  await exit.evaluate(marker=>marker.dispatchEvent(new MouseEvent('click',{bubbles:true})));
+  await expect(page.locator('.leaflet-popup').getByRole('heading',{name:'A25 · Hamburg-Bergedorf (5)'})).toBeVisible();
+  await expect(page.locator('.leaflet-popup').getByText(/westwärts Richtung Hamburg-Zentrum.*ostwärts Richtung Geesthacht/)).toBeVisible();
+  await roadFilter.uncheck();
+  await expect(exit).toHaveCount(0);
+  await roadFilter.check();
+  await expect(exit).toHaveCount(1);
   await filter.uncheck();
   await expect(station).toHaveCount(0);
   await expect(coach).toHaveCount(1);
