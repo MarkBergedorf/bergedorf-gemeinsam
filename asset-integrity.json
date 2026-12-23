@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "425f0e0d78c10d63b88929de84b701b4a13c7a9f7e5bf312ef129eaa2f302a87"
+      "sha256": "50456c96e825c696d893e060c4d81f6ae87cb4fe132e5f5a75b41602e7c0fc49"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -33,8 +33,8 @@
     },
     {
       "path": "assets/bergedorf-schutzgebiete-tourismus.geojson",
-      "bytes": 182490,
-      "sha256": "baa2551b61e94451c9f34615cc01a1c1d2c1898e2b5faf52958912e6f8fd9797"
+      "bytes": 250747,
+      "sha256": "d3f0ce8848612976145c823b614a1877fc995fce37218a4730eef111d7a785e8"
     },
     {
       "path": "assets/bergedorf-stadtteile.geojson",
@@ -162,9 +162,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-BJ5R0UNB.js",
+      "path": "assets/history-tiles-CCdS5CsK.js",
       "bytes": 558642,
-      "sha256": "5df4f1455fc15b8b576d92e9f3179010fb6e89cb44518ee2ef8b5695ff7cf537"
+      "sha256": "054d282244c380a8c268c0a791c4c8e573a1f43ef380bde6867d06f232058024"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -197,14 +197,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
+      "path": "assets/index-BVt1ssdB.js",
+      "bytes": 4183090,
+      "sha256": "d764ce4c35fab867501786a06d765baee9b949e0131a3fce9498011683de16b7"
+    },
+    {
       "path": "assets/index-CUNMBXfi.css",
       "bytes": 268499,
       "sha256": "fd708a8a62bb8cc6fa3e3e8642cff2ec82d4d8604523725f9fcbec5ab638401a"
-    },
-    {
-      "path": "assets/index-DVuIMmHG.js",
-      "bytes": 4181461,
-      "sha256": "78b5a28508577f3165fa9f0c906f1e69d6cc56b4644c53f29cd4356cedc25f68"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -227,9 +227,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-yQ5ig0Jq.js",
+      "path": "assets/leaflet-src-Djowk6ni.js",
       "bytes": 148818,
-      "sha256": "fb946195e1ce15eae0cb298120f289b8b72f14e8f409e0b14a61a21a27d1aea5"
+      "sha256": "da5952ec7f5824f52c711afed5bda9830dd8bd2cfaf5927b63b9b83415a76b13"
     },
     {
       "path": "assets/leaflet.css",
@@ -619,7 +619,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "425f0e0d78c10d63b88929de84b701b4a13c7a9f7e5bf312ef129eaa2f302a87"
+      "sha256": "50456c96e825c696d893e060c4d81f6ae87cb4fe132e5f5a75b41602e7c0fc49"
     },
     {
       "path": "manifest.webmanifest",
@@ -648,8 +648,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 83157,
-      "sha256": "493a4f8c7eab8c73d114225bf56328351d201001aae95ab3bf40e019c9de1594"
+      "bytes": 83280,
+      "sha256": "9b9e8bd7a203e571e42353f41494b946992e63988ae817eb3dc36e175b122095"
     },
     {
       "path": "teilen/einsamkeit/hoch.svg",
@@ -19633,8 +19633,8 @@
     },
     {
       "path": "teilen/tourismus-natur-allermoeher-wiesen/index.html",
-      "bytes": 5335,
-      "sha256": "d03f310389527c1ee954b969f10dfef58d4dab5b8dbed06808db92cc888a59a6"
+      "bytes": 5680,
+      "sha256": "f9e5edeb3de0240f32b49218f3333ee54a9fac257a21f2a2305af2a5721516d3"
     },
     {
       "path": "teilen/tourismus-natur-allermoeher-wiesen/quadrat.svg",
@@ -19658,8 +19658,8 @@
     },
     {
       "path": "teilen/tourismus-natur-alter-holzhafen/index.html",
-      "bytes": 5059,
-      "sha256": "160dd9c1ef190aab2f24dd97d9a8142a076b2e3695ef85475c8ef48fac93e35e"
+      "bytes": 5404,
+      "sha256": "fe6543c4dd490ae16c2dde6c5acd0475299fe4be5f74d998f0063d4b5feca438"
     },
     {
       "path": "teilen/tourismus-natur-alter-holzhafen/quadrat.svg",
@@ -19758,8 +19758,8 @@
     },
     {
       "path": "teilen/tourismus-natur-die-reit/index.html",
-      "bytes": 5014,
-      "sha256": "1b686a8954d06529037bc7c906773c2a811434cb3cdbf25b594d6a39d1770f28"
+      "bytes": 5359,
+      "sha256": "c4a50b637fabe11397a00e413835a531316cf63d37d4148b3a8dd3f8c70258a7"
     },
     {
       "path": "teilen/tourismus-natur-die-reit/quadrat.svg",
@@ -19908,8 +19908,8 @@
     },
     {
       "path": "teilen/tourismus-natur-kiebitzbrack/index.html",
-      "bytes": 5409,
-      "sha256": "19e1c32f732732e792ce5b9c2f55ec05ee2cddee168dbf6b259040f3fdc384d2"
+      "bytes": 5754,
+      "sha256": "653b7e1dc2285512310965fc5707d86843481aae675d1d05542085857486137d"
     },
     {
       "path": "teilen/tourismus-natur-kiebitzbrack/quadrat.svg",
@@ -19958,8 +19958,8 @@
     },
     {
       "path": "teilen/tourismus-natur-nszg-zollenspieker/index.html",
-      "bytes": 5159,
-      "sha256": "c68a387a6d991d9d837887bb4b5763208a9d4dadd1b3db3070a5eba18ed4d9a4"
+      "bytes": 5504,
+      "sha256": "0a6a86e6632a2d01afc1e4c13bd2360609ecb1f48b8ae43dfd511df122c9a8e6"
     },
     {
       "path": "teilen/tourismus-natur-nszg-zollenspieker/quadrat.svg",
@@ -20633,8 +20633,8 @@
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/index.html",
-      "bytes": 6954,
-      "sha256": "65bd59e04a867c4750beffadd4620110a67b8bf2bbe9faf2b90a6d3be932a3d9"
+      "bytes": 7689,
+      "sha256": "9ef209798199c8f047ffd19bcd9daf90b18d9797459eec30d688a56aeae7f968"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/quadrat.svg",
@@ -21550,6 +21550,31 @@
       "path": "teilen/tourismus-unterkunft-elbperle94/quer.svg",
       "bytes": 183040,
       "sha256": "43bdb01f1c9d71e42a6934d28bc8ed340617bc3ab2cd30f570860d8e63e42873"
+    },
+    {
+      "path": "teilen/tourismus-unterkunft-faehrhaus-tatenberg/hoch.svg",
+      "bytes": 12509,
+      "sha256": "a025f8b7f56c685eb591a5385ebe8e634448cb4f20a1c33e082a71571e81ef96"
+    },
+    {
+      "path": "teilen/tourismus-unterkunft-faehrhaus-tatenberg/index.html",
+      "bytes": 5718,
+      "sha256": "19cde2b00afa9f1fa9dfc9a66fb658cddd1abf9e4d30a9a857547d71b5c74063"
+    },
+    {
+      "path": "teilen/tourismus-unterkunft-faehrhaus-tatenberg/quadrat.svg",
+      "bytes": 12093,
+      "sha256": "b06dabed046959bfcb552646384139488010ad28823b7d6469a1b976fe513011"
+    },
+    {
+      "path": "teilen/tourismus-unterkunft-faehrhaus-tatenberg/quer.png",
+      "bytes": 52486,
+      "sha256": "cde57b32160e3b727f97032a8ff8f9137344c5d7f28096f946c24c3866e1b880"
+    },
+    {
+      "path": "teilen/tourismus-unterkunft-faehrhaus-tatenberg/quer.svg",
+      "bytes": 276932,
+      "sha256": "e36abd8df6df5d4dfd4abc368f1266f43729190ad8706b36e2a86becdfd6f9a4"
     },
     {
       "path": "teilen/tourismus-unterkunft-ferienwohnung-curslack/hoch.svg",
@@ -22578,13 +22603,13 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 233123,
-      "sha256": "6c31eff95209f67aab24353dbd45b520df3e19bef223fbd526c7eb6442d4c33e"
+      "bytes": 233493,
+      "sha256": "d08efc2cd700db4950cc9f4242cb2ce86cece5eb1e6d88630f014f08e493fd9a"
     },
     {
       "path": "wissen/inhalte.json",
-      "bytes": 381557,
-      "sha256": "e510a26e55494be8e918b9095e068676fa2591ee0efce60e3d42322c24e5e6ad"
+      "bytes": 382173,
+      "sha256": "80f977d55f6e6abeecb9dbbd2c6ccb5a763f9ec4a0806fffc9335def902b3c8a"
     }
   ]
 }
