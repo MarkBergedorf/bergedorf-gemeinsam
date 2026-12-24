@@ -16,7 +16,7 @@ test('tourism directory has all 13 categories and stable unique records',()=>{
   for(const item of tourismItems){
     assert.ok(item.name&&item.description&&item.place,item.id);
     assert.ok(item.source?.url?.startsWith('https://'),item.id);
-    assert.match(item.checkedOn,item.marketInfo?/^2026-12-(07|23)$/:/^2026-(11-\d{2}|12-23)$/,item.id);
+    assert.match(item.checkedOn,item.marketInfo?/^2026-12-(07|23)$/:/^2026-(11-\d{2}|12-2[34])$/,item.id);
   }
 });
 
@@ -76,7 +76,7 @@ test('all 93 original tourism records remain; Auftrag 28 revisions are limited t
   assert.deepEqual([...revised].filter(id=>!current.has(id)),[]);
   assert.ok(tourismItems.length>baseline.length,'new records must extend the directory');
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!x.marketInfo&&!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!baseline.some(old=>old.id===x.id)))assert.equal(item.checkedOn,item.hike?'2026-12-24':(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('the ten source-selected highlights are traceable and linked to existing records',()=>{
@@ -198,7 +198,7 @@ test('Marschbahndamm and Vierländer Eisenbahndamm are separate, sourced map lin
   assert.doesNotMatch(page,/Die Linien zeigen zwei getrennte/);
   const original=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   for(const item of original)assert.ok(tourismItems.some(current=>current.id===item.id),`missing pre-existing tourism item ${item.id}`);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151,'The route overlays do not add or replace tourism directory entries');
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)&&!item.hike).length,151,'The route overlays do not add or replace tourism directory entries');
 });
 
 test('Auftrag 27 removes the five internal tourism map explanations from the public page while preserving visitor functions and source notices',async()=>{
@@ -212,7 +212,7 @@ test('Auftrag 27 removes the five internal tourism map explanations from the pub
     'Für die Große Bergedorfer Runde liegt weiterhin keine geprüfte Liniengeometrie vor',
     'GÖP-Originalkarte visuell abgeglichen; OSM-Wanderwegrelation, keine amtliche Vermessung',
   ])assert.ok(!page.includes(internalText),`public page still contains internal explanation: ${internalText}`);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151);
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)&&!item.hike).length,151);
   assert.equal(tourismCategories.length,13);
   assert.equal(tourismItems.filter(item=>item.natureTrail).length,4);
   assert.deepEqual(tourismRailRoutes.map(route=>route.id),['marschbahndamm','vierlaender-bahndamm']);
@@ -297,7 +297,7 @@ test('new tourism additions preserve the 112-entry base, separate verified offer
   assert.deepEqual(tourismItems.find(x=>x.id==='hiamo').bikeFeatures,['Listung auf der Bett+Bike-Unterkunftsplattform','Fahrradverleih und E-Bike-Verleih','Kooperation mit einer Fahrradwerkstatt','Lunchpakete','kostenfreies WLAN']);
   const originals=JSON.parse(await readFile(new URL('./fixtures/tourism-original-records.json',import.meta.url),'utf8'));
   const latestAdditions=new Set(['kupferhofterrassen','villenviertel','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder']);
-  for(const item of tourismItems.filter(x=>!x.marketInfo&&!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
+  for(const item of tourismItems.filter(x=>!x.marketInfo&&!originals.some(old=>old.id===x.id)))assert.equal(item.checkedOn,item.hike?'2026-12-24':(item.id==='faehrhaus-tatenberg'||mobilityIds.has(item.id))?'2026-12-23':['karoline','geschichtskontor'].includes(item.id)?'2026-11-30':latestAdditions.has(item.id)?'2026-11-23':'2026-11-22',item.id);
 });
 
 test('all 112 tourism entries published at the start of Ergänzungsauftrag 21.2 keep their full baseline fields',async()=>{
@@ -318,7 +318,7 @@ test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and 
   const page=await readFile(new URL('../app/tourism.tsx',import.meta.url),'utf8');
   const byId=new Map(tourismItems.map(item=>[item.id,item]));
   assert.equal(tourismCategories.length,13);
-  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)).length,151);
+  assert.equal(tourismItems.filter(item=>item.id!=='faehrhaus-tatenberg'&&!mobilityIds.has(item.id)&&!item.hike).length,151);
   assert.equal(tourismMarkers.filter(item=>!mobilityIds.has(item.id)&&!newBikeMarkers.has(item.id)).length,76);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','villenviertel','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt'])assert.ok(byId.has(id),`missing independent directory item ${id}`);
   for(const id of ['st-petri','altstadt','serrahn','kupferhofterrassen','rathaus','sternwarte','riepenburger-muehle','st-johannis-neuengamme','st-johannis-curslack','st-nicolai-altengamme','st-severini-kirchwerder','bahnhof-alt']){
@@ -337,7 +337,7 @@ test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and 
   assert.equal(byId.get('kirchentour').routeLengthKm,28);
   assert.equal(byId.get('kirchentour').mapRouteId,'vierlaender-kirchentour');
   assert.deepEqual(byId.get('kirchentour').routePlaceIds,['st-johannis-curslack','st-johannis-neuengamme','st-severini-kirchwerder','st-nicolai-altengamme']);
-  assert.deepEqual(tourismMapRoutes.map(route=>route.id),['vierlaender-kirchentour','geschichtskontor-audiotour']);
+  assert.deepEqual(tourismMapRoutes.filter(route=>!route.ownHike).map(route=>route.id),['vierlaender-kirchentour','geschichtskontor-audiotour']);
   const geo=JSON.parse(await readFile(new URL('../public/assets/vierlaender-kirchentour.geojson',import.meta.url),'utf8'));
   assert.match(geo.attribution,/OpenStreetMap-Mitwirkende, Open Database License \(ODbL\) 1\.0/);
   assert.equal(geo.features.length,1);
@@ -444,3 +444,25 @@ test('Boberger Wanderwege are drawn once and each route obeys its checkbox',asyn
   assert.match(page,/isSelectedGopNatureRoute\(feature,activeGopIds,visibleGopRoutesRef\.current\)/);
 });
 
+
+test('Bille hikes publish the same walked geometry as GeoJSON and GPX, including both connected legs',async()=>{
+ const geometry=JSON.parse(await readFile(new URL('../public/assets/bille-wanderungen.geojson',import.meta.url),'utf8'));
+ assert.match(geometry.attribution,/OpenStreetMap.*ODbL/u);
+ const hikes=tourismMapRoutes.filter(route=>route.ownHike);
+ assert.equal(hikes.length,6);
+ for(const hike of hikes){
+  const item=tourismItems.find(entry=>entry.id===hike.itemId);
+  const legs=geometry.features.filter(feature=>feature.properties.routeId===hike.id);
+  assert.equal(legs.length,hike.legMeters.length);
+  const coordinates=legs.flatMap(({geometry},index)=>geometry.coordinates.slice(index?1:0));
+  const gpx=await readFile(new URL('../public/assets/'+item.gpxFile,import.meta.url),'utf8');
+  assert.deepEqual([...gpx.matchAll(/<trkpt lat="([^"]+)" lon="([^"]+)"/gu)].map(match=>[Number(match[2]),Number(match[1])]),coordinates,hike.id);
+  assert.ok(coordinates.length>150,hike.id);
+  assert.ok(item.routeStations.length>=5,hike.id);
+  if(hike.kind==='Rundwanderung')assert.deepEqual(coordinates[0],coordinates.at(-1),hike.id);
+  if(legs.length===2){
+   assert.deepEqual(legs[0].geometry.coordinates.at(-1),legs[1].geometry.coordinates[0]);
+   assert.ok(Math.abs(hike.legMeters.reduce((total,len)=>total+len,0)-hike.meters)<=1);
+  }
+ }
+});

@@ -132,7 +132,10 @@ export function editorialDetails(entry,escape,links) {
     const protection= tourismProtectedAreaIds.includes(tourism.id)?
       '<p><a href="../../assets/'+escape(tourismProtectedAreaAsset)+'">Kartendaten der Schutzgebietsgrenzen (GeoJSON)</a> · '+
       external(tourismProtectedAreaSource,tourismProtectedAreaAttribution)+' · '+external(tourismProtectedAreaLicense,'dl-de/by-2-0')+'</p>':'';
-    return put('Angaben zum Angebot',paragraphs([tourism.supplementalDescription,tourism.routeGeometryStatus])+protection+facts([
+    const hike= tourism.gpxFile?
+      '<p><a download href="../../assets/'+escape(tourism.gpxFile)+'">GPX-Wanderstrecke herunterladen</a> · <a href="../../assets/bille-wanderungen.geojson">Wegverläufe (GeoJSON)</a></p>':'';
+    const hikingRelated=tourism.hikingRelated?.length?'<h3>Wandern zwischen Bergedorf und Reinbek</h3>'+list(tourism.hikingRelated.map(id=>anchor(tourismItemHref(id),tourismByHref.get(tourismItemHref(id))?.name??id))):'';
+    return put('Angaben zum Angebot',paragraphs([tourism.supplementalDescription,tourism.routeGeometryStatus])+protection+hike+hikingRelated+facts([
       ['Ort',tourism.place],['Anschrift',tourism.address],['Barrierefreiheit',tourism.barrier],
       ['Geografische Einordnung',tourism.outside],['Einordnung',tourism.free],['Aktualität',tourism.status],
       ['Geprüft',tourism.checkedOn],['Fahrradangebot laut Betreiber',tourism.bikeFeatures?.join(', ')],
