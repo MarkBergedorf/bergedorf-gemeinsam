@@ -167,7 +167,7 @@ export const cityWalks=[
     "name": "Am Schlossgraben",
     "lat": 53.48991,
     "lon": 10.21186,
-    "description": "Blick auf den vom Schloss umschlossenen Wassergraben und seine Ufer.",
+    "description": "Blick auf den das Schloss umgebenden Wassergraben und seine Ufer.",
     "itemId": "",
     "source": "https://www.entdeckerrouten.org/vier-und-marschlande-route-6/"
    },
