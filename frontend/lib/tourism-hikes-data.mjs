@@ -9,9 +9,9 @@ export const tourismHikes=[
   "source": "https://www.nieren-hamburg.de/kalender-bearbeiten/spaziergang-7",
   "sourceLabel": "Nieren Hamburg · 5,75 km ab und bis S-Bahn",
   "note": "Kürzere Verbindung über den Billewanderweg, den Krähenwald und die historische Dänenbrücke zum Reinbeker Schloss. Der Vereinsvorschlag mit 5,75 km hat andere Höhepunkte und beginnt und endet an den S-Bahnhöfen.",
-  "meters": 5111,
+  "meters": 5157,
   "legMeters": [
-   5111
+   5157
   ],
   "stations": [
    {
@@ -23,9 +23,9 @@ export const tourismHikes=[
    },
    {
     "name": "Billewanderweg",
-    "lon": 10.222409,
-    "lat": 53.498015,
-    "source": "https://www.openstreetmap.org/?mlat=53.498015&mlon=10.222409#map=17/53.498015/10.222409",
+    "lon": 10.228018,
+    "lat": 53.497926,
+    "source": "https://www.openstreetmap.org/?mlat=53.497926&mlon=10.228018#map=17/53.497926/10.228018",
     "itemId": null
    },
    {
@@ -60,10 +60,10 @@ export const tourismHikes=[
   "dash": "12 7",
   "source": "https://www.bergedorf.de/tourismus/ausflugtipps/freizeitaktivitaeten/rundgaenge-wandern/",
   "sourceLabel": "Bergedorf-Tourismus · Wanderbeschreibung mit rund 12 km",
-  "note": "Über die Brauereiteiche und die Pionierbrücke durch das Bergedorfer Gehölz. Der eigene Wegvorschlag führt anschließend über Wentorf, die Bauerbrücke und den Wohltorfer Tonteich nach Reinbek.",
-  "meters": 11071,
+  "note": "Über den Billewanderweg, die Brauereiteiche und die Pionierbrücke durch das Bergedorfer Gehölz. Der eigene Wegvorschlag führt anschließend über Wentorf, die Bauerbrücke und den Wohltorfer Tonteich nach Reinbek.",
+  "meters": 11533,
   "legMeters": [
-   11071
+   11533
   ],
   "stations": [
    {
@@ -72,6 +72,13 @@ export const tourismHikes=[
     "lat": 53.489452,
     "source": "https://www.openstreetmap.org/relation/2201357",
     "itemId": "schloss"
+   },
+   {
+    "name": "Billewanderweg",
+    "lon": 10.222409,
+    "lat": 53.498015,
+    "source": "https://www.openstreetmap.org/?mlat=53.498015&mlon=10.222409#map=17/53.498015/10.222409",
+    "itemId": null
    },
    {
     "name": "Bergedorfer Brauereiteiche",
@@ -192,11 +199,11 @@ export const tourismHikes=[
   "dash": "18 6 3 6",
   "source": "https://www.bergedorf.de/tourismus/ausflugtipps/freizeitaktivitaeten/rundgaenge-wandern/",
   "sourceLabel": "Bergedorf-Tourismus · Wanderbeschreibung mit rund 12 km",
-  "note": "Hinweg über Brauereiteiche, Pionierbrücke und Bergedorfer Gehölz zum Schloss Reinbek. Rückweg über Dänenbrücke, Krähenwald und Billewanderweg zum Bergedorfer Schloss. Die Wege unterscheiden sich, an den Schlössern gibt es gemeinsame kurze Abschnitte. Wer nur den Hinweg gehen möchte, nimmt ab Bahnhof Reinbek die S2 Richtung Hamburg bis Bergedorf.",
-  "meters": 16182,
+  "note": "Hinweg über Billewanderweg, Brauereiteiche, Pionierbrücke und Bergedorfer Gehölz zum Schloss Reinbek. Rückweg über Dänenbrücke, Krähenwald und Billewanderweg zum Bergedorfer Schloss. Die Wege unterscheiden sich, einzelne Abschnitte werden in beiden Richtungen begangen. Wer nur den Hinweg gehen möchte, nimmt ab Bahnhof Reinbek die S2 Richtung Hamburg bis Bergedorf.",
+  "meters": 16690,
   "legMeters": [
-   11071,
-   5111
+   11533,
+   5157
   ],
   "stations": [
    {
@@ -205,6 +212,13 @@ export const tourismHikes=[
     "lat": 53.489452,
     "source": "https://www.openstreetmap.org/relation/2201357",
     "itemId": "schloss"
+   },
+   {
+    "name": "Billewanderweg",
+    "lon": 10.222409,
+    "lat": 53.498015,
+    "source": "https://www.openstreetmap.org/?mlat=53.498015&mlon=10.222409#map=17/53.498015/10.222409",
+    "itemId": null
    },
    {
     "name": "Bergedorfer Brauereiteiche",
@@ -264,9 +278,9 @@ export const tourismHikes=[
    },
    {
     "name": "Billewanderweg",
-    "lon": 10.222409,
-    "lat": 53.498015,
-    "source": "https://www.openstreetmap.org/?mlat=53.498015&mlon=10.222409#map=17/53.498015/10.222409",
+    "lon": 10.228018,
+    "lat": 53.497926,
+    "source": "https://www.openstreetmap.org/?mlat=53.497926&mlon=10.228018#map=17/53.497926/10.228018",
     "itemId": null
    },
    {

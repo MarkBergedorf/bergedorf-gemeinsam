@@ -6,10 +6,10 @@ Die Kartenlinien und GPX-Dateien sind eigene Vorschläge aus dem OpenStreetMap-F
 
 | Angebot | Geometrie | Vergleichsquelle |
 | --- | ---: | --- |
-| Schloss-zu-Schloss-Spaziergang | 5,11 km | Vereinsbeschreibung 5,75 km mit S-Bahn als Start und Ziel |
-| Schloss-zu-Schloss-Wanderung | 11,07 km | Bergedorf-Tourismus nennt etwa 12 km, ohne hier eindeutig rekonstruierbaren Originaltrack |
+| Schloss-zu-Schloss-Spaziergang | 5,16 km | Vereinsbeschreibung 5,75 km mit S-Bahn als Start und Ziel |
+| Schloss-zu-Schloss-Wanderung | 11,53 km | Bergedorf-Tourismus nennt etwa 12 km, ohne hier eindeutig rekonstruierbaren Originaltrack |
 | Erweiterte Bille-Wanderung | 13,82 km | Komoot-Tour mit 13,1 km |
-| Schloss-zu-Schloss-Rundwanderung | 16,18 km | 11,07 km auf der eigenen Waldvariante und 5,11 km auf der umgekehrten eigenen Kurzvariante |
+| Schloss-zu-Schloss-Rundwanderung | 16,69 km | 11,53 km auf der eigenen Waldvariante und 5,16 km auf der umgekehrten eigenen Kurzvariante |
 | Kurze Runde zu den Brauereiteichen | 5,70 km | Komoot-Vergleich rund um die Brauereiteiche |
 | Bille-Runde durch Krähenwald und Bergedorfer Gehölz | 7,10 km | Durch Reinbek und Hamburg belegte Pionierbrücke |
 

@@ -238,6 +238,18 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
        box.append(heading,description,facts,status,official,document.createTextNode(' · '),osm);
        if(item){list.href=tourismItemHref(item.id);list.textContent='Zum Listeneintrag';box.append(document.createElement('br'),list)}
        routeLayer.bindPopup(box,{maxWidth:360});
+       if(routeInfo.ownHike){
+        const points=routeLayer.getLatLngs();
+        const middle=Math.floor(points.length/2);
+        const start=points[middle-1],end=points[middle];
+        if(start&&end){
+         const angle=Math.atan2(start.lat-end.lat,(end.lng-start.lng)*Math.cos(end.lat*Math.PI/180))*180/Math.PI;
+         const arrow=document.createElement('span');
+         arrow.textContent='➜';arrow.style.display='block';arrow.style.transform=`rotate(${angle}deg)`;
+         arrow.style.color=routeInfo.color;arrow.style.fontWeight='bold';arrow.style.fontSize='22px';
+         L.marker(end,{icon:L.divIcon({className:'tourism-hike-direction',html:arrow,iconSize:[24,24],iconAnchor:[12,12]}),keyboard:false,interactive:false}).addTo(routeLabels);
+        }
+       }
       }}).addTo(railLines);route.eachLayer((feature:any)=>feature.getElement()?.setAttribute('data-tourism-map-route',routeId));railRouteLayers.current.set(routeId,route);
      }
     }
@@ -256,6 +268,18 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
        box.append(heading,facts,official,document.createTextNode(' · '),osm);
        if(item){list.href=tourismItemHref(item.id);list.textContent='Zum Listeneintrag';box.append(document.createElement('br'),list)}
        routeLayer.bindPopup(box,{maxWidth:360});
+       if(routeInfo.ownHike){
+        const points=routeLayer.getLatLngs();
+        const middle=Math.floor(points.length/2);
+        const start=points[middle-1],end=points[middle];
+        if(start&&end){
+         const angle=Math.atan2(start.lat-end.lat,(end.lng-start.lng)*Math.cos(end.lat*Math.PI/180))*180/Math.PI;
+         const arrow=document.createElement('span');
+         arrow.textContent='➜';arrow.style.display='block';arrow.style.transform=`rotate(${angle}deg)`;
+         arrow.style.color=routeInfo.color;arrow.style.fontWeight='bold';arrow.style.fontSize='22px';
+         L.marker(end,{icon:L.divIcon({className:'tourism-hike-direction',html:arrow,iconSize:[24,24],iconAnchor:[12,12]}),keyboard:false,interactive:false}).addTo(routeLabels);
+        }
+       }
       }}).addTo(additionalRouteLines);route.eachLayer((feature:any)=>feature.getElement()?.setAttribute('data-tourism-map-route',routeInfo.id));mapRouteLayers.current.set(routeInfo.id,route);
      }
     }
