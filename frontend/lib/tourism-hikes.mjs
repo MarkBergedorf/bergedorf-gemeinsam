@@ -4,7 +4,7 @@ export const hikeGeometryFile='bille-wanderungen.geojson';
 const osm={url:'https://www.openstreetmap.org/copyright',label:'© OpenStreetMap-Mitwirkende, ODbL 1.0'};
 const hvv={url:'https://www.hvv.de/de/fahrplaene',label:'hvv · Fahrplanauskunft'};
 const reinbek={url:'https://www.schloss-reinbek.de/',label:'Schloss Reinbek · Besichtigung und Café'};
-const toilets={url:'https://www.stadtreinigung.hamburg/toiletten/',label:'Stadtreinigung Hamburg · öffentliche Toiletten'};
+const toilets={url:'https://www.stadtreinigung.hamburg/stadtsauberkeit/oeffentliche-toiletten/',label:'Stadtreinigung Hamburg · öffentliche Toiletten'};
 export const hikeNumber=meters=>(meters/1000).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});
 const hikingTime=meters=>{const minutes=Math.round(meters/4000*12)*5;return minutes<60?minutes+' Min.':Math.floor(minutes/60)+' Std. '+(minutes%60?minutes%60+' Min.':'');};
 
