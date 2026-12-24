@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "cfc8efa695312125f4a2be62ce8d9591538c87e5af175fc99d128e1aecf1c23d"
+      "sha256": "503385b380fa08d2e28a5c28d3bfad8d00e5c7004643cf440daf4729b900a1d7"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -47,9 +47,24 @@
       "sha256": "da3d6be418a60694c7d947e35b3eaf8de995656f1b436132f009dd45c9a15166"
     },
     {
+      "path": "assets/bille-kraehenwald-runde.gpx",
+      "bytes": 16176,
+      "sha256": "02e502e68f877b3501ef3fb1f93836a6e952913b2859f80a92ca8a1fc52f16ae"
+    },
+    {
+      "path": "assets/bille-wanderungen.geojson",
+      "bytes": 58180,
+      "sha256": "deab6599d40ea2f5175c5ecef0feef3d1ee7586e2eba3a8fa929ea1596c72a62"
+    },
+    {
       "path": "assets/bodenlehrpfad-boberg.geojson",
       "bytes": 28037,
       "sha256": "dd120fd8ff6d9d42d29ad583c2b35f93ad77fd538c5987e8c45f36353b6d54e4"
+    },
+    {
+      "path": "assets/brauereiteiche-kurze-runde.gpx",
+      "bytes": 13763,
+      "sha256": "4fe0f7b454a77ca196df827cb2c5d9b3184a1dc2def7a9efd5c1536f7ed0184c"
     },
     {
       "path": "assets/editorial-history.js",
@@ -162,9 +177,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-BpcMRsvW.js",
+      "path": "assets/history-tiles-D-q-7cUH.js",
       "bytes": 558642,
-      "sha256": "b4bc1d976aa489070e6b7d50ad2aa0a56f9f1256a9455c4f5229bf3f2965aff6"
+      "sha256": "e0f09668c4257e46f916f2466bc5f3463ccf9ada2225cda5c7c02244b41b8b60"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -197,14 +212,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-BW3fTzAI.js",
-      "bytes": 4196745,
-      "sha256": "f15bff39447578970026ad5e99eb20d01358728d6d5a2caa46561918aa16e030"
-    },
-    {
       "path": "assets/index-CUNMBXfi.css",
       "bytes": 268499,
       "sha256": "fd708a8a62bb8cc6fa3e3e8642cff2ec82d4d8604523725f9fcbec5ab638401a"
+    },
+    {
+      "path": "assets/index-CvfulRkv.js",
+      "bytes": 4212676,
+      "sha256": "7cb2eb03a9bb0033574fbddb6545c7e1fe6b8997efb014ffe07e33371dbc4e19"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -227,9 +242,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-DfOIoRpo.js",
+      "path": "assets/leaflet-src-D9JPs24S.js",
       "bytes": 148818,
-      "sha256": "ffb562850aac27a92c9e759d89197c902a900c1cf45bfb807a98d4a60c64629b"
+      "sha256": "9a982b55ee220ca1c9e5a220b6d958162d8ac334218b669838fdac3baae7a931"
     },
     {
       "path": "assets/leaflet.css",
@@ -587,6 +602,26 @@
       "sha256": "355746970dfbcd7b16134bdf428ef6a2185e6c5389d2dfe61ef63a8113e922be"
     },
     {
+      "path": "assets/schloss-zu-schloss-bille-erweitert.gpx",
+      "bytes": 26065,
+      "sha256": "37e51a1b1fb003962cda3606d57e0ea2b5e09cd5ff7aa269d4a5c802e1d3e13a"
+    },
+    {
+      "path": "assets/schloss-zu-schloss-kurz.gpx",
+      "bytes": 10416,
+      "sha256": "0d7f7794d15efd2263cc5ca3a099ed6f70e75c91f633e81b9b79014c5e5c6df3"
+    },
+    {
+      "path": "assets/schloss-zu-schloss-rundwanderung.gpx",
+      "bytes": 31544,
+      "sha256": "682e47ed76075713cab0b8832b80f846811a855850d36822141c8b522d1d117a"
+    },
+    {
+      "path": "assets/schloss-zu-schloss-wanderung.gpx",
+      "bytes": 21596,
+      "sha256": "c4e0d22c8a59afce4702784fbbbe02ed4cafb9a976517668929af07cd3f7bb17"
+    },
+    {
       "path": "assets/schloss.jpg",
       "bytes": 628973,
       "sha256": "314c39059dd3d20cbd8606365dd127a0923e6be5e8fd64e651151ee8d744666a"
@@ -619,7 +654,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "cfc8efa695312125f4a2be62ce8d9591538c87e5af175fc99d128e1aecf1c23d"
+      "sha256": "503385b380fa08d2e28a5c28d3bfad8d00e5c7004643cf440daf4729b900a1d7"
     },
     {
       "path": "manifest.webmanifest",
@@ -648,8 +683,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 86669,
-      "sha256": "a7d315ad37a1ca3630cd6475296eaefe32b1c044cf126f675a0a08952ab59fe1"
+      "bytes": 87417,
+      "sha256": "664b78fc84d5c0cd086b2c998062ffe1a3a3bd1c97ba00937af2660fe1f9ebe2"
     },
     {
       "path": "teilen/einsamkeit/hoch.svg",
@@ -17133,8 +17168,8 @@
     },
     {
       "path": "teilen/tourismus-karte/index.html",
-      "bytes": 32556,
-      "sha256": "c2740fbd557f63d4f2543660bdd01af3a8d67e098f6899a3f4d4d1fcf05208ee"
+      "bytes": 34745,
+      "sha256": "27d06b4f26ce493a0aaeb8aaf3905e27b9d3e1a8e4ed63b690c1a81b6cc0ecb8"
     },
     {
       "path": "teilen/tourismus-karte/quadrat.svg",
@@ -21058,8 +21093,8 @@
     },
     {
       "path": "teilen/tourismus-natur-bergedorfer-gehoelz/index.html",
-      "bytes": 5587,
-      "sha256": "d11cb3a9ce6fa0522c001e0e1fba9683a7441f462771a43c47e60b3ddcb37530"
+      "bytes": 6414,
+      "sha256": "ae8658390e76a2b884d3d9ffbcf3243ee393d185c06ff1cf7773df5b6d67b963"
     },
     {
       "path": "teilen/tourismus-natur-bergedorfer-gehoelz/quadrat.svg",
@@ -21652,6 +21687,31 @@
       "sha256": "e58fdd0031ba22e3a30f42a7d379d84394e82b3a881bbf7b4e2281b0ecee18c4"
     },
     {
+      "path": "teilen/tourismus-rad-bille-kraehenwald-runde/hoch.svg",
+      "bytes": 12689,
+      "sha256": "f9d69e7550050a001172bd89360d34f11a61ad45d81d877b96680e88b8b876dc"
+    },
+    {
+      "path": "teilen/tourismus-rad-bille-kraehenwald-runde/index.html",
+      "bytes": 8632,
+      "sha256": "482ada73e531144b0a013f0d706fe6545e24127f093e6a2924abeff4e2ed632a"
+    },
+    {
+      "path": "teilen/tourismus-rad-bille-kraehenwald-runde/quadrat.svg",
+      "bytes": 12136,
+      "sha256": "bca94665b49fecbcea3044bc1c1822a39a8e5f4532bac5573b127f107fe02e09"
+    },
+    {
+      "path": "teilen/tourismus-rad-bille-kraehenwald-runde/quer.png",
+      "bytes": 52894,
+      "sha256": "9ba1067b442856b591080f13a768ddef2f76df93e403cb99313c2e4e1fc7d964"
+    },
+    {
+      "path": "teilen/tourismus-rad-bille-kraehenwald-runde/quer.svg",
+      "bytes": 246833,
+      "sha256": "70e5387cbdc61b20f9742eaba884b9b5b5fb86b1cc971a347c1eb1ffc2cde3d6"
+    },
+    {
       "path": "teilen/tourismus-rad-boberg-route/hoch.svg",
       "bytes": 11908,
       "sha256": "1379139aa399591d90c61c3a821c15b1f6ddb3ce69cd715fa946e5e113ab0269"
@@ -21725,6 +21785,31 @@
       "path": "teilen/tourismus-rad-bodenlehrpfad-boberg/quer.svg",
       "bytes": 289343,
       "sha256": "d2e55a16c1c10cf59cdabe91612d4fda5ffb80950b9198a396c5776e065ef5d3"
+    },
+    {
+      "path": "teilen/tourismus-rad-brauereiteiche-kurze-runde/hoch.svg",
+      "bytes": 12340,
+      "sha256": "e10ab0d88fa7ba79df6e92f1c6666f302b7b8f2aa3405f6ed16386300c68317f"
+    },
+    {
+      "path": "teilen/tourismus-rad-brauereiteiche-kurze-runde/index.html",
+      "bytes": 8159,
+      "sha256": "0621aca306cfb6172cf16500ab62199017efad3ac2c829503938987e34a80241"
+    },
+    {
+      "path": "teilen/tourismus-rad-brauereiteiche-kurze-runde/quadrat.svg",
+      "bytes": 11966,
+      "sha256": "6d10f1f4d2d3447bcd081f18f09d5c906d17704e124a17230c1c36c162882f45"
+    },
+    {
+      "path": "teilen/tourismus-rad-brauereiteiche-kurze-runde/quer.png",
+      "bytes": 49494,
+      "sha256": "b17395b56bb84357fdfacc78742054b001f2b59dd9738529cebc29f1e8365659"
+    },
+    {
+      "path": "teilen/tourismus-rad-brauereiteiche-kurze-runde/quer.svg",
+      "bytes": 220154,
+      "sha256": "d0398b2e4c77c2be6ab71048c7388fc87f08860d2bba9a671005f8df565f314a"
     },
     {
       "path": "teilen/tourismus-rad-duenenweg-boberg/hoch.svg",
@@ -22000,6 +22085,106 @@
       "path": "teilen/tourismus-rad-rosentour/quer.svg",
       "bytes": 254973,
       "sha256": "910b546e1272d2cb2c408a8b6ef7facbc585569df181b44d75bab8aecb43bbd7"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/hoch.svg",
+      "bytes": 12956,
+      "sha256": "be9fb58f55440e69815b5e3ad6f1c0c834c3fa192a7246930bf6e84aa44243f5"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/index.html",
+      "bytes": 8780,
+      "sha256": "f2b5013aaeae3c87343ddad4c3ace326adcfb8a2b0f98163c377051546b967f2"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/quadrat.svg",
+      "bytes": 11947,
+      "sha256": "1ebcd635e97e0df110816dff0a5a0b16a9f8c797b78b56052f1bcedf85d264b5"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/quer.png",
+      "bytes": 49891,
+      "sha256": "2a05f75ec058c537f276ae99f64882cb47ef078d02732fdbf89fe3e53af5b6ed"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/quer.svg",
+      "bytes": 260668,
+      "sha256": "2ffd6f85d070ffc50029def000ac93bf934b87409d3cac64402b388f0757c936"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-kurz/hoch.svg",
+      "bytes": 12532,
+      "sha256": "042f6a7fbc9e9a38ff3ef6a8492bfe61d220bccef1a806b75def2d61f84c6b68"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-kurz/index.html",
+      "bytes": 8386,
+      "sha256": "ffffd84c806244ef71fc72efaaae1a6680b6fd283cf0a9518cd0b0f27cffd27f"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-kurz/quadrat.svg",
+      "bytes": 11925,
+      "sha256": "c557dbe9404bf0eddfe48ab982192d8c252bd001577d29b794f189511c2e5198"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-kurz/quer.png",
+      "bytes": 48743,
+      "sha256": "ddf65ddbe67c5385edb384b8b8f35927e4f22e8f5f6a590b80c27dbe6cf617d6"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-kurz/quer.svg",
+      "bytes": 263375,
+      "sha256": "a7b68716c54632711414a734620be17c609e4ded3e6eb1f7393bd4b60809a18a"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/hoch.svg",
+      "bytes": 12956,
+      "sha256": "15e369f350e754d91b19bb14247e79de0bed21a1f52d8a0d742704a1611642d6"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/index.html",
+      "bytes": 9950,
+      "sha256": "505afa31e1f6035f043679bf51e288b9586139c875a8aa96c1a935ab87204ba8"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/quadrat.svg",
+      "bytes": 11946,
+      "sha256": "bcc267c2c2ea7cbc7bee4354037021749e858cbf2c42d28185f3ac37e52186a8"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/quer.png",
+      "bytes": 51488,
+      "sha256": "07090e8246d918f172b9aaa501f2befcb457662bbf0ee51a87823fd294f013ad"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/quer.svg",
+      "bytes": 264851,
+      "sha256": "a94c0df7fc28f0357b52aec7d4bdbb2282fafcede4c2cec125e3bea5a0244beb"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-wanderung/hoch.svg",
+      "bytes": 12803,
+      "sha256": "1a5e702b114a3a0fca837a625fb4477e9f5ae4bd47c3b48ff2b48812664ea362"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-wanderung/index.html",
+      "bytes": 9060,
+      "sha256": "ed8e97c0dbc281651d8f8a71984e770373d356597ebb4899a57aa7d6ab87f667"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-wanderung/quadrat.svg",
+      "bytes": 11960,
+      "sha256": "6e26f400abd82a3a05e8d2ac94cdf8f734100baf27155522f4815bf462193902"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-wanderung/quer.png",
+      "bytes": 50257,
+      "sha256": "f755ebc32edfbebd9316b35a781139c5fb8b7a147fd57da7ff786346d082633b"
+    },
+    {
+      "path": "teilen/tourismus-rad-schloss-zu-schloss-wanderung/quer.svg",
+      "bytes": 269468,
+      "sha256": "d5619bb83dd0f6cbd044ccbf52958b7c7befebab1ba0663677c3526b75f59c29"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/hoch.svg",
@@ -23978,13 +24163,13 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 242455,
-      "sha256": "09b35885e40014345f32a9a965201933789ed70281e6d024f5c05170b688b651"
+      "bytes": 244617,
+      "sha256": "1310856df4e4921d795f8e4c06b4d4b185466ff444113d714bc5bb778499cdef"
     },
     {
       "path": "wissen/inhalte.json",
-      "bytes": 397406,
-      "sha256": "f489983ead60b6578f6ae21f431ed7b2e32abad52f879a878951a157bfea9956"
+      "bytes": 401060,
+      "sha256": "d151a395b82ae960196ec3eed0ed48cc33cdf56f7c18dd636e1227845ade6959"
     }
   ]
 }

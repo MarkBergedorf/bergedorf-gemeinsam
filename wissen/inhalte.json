@@ -4270,6 +4270,48 @@
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-mobilitaet-taxi-bahnhof-bergedorf/quer.png"
   },
   {
+    "title": "Schloss-zu-Schloss-Spaziergang",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 5,16 km · ca. 1 Std. 15 Min. reine Gehzeit bei 4 km/h. Streckenwanderung, leicht nach distanz. Kürzere Verbindung über den Billewanderweg, den Krähenwald und die historische Dänenbrücke zum Reinbeker Schloss.",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-kurz/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-kurz/quer.png"
+  },
+  {
+    "title": "Schloss-zu-Schloss-Wanderung",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 11,53 km · ca. 2 Std. 55 Min. reine Gehzeit bei 4 km/h. Streckenwanderung, mittel nach distanz. Über den Billewanderweg, die Brauereiteiche und die Pionierbrücke durch das Bergedorfer Gehölz.",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-wanderung/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-wanderung/quer.png"
+  },
+  {
+    "title": "Erweiterte Bille-Wanderung",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 13,82 km · ca. 3 Std. 25 Min. reine Gehzeit bei 4 km/h. Streckenwanderung, mittel nach distanz. Längere Variante über die Brauereiteiche, das Bergedorfer Gehölz, Wentorf, Bauerbrücke und Tonteich.",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-bille-erweitert/quer.png"
+  },
+  {
+    "title": "Schloss-zu-Schloss-Rundwanderung",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 16,69 km · ca. 4 Std. 10 Min. reine Gehzeit bei 4 km/h. Rundwanderung, anspruchsvoll nach distanz. Hinweg über Billewanderweg, Brauereiteiche, Pionierbrücke und Bergedorfer Gehölz zum Schloss Reinbek.",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/quer.png"
+  },
+  {
+    "title": "Kurze Runde zu den Brauereiteichen",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 5,70 km · ca. 1 Std. 25 Min. reine Gehzeit bei 4 km/h. Rundwanderung, leicht nach distanz. Runde ab Bergedorfer Schloss über die ehemaligen Brauereiteiche, die Pionierbrücke und durch das Bergedorfer Gehölz …",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-brauereiteiche-kurze-runde/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-brauereiteiche-kurze-runde/quer.png"
+  },
+  {
+    "title": "Bille-Runde durch Krähenwald und Bergedorfer Gehölz",
+    "description": "Tourenvorschlag von Bergedorf gemeinsam · 7,10 km · ca. 1 Std. 45 Min. reine Gehzeit bei 4 km/h. Rundwanderung, mittel nach distanz. Über den Billewanderweg zum Krähenwald, über die Pionierbrücke ins Bergedorfer Gehölz und zurück zum Schloss.",
+    "topic": "Gäste & Tourismus",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-bille-kraehenwald-runde/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/tourismus-rad-bille-kraehenwald-runde/quer.png"
+  },
+  {
     "title": "Mit dem Nachtwächter durch Bergedorf – Kultur und Kulinarik · Mittwoch, 25. November 2026",
     "description": "Die Bergedorfer Museumslandschaft verbindet bei diesem Angebot ein gemeinsames Essen mit einem historischen Nachtwächterrundgang. Zunächst steht ein Abendessen am Schlosspark auf dem Programm.",
     "topic": "Veranstaltungen",
