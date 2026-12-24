@@ -62,9 +62,25 @@ try{
   await expect(station).toHaveCount(1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
  }
+ await page.goto(base+'#tourismus/rundgaenge');
+ const loop=page.getByRole('checkbox',{name:/Schloss-zu-Schloss-Rundwanderung/});
+ await expect(loop).not.toBeChecked();
+ await loop.check();
+ const loopLines=page.locator('[data-tourism-map-route="schloss-zu-schloss-rundwanderung"]');
+ await expect(loopLines).toHaveCount(2);
+ await expect(page.locator('[data-tourism-map-stations~="schloss-zu-schloss-rundwanderung-1"]')).toHaveCount(1);
+ await page.getByLabel('Streckenlänge',{exact:true}).selectOption('6');
+ await expect(loopLines).toHaveCount(0);
+ await expect(loop).toHaveCount(0);
+ await page.getByLabel('Streckenlänge',{exact:true}).selectOption('');
+ await expect(loop).toBeVisible();
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
  await plain.goto(base+'teilen/tourismus-mobilitaet/');
  await expect(plain.getByRole('link',{name:'Frascatiplatz – Reisebusse mit Ausnahmegenehmigung'}).first()).toBeVisible();
+ await plain.goto(base+'teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/');
+ const hikeDownload=plain.getByRole('link',{name:'GPX-Wanderstrecke herunterladen'});
+ await expect(hikeDownload).toHaveAttribute('href','../../assets/schloss-zu-schloss-rundwanderung.gpx');
+ assert.ok((await plain.request.get(base+'assets/schloss-zu-schloss-rundwanderung.gpx')).ok());
  await plain.goto(base+'teilen/tourismus/');
  await expect(plain.getByRole('heading',{name:'10 Highlights in Bergedorf'})).toBeVisible();
  await expect(plain.getByRole('heading',{name:'Kartenzeichen und Kategorien'})).toBeVisible();

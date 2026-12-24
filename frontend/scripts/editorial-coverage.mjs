@@ -26,4 +26,5 @@ export const publicGeometry=[
   ['marschbahndamm-route.geojson','Marschbahndamm'],
   ['vierlaender-bahndamm-route.geojson','Vierländer Bahndamm'],
   ['vierlaender-kirchentour.geojson','Vierländer Kirchentour'],
+  ['bille-wanderungen.geojson','Schloss-zu-Schloss- und Bille-Wanderungen'],
 ];
