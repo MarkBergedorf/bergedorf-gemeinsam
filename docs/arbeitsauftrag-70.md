@@ -23,3 +23,14 @@ Der Wendepunkt und der Startpunkt der Rundwanderung entsprechen jeweils exakt de
 - [Schloss Reinbek](https://www.schloss-reinbek.de/assets/Uploads/Flyer_Spaziergaenge_Schloss_web.pdf) dokumentiert Mühlenteich, Wohltorfer Kirchenstieg, Tonteich und Verbindungen ins Billetal. Eine eigenständige Strecke bis Aumühle und eine Dalbekschlucht-Durchquerung bleiben weiterer Prüfung vorbehalten. Für die [Dalbekschlucht](https://www.bund-sh.de/naturschutz/schutzgebiete-des-bund/dalbek-schlucht/) sind die örtlichen Schutzgebietsregeln und zulässigen Wegabschnitte abzugleichen.
 - Die eingereichte GPX-Datei enthält 196 Punkte, 5,832 km nach derselben geodätischen Methode und endet bei 53,50815 N, 10,24350 E westlich von Schloss Reinbek. Herkunft und Weiterverwendungsrechte sind für einen erneuten öffentlichen Upload nicht dokumentiert.
 - Die Kartendaten ersetzen keine aktuelle Kontrolle vor Ort. Höhenprofil, vollständige Oberflächen- und Stufenangaben, sichere Rollstuhl-/Kinderwageneignung, Öffnungszeiten und öffentliche Toiletten entlang sämtlicher Etappen bleiben offen.
+
+## Auftrag 70.3 – Stadtrundgänge
+
+Die bestehenden Einträge sind um die zwölf bzw. dreizehn Entdeckerpunkte und selbst berechnete Kartenlinien ergänzt. Ausgangs- und Zielpunkt ist der S-Bahnhof Bergedorf. Quellen für die Stationen sind die [Routenbeschreibung und PDF-Karte des Spaziergangs](https://www.entdeckerrouten.org/vier-und-marschlande-route-6/) sowie die [Routenbeschreibung, Stationskarte und Original-GPX der Großen Runde](https://www.entdeckerrouten.org/bergedorf-grosse-runde/). Das [Bezirksamt](https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/aktuelles/pressemitteilungen/neue-wanderroute-veroeffentlicht-608660) nennt rund sieben Kilometer für die Große Runde.
+
+Die Original-GPX-Dateien dienten dem Vergleich und sind weiterhin extern verlinkt. Die eigene Linienführung wurde entlang der in den Quellen dokumentierten Stationen mit dem OSM-Fußwegenetz über FOSSGIS/OSRM berechnet. Die stationären Marker sind Orientierungspunkte, keine Einmessung von Tafeln. Längen aus der Geometrie, ohne Pausen und separate Abstecher:
+
+- Bergedorfer Spaziergang: 2,81 km, rund 40 Minuten.
+- Große Bergedorfer Runde: 7,59 km, rund 115 Minuten.
+
+Der Spaziergang liegt als schmale durchgezogene Linie über der breiten gestrichelten Großen Runde. Bei Überlagerungen bleiben die seitlichen Striche der breiten Linie sichtbar. Beide Routen sind in ihrer passenden Kartenansicht standardmäßig eingeschaltet und einzeln abwählbar.

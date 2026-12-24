@@ -75,6 +75,20 @@ try{
   await expect(group).not.toHaveAttribute('open','');
   await expect(short).toBeHidden();
   await expect(shortLine).toHaveCount(1);
+  const cityShort=page.locator('[data-tourism-map-route="spaziergang"]');
+  const cityLong=page.locator('[data-tourism-map-route="grosse-bergedorfer-runde"]');
+  await expect(cityShort).toHaveCount(1);
+  await expect(cityLong).toHaveCount(1);
+  await expect(cityLong).toHaveAttribute('stroke-dasharray','12 8');
+  await expect(page.locator('[data-tourism-map-stations~="spaziergang-entdeckerpunkt-12"]')).toHaveCount(1);
+  await expect(page.locator('[data-tourism-map-stations~="grosse-bergedorfer-runde-entdeckerpunkt-13"]')).toHaveCount(1);
+  const cityFilter=page.getByRole('checkbox',{name:/Große Bergedorfer Runde/});
+  await cityFilter.uncheck();
+  await expect(cityLong).toHaveCount(0);
+  await expect(cityShort).toHaveCount(1);
+  await cityFilter.check();
+  await expect(cityLong).toHaveCount(1);
+
   await expect(page.getByRole('checkbox',{name:/Kurze Runde zu den Brauereiteichen/})).toBeVisible();
   await expect(page.getByRole('checkbox',{name:/Bille-Runde durch Krähenwald/})).toBeVisible();
   await summary.click();

@@ -1,7 +1,9 @@
+import {cityWalkMapPoints,cityWalkRoutes} from './tourism-city-walks.mjs';
 import {hikeMapPoints,hikeMapRoutes} from './tourism-hikes.mjs';
 
 export const tourismMapRoutes=[
  ...hikeMapRoutes,
+ ...cityWalkRoutes,
  {id:'vierlaender-kirchentour',itemId:'kirchentour',name:'Vierländer Kirchentour',color:'#c72a35',officialLengthKm:28,lineLengthMeters:30263,geometryFile:'vierlaender-kirchentour.geojson',sourceUrl:'https://www.openstreetmap.org/relation/7398284',sourceLabel:'OpenStreetMap-Radroute R4 (ODbL 1.0)',officialUrl:'https://www.entdeckerrouten.org/vier-und-marschlande-route-4/',officialLabel:'Originalbeschreibung und GPX beim Herausgeber'},
  {id:'geschichtskontor-audiotour',itemId:'geschichtskontor',name:'Audiotour Serrahn',officialUrl:'https://geschichts-kontor.de/audiotour_serrahn/',officialLabel:'Audiotour beim Kultur- & Geschichtskontor',geometryStatus:'Keine geprüfte Routengeometrie; belegte Einzelstationen werden markiert.'}
 ];
@@ -26,6 +28,7 @@ export const getTourismRouteStationBounds=(routeId,points=tourismRouteMapPoints)
 // bleiben bewusst ohne erfundene Marker.
 export const tourismRouteMapPoints=[
  ...hikeMapPoints,
+ ...cityWalkMapPoints,
  {id:'kirchentour-st-petri',routeId:'vierlaender-kirchentour',itemId:'kirchentour',number:1,name:'Kirche St. Petri und Pauli zu Bergedorf',lat:53.4890227,lon:10.21109,coordinateSource:'https://www.openstreetmap.org/way/102019930'},
  {id:'kirchentour-oel-gas',routeId:'vierlaender-kirchentour',itemId:'kirchentour',number:3,name:'Öl- und Gasförderung',lat:53.4670509,lon:10.1903331,coordinateSource:'https://www.openstreetmap.org/node/2584032983'},
  {id:'kirchentour-rieckhaus',routeId:'vierlaender-kirchentour',itemId:'kirchentour',number:4,name:'Das Rieck Haus',lat:53.4593484,lon:10.2144852,coordinateSource:'https://www.openstreetmap.org/way/55612046'},
