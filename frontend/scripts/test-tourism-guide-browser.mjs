@@ -77,7 +77,7 @@ try{
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
  await plain.goto(base+'teilen/tourismus-mobilitaet/');
  await expect(plain.getByRole('link',{name:'Frascatiplatz – Reisebusse mit Ausnahmegenehmigung'}).first()).toBeVisible();
- await plain.goto(base+'teilen/tourismus-rundgaenge-schloss-zu-schloss-rundwanderung/');
+ await plain.goto(base+'teilen/tourismus-rad-schloss-zu-schloss-rundwanderung/');
  const hikeDownload=plain.getByRole('link',{name:'GPX-Wanderstrecke herunterladen'});
  await expect(hikeDownload).toHaveAttribute('href','../../assets/schloss-zu-schloss-rundwanderung.gpx');
  assert.ok((await plain.request.get(base+'assets/schloss-zu-schloss-rundwanderung.gpx')).ok());
