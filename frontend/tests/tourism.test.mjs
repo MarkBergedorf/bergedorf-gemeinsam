@@ -333,7 +333,7 @@ test('Arbeitsauftrag 28 separates the named sights, maps sourced locations, and 
   assert.equal(byId.get('spaziergang').routeStations.length,12);
   assert.match(byId.get('spaziergang').description,/etwa 3 km/);
   assert.equal(byId.get('spaziergang').linkOnlyRouteUrl,undefined);
-  assert.equal(byId.get('spaziergang').mapRouteId,undefined,'Walk route geometry is not republished');
+  assert.equal(byId.get('spaziergang').mapRouteId,'spaziergang','Auftrag 70.3 adds a separately routed line');
   assert.equal(byId.get('kirchentour').routeLengthKm,28);
   assert.equal(byId.get('kirchentour').mapRouteId,'vierlaender-kirchentour');
   assert.deepEqual(byId.get('kirchentour').routePlaceIds,['st-johannis-curslack','st-johannis-neuengamme','st-severini-kirchwerder','st-nicolai-altengamme']);
@@ -448,7 +448,7 @@ test('Boberger Wanderwege are drawn once and each route obeys its checkbox',asyn
 test('Bille hikes publish the same walked geometry as GeoJSON and GPX, including both connected legs',async()=>{
  const geometry=JSON.parse(await readFile(new URL('../public/assets/bille-wanderungen.geojson',import.meta.url),'utf8'));
  assert.match(geometry.attribution,/OpenStreetMap.*ODbL/u);
- const hikes=tourismMapRoutes.filter(route=>route.ownHike);
+ const hikes=tourismMapRoutes.filter(route=>route.ownHike&&!route.cityWalk);
  assert.equal(hikes.length,6);
  for(const hike of hikes){
   const item=tourismItems.find(entry=>entry.id===hike.itemId);
@@ -464,5 +464,18 @@ test('Bille hikes publish the same walked geometry as GeoJSON and GPX, including
    assert.deepEqual(legs[0].geometry.coordinates.at(-1),legs[1].geometry.coordinates[0]);
    assert.ok(Math.abs(hike.legMeters.reduce((total,len)=>total+len,0)-hike.meters)<=1);
   }
+ }
+});
+
+test('Bergedorfer Stadtrundgänge haben geschlossene eigene Geometrien und 25 belegte Orientierungspunkte',async()=>{
+ const data=JSON.parse(await readFile(new URL('../public/assets/bergedorfer-stadtrundgaenge.geojson',import.meta.url),'utf8'));
+ for(const [id,count] of [['spaziergang',12],['grosse-bergedorfer-runde',13]]){
+  const item=tourismItems.find(entry=>entry.id===id);
+  const coordinates=data.features.find(feature=>feature.properties.routeId===id).geometry.coordinates;
+  assert.deepEqual(coordinates[0],coordinates.at(-1),id);
+  assert.equal(item.routeStations.length,count,id);
+  assert.equal(tourismRouteMapPoints.filter(point=>point.routeId===id).length,count,id);
+  const gpx=await readFile(new URL('../public/assets/'+item.gpxFile,import.meta.url),'utf8');
+  assert.deepEqual([...gpx.matchAll(/<trkpt lat="([^"]+)" lon="([^"]+)"/gu)].map(match=>[Number(match[2]),Number(match[1])]),coordinates,id);
  }
 });

@@ -1,5 +1,6 @@
 'use client';
 import './tourism-map-guide.css';
+import {cityWalkGeometryFile} from '../lib/tourism-city-walks.mjs';
 import {hikeGeometryFile,hikeNumber,matchesHikeFilters} from '../lib/tourism-hikes.mjs';
 import {listedMobilityItems,mobilityKindFor,tourismMobilityKinds} from '../lib/tourism-mobility.mjs';
 import {tourismProtectedAreaIds,tourismProtectedAreaAsset,tourismProtectedAreaSource,tourismProtectedAreaAttribution,tourismProtectedAreaLicense} from '../lib/tourism-protected-areas.mjs';
@@ -58,7 +59,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
  const marketDateRef=useRef(marketDate);
  const highlightsRef=useRef(highlightsOnly);highlightsRef.current=highlightsOnly;
  itemsRef.current=items;categoryRef.current=categoryId;marketDateRef.current=marketDate;
- const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.filter(x=>!x.ownHike||x.id===defaultSchlossRoute).map(x=>x.id)));
+ const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.filter(x=>!x.ownHike||x.cityWalk||x.id===defaultSchlossRoute).map(x=>x.id)));
  visibleGopRoutesRef.current=visibleGopRoutes;
  visibleRailRoutesRef.current=visibleRailRoutes;
  visibleMapRoutesRef.current=visibleMapRoutes;
@@ -74,8 +75,8 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
   Promise.all([
    import('leaflet'),import('../lib/history-tiles.mjs'),
    geoJson('bergedorf-stadtteile'),geoJson('bodenlehrpfad-boberg'),geoJson('goep-naturwege-boberg'),
-   geoJson('marschbahndamm-route'),geoJson('vierlaender-bahndamm-route'),geoJson('vierlaender-kirchentour'),geoJson(tourismProtectedAreaAsset.replace('.geojson','')),geoJson(hikeGeometryFile.replace('.geojson',''))
-  ]).then(([L,tileModule,boundaries,trailGeoJSON,gopGeoJSON,marschbahn,vierlaenderBahn,additionalRoutesGeoJSON,natureAreas,hikeGeoJSON])=>{
+   geoJson('marschbahndamm-route'),geoJson('vierlaender-bahndamm-route'),geoJson('vierlaender-kirchentour'),geoJson(tourismProtectedAreaAsset.replace('.geojson','')),geoJson(hikeGeometryFile.replace('.geojson','')),geoJson(cityWalkGeometryFile.replace('.geojson',''))
+  ]).then(([L,tileModule,boundaries,trailGeoJSON,gopGeoJSON,marschbahn,vierlaenderBahn,additionalRoutesGeoJSON,natureAreas,hikeGeoJSON,cityWalkGeoJSON])=>{
    if(!live||!root.current)return;
    const instance=L.map(root.current,{scrollWheelZoom:true,zoomSnap:.25,zoomDelta:1,maxZoom:19});map.current=instance;
    const view=districtOverview(districtBounds,root.current.clientWidth,root.current.clientHeight,28);
@@ -192,6 +193,10 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
       const box=document.createElement('div'),heading=document.createElement('strong');
       heading.textContent=point.number?`Station ${point.number}: ${point.name}`:point.name;
       box.append(heading);
+      if(point.description){const description=document.createElement('p');description.textContent=point.description;box.append(description)}
+      if(point.approximateNote){const note=document.createElement('small');note.textContent=point.approximateNote;box.append(note)}
+      if(point.relatedItemId)appendPopupLinks(box,[{url:tourismItemHref(point.relatedItemId),label:'Zur Sehenswürdigkeit'}],seenLinks);
+
       appendPopupLinks(box,tourismStationLinks(point,seenLinks));
       if(point.positionApproximate){const note=document.createElement('p');note.textContent='Position aus dem offiziellen schematischen Lageplan digitalisiert; keine GPS-Einmessung der Tafel.';box.append(note)}
       appendPopupLinks(box,uniqueTourismLinks(pointItems.map(linkedItem=>({
@@ -262,12 +267,12 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
      }
     }
     const activeMapRoutes=tourismMapRoutes.filter((route:any)=>visibleMapRoutesRef.current.has(route.id)&&mapKindsRef.current.has('routes')&&itemsRef.current.some((item:any)=>item.id===route.itemId));
-    if(additionalRoutesGeoJSON||hikeGeoJSON){
+    if(additionalRoutesGeoJSON||hikeGeoJSON||cityWalkGeoJSON){
      for(const routeInfo of activeMapRoutes){
       const item=itemsRef.current.find((entry:any)=>entry.id===routeInfo.itemId);
-      const geometry=routeInfo.ownHike?hikeGeoJSON:additionalRoutesGeoJSON;
+      const geometry=routeInfo.cityWalk?cityWalkGeoJSON:routeInfo.ownHike?hikeGeoJSON:additionalRoutesGeoJSON;
       if(!geometry)continue;
-      const route=L.geoJSON(geometry,{filter:(feature:any)=>feature?.properties?.routeId===routeInfo.id,style:(feature:any)=>({color:routeInfo.color,weight:routeInfo.ownHike?5:6,opacity:.96,dashArray:feature?.properties?.direction?.startsWith('Rückweg')?'3 7':routeInfo.dash||undefined,lineCap:'round',lineJoin:'round'}),onEachFeature:(feature:any,routeLayer:any)=>{
+      const route=L.geoJSON(geometry,{filter:(feature:any)=>feature?.properties?.routeId===routeInfo.id,style:(feature:any)=>({color:routeInfo.color,weight:routeInfo.cityWalk?(routeInfo.dash?10:4):routeInfo.ownHike?5:6,opacity:.96,dashArray:feature?.properties?.direction?.startsWith('Rückweg')?'3 7':routeInfo.dash||undefined,lineCap:'round',lineJoin:'round'}),onEachFeature:(feature:any,routeLayer:any)=>{
        routeLayer.bindTooltip(`${routeInfo.name} · ${routeInfo.ownHike?hikeNumber(routeInfo.meters):routeInfo.officialLengthKm} km`,{sticky:true});
        const box=document.createElement('div'),heading=document.createElement('strong'),facts=document.createElement('p'),official=document.createElement('a'),osm=document.createElement('a'),list=document.createElement('a');
        heading.textContent=routeInfo.name;facts.textContent=routeInfo.ownHike?`${feature.properties.direction} · ${hikeNumber(routeInfo.meters)} km gesamt · Tourenvorschlag von Bergedorf gemeinsam.`:`Bergedorf-Tourismus nennt rund ${routeInfo.officialLengthKm} km. Die dargestellte OpenStreetMap-Geometrie ist digital ${ (routeInfo.lineLengthMeters/1000).toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})} km lang.`;
@@ -404,7 +409,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
   </div>
   {highlightsOnly&&<p role="status">Die Karte zeigt belegte Kartenorte und die Stadtteile der Vier- und Marschlande. Alle zehn Ziele stehen in der Liste, auch Landschafts- und Wasserziele ohne einzelne Kartenposition.</p>}
   <details className="tourism-map-guide"><summary>Kartenzeichen und Kategorien</summary>
-   <p>Wanderrouten haben unterschiedliche Strichmuster. Bei der Schloss-zu-Schloss-Runde kennzeichnen lange Striche den Hinweg und kurze Striche den Rückweg. Punktnummern geben die Reihenfolge der Stationen an.</p>
+   <p>Der Bergedorfer Spaziergang ist türkis und durchgezogen. Die Große Bergedorfer Runde ist violett, breiter und gestrichelt. Beide bleiben auf gemeinsamen Abschnitten erkennbar. Wanderrouten haben unterschiedliche Strichmuster. Bei der Schloss-zu-Schloss-Runde kennzeichnen lange Striche den Hinweg und kurze Striche den Rückweg. Punktnummern geben die Reihenfolge der Stationen an.</p>
    <ul>{tourismMapLegend.map(([symbol,label,description])=><li key={label}><span className="tourism-guide-symbol" aria-hidden="true">{symbol}</span><span><strong>{label}</strong> · {description}</span></li>)}</ul>
    <h3>Themenkürzel der Ortsmarker</h3>
    <ul>{tourismCategories.map(category=><li key={category.id}><span className="tourism-guide-symbol" style={{background:markerColor(category.id)}} aria-hidden="true">{tourismCategorySymbols[category.id]}</span><span>{tourismCategorySymbols[category.id]} · {category.label}</span></li>)}</ul>
@@ -555,7 +560,7 @@ function TourismCard({item,marketDate,onFocus}:{item:any,marketDate:string,onFoc
   <p>{visitorDescription(item)}</p>
   {item.marketInfo&&<MarketSchedule item={item} date={marketDate}/>}
   {item.supplementalDescription&&<p className="tourism-supplemental">{item.supplementalDescription}</p>}
-  {item.routeStations?.length>0&&<details className="tourism-stations"><summary>{item.routeStations.length} Stationen der Route</summary><ol>{item.routeStations.map((station:any)=>{const name=typeof station==='string'?station:station.name;const place=station?.itemId?tourismItems.find(entry=>entry.id===station.itemId):null;const point=station?.mapPointId?tourismRouteMapPoints.find(entry=>entry.id===station.mapPointId):null;return <li key={station?.number||name}>{item.hike&&point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:place?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(place.id)}}>{name}</a>:point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:<span>{name}</span>}{station?.alternative&&<small>Alternativstrecke</small>}</li>})}</ol></details>}
+  {item.routeStations?.length>0&&<details className="tourism-stations"><summary>{item.routeStations.length} Stationen der Route</summary><ol>{item.routeStations.map((station:any)=>{const name=typeof station==='string'?station:station.name;const place=station?.itemId?tourismItems.find(entry=>entry.id===station.itemId):null;const point=station?.mapPointId?tourismRouteMapPoints.find(entry=>entry.id===station.mapPointId):null;return <li key={station?.number||name}>{(item.hike||item.routeGeometryFile)&&point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:place?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(place.id)}}>{name}</a>:point?<a href="#tourism-map-title" onClick={event=>{event.preventDefault();onFocus(point.id)}}>{name}</a>:<span>{name}</span>}{station?.alternative&&<small>Alternativstrecke</small>}{station?.description&&<p>{station.description}</p>}</li>})}</ol></details>}
   {item.hikingRelated?.length>0&&<p className="tourism-related"><strong>Wandern zwischen Bergedorf und Reinbek:</strong> {item.hikingRelated.map((id:string,index:number)=><span key={id}>{index?', ':''}<a href={tourismItemHref(id)}>{tourismItems.find(entry=>entry.id===id)?.name}</a></span>)}</p>}
   {item.routePlaceIds?.length>0&&<p className="tourism-related"><strong>Kirchen entlang der Route:</strong> {item.routePlaceIds.map((id:string,index:number)=>{const place=tourismItems.find(entry=>entry.id===id);return place?<span key={id}>{index?', ':''}<a href={tourismItemHref(id)}>{place.name}</a></span>:null})}</p>}
   {item.bikeFriendly&&<p className="tourism-free"><strong>Fahrradangebot laut Betreiber:</strong> {item.bikeFeatures.join(', ')}.</p>}

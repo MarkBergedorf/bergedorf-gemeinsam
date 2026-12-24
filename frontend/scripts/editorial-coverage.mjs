@@ -26,5 +26,6 @@ export const publicGeometry=[
   ['marschbahndamm-route.geojson','Marschbahndamm'],
   ['vierlaender-bahndamm-route.geojson','Vierländer Bahndamm'],
   ['vierlaender-kirchentour.geojson','Vierländer Kirchentour'],
+  ['bergedorfer-stadtrundgaenge.geojson','Bergedorfer Spaziergang und Große Bergedorfer Runde'],
   ['bille-wanderungen.geojson','Schloss-zu-Schloss- und Bille-Wanderungen'],
 ];

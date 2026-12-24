@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "97995af09d120f1e5de6dbdb28c5c0f54cd98d7f57adedd7612b87cb28a70568"
+      "sha256": "8f566ad3fe6e7d6ab4546eef032874c49d520062420ab345b41882f56348cfe9"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -32,9 +32,19 @@
       "sha256": "7926776eb05ed396b2ca94c47e0ab4132478fe2718b6b0f7940376048c177561"
     },
     {
+      "path": "assets/bergedorf-grosse-bergedorfer-runde.gpx",
+      "bytes": 20167,
+      "sha256": "83f2ed35cec373a3afd9801bd5e0a4882162f96ae0706aca12a93206b5f2752d"
+    },
+    {
       "path": "assets/bergedorf-schutzgebiete-tourismus.geojson",
       "bytes": 250747,
       "sha256": "d3f0ce8848612976145c823b614a1877fc995fce37218a4730eef111d7a785e8"
+    },
+    {
+      "path": "assets/bergedorf-spaziergang.gpx",
+      "bytes": 11027,
+      "sha256": "edfb8570a16ce6a6b9e7ec971a93f5bba060e27c6bd1f3348905ae5d0de951af"
     },
     {
       "path": "assets/bergedorf-stadtteile.geojson",
@@ -45,6 +55,11 @@
       "path": "assets/bergedorf.svg",
       "bytes": 114224,
       "sha256": "da3d6be418a60694c7d947e35b3eaf8de995656f1b436132f009dd45c9a15166"
+    },
+    {
+      "path": "assets/bergedorfer-stadtrundgaenge.geojson",
+      "bytes": 15228,
+      "sha256": "638236e5fc9cbc689f4bfe03ea720b8b2ebe2641d0c8b36c8685655e6d1597e4"
     },
     {
       "path": "assets/bille-kraehenwald-runde.gpx",
@@ -177,9 +192,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-C2T34ogR.js",
+      "path": "assets/history-tiles-BGTZen1U.js",
       "bytes": 558642,
-      "sha256": "ba25c81d1ed60fe31acb421420bb4e36fbe7c2c5368d2fc381f7fb12d768e264"
+      "sha256": "8c4e4a33d1b4271f2dc6882f64ba9b5594a47ceebdf1aa13e1d9a30b6d11fceb"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -217,9 +232,9 @@
       "sha256": "fd708a8a62bb8cc6fa3e3e8642cff2ec82d4d8604523725f9fcbec5ab638401a"
     },
     {
-      "path": "assets/index-D9cUijEr.js",
-      "bytes": 4213381,
-      "sha256": "9c0af7b1b9d001b52cae310611b247ac33a87dc1dbd75d4ad76857e12b7802d9"
+      "path": "assets/index-DQNdm9AE.js",
+      "bytes": 4221638,
+      "sha256": "b03c73771ecd11a728f976cc0733e60ec46eb4d3f37b1fd02569e83cbd3b1612"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -242,9 +257,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-C17toFql.js",
+      "path": "assets/leaflet-src-CTsoRf--.js",
       "bytes": 148818,
-      "sha256": "ff72caf9e5205a3d90d82872fc82ec739ec756df1445cf5c68c232928c5fb1b2"
+      "sha256": "78e240203cb9d749ed1339babf487e0dd300c31e54ca08cca67f235075fd1aeb"
     },
     {
       "path": "assets/leaflet.css",
@@ -654,7 +669,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "97995af09d120f1e5de6dbdb28c5c0f54cd98d7f57adedd7612b87cb28a70568"
+      "sha256": "8f566ad3fe6e7d6ab4546eef032874c49d520062420ab345b41882f56348cfe9"
     },
     {
       "path": "manifest.webmanifest",
@@ -17168,8 +17183,8 @@
     },
     {
       "path": "teilen/tourismus-karte/index.html",
-      "bytes": 34745,
-      "sha256": "27d06b4f26ce493a0aaeb8aaf3905e27b9d3e1a8e4ed63b690c1a81b6cc0ecb8"
+      "bytes": 38561,
+      "sha256": "5dab56195359aaea8bfcd4eb19e2aa859b7d2c78326c1df8fc1b3869702916f7"
     },
     {
       "path": "teilen/tourismus-karte/quadrat.svg",
@@ -21638,28 +21653,28 @@
     },
     {
       "path": "teilen/tourismus-rad/hoch.svg",
-      "bytes": 13544,
-      "sha256": "605ddc00cb50a3e9dec7bc25dea83b736693adf374dbb8ae25b7b1afa81fab33"
+      "bytes": 13482,
+      "sha256": "ec60b7b17bbda6207c24b43d7bf534c27cf830259de3a808da1185280742a16d"
     },
     {
       "path": "teilen/tourismus-rad/index.html",
-      "bytes": 5659,
-      "sha256": "cde33e58b86799c556d0b794585e8c64d610cfe888b6a1011d4c604213d51880"
+      "bytes": 5709,
+      "sha256": "20f2167ad3598f5478cd1393cbe7319e751e6bfc82ef3af21bb1764bd9380429"
     },
     {
       "path": "teilen/tourismus-rad/quadrat.svg",
-      "bytes": 12056,
-      "sha256": "262d24bfc287ba762fc133066b6ca6915b8bd9814341825529dfa2dbdaae10ea"
+      "bytes": 12156,
+      "sha256": "47114746891712dfa8b798f799567c00775aaa9b0f9bab237de790ec138a118e"
     },
     {
       "path": "teilen/tourismus-rad/quer.png",
-      "bytes": 50513,
-      "sha256": "1a754347203b6ab11e6c3b32977597cf6b2a8bd5f59a1e7a7946c0dd14b131a6"
+      "bytes": 48477,
+      "sha256": "edb7f9daaa20849aac8e535d32b8e490ab6a846d5f7e12a1275ba0c93d1cee6f"
     },
     {
       "path": "teilen/tourismus-rad/quer.svg",
-      "bytes": 227847,
-      "sha256": "2cb0beb63b2c9dbf58de031fbdb8ea1da84dae4e98fd6c10a78c4fa4a3ddfb80"
+      "bytes": 252286,
+      "sha256": "5c38d233728a9011bea7e341466be7b286efb8e47ac717230ab640f8883cda13"
     },
     {
       "path": "teilen/tourismus-rad-adfc-touren/hoch.svg",
@@ -21913,28 +21928,28 @@
     },
     {
       "path": "teilen/tourismus-rad-grosse-bergedorfer-runde/hoch.svg",
-      "bytes": 13359,
-      "sha256": "7200dd3788a4941c194a34496bb7a99c40307a12adc65613cb0cfd1df76d7a3b"
+      "bytes": 13797,
+      "sha256": "558a832704f60be5ea77d7fd96721b16471875ded246d0476a7ae7abcf6c96ac"
     },
     {
       "path": "teilen/tourismus-rad-grosse-bergedorfer-runde/index.html",
-      "bytes": 7256,
-      "sha256": "6dbb4f28bc3c33e2ee038f1c209d1615b0981c63cb4dd33b84752fa405c5733c"
+      "bytes": 12757,
+      "sha256": "4361d85410d4a4127501638adfc593bd9fc5f0ce1f769f7b314acdcf79e1caed"
     },
     {
       "path": "teilen/tourismus-rad-grosse-bergedorfer-runde/quadrat.svg",
-      "bytes": 12136,
-      "sha256": "5f3944345be13f57c9a6ff5786a7361137fef5b0771e567b571e81515f964e58"
+      "bytes": 12309,
+      "sha256": "ffbbd69e9f457325eae13bc6ee2a1ce6c6fc62630e807a6af93ba2984af27ac9"
     },
     {
       "path": "teilen/tourismus-rad-grosse-bergedorfer-runde/quer.png",
-      "bytes": 53537,
-      "sha256": "5e3bed8cce8b9bb3e3ea125d16f874c5f32bd856dc4313e7070ca8cab0784485"
+      "bytes": 53004,
+      "sha256": "fceac3f90da0435e3ed3ffcdc9c4b35aef64186bf318646b1620ebe4e0bbb27a"
     },
     {
       "path": "teilen/tourismus-rad-grosse-bergedorfer-runde/quer.svg",
-      "bytes": 263745,
-      "sha256": "b703c8ef256fbb68525e788d1d4ef8568697e04d475fb06425469bbf293589b2"
+      "bytes": 288069,
+      "sha256": "21072d9fc916e89816b288437baa46734a0e303850ad38f92a843712a877ea4b"
     },
     {
       "path": "teilen/tourismus-rad-hvv-rad/hoch.svg",
@@ -22188,28 +22203,28 @@
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/hoch.svg",
-      "bytes": 12663,
-      "sha256": "9ec08bfa02f7e32c8287f18f716cef4b2fc59214e203afd8a58de76d2da252a3"
+      "bytes": 13482,
+      "sha256": "21458101ff8d61f7b14470ce1cd3b20f6a2997a63ed5eba97a50a20cc4ed0f2a"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/index.html",
-      "bytes": 7689,
-      "sha256": "9ef209798199c8f047ffd19bcd9daf90b18d9797459eec30d688a56aeae7f968"
+      "bytes": 12654,
+      "sha256": "d8e2bb0795ca6162a35e9de46f6de758aa9bac58b62a257e26abf6a96e43ea86"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/quadrat.svg",
-      "bytes": 11925,
-      "sha256": "b2f0adaafcf22da84f0167503bfee3df221d2adb3c656034e968b3560c0afd41"
+      "bytes": 12055,
+      "sha256": "c72e969605f85d862a1946c66dfee8b41cdda9933075d3fab7b37044cf8a97ef"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/quer.png",
-      "bytes": 49673,
-      "sha256": "230f93a7f096b866e985b489e87d8d446a6e5674051a8a8dac60c1cfad763246"
+      "bytes": 49616,
+      "sha256": "198671ff2ecbe5ff6e134bf4d90f11bcb4ddc249dedf46f228aecb9bdd9551d4"
     },
     {
       "path": "teilen/tourismus-rad-spaziergang/quer.svg",
-      "bytes": 253588,
-      "sha256": "f55c8b77db93db9c880bb35b481f83745ed0ef4299fa0693928454277e9449ed"
+      "bytes": 223958,
+      "sha256": "38c42713ad34278afeade2d8161b8751cc41b2688705d860b63400044dc8b51b"
     },
     {
       "path": "teilen/tourismus-rad-stadtrad/hoch.svg",
@@ -24163,13 +24178,13 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 244617,
-      "sha256": "1310856df4e4921d795f8e4c06b4d4b185466ff444113d714bc5bb778499cdef"
+      "bytes": 244766,
+      "sha256": "31022bc713c53af32d187c1354b9ee1de6ccca52a6d0957cca29cc58eb49decc"
     },
     {
       "path": "wissen/inhalte.json",
-      "bytes": 401060,
-      "sha256": "d151a395b82ae960196ec3eed0ed48cc33cdf56f7c18dd636e1227845ade6959"
+      "bytes": 401110,
+      "sha256": "4498339f84b8f265c895f090e8a06ca74e2ef7ea77b90f31d63b33cf19441b31"
     }
   ]
 }
