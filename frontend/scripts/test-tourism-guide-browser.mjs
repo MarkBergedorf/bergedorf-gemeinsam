@@ -62,18 +62,39 @@ try{
   await expect(station).toHaveCount(1);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
  }
- await page.goto(base+'#tourismus/rundgaenge');
- const loop=page.getByRole('checkbox',{name:/Schloss-zu-Schloss-Rundwanderung/});
- await expect(loop).not.toBeChecked();
- await loop.check();
- const loopLines=page.locator('[data-tourism-map-route="schloss-zu-schloss-rundwanderung"]');
- await expect(loopLines).toHaveCount(2);
- await expect(page.locator('[data-tourism-map-stations~="schloss-zu-schloss-rundwanderung-1"]')).toHaveCount(1);
- await page.getByLabel('Streckenlänge',{exact:true}).selectOption('6');
- await expect(loopLines).toHaveCount(0);
- await expect(loop).toHaveCount(0);
- await page.getByLabel('Streckenlänge',{exact:true}).selectOption('');
- await expect(loop).toBeVisible();
+ for(const width of [390,768,1440]){
+  await page.setViewportSize({width,height:900});
+  await page.goto(base+'#tourismus/rundgaenge');
+  await page.reload();
+  const summary=page.getByText('Wanderungen von Schloss zu Schloss',{exact:true});
+  const group=page.locator('details').filter({has:summary});
+  const short=group.getByRole('checkbox',{name:/Schloss-zu-Schloss-Spaziergang/});
+  const shortLine=page.locator('[data-tourism-map-route="schloss-zu-schloss-kurz"]');
+  const loop=group.getByRole('checkbox',{name:/Schloss-zu-Schloss-Rundwanderung/});
+  const loopLines=page.locator('[data-tourism-map-route="schloss-zu-schloss-rundwanderung"]');
+  await expect(group).not.toHaveAttribute('open','');
+  await expect(short).toBeHidden();
+  await expect(shortLine).toHaveCount(1);
+  await expect(page.getByRole('checkbox',{name:/Kurze Runde zu den Brauereiteichen/})).toBeVisible();
+  await expect(page.getByRole('checkbox',{name:/Bille-Runde durch Krähenwald/})).toBeVisible();
+  await summary.click();
+  await expect(group.getByRole('checkbox')).toHaveCount(4);
+  await expect(short).toBeChecked();
+  for(const name of [/Schloss-zu-Schloss-Wanderung/,/Erweiterte Bille-Wanderung/,/Schloss-zu-Schloss-Rundwanderung/])
+   await expect(group.getByRole('checkbox',{name})).not.toBeChecked();
+  await short.uncheck();
+  await expect(shortLine).toHaveCount(0);
+  await loop.check();
+  await expect(loopLines).toHaveCount(2);
+  await expect(page.locator('[data-tourism-map-stations~="schloss-zu-schloss-rundwanderung-1"]')).toHaveCount(1);
+  await summary.click();
+  await expect(loop).toBeHidden();
+  await expect(loopLines).toHaveCount(2);
+  await expect(shortLine).toHaveCount(0);
+  await page.getByLabel('Streckenlänge',{exact:true}).selectOption('6');
+  await expect(loopLines).toHaveCount(0);
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
+ }
  const plain=await browser.newPage({javaScriptEnabled:false,serviceWorkers:'block'});
  await plain.goto(base+'teilen/tourismus-mobilitaet/');
  await expect(plain.getByRole('link',{name:'Frascatiplatz – Reisebusse mit Ausnahmegenehmigung'}).first()).toBeVisible();
