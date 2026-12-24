@@ -34,6 +34,14 @@ function saveTourismMapConsent(accepted:boolean){
  }catch{/* The mounted map still retains the user's choice. */}
 }
 
+const defaultSchlossRoute='schloss-zu-schloss-kurz';
+const schlossRouteCaptions=new Map([
+ [defaultSchlossRoute,'kürzeste Verbindung'],
+ ['schloss-zu-schloss-wanderung','längere Waldwanderung'],
+ ['schloss-zu-schloss-bille-erweitert',''],
+ ['schloss-zu-schloss-rundwanderung','unterschiedliche Hin- und Rückwege'],
+]);
+
 function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusId,focusSequence,onClearFocus}:{items:any[],categoryId:string,categoryName?:string,marketDate:string,focusId:string,focusSequence:number,onClearFocus:()=>void}){
  const [highlightsOnly,setHighlightsOnly]=useState(false);
  const [mobilityKinds,setMobilityKinds]=useState<Set<string>>(()=>new Set(tourismMobilityKinds.map(kind=>kind.id)));
@@ -50,7 +58,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
  const marketDateRef=useRef(marketDate);
  const highlightsRef=useRef(highlightsOnly);highlightsRef.current=highlightsOnly;
  itemsRef.current=items;categoryRef.current=categoryId;marketDateRef.current=marketDate;
- const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.filter(x=>!x.ownHike).map(x=>x.id)));
+ const [consent,setConsent]=useState(readTourismMapConsent),[mapReady,setMapReady]=useState(false),[hasMappedContent,setHasMappedContent]=useState(false),[error,setError]=useState(''),[mapKinds,setMapKinds]=useState<Set<string>>(()=>new Set(tourismMapCategories.map(x=>x.id))),[visibleGopRoutes,setVisibleGopRoutes]=useState<Set<string>>(()=>new Set(tourismItems.filter(x=>x.natureTrail).map(x=>x.id))),[visibleRailRoutes,setVisibleRailRoutes]=useState<Set<string>>(()=>new Set(tourismRailRoutes.map(x=>x.id))),[visibleMapRoutes,setVisibleMapRoutes]=useState<Set<string>>(()=>new Set(tourismMapRoutes.filter(x=>!x.ownHike||x.id===defaultSchlossRoute).map(x=>x.id)));
  visibleGopRoutesRef.current=visibleGopRoutes;
  visibleRailRoutesRef.current=visibleRailRoutes;
  visibleMapRoutesRef.current=visibleMapRoutes;
@@ -376,6 +384,7 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
    return !route?.ownHike||matchesHikeFilters(route,km,difficulty,kind);
   })));
  };
+ const renderMapRouteOption=(route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleMapRoutes.has(route.id)} onChange={event=>{const enabled=event.currentTarget.checked;setVisibleMapRoutes(current=>{const next=new Set(current);enabled?next.add(route.id):next.delete(route.id);return next});if(enabled&&route.ownHike){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16,animate:false})}else if(enabled&&route.id==='geschichtskontor-audiotour'){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16})}}}/><span>{route.ownHike&&<span aria-hidden="true" style={{color:route.color}}>{route.dash==='3 7'?'···':route.dash==='12 7'?'━ ━':route.dash?'━ ·':'━'} </span>}{route.name}{schlossRouteCaptions.has(route.id)?<><br/><small>{hikeNumber(route.meters)} km{schlossRouteCaptions.get(route.id)?' – '+schlossRouteCaptions.get(route.id):''}</small></>:route.ownHike?' · '+hikeNumber(route.meters)+' km':''}</span></label>;
  const railRoutes=tourismRailRoutesForItems(items,categoryId);
  const natureRoutes=items.filter(item=>item.natureTrail);
  return <section className="tourism-map panel" aria-labelledby="tourism-map-title">
@@ -416,7 +425,12 @@ function TourismMap({items:scopedItems,categoryId,categoryName,marketDate,focusI
      <label>Schwierigkeit <select aria-label="Schwierigkeit" value={hikeDifficulty} onChange={event=>updateHikeFilters(maxHikeKm,event.target.value,hikeKind)}><option value="">Alle</option>{['Leicht nach Distanz','Mittel nach Distanz','Anspruchsvoll nach Distanz'].map(difficulty=><option key={difficulty}>{difficulty}</option>)}</select></label>
      <label>Wanderart <select aria-label="Wanderart" value={hikeKind} onChange={event=>updateHikeFilters(maxHikeKm,hikeDifficulty,event.target.value)}><option value="">Alle</option><option>Rundwanderung</option><option>Streckenwanderung</option></select></label>
     </div>}
-    {[...mapRoutes.filter(route=>!route.ownHike),...shownHikes].map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleMapRoutes.has(route.id)} onChange={event=>{const enabled=event.currentTarget.checked;setVisibleMapRoutes(current=>{const next=new Set(current);enabled?next.add(route.id):next.delete(route.id);return next});if(enabled&&route.ownHike){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16,animate:false})}else if(enabled&&route.id==='geschichtskontor-audiotour'){const bounds=getTourismRouteStationBounds(route.id);if(bounds)map.current?.fitBounds(bounds,{padding:[40,40],maxZoom:16})}}}/><span>{route.ownHike&&<span aria-hidden="true" style={{color:route.color}}>{route.dash==='3 7'?'···':route.dash==='12 7'?'━ ━':route.dash?'━ ·':'━'} </span>}{route.name}{route.ownHike?' · '+hikeNumber(route.meters)+' km':''}</span></label>)}
+    {mapRoutes.filter(route=>!route.ownHike).map(renderMapRouteOption)}
+    {shownHikes.some(route=>schlossRouteCaptions.has(route.id))&&<details className="tourism-map-category-filter">
+     <summary>Wanderungen von Schloss zu Schloss</summary>
+     <div style={{display:'grid'}}>{shownHikes.filter(route=>schlossRouteCaptions.has(route.id)).map(renderMapRouteOption)}</div>
+    </details>}
+    {shownHikes.filter(route=>!schlossRouteCaptions.has(route.id)).map(renderMapRouteOption)}
     {railRoutes.map((route:any)=><label className="tourism-route-option" key={route.id}><input type="checkbox" checked={visibleRailRoutes.has(route.id)} onChange={()=>setVisibleRailRoutes(current=>{const next=new Set(current);next.has(route.id)?next.delete(route.id):next.add(route.id);return next})}/><span>{route.name}</span></label>)}
     {natureRoutes.map((item:any)=><label className="tourism-route-option" key={item.id}><input type="checkbox" checked={visibleGopRoutes.has(item.id)} onChange={()=>setVisibleGopRoutes(current=>{const next=new Set(current);next.has(item.id)?next.delete(item.id):next.add(item.id);return next})}/><span>{item.name.replace(' – Natur-Infoweg Boberger Niederung','')}</span></label>)}
    </fieldset>
