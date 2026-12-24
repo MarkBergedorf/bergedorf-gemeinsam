@@ -1,0 +1,39 @@
+name: Mailjet-Test an das Projektpostfach
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Testmodus
+        type: choice
+        options: [sandbox, project-mailbox]
+        default: sandbox
+      account_ready:
+        description: Kostenloser Tarif, freie Versandkapazität und aufgehobene Versandsperre geprüft
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mailjet-project-test
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.repository == 'MarkBergedorf/bergedorf-gemeinsam' && github.actor == 'MarkBergedorf' && github.ref == 'refs/heads/main' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.13.1
+      - name: Kontrollierten Test ausführen
+        env:
+          MAILJET_API_KEY: ${{ secrets.MAILJET_API_KEY }}
+          MAILJET_API_SECRET: ${{ secrets.MAILJET_API_SECRET }}
+          MAILJET_TEST_MODE: ${{ inputs.mode }}
+          MAILJET_TEST_ACCOUNT_READY: ${{ inputs.account_ready }}
+        run: node frontend/scripts/mailjet-project-test.mjs
