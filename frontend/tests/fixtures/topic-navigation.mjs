@@ -6,6 +6,9 @@ export function withoutTopicNavigation(path,value){
  const isBuffer=Buffer.isBuffer(value);
  let text=String(value);
  if(path.replace(/^frontend\//,'')==='app/platform.tsx'){
+  // Restore the original routing hunk before matching the older navigation changes.
+  text=text.replace("import {SocialDirectory} from './social-directory';\n",'')
+    .replace("page==='tourismus'?<TourismPage/>:page==='soziales'?<SocialDirectory/>:","page==='tourismus'?<TourismPage/>:");
   // Auftrag 66 adds one import and a route-gated control. Keep checking all other bytes.
   text=text.replace("import {EditorialShare} from './editorial-share';\n",'')
     .replace('{!retained&&<EditorialShare route={route} state={state}/>}\n','');

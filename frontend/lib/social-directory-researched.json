@@ -1,0 +1,1956 @@
+[
+  {
+    "id": "jugendberatung-schule-beruf",
+    "name": "Bezirkliche Jugendberatung Schule–Beruf",
+    "source": "https://www.bergedorf.de/ueber-uns/ausbildung-und-arbeit/jugendberufsagentur",
+    "category": "Beratung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Beratung beim Übergang von der Schule in Ausbildung und Beruf.",
+    "originIds": [
+      6
+    ],
+    "keywords": [
+      "Berufswahl"
+    ],
+    "providerId": "amt",
+    "address": "Johann-Meyer-Straße 55, 21031 Hamburg",
+    "phone": "040 428 91 14 55",
+    "email": "jugendberufsagentur@bergedorf.hamburg.de",
+    "lat": 53.4906155,
+    "lon": 10.2064327,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/way/571073869"
+  },
+  {
+    "id": "ekiz-froschfamilie",
+    "name": "Eltern-Kind-Zentrum Froschfamilie",
+    "source": "https://frosch-kita.de/ekiz/",
+    "category": "Betreuung",
+    "audiences": [
+      "Eltern",
+      "Kleinkinder",
+      "Familien"
+    ],
+    "description": "Eltern und kleine Kinder können sich im Eltern-Kind-Zentrum treffen.",
+    "originIds": [
+      12
+    ],
+    "providerId": "frosch",
+    "address": "Am Gleisdreieck 4a/b, 21033 Hamburg",
+    "phone": "040 41 49 33 80"
+  },
+  {
+    "id": "ekiz-regenbogen",
+    "name": "Eltern-Kind-Zentrum Regenbogen",
+    "source": "https://www.drk-kiju.de/einrichtungen/ekiz-regenbogen/kontakt.html",
+    "category": "Betreuung",
+    "audiences": [
+      "Eltern",
+      "Kleinkinder",
+      "Familien"
+    ],
+    "description": "Eltern-Kind-Angebot an der DRK-Kita Regenbogen.",
+    "originIds": [
+      13
+    ],
+    "providerId": "drk",
+    "address": "Röpraredder 70, 21031 Hamburg",
+    "phone": "040 636 562 70",
+    "lat": 53.510847,
+    "lon": 10.2104843,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/2626887359"
+  },
+  {
+    "id": "ekiz-neuallermoehe",
+    "name": "AWO Eltern-Kind-Zentrum Neuallermöhe",
+    "source": "https://www.awo-hamburg.de/kinder-jugend-familie/eltern-kind-zentren/",
+    "category": "Betreuung",
+    "audiences": [
+      "Eltern",
+      "Kleinkinder",
+      "Familien"
+    ],
+    "description": "Treffpunkt für Eltern mit kleinen Kindern.",
+    "originIds": [
+      14
+    ],
+    "providerId": "awo",
+    "address": "Fanny-Lewald-Ring 130a, 21035 Hamburg",
+    "phone": "040 73 59 430",
+    "email": "eltern-kind-zentrum@awo-hamburg.de"
+  },
+  {
+    "id": "ekiz-neuer-mohnhof",
+    "name": "Eltern-Kind-Zentrum Neuer Mohnhof",
+    "source": "https://www.wabe.de/standort/eltern-kind-zentrum-neuer-mohnhof/",
+    "category": "Betreuung",
+    "audiences": [
+      "Eltern",
+      "Kleinkinder",
+      "Familien"
+    ],
+    "description": "Eltern-Kind-Angebot am WABE-Standort Neuer Mohnhof.",
+    "originIds": [
+      15
+    ],
+    "providerId": "wabe",
+    "address": "Hinterm Graben 37, 21029 Hamburg",
+    "phone": "040 248 351 51"
+  },
+  {
+    "id": "elternschule-bergedorf",
+    "name": "Elternschule Bergedorf",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/familie-senioren/elternschule-56326",
+    "category": "Bildung",
+    "audiences": [
+      "Eltern",
+      "Alleinerziehende",
+      "Werdende Eltern",
+      "Familien"
+    ],
+    "description": "Treffen, Eltern-Kind-Gruppen und Kurse zu Erziehungs- und Familienthemen.",
+    "originIds": [
+      16
+    ],
+    "keywords": [
+      "Erziehung",
+      "alleinerziehend"
+    ],
+    "providerId": "amt",
+    "address": "Billwerder Billdeich 648a, 21033 Hamburg",
+    "phone": "040 428 91 26 85",
+    "email": "anmeldung-elternschule@bergedorf.hamburg.de",
+    "lat": 53.4918649,
+    "lon": 10.1835987,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/3147899556"
+  },
+  {
+    "id": "erziehungsberatung-commit",
+    "name": "Erziehungsberatungsstelle Commit",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/erziehungsberatungsstelle-commit.html",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Eltern",
+      "Familien"
+    ],
+    "description": "Unterstützung bei Erziehungsfragen und familiären Konflikten.",
+    "originIds": [
+      18
+    ],
+    "keywords": [
+      "Erziehung",
+      "familiäre Konflikte"
+    ],
+    "providerId": "kiju",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "phone": "040 735 92 72 10",
+    "email": "info@eb-commit.de",
+    "lat": 53.4877105,
+    "lon": 10.1572686,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/25964269"
+  },
+  {
+    "id": "haus-23",
+    "name": "Haus 23 – Treffpunkt und Beratung",
+    "source": "https://www.sprungbrett-bergedorf.de/9-1-haus-23",
+    "category": "Beratung",
+    "audiences": [
+      "Geflüchtete Menschen",
+      "Familien"
+    ],
+    "description": "Treff und Anlaufstelle für geflüchtete Menschen mit Unterstützung im Alltag und bei Behördenfragen.",
+    "originIds": [
+      20
+    ],
+    "providerId": "sprung",
+    "address": "Am Gleisdreieck 23, 21033 Hamburg",
+    "phone": "040 41 49 32 10",
+    "email": "info@haus23.org",
+    "lat": 53.49476844318449,
+    "lon": 10.131927989937871,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026106110611A752023&srsName=EPSG%3A4326",
+    "district": "Billwerder"
+  },
+  {
+    "id": "jugendclub-gleis-1",
+    "name": "Jugendclub Gleis 1",
+    "source": "https://tsg-bergedorf.de/de/soziales/offene-kinder--und-jugendarbeit/jugendclub-gleis-1-/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Jugendclub am Mittleren Landweg mit offenen Freizeitangeboten und Werkstätten.",
+    "originIds": [
+      24
+    ],
+    "providerId": "tsg",
+    "address": "Am Gleisdreieck 1, 21033 Hamburg",
+    "lat": 53.4952296,
+    "lon": 10.1292489,
+    "district": "Billwerder",
+    "positionUrl": "https://www.openstreetmap.org/node/6981748312"
+  },
+  {
+    "id": "jugendzentrum-kap",
+    "name": "Jugendfreizeit- und Beratungszentrum KAP",
+    "source": "https://www.juz-kap.de/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Freizeitangebote und Beratung am Kurt-Adams-Platz.",
+    "originIds": [
+      27
+    ],
+    "providerId": "kap",
+    "address": "Kurt-Adams-Platz 9, 21031 Hamburg",
+    "lat": 53.5082571,
+    "lon": 10.2092113,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/13049655127"
+  },
+  {
+    "id": "juzena",
+    "name": "Jugendzentrum Neuallermöhe (Juzena)",
+    "source": "https://tsg-bergedorf.de/de/soziales/offene-kinder--und-jugendarbeit/jugendzentrum-neuallermoehe-/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Offene Jugendarbeit am Jugendzentrum Neuallermöhe. Weitere Angebotsorte stehen auf der Trägerseite.",
+    "originIds": [
+      29
+    ],
+    "providerId": "tsg",
+    "address": "Sophie-Schoop-Weg 84, 21035 Hamburg",
+    "phone": "040 40 11 36 510",
+    "email": "juzena@tsg-bergedorf.de",
+    "lat": 53.4882801,
+    "lon": 10.1675597,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/33552920"
+  },
+  {
+    "id": "kernkontor",
+    "name": "Sozialraumprojekt Kernkontor",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kernkontor.html",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Anlaufstelle für Kinder, Jugendliche und Familien im Sozialraum.",
+    "originIds": [
+      30
+    ],
+    "providerId": "kiju",
+    "address": "Weidenbaumsweg 2–4, 21029 Hamburg",
+    "phone": "040 79 69 19 13"
+  },
+  {
+    "id": "kiku",
+    "name": "KIKU Kinderkulturhaus",
+    "source": "https://www.kiku-hh.de/",
+    "category": "Bildung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Kulturelle Bildungsangebote für Kinder und Jugendliche.",
+    "originIds": [
+      32
+    ],
+    "providerId": "kiku",
+    "address": "Lohbrügger Markt 5, 21031 Hamburg",
+    "phone": "040 739 280 95",
+    "email": "info@kiku-hh.de"
+  },
+  {
+    "id": "kifaz-lohbruegge",
+    "name": "Kinder- und Familienhilfezentrum Lohbrügge",
+    "source": "https://www.sprungbrett-bergedorf.de/4-1-kifaz-lohbruegge",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Freiwillige Familienberatung und Unterstützung bei der Suche nach Hilfen.",
+    "originIds": [
+      33
+    ],
+    "providerId": "sprung",
+    "address": "Fritz-Lindemann-Weg 2, 21031 Hamburg",
+    "phone": "040 735 927 600",
+    "email": "kifaz.lo@sprungbrett-bergedorf.de",
+    "lat": 53.5099682,
+    "lon": 10.1863998,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/way/244875121"
+  },
+  {
+    "id": "kultura",
+    "name": "KulturA – Kulturzentrum Neuallermöhe",
+    "source": "https://www.sprungbrett-bergedorf.de/6-1-kultura",
+    "category": "Freizeit",
+    "audiences": [
+      "Alle"
+    ],
+    "description": "Stadtteilkulturzentrum mit Veranstaltungen, Kursen und Gruppen.",
+    "originIds": [
+      36
+    ],
+    "providerId": "sprung",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "phone": "040 735 97 025",
+    "email": "kultura@sprungbrett-bergedorf.de",
+    "lat": 53.4877105,
+    "lon": 10.1572686,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/25964269",
+    "stepFree": true,
+    "hours": "Büro: Mo 14–16 Uhr, Di und Do 16–18 Uhr laut Trägerseite"
+  },
+  {
+    "id": "muetterzentrum",
+    "name": "Leben mit Kindern – Mütterzentrum Bergedorf",
+    "source": "https://www.muetterzentrumbergedorf.de/",
+    "category": "Freizeit",
+    "audiences": [
+      "Eltern",
+      "Mütter",
+      "Familien"
+    ],
+    "description": "Begegnung und Austausch für Familien.",
+    "originIds": [
+      37
+    ],
+    "providerId": "muetter",
+    "address": "Reetwerder 11, 21029 Hamburg",
+    "email": "muetterzentrumbergedorf@gmx.de",
+    "lat": 53.4908487,
+    "lon": 10.2094088,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/6983536392"
+  },
+  {
+    "id": "maedchentreff-lohbruegge",
+    "name": "Mädchen*treff Lohbrügge",
+    "source": "https://www.maedchentreff-lohbruegge.de/Kontakt/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Mädchen"
+    ],
+    "description": "Offener Mädchen*treff mit Freizeitangeboten.",
+    "originIds": [
+      39
+    ],
+    "providerId": "dolle",
+    "address": "Jakob-Kaiser-Straße 2, 21031 Hamburg",
+    "phone": "040 724 52 14",
+    "email": "maedchentreff-lohbruegge@dolledeerns.de"
+  },
+  {
+    "id": "maedchentreff-neuallermoehe",
+    "name": "Mädchen*treff Neuallermöhe",
+    "source": "https://www.dolledeerns.de/einrichtungen/m%C3%A4dchen-treff-neu-allerm%C3%B6he/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Mädchen"
+    ],
+    "description": "Offener Mädchen*treff in Neuallermöhe.",
+    "originIds": [
+      40
+    ],
+    "providerId": "dolle",
+    "address": "Herbert-Pardo-Weg 122, 21035 Hamburg",
+    "phone": "040 723 74 231"
+  },
+  {
+    "id": "mobelan",
+    "name": "MoBeLan – Mobile Beratung im Landgebiet",
+    "source": "https://www.hauswarwisch.de/kontakt/",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Aufsuchende Beratung und Unterstützung in den Vier- und Marschlanden.",
+    "originIds": [
+      41,
+      81
+    ],
+    "providerId": "warwisch",
+    "phone": "040 7931 90 23",
+    "email": "mobelan@hauswarwisch.de",
+    "areas": [
+      "Marschlande",
+      "Vierlande"
+    ],
+    "format": "Mobil"
+  },
+  {
+    "id": "spielhaus-friedrich-frank-bogen",
+    "name": "Spielhaus Friedrich-Frank-Bogen",
+    "source": "https://hamburger-spielhaeuser.de/neu/spielhaus-friedrich-frank-bogen/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder"
+    ],
+    "description": "Spiel- und Freizeitangebot für Kinder am Friedrich-Frank-Bogen.",
+    "originIds": [
+      45
+    ],
+    "address": "Friedrich-Frank-Bogen 25a, 21033 Hamburg",
+    "phone": "040 739 07 7",
+    "lat": 53.491815,
+    "lon": 10.1788858,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/32790011",
+    "providerId": "amt"
+  },
+  {
+    "id": "spielhaus-kiebitz",
+    "name": "Spielhaus Kiebitz",
+    "source": "https://www.spielhaus-kiebitz.de/willkommen.html",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder"
+    ],
+    "description": "Spielhaus mit offenen Freizeitangeboten.",
+    "originIds": [
+      46
+    ],
+    "providerId": "awo",
+    "address": "Konrad-Veix-Stieg 3b, 21035 Hamburg",
+    "phone": "040 72 37 46 47"
+  },
+  {
+    "id": "spielhaus-lola",
+    "name": "Spielhaus und Kinder- und Jugendbude LoLa",
+    "source": "https://hamburger-spielhaeuser.de/neu/spielhaus-lohbruegger-landstrasse/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Offene Spiel- und Freizeitangebote in Lohbrügge.",
+    "originIds": [
+      47
+    ],
+    "address": "Lohbrügger Landstraße 55, 21031 Hamburg",
+    "phone": "040 739 82 72",
+    "lat": 53.4991001,
+    "lon": 10.2007922,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/way/234661852"
+  },
+  {
+    "id": "spielhaus-neuallermoehe",
+    "name": "Spielhaus Neuallermöhe Ost",
+    "source": "https://hamburger-spielhaeuser.de/neu/spielhaus-neuallermoehe-ost/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder"
+    ],
+    "description": "Spielhaus in Neuallermöhe-Ost.",
+    "originIds": [
+      48
+    ],
+    "address": "Marta-Damkowski-Kehre 25, 21035 Hamburg",
+    "phone": "040 735 32 35",
+    "lat": 53.4822233,
+    "lon": 10.178062,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/32790424",
+    "providerId": "amt"
+  },
+  {
+    "id": "unser-haus",
+    "name": "Jugend- und Kulturzentrum Unser Haus",
+    "source": "https://www.entschlossen-offen.de/jugendclubs/name/unser-haus/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Offene Kinder- und Jugendarbeit in Selbstverwaltung.",
+    "originIds": [
+      50
+    ],
+    "providerId": "unser",
+    "address": "Wentorfer Straße 26, 21029 Hamburg",
+    "phone": "040 721 13 00",
+    "email": "info@unserhausev.de"
+  },
+  {
+    "id": "careleaving-patenschaften",
+    "name": "Ab hier gemeinsam: Careleaving-Patenschaften",
+    "source": "https://www.pfiff-hamburg.de/careleaving-patenschaften-ab-hier-gemeinsam/",
+    "category": "Begleitung",
+    "audiences": [
+      "Junge Erwachsene"
+    ],
+    "description": "Patenschaften für junge Menschen beim Übergang aus der Jugendhilfe ins eigenständige Leben.",
+    "originIds": [
+      51
+    ],
+    "providerId": "pfiff",
+    "phone": "040 4109 8481 07",
+    "email": "abhiergemeinsam@pfiff-hamburg.de"
+  },
+  {
+    "id": "familienberatung-behinderung",
+    "name": "Familienberatung bei Behinderung eines Kindes",
+    "source": "https://lmbhh.de/unsere-angebote/kinder-und-familie/familienberatung",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Familien",
+      "Menschen mit Behinderungen"
+    ],
+    "description": "Hamburgweite Beratung für Familien mit einem Kind mit Behinderung. Den geeigneten Beratungstermin beim Träger erfragen.",
+    "originIds": [
+      54
+    ],
+    "keywords": [
+      "Behinderung"
+    ],
+    "providerId": "lmb",
+    "phone": "040 270 790 910"
+  },
+  {
+    "id": "come-in-bergedorf",
+    "name": "Come In Hamburg – Bergedorf",
+    "source": "https://mein-gsm.de/fuer-privatpersonen/beruf-leben/come-in-hamburg",
+    "category": "Beratung",
+    "audiences": [
+      "Junge Erwachsene"
+    ],
+    "description": "Unterstützung beim Einstieg in Ausbildung oder Arbeit. Erreichbarkeit und Zugang beim Anbieter klären.",
+    "originIds": [
+      59
+    ],
+    "providerId": "gsm",
+    "phone": "040 32806106"
+  },
+  {
+    "id": "familiennetzwerk-kern",
+    "name": "Familiennetzwerk Kern",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/familiennetzwerk-kern.html",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Vernetzung und Unterstützung von Familien im Sozialraum Bergedorf-Kern.",
+    "originIds": [
+      61
+    ],
+    "providerId": "kiju",
+    "address": "Alte Holstenstraße 58, 21029 Hamburg",
+    "phone": "040 35 96 31 09 20",
+    "areas": [
+      "Bergedorf-Kern"
+    ],
+    "lat": 53.4900758,
+    "lon": 10.2086479,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/157259485"
+  },
+  {
+    "id": "familienrat-bergedorf",
+    "name": "Familienratsbüro Bergedorf",
+    "source": "https://www.alsterdorf-assistenz-ost.de/angebot/familienratsbuero-bergedorf-wandsbek/",
+    "category": "Beratung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Unterstützung bei der Organisation eines Familienrats, bei dem Familie und Bezugspersonen gemeinsam Lösungen entwickeln.",
+    "originIds": [
+      62
+    ],
+    "providerId": "alster",
+    "address": "Fleetplatz 3, 21035 Hamburg",
+    "lat": 53.4894635,
+    "lon": 10.158965,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/node/2562518186"
+  },
+  {
+    "id": "familienteam-lohbruegge",
+    "name": "Familienteam Sprungbrett – Lohbrügge",
+    "source": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+    "category": "Beratung",
+    "audiences": [
+      "Werdende Eltern",
+      "Eltern",
+      "Familien"
+    ],
+    "description": "Beratung und Frühe Hilfen rund um Schwangerschaft und die erste Zeit mit dem Kind.",
+    "originIds": [
+      63
+    ],
+    "providerId": "sprung",
+    "address": "Leuschnerstraße 86, 21031 Hamburg",
+    "phone": "040 735 92 74 00",
+    "email": "familien.team@sprungbrett-bergedorf.de",
+    "areas": [
+      "Lohbrügge"
+    ]
+  },
+  {
+    "id": "familienteam-neuallermoehe",
+    "name": "Familienteam Sprungbrett – Neuallermöhe, Vierlande und Marschlande",
+    "source": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+    "category": "Beratung",
+    "audiences": [
+      "Werdende Eltern",
+      "Eltern",
+      "Familien"
+    ],
+    "description": "Beratung und Frühe Hilfen für Familien in Neuallermöhe, den Vierlanden und den Marschlanden.",
+    "originIds": [
+      64
+    ],
+    "providerId": "sprung",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "phone": "040 735 92 74 00",
+    "email": "familien.team@sprungbrett-bergedorf.de",
+    "areas": [
+      "Neuallermöhe",
+      "Marschlande",
+      "Vierlande"
+    ],
+    "lat": 53.4877105,
+    "lon": 10.1572686,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/25964269"
+  },
+  {
+    "id": "flex-bergedorf",
+    "name": "FLEX – Unterstützung für junge Erwachsene",
+    "source": "https://www.internationaler-bund.de/standort/211992/flex-flexibles-unterstuetzungsangebot-fuer-junge-erwachsene-hamburg-bergedorf",
+    "category": "Begleitung",
+    "audiences": [
+      "Junge Erwachsene",
+      "Geflüchtete Menschen"
+    ],
+    "description": "Flexible Unterstützung und Beratung für junge Erwachsene mit Fluchterfahrung.",
+    "originIds": [
+      65
+    ],
+    "providerId": "ib",
+    "address": "Von-Halem-Straße 23, 21035 Hamburg",
+    "lat": 53.4851313,
+    "lon": 10.1650923,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+  },
+  {
+    "id": "integra",
+    "name": "INTEGRA – Angebote für Familien",
+    "source": "https://www.invia-hamburg.de/neu-in-deutschland/integra-edith-stein-gemeinde-bergedorf/",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Begleitung und Orientierung für Familien rund um das Ankommen und die Teilhabe.",
+    "originIds": [
+      69
+    ],
+    "providerId": "invia",
+    "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+    "phone": "040 73508411",
+    "lat": 53.4865803,
+    "lon": 10.1805658,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/303531951"
+  },
+  {
+    "id": "jugihh-bergedorf",
+    "name": "Jugend interaktiv Hamburg (JugiHH)",
+    "source": "https://www.internationaler-bund.de/standort/212165/jugihh-jugend-interaktiv-hamburg-bergedorf?cHash=b6fd6e193590bd6d7b04f3a60b70bdc6",
+    "category": "Begleitung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Unterstützung junger Menschen bei Orientierung und Teilhabe.",
+    "originIds": [
+      71
+    ],
+    "providerId": "ib",
+    "address": "Lohbrügger Landstraße 59, 21031 Hamburg",
+    "email": "jugend-interaktiv-hamburg@ib.de",
+    "lat": 53.4996317,
+    "lon": 10.2005837,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/way/234661834"
+  },
+  {
+    "id": "jmd-ib",
+    "name": "Jugendmigrationsdienst Bergedorf (Internationaler Bund)",
+    "source": "https://www.internationaler-bund.de/standort/211940/jugendmigrationsdienst-jmd-hamburg-bergedorf-und-tonndorf",
+    "category": "Beratung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Migrationsberatung für junge Menschen, unter anderem zu Bildung und beruflichen Perspektiven.",
+    "originIds": [
+      72
+    ],
+    "providerId": "ib",
+    "address": "Bergedorfer Straße 131, 21029 Hamburg",
+    "phone": "040 2395970-11",
+    "lat": 53.4868051,
+    "lon": 10.213205,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/238310436"
+  },
+  {
+    "id": "jmd-invia",
+    "name": "Jugendmigrationsdienst Bergedorf (IN VIA)",
+    "source": "https://www.invia-hamburg.de/neu-in-deutschland/jugendmigrationsdienst/",
+    "category": "Beratung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Beratung für junge Menschen mit Einwanderungsgeschichte.",
+    "originIds": [
+      73
+    ],
+    "providerId": "invia",
+    "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+    "phone": "040 73508411",
+    "email": "jmd.bergedorf@invia-hamburg.de",
+    "lat": 53.4865803,
+    "lon": 10.1805658,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/303531951"
+  },
+  {
+    "id": "juko-bergedorf",
+    "name": "Jugendsuchtberatung JuKo Bergedorf",
+    "source": "https://jhj-hamburg.de/angebote/beratungsstellen/juko/",
+    "category": "Beratung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene",
+      "Angehörige"
+    ],
+    "description": "Beratung zu Suchtmitteln, problematischem Konsum und weiteren Suchtthemen.",
+    "originIds": [
+      74
+    ],
+    "keywords": [
+      "Sucht"
+    ],
+    "providerId": "jhj",
+    "address": "Lohbrügger Landstraße 6, 21031 Hamburg",
+    "phone": "040 31 81 73 30",
+    "email": "juko.bergedorf@jhj.de"
+  },
+  {
+    "id": "kirchliche-beratung-lohbruegge",
+    "name": "Kirchliche Beratungsstelle Lohbrügge",
+    "source": "https://beratungsstelle-lohbruegge.de/",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Erwachsene",
+      "Familien"
+    ],
+    "description": "Beratung zu Erziehungs-, Paar- und Lebensfragen.",
+    "originIds": [
+      75
+    ],
+    "address": "Lohbrügger Kirchstraße 9, 21033 Hamburg",
+    "phone": "040 724 76 03",
+    "lat": 53.4973363,
+    "lon": 10.2013736,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/way/233021988"
+  },
+  {
+    "id": "kita-henriette",
+    "name": "Kita-Projekt Henriette",
+    "source": "https://www.internationaler-bund.de/standort/211994/kita-projekt-henriette-hamburg-neuallermoehe?cHash=542d71b65942c9ddc46c6780e0411586",
+    "category": "Begleitung",
+    "audiences": [
+      "Kinder",
+      "Familien"
+    ],
+    "description": "Ein Angebot des Internationalen Bundes an der Kita Edith Stein.",
+    "originIds": [
+      76
+    ],
+    "providerId": "ib",
+    "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+    "lat": 53.4865803,
+    "lon": 10.1805658,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/303531951"
+  },
+  {
+    "id": "legato",
+    "name": "Legato – Fach- und Beratungsstelle",
+    "source": "https://legato-hamburg.de/Kontakt.php",
+    "category": "Beratung",
+    "audiences": [
+      "Jugendliche",
+      "Erwachsene",
+      "Angehörige"
+    ],
+    "description": "Beratung im Umgang mit religiös begründeter Radikalisierung. Termine über die Beratungsstelle vereinbaren.",
+    "originIds": [
+      78
+    ],
+    "phone": "040 38 90 29 52",
+    "email": "beratung@legato-hamburg.de"
+  },
+  {
+    "id": "lohbruegger-gesundheitszentrum",
+    "name": "Lohbrügger Gesundheitszentrum",
+    "source": "https://der-begleiter.de/lohbruegger-gesundheitszentrum/",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene"
+    ],
+    "description": "Gesundheitsbezogene Beratung und Information im Stadtteil.",
+    "originIds": [
+      79
+    ],
+    "providerId": "begleiter",
+    "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+    "phone": "040 607733537",
+    "email": "LGZ@der-begleiter.de",
+    "lat": 53.4907796,
+    "lon": 10.2069472,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+  },
+  {
+    "id": "migrationsberatung-begleiter",
+    "name": "Migrationsberatung Der Begleiter",
+    "source": "https://der-begleiter.de/beratung/migrationsberatung/",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Unterstützung bei Fragen zur Einwanderung und zur Orientierung im Alltag.",
+    "originIds": [
+      80
+    ],
+    "providerId": "begleiter",
+    "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+    "email": "migration@der-begleiter.de",
+    "lat": 53.4907796,
+    "lon": 10.2069472,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+  },
+  {
+    "id": "muetterberatung-bergedorf",
+    "name": "Mütterberatung im Bezirk Bergedorf",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/gesundheit/muetterberatung-56608",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Sorgeberechtigte",
+      "Mütter",
+      "Väter"
+    ],
+    "description": "Kostenlose Beratung für Sorgeberechtigte von Kindern bis drei Jahren. Mehrere Sprechstundenorte stehen auf der Bezirksamtsseite.",
+    "originIds": [
+      85
+    ],
+    "providerId": "amt",
+    "email": "muetterberatung@bergedorf.hamburg.de",
+    "format": "Sprechstunde",
+    "cost": "Kostenlos",
+    "maxAge": 3
+  },
+  {
+    "id": "nummer-gegen-kummer",
+    "name": "Nummer gegen Kummer – Kinder- und Jugendtelefon",
+    "source": "https://www.nummergegenkummer.de/kinder-und-jugendberatung",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Bundesweite, kostenlose und anonyme telefonische Beratung für Kinder und Jugendliche.",
+    "originIds": [
+      87
+    ],
+    "providerId": "ngk",
+    "phone": "116 111",
+    "format": "Telefonisch",
+    "cost": "Kostenlos"
+  },
+  {
+    "id": "ombudsstelle-oha",
+    "name": "OHA! Ombudsstelle in der Kinder- und Jugendhilfe",
+    "source": "https://www.oha-verstaerker.de/kontakt",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Hamburgweite Ombudsstelle bei Fragen und Konflikten mit der Kinder- und Jugendhilfe. Persönlicher Standort in Altona.",
+    "originIds": [
+      89
+    ],
+    "providerId": "oha",
+    "address": "Große Bergstraße 219, 22767 Hamburg",
+    "phone": "040 2984187-0",
+    "email": "info@oha-verstaerker.de",
+    "externalLocation": true
+  },
+  {
+    "id": "perlentaucher-bergedorf",
+    "name": "Praxis Perlentaucher – Team Bergedorf",
+    "source": "https://www.praxisperlentaucher.de/praxen/team-bergedorf/",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Systemische Familientherapie und sozialpädagogische Familienhilfe.",
+    "originIds": [
+      90
+    ],
+    "providerId": "perle",
+    "address": "Serrahnstraße 3, 21029 Hamburg",
+    "lat": 53.4889836,
+    "lon": 10.2082018,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/217788372"
+  },
+  {
+    "id": "schnitti-allermoehe",
+    "name": "Schnittstellenprojekt Allermöhe",
+    "source": "https://ib-nord.de/standort/211991/schnittstellenprojekt-schnitti-hamburg-neuallermoehe?cHash=e89e74f1b6da25c208e94c8ba8f7362f",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Sozialraumbezogenes Unterstützungsangebot des Internationalen Bundes.",
+    "originIds": [
+      91
+    ],
+    "providerId": "ib",
+    "address": "Von-Halem-Straße 23, 21035 Hamburg",
+    "email": "schnittstelle-hamburg@ib.de",
+    "lat": 53.4851313,
+    "lon": 10.1650923,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+  },
+  {
+    "id": "kita-mensch",
+    "name": "Sozialraumprojekt Kita MenSch",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kita-mensch.html",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien",
+      "Kleinkinder"
+    ],
+    "description": "Sozialraumprojekt der Hamburger Kinder- und Jugendhilfe. Den individuellen Treffpunkt beim Träger erfragen.",
+    "originIds": [
+      93
+    ],
+    "providerId": "kiju"
+  },
+  {
+    "id": "falkenflitzer",
+    "name": "Spielmobil Falkenflitzer",
+    "source": "https://www.falkenflitzer.de/kontakt",
+    "category": "Freizeit",
+    "audiences": [
+      "Kinder",
+      "Familien"
+    ],
+    "description": "Mobiles Spielangebot mit wechselnden Einsatzorten. Aktuelle Standorte beim Träger erfragen.",
+    "originIds": [
+      94
+    ],
+    "phone": "040 75 12 81",
+    "email": "mail@falkenflitzer.de",
+    "format": "Mobil"
+  },
+  {
+    "id": "stadtteileltern-bergedorf-west",
+    "name": "Stadtteileltern Bergedorf-West",
+    "source": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+    "category": "Begleitung",
+    "audiences": [
+      "Eltern",
+      "Familien",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Begleitung von Familien im Alltag, etwa bei Kontakten mit Behörden oder Schulen.",
+    "originIds": [
+      95
+    ],
+    "providerId": "sprung"
+  },
+  {
+    "id": "stadtteileltern-lohbruegge",
+    "name": "Stadtteileltern Lohbrügge",
+    "source": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+    "category": "Begleitung",
+    "audiences": [
+      "Eltern",
+      "Familien",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Unterstützung von Eltern und Familien im Stadtteil Lohbrügge.",
+    "originIds": [
+      96
+    ],
+    "providerId": "sprung",
+    "areas": [
+      "Lohbrügge"
+    ]
+  },
+  {
+    "id": "stadtteileltern-neuallermoehe",
+    "name": "Stadtteileltern Neuallermöhe",
+    "source": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+    "category": "Begleitung",
+    "audiences": [
+      "Eltern",
+      "Familien",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Unterstützung von Eltern und Familien im Stadtteil Neuallermöhe.",
+    "originIds": [
+      97
+    ],
+    "providerId": "sprung",
+    "areas": [
+      "Neuallermöhe"
+    ]
+  },
+  {
+    "id": "streetwork-neuallermoehe",
+    "name": "Streetwork Neuallermöhe",
+    "source": "https://www.internationaler-bund.de/standort/211975/streetwork-strassensozialarbeit-hamburg-neuallermoehe",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Aufsuchende Unterstützung für junge Menschen in Neuallermöhe. Kontakt und Sprechzeiten beim Träger prüfen.",
+    "originIds": [
+      98
+    ],
+    "providerId": "ib",
+    "address": "Von-Moltke-Bogen 38, 21035 Hamburg",
+    "areas": [
+      "Neuallermöhe"
+    ],
+    "format": "Mobil"
+  },
+  {
+    "id": "begegnungszentrum-allermoehe",
+    "name": "Begegnungszentrum Allermöhe",
+    "source": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+    "category": "Psychosoziale Gesundheit",
+    "audiences": [
+      "Erwachsene",
+      "Psychisch erkrankte Menschen"
+    ],
+    "description": "Begegnung und Gruppenangebote von Der Begleiter in Neuallermöhe.",
+    "originIds": [
+      3
+    ],
+    "providerId": "begleiter",
+    "address": "Fleetplatz 1, 21035 Hamburg",
+    "phone": "040 897 25 070",
+    "format": "Gruppe",
+    "lat": 53.489672,
+    "lon": 10.1588339,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/node/2562518160"
+  },
+  {
+    "id": "begegnungszentrum-lohbruegge",
+    "name": "Begegnungszentrum Lohbrügge",
+    "source": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+    "category": "Psychosoziale Gesundheit",
+    "audiences": [
+      "Erwachsene",
+      "Psychisch erkrankte Menschen"
+    ],
+    "description": "Begegnungsstätte mit Gruppenangeboten in Lohbrügge.",
+    "originIds": [
+      4
+    ],
+    "providerId": "begleiter",
+    "address": "Harders Kamp 1, 21031 Hamburg",
+    "phone": "040 80 60 99 230",
+    "format": "Gruppe",
+    "lat": 53.49393404841201,
+    "lon": 10.207866259442667,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601H13401&srsName=EPSG%3A4326",
+    "district": "Lohbrügge"
+  },
+  {
+    "id": "begegnungszentrum-bergedorf",
+    "name": "Beratungs- und Begegnungszentrum Bergedorf",
+    "source": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+    "category": "Psychosoziale Gesundheit",
+    "audiences": [
+      "Erwachsene",
+      "Psychisch erkrankte Menschen"
+    ],
+    "description": "Beratung und Begegnung im Bergedorfer Zentrum.",
+    "originIds": [
+      5
+    ],
+    "providerId": "begleiter",
+    "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+    "phone": "040 724 10 666",
+    "lat": 53.4888376,
+    "lon": 10.2121877,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+  },
+  {
+    "id": "blaue-welle",
+    "name": "Blaue Welle – ISA und ElternChanceN",
+    "source": "https://www.drk-kiju.de/einrichtungen/blaue-welle/kontakt.html",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Kinder",
+      "Familien"
+    ],
+    "description": "Inklusive Unterstützung für Familien und Einzelpersonen in Neuallermöhe. Der Träger beschreibt den Ort und die Anfahrt.",
+    "originIds": [
+      7,
+      58
+    ],
+    "providerId": "drk",
+    "phone": "040 73591913",
+    "areas": [
+      "Neuallermöhe"
+    ]
+  },
+  {
+    "id": "haus-warwisch",
+    "name": "Freizeitheim und Segelzentrum Haus Warwisch",
+    "source": "https://www.hauswarwisch.de/kontakt/",
+    "category": "Freizeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Gruppenaufenthalte und naturbezogene Freizeitangebote für Kinder und Jugendliche.",
+    "originIds": [
+      19
+    ],
+    "providerId": "warwisch",
+    "address": "Wrauster Bogen 54, 21037 Hamburg"
+  },
+  {
+    "id": "haus-bruegge",
+    "name": "Mehrgenerationenhaus brügge",
+    "source": "https://www.sprungbrett-bergedorf.de/11-1-bruegge-ein-haus-fuer-alle",
+    "category": "Freizeit",
+    "audiences": [
+      "Alle"
+    ],
+    "description": "Treffpunkt für verschiedene Generationen in Lohbrügge, mit Gruppen, Veranstaltungen und Nachbarschaftsangeboten.",
+    "originIds": [
+      21
+    ],
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ],
+    "providerId": "sprung",
+    "address": "Leuschnerstraße 86, 21031 Hamburg"
+  },
+  {
+    "id": "pink-haus",
+    "name": "Haus der Jugend Heckkaten / Pink Haus",
+    "source": "https://jip.hamburg.de/institution/haus-der-jugend-heckkaten-pink-haus/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Jugendtreff am Oberen Landweg. Im selben Gebäude befindet sich auch das Musikangebot 1000 Steine.",
+    "originIds": [
+      22
+    ],
+    "address": "Oberer Landweg 2, 21033 Hamburg",
+    "phone": "040 724 746 7",
+    "email": "hdjheckkaten@web.de",
+    "lat": 53.4905595,
+    "lon": 10.1860582,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/33551272",
+    "providerId": "amt"
+  },
+  {
+    "id": "jugendclub-im-quartier",
+    "name": "Jugendclub im Quartier",
+    "source": "https://www.entschlossen-offen.de/jugendtreffs/name/hdj-lichtwarkhaus/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Offener Jugendclub am Standort Am Hohen Stege.",
+    "originIds": [
+      25
+    ],
+    "address": "Am Hohen Stege 1, 21029 Hamburg",
+    "phone": "040 428 912 510",
+    "email": "info@lichtwarkhaus.de"
+  },
+  {
+    "id": "steinjuz",
+    "name": "Jugendclub SteinJuz",
+    "source": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/1070639/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Jugendliche"
+    ],
+    "description": "Offener Treff mit Freizeitangeboten und Unterstützung beim Lernen. Aktuelle Zeiten bitte direkt erfragen.",
+    "originIds": [
+      26
+    ],
+    "address": "Marta-Damkowski-Kehre 14, 21035 Hamburg",
+    "phone": "040 318 143 36",
+    "email": "steinjuz@gmx.net",
+    "minAge": 14,
+    "maxAge": 19,
+    "lat": 53.48232,
+    "lon": 10.1770713,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/171641198"
+  },
+  {
+    "id": "koerberhaus",
+    "name": "KörberHaus",
+    "source": "https://koerberhaus.de/kontaktieren",
+    "category": "Freizeit",
+    "audiences": [
+      "Alle"
+    ],
+    "description": "Kultur- und Begegnungsort mit verschiedenen Einrichtungen und Veranstaltungen unter einem Dach.",
+    "originIds": [
+      35
+    ],
+    "address": "Holzhude 1, 21029 Hamburg",
+    "phone": "040 725 702-20",
+    "email": "info@koerberhaus.de",
+    "lat": 53.4872747,
+    "lon": 10.2090516,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/1660983172"
+  },
+  {
+    "id": "stabiloh",
+    "name": "StabiLoh Familienberatung",
+    "source": "https://www.juz-kap.de/stabiloh/",
+    "category": "Beratung",
+    "audiences": [
+      "Familien",
+      "Eltern",
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Familienberatung im Jugendfreizeit- und Beratungszentrum KAP.",
+    "originIds": [
+      49
+    ],
+    "providerId": "kooperation",
+    "address": "Kurt-Adams-Platz 9, 21031 Hamburg",
+    "lat": 53.5082571,
+    "lon": 10.2092113,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/13049655127"
+  },
+  {
+    "id": "ambulantes-team-bergedorf",
+    "name": "Ambulantes Team Bergedorf",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/ambulantes-team-bergedorf.html",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien",
+      "Kinder",
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Ambulante Hilfen bei Schwierigkeiten in Familie, Schule und Beruf. Einsatzorte und Zugang beim Träger erfragen.",
+    "originIds": [
+      52
+    ],
+    "providerId": "kiju",
+    "phone": "040 28 41 08 63-0",
+    "format": "Mobil"
+  },
+  {
+    "id": "asp-begleiter",
+    "name": "Assistenz in der Sozialpsychiatrie",
+    "source": "https://der-begleiter.de/unterstuetzung/psychosoziale-unterstuetzung-in-bergedorf/",
+    "category": "Psychosoziale Gesundheit",
+    "audiences": [
+      "Erwachsene",
+      "Psychisch erkrankte Menschen"
+    ],
+    "description": "Unterstützung bei der Bewältigung des Alltags und bei gesellschaftlicher Teilhabe. Der Träger hat mehrere Beratungs- und Begegnungsorte.",
+    "originIds": [
+      53
+    ],
+    "providerId": "begleiter",
+    "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+    "lat": 53.4888376,
+    "lon": 10.2121877,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+  },
+  {
+    "id": "faktiv-bergedorf",
+    "name": "F.aktiv Bergedorf-West",
+    "source": "https://pestalozzi-hamburg.de/faktiv-bergedorf/",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien",
+      "Eltern",
+      "Kinder"
+    ],
+    "description": "Familienaktivierungsteam für Bergedorf-West und Boberg. Es berät und unterstützt Familien bei Fragen des Alltags.",
+    "originIds": [
+      60
+    ],
+    "providerId": "pestalozzi",
+    "address": "Oberer Landweg 2, 21033 Hamburg",
+    "lat": 53.4905595,
+    "lon": 10.1860582,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/33551272"
+  },
+  {
+    "id": "fluechtlingskontor",
+    "name": "Flüchtlingskontor",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/fluechtlingskontor.html",
+    "category": "Begleitung",
+    "audiences": [
+      "Geflüchtete Menschen",
+      "Familien"
+    ],
+    "description": "Unterstützung für geflüchtete Menschen. Kontakt und Treffpunkt stehen auf der Trägerseite.",
+    "originIds": [
+      66
+    ],
+    "providerId": "kiju",
+    "format": "Mobil"
+  },
+  {
+    "id": "greenkids-maedchen",
+    "name": "Greenkids – Angebote für Mädchen",
+    "source": "https://www.greenkids-neuengamme.de/",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Mädchen",
+      "Jugendliche"
+    ],
+    "description": "Angebote für Mädchen von zehn bis 16 Jahren in Lohbrügge. Der Verein hat daneben Angebote in Neuengamme.",
+    "originIds": [
+      68
+    ],
+    "providerId": "greenkids",
+    "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+    "minAge": 10,
+    "maxAge": 16,
+    "lat": 53.4907796,
+    "lon": 10.2069472,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+  },
+  {
+    "id": "mokija",
+    "name": "MoKiJa – Mobile Kinder- und Jugendarbeit",
+    "source": "https://kap-kirche.de/kinder",
+    "category": "Offene Kinder- und Jugendarbeit",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "description": "Mobile Kinder- und Jugendarbeit. Treffpunkte und Zeiten beim Projekt erfragen.",
+    "originIds": [
+      83
+    ],
+    "providerId": "kap",
+    "phone": "0157 52444600",
+    "email": "mokija@kap-kirche.de"
+  },
+  {
+    "id": "nestlotsen",
+    "name": "Familienteam Nestlotsen",
+    "source": "https://fruehehilfen-hamburg.de/angebote/1234%3Afamilienteam-nestlotsen-bergedorf",
+    "category": "Begleitung",
+    "audiences": [
+      "Werdende Eltern",
+      "Eltern",
+      "Familien"
+    ],
+    "description": "Frühe Hilfen und Unterstützung für Eltern rund um Geburt und die erste Zeit mit dem Kind.",
+    "originIds": [
+      86
+    ],
+    "providerId": "pestalozzi",
+    "address": "Oberer Landweg 2, 21033 Hamburg",
+    "lat": 53.4905595,
+    "lon": 10.1860582,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/33551272"
+  },
+  {
+    "id": "soziales-zentrum-lohbruegge",
+    "name": "Soziales Zentrum / Treff Lohbrügge",
+    "source": "https://anmeldung-veranstaltung-passage.de/index.php?id=61&offerId=534",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene",
+      "Familien"
+    ],
+    "description": "Erste Orientierung in schwierigen Lebenslagen und Vermittlung an passende Beratungsstellen.",
+    "originIds": [
+      92
+    ],
+    "providerId": "begleiter",
+    "address": "Harders Kamp 1, 21031 Hamburg",
+    "email": "zentrum@der-begleiter.de",
+    "lat": 53.49393404841201,
+    "lon": 10.207866259442667,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601H13401&srsName=EPSG%3A4326",
+    "district": "Lohbrügge"
+  },
+  {
+    "id": "wir-sind-stark",
+    "name": "Wir sind stark! – Gruppenangebot",
+    "source": "https://www.hauswarwisch.de/kontakt/",
+    "category": "Betreuung",
+    "audiences": [
+      "Kinder"
+    ],
+    "description": "Gruppenangebot im Bunten Haus. Details zur Teilnahme beim Verein erfragen.",
+    "originIds": [
+      100
+    ],
+    "providerId": "warwisch",
+    "email": "wss@hauswarwisch.de",
+    "format": "Gruppe"
+  },
+  {
+    "id": "wohnungsnot-bergedorf",
+    "name": "Soziale Beratungsstelle Bergedorf/Billstedt",
+    "source": "https://www.bsbergedorf.de/kontakt/",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene",
+      "Wohnungslose Menschen",
+      "Menschen in finanziellen Notlagen"
+    ],
+    "description": "Beratung bei Wohnungsnot, Problemen mit Behörden und finanziellen Schwierigkeiten.",
+    "keywords": [
+      "Wohnungslosigkeit",
+      "Wohnungsnot",
+      "Behördengänge"
+    ],
+    "providerId": "integ",
+    "address": "Weidenbaumsweg 19, 21029 Hamburg",
+    "phone": "040 713 67 21",
+    "email": "info@bsbergedorf.de",
+    "lat": 53.489034,
+    "lon": 10.2076726,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/217788362"
+  },
+  {
+    "id": "seniorenberatung-bergedorf",
+    "name": "Bezirkliche Seniorenberatung",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/familie-senioren/senioren/beratungsangebote-56368",
+    "category": "Beratung",
+    "audiences": [
+      "Ältere Menschen",
+      "Angehörige",
+      "Menschen mit Behinderungen"
+    ],
+    "description": "Unabhängige Hilfe bei altersspezifischen und sozialen Fragen. Die zuständige Ansprechperson richtet sich nach dem Stadtteil.",
+    "keywords": [
+      "Einsamkeit",
+      "Pflege"
+    ],
+    "providerId": "amt",
+    "address": "Weidenbaumsweg 21, 21029 Hamburg",
+    "areas": [
+      "Bergedorf-Kern",
+      "Lohbrügge",
+      "Neuallermöhe",
+      "Marschlande",
+      "Vierlande"
+    ],
+    "lat": 53.4889256,
+    "lon": 10.2070102,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/13931748301"
+  },
+  {
+    "id": "wohn-pflege-aufsicht-bergedorf",
+    "name": "Wohn-Pflege-Aufsicht Bergedorf",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/gesundheit/wohn-pflege-aufsicht-56612",
+    "category": "Beratung",
+    "audiences": [
+      "Ältere Menschen",
+      "Angehörige",
+      "Menschen mit Behinderungen"
+    ],
+    "description": "Beratung und Beschwerdestelle für Menschen in Wohn- und Pflegeeinrichtungen und deren Angehörige.",
+    "providerId": "amt",
+    "email": "wohn-pflege-aufsicht@bergedorf.hamburg.de"
+  },
+  {
+    "id": "verbraucherzentrale-bergedorf",
+    "name": "Verbraucherzentrale – Sprechstunde in Bergedorf",
+    "source": "https://www.vzhh.de/beratung/sprechstunde-bergedorf",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene",
+      "Menschen in finanziellen Notlagen"
+    ],
+    "description": "Beratung im Haus für Alle bei Verbraucherproblemen für Menschen mit wenig Einkommen.",
+    "providerId": "vzhh",
+    "address": "Serrahnstraße 1, 21029 Hamburg",
+    "lat": 53.489523,
+    "lon": 10.2088168,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/way/217788364"
+  },
+  {
+    "id": "schuldnerberatung-hamburger-arbeit",
+    "name": "Schuldnerberatung der hamburger arbeit",
+    "source": "https://www.hamburger-arbeit.de/schuldner-und-insolvenzberatung/",
+    "category": "Beratung",
+    "audiences": [
+      "Erwachsene",
+      "Menschen in finanziellen Notlagen"
+    ],
+    "description": "Schuldner- und Insolvenzberatung. Der Träger weist darauf hin, dass sein Bergedorfer Standort nicht barrierefrei ist.",
+    "keywords": [
+      "Schulden",
+      "finanzielle Probleme"
+    ],
+    "providerId": "arbeit",
+    "address": "Sander Markt 12, 21031 Hamburg",
+    "phone": "040 428 68 4455",
+    "email": "schuldnerberatung@hamburger-arbeit.de",
+    "stepFree": false,
+    "registration": "Erforderlich"
+  },
+  {
+    "id": "kiezgarten",
+    "name": "Kiezgarten am Gleisdreieck",
+    "source": "https://tsg-bergedorf.de/de/soziales/unser-sozialer-auftrag/",
+    "category": "Freizeit",
+    "audiences": [
+      "Kinder",
+      "Familien"
+    ],
+    "description": "Spiel- und Bastelangebote für Kinder im Umfeld der Wohnunterkunft. Termine und Zugang direkt bei der TSG prüfen.",
+    "originIds": [
+      31
+    ],
+    "providerId": "tsg"
+  },
+  {
+    "id": "kifaz-neuallermoehe",
+    "name": "Kinder- und Familienhilfezentrum Neuallermöhe",
+    "source": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+    "category": "Beratung",
+    "audiences": [
+      "Kinder",
+      "Jugendliche",
+      "Familien"
+    ],
+    "description": "Anlaufstelle für Familien. Der Standort ist im Programm des Familienteams dokumentiert.",
+    "originIds": [
+      34
+    ],
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "lat": 53.4877105,
+    "lon": 10.1572686,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/25964269"
+  },
+  {
+    "id": "ergotherapie-der-begleiter",
+    "name": "Ergotherapie Der Begleiter",
+    "source": "https://www.psk-hamburg.de/standorte/der-begleiter-bergedorf",
+    "category": "Betreuung",
+    "audiences": [
+      "Erwachsene"
+    ],
+    "description": "Ergotherapeutische Praxis im Bergedorfer Zentrum. Voraussetzungen für Behandlungen direkt mit der Praxis klären.",
+    "originIds": [
+      43
+    ],
+    "providerId": "begleiter",
+    "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+    "phone": "040 8540 5854",
+    "lat": 53.4888376,
+    "lon": 10.2121877,
+    "district": "Bergedorf",
+    "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+  },
+  {
+    "id": "mobile-familienhilfe",
+    "name": "Mobile Familienhilfe für Geflüchtete",
+    "source": "https://www.internationaler-bund.de/standort/211993",
+    "category": "Beratung",
+    "audiences": [
+      "Familien",
+      "Geflüchtete Menschen"
+    ],
+    "description": "Familienhilfe für Bewohnerinnen und Bewohner von Unterkünften in Bergedorf, in Zusammenarbeit mit Haus 23 und Rotem Haus. Kontakt und passenden Beratungsort beim Träger erfragen.",
+    "originIds": [
+      44,
+      82
+    ],
+    "providerId": "ib",
+    "format": "Mobil",
+    "access": "Zugang über den Anbieter klären."
+  },
+  {
+    "id": "bergedorfer-kinderchor",
+    "name": "Bergedorfer Kinderchor",
+    "source": "https://bergedorferkinderchor.de/",
+    "category": "Freizeit",
+    "audiences": [
+      "Kinder"
+    ],
+    "description": "Mitsingen im Bergedorfer Kinderchor. Der Chor veröffentlicht die passenden Gruppen und Anmeldemöglichkeiten.",
+    "originIds": [
+      56
+    ],
+    "format": "Gruppe"
+  },
+  {
+    "id": "bildungslotsen-bergedorf",
+    "name": "Bildungslotsen Bergedorf",
+    "source": "https://ib-nord.de/standort/212136/bildungslotsin-hamburg-bergedorf?cHash=7da5130d2b1b59be234757ea019a4ae1",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Menschen mit Migrationshintergrund"
+    ],
+    "description": "Begleitung für Eltern beim Übergang ihrer Kinder in die Schule oder auf eine weiterführende Schule.",
+    "originIds": [
+      57
+    ],
+    "providerId": "ib"
+  },
+  {
+    "id": "freiraeume-ensino",
+    "name": "Freiräume von ENSINO",
+    "source": "https://www.ensino.de/freiraum",
+    "category": "Freizeit",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Raum und Unterstützung für junge Menschen, die eigene Freizeitideen umsetzen möchten.",
+    "originIds": [
+      67
+    ],
+    "providerId": "ensino"
+  },
+  {
+    "id": "jugend-aktiv-plus",
+    "name": "Jugend Aktiv Plus – Bergedorf",
+    "source": "https://www.internationaler-bund.de/standort/211976",
+    "category": "Begleitung",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene"
+    ],
+    "description": "Begleitung bei persönlichen und beruflichen Hürden auf dem Weg zu Ausbildung und Arbeit.",
+    "originIds": [
+      70
+    ],
+    "providerId": "ib",
+    "address": "Ludwig-Rosenberg-Ring 1, 21031 Hamburg",
+    "email": "jugendaktivplus-hamburg@ib.de",
+    "lat": 53.4943618,
+    "lon": 10.2090537,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/2178056979"
+  },
+  {
+    "id": "kita-projekt-regenbogen",
+    "name": "Kita-Projekt Regenbogen",
+    "source": "https://www.sprungbrett-bergedorf.de/150-1-kita-regenbogen",
+    "category": "Begleitung",
+    "audiences": [
+      "Kinder",
+      "Familien"
+    ],
+    "description": "Ein Projekt von Sprungbrett an der Kita Regenbogen, mit eigenem Kontakt beim Projektträger.",
+    "originIds": [
+      77
+    ],
+    "providerId": "sprung",
+    "address": "Röpraredder 70, 21031 Hamburg",
+    "lat": 53.510847,
+    "lon": 10.2104843,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/2626887359"
+  },
+  {
+    "id": "obitus",
+    "name": "OBiTuS – Beratung bei Trennung und Scheidung",
+    "source": "https://www.hakiju.de/fileadmin/user_upload/Flyer_Kvl-Obitus_final.pdf#page=1",
+    "category": "Beratung",
+    "audiences": [
+      "Eltern",
+      "Familien",
+      "Menschen in Trennungs- und Scheidungssituationen"
+    ],
+    "description": "Beratung in Trennungs- und Scheidungsangelegenheiten. Die Terminvergabe erfolgt nach telefonischem Erstkontakt.",
+    "originIds": [
+      88
+    ],
+    "providerId": "kiju",
+    "email": "obitus@hakiju.de"
+  },
+  {
+    "id": "team-glasblaeserhoefe",
+    "name": "Team Glasbläserhöfe",
+    "source": "https://www.alsterdorf-assistenz-ost.de/angebot/team-glasblaeserhoefe/",
+    "category": "Betreuung",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Behinderungen"
+    ],
+    "description": "Unterstützung für Menschen mit Behinderungen. Den Zugang und die passende Anlaufstelle beim Anbieter erfragen.",
+    "originIds": [
+      99
+    ],
+    "providerId": "alster",
+    "access": "Zugang über den Anbieter klären."
+  },
+  {
+    "id": "pfiff-kinderpatenschaften",
+    "name": "Patenschaften für Kinder psychisch erkrankter Eltern",
+    "source": "https://www.pfiff-hamburg.de/patenschaften-fuer-kinder-psychisch-kranker-eltern/",
+    "category": "Begleitung",
+    "audiences": [
+      "Kinder",
+      "Eltern",
+      "Familien"
+    ],
+    "description": "PFIFF vermittelt und begleitet Patenschaften. Die Verfügbarkeit für Familien aus Bergedorf bitte beim Träger erfragen.",
+    "originIds": [
+      101
+    ],
+    "providerId": "pfiff",
+    "email": "patenschaften@pfiff-hamburg.de"
+  },
+  {
+    "id": "lucie-maedchengruppe",
+    "name": "Lucie Mädchengruppe",
+    "source": "https://www.hauswarwisch.de/kontakt/",
+    "category": "Betreuung",
+    "audiences": [
+      "Mädchen"
+    ],
+    "description": "Gruppenangebot von Haus Warwisch in Lohbrügge. Die Teilnahme wird über den Träger geklärt.",
+    "originIds": [
+      38
+    ],
+    "providerId": "warwisch",
+    "address": "Ludwig-Rosenberg-Ring 5, 21031 Hamburg",
+    "format": "Gruppe",
+    "lat": 53.4939948,
+    "lon": 10.2094212,
+    "district": "Lohbrügge",
+    "positionUrl": "https://www.openstreetmap.org/node/2178057014"
+  },
+  {
+    "id": "mobile-ukraine-hilfe",
+    "name": "Mobile Ukraine-Hilfe – Otto-Grot-Straße",
+    "source": "https://www.anmeldung-veranstaltung-passage.de/index.php?id=61&offerId=619",
+    "category": "Beratung",
+    "audiences": [
+      "Geflüchtete Menschen",
+      "Familien"
+    ],
+    "description": "Beratung auf Deutsch und Ukrainisch, etwa bei Behördenangelegenheiten oder bei der Suche nach Sprachkursen.",
+    "originIds": [
+      42
+    ],
+    "providerId": "sprung",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "languages": [
+      "Deutsch",
+      "Ukrainisch"
+    ],
+    "lat": 53.4877105,
+    "lon": 10.1572686,
+    "district": "Neuallermöhe",
+    "positionUrl": "https://www.openstreetmap.org/way/25964269"
+  },
+  {
+    "id": "seniorenkreis-allermoehe",
+    "name": "Seniorenkreis Allermöhe",
+    "source": "https://www.kirche-marschlande.de/angebote-und-gruppen",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Treffen im Gemeindehaus Allermöhe, regulär am letzten Mittwoch im Monat um 15:30 Uhr.",
+    "providerId": "marschkirche",
+    "address": "Pastoratsweg 1, 21037 Hamburg",
+    "district": "Allermöhe",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  },
+  {
+    "id": "gemeindenachmittag-altengamme",
+    "name": "Gemeindenachmittag Altengamme",
+    "source": "https://www.kirche-in-vierlanden.de/angebote",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Offenes Treffen mit Kaffee, Gesprächen und wechselndem Programm. Regulär am ersten Donnerstag im Monat von 15 bis 17 Uhr.",
+    "providerId": "vierkirche",
+    "address": "Kirchenstegel 11, 21039 Hamburg",
+    "district": "Altengamme",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ],
+    "registration": "Nicht erforderlich"
+  },
+  {
+    "id": "gemeindenachmittag-curslack",
+    "name": "Gemeindenachmittag Curslack",
+    "source": "https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Regelmäßiger Gemeindenachmittag. Aktuelle Termine veröffentlicht die Gemeinde.",
+    "providerId": "vierkirche",
+    "address": "Rieckweg 3a, 21039 Hamburg",
+    "district": "Curslack",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  },
+  {
+    "id": "seniorennachmittag-neuengamme",
+    "name": "Seniorennachmittag Neuengamme",
+    "source": "https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Treffen im Saal des Gemeindehauses. Termine stehen im Kalender der Gemeinde.",
+    "providerId": "vierkirche",
+    "address": "Feldstegel 18, 21039 Hamburg",
+    "district": "Neuengamme",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  },
+  {
+    "id": "frauentreff-moorfleet",
+    "name": "Frauentreff Moorfleet",
+    "source": "https://www.kirche-marschlande.de/angebote-und-gruppen",
+    "category": "Freizeit",
+    "audiences": [
+      "Erwachsene"
+    ],
+    "description": "Frauentreff im Gemeindehaus Moorfleet. Die Gemeinde veröffentlicht die nächsten Termine.",
+    "providerId": "marschkirche",
+    "address": "Moorfleeter Kirchenweg 64, 22113 Hamburg",
+    "district": "Moorfleet",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  },
+  {
+    "id": "seniorenkreis-billwerder",
+    "name": "Seniorenkreis Billwerder",
+    "source": "https://www.kirche-marschlande.de/angebote-und-gruppen",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Monatliches Treffen im Gemeindehaus Billwerder, regulär am ersten Mittwoch um 15 Uhr.",
+    "providerId": "marschkirche",
+    "district": "Billwerder",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  },
+  {
+    "id": "seniorenkreis-ochsenwerder",
+    "name": "Seniorenkreis Ochsenwerder",
+    "source": "https://www.kirche-marschlande.de/angebote-und-gruppen",
+    "category": "Freizeit",
+    "audiences": [
+      "Ältere Menschen"
+    ],
+    "description": "Treffen im Pastorat Ochsenwerder, regulär am ersten und dritten Mittwoch im Monat um 15 Uhr.",
+    "providerId": "marschkirche",
+    "district": "Ochsenwerder",
+    "format": "Gruppe",
+    "keywords": [
+      "Begegnung",
+      "einsam"
+    ]
+  }
+]
