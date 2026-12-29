@@ -8,6 +8,7 @@ export const navigationItems = sections => [
    {id:'einsamkeit',label:'Einsamkeit in Bergedorf',lines:['Einsamkeit in','Bergedorf'],target:'#einsamkeit'},
    {id:'rente',label:'Die Rente ist sicher',lines:['Die Rente','ist sicher'],target:'#rente'},
    {id:'mietkosten',label:'Mietkosten bei Grundsicherung',lines:['Mietkosten bei','Grundsicherung'],target:'#mietkosten'},
+   {id:'soziales',label:'Soziales, Beratung & Hilfsangebote',lines:['Soziales, Beratung','& Hilfsangebote'],target:'#soziales'},
    {id:'tourismus',label:'Gäste und Tourismus',lines:['Gäste und','Tourismus'],target:'#tourismus'}
   ]
  ];
