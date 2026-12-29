@@ -16,7 +16,7 @@ const providers={
  integ:'Integrationshilfen e.V.',
  invia:'IN VIA Hamburg e.V.',
  jhj:'Jugend hilft Jugend Hamburg e.V.',
- kap:'Kirchengemeinde am Kurt-Adams-Platz',
+ kap:'Ev.-Luth. Auferstehungskirchengemeinde Lohbrügge',
  kiju:'Hamburger Kinder- und Jugendhilfe e.V.',
  kiku:'KIKU Kinderkulturhaus',
  kooperation:'HaKiJu, Kirche und Leben mit Behinderung Hamburg',
@@ -44,7 +44,7 @@ export const researchedSocialFacilities=records.map(record=>({
 }));
 
 export const researchedSocialOffers=records.map(({
- id,name,description,keywords=[],category,audiences,phone,email,areas=[],format,cost,minAge,maxAge,stepFree,registration,languages=[],
+ id,name,description,keywords=[],category,audiences,phone,email,areas=[],format,cost,minAge,maxAge,stepFree,registration,hours,languages=[],
 })=>({
- id,facilityId:id,name,description,keywords,category,audiences,phone,email,areas,format,cost,minAge,maxAge,stepFree,registration,languages,
+ id,facilityId:id,name,description,keywords,category,audiences,phone,email,areas,format,cost,minAge,maxAge,stepFree,registration,hours,languages,
 }));

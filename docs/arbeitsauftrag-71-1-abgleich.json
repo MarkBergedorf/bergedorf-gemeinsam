@@ -658,11 +658,11 @@
         "lat": 53.4905595,
         "lon": 10.1860582,
         "district": "Bergedorf",
-        "positionUrl": "https://www.openstreetmap.org/way/33551272"
+        "positionUrl": "https://www.openstreetmap.org/way/33551272",
+        "providerId": "amt"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Träger",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -1112,9 +1112,9 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "prüfvermerk": "Der Träger Sprungbrett nennt die heutige Projektadresse und bestätigt die bisherige E-Mail-Adresse als weiterhin erreichbar. Büro- und Veranstaltungszeiten sind zu unterscheiden.",
       "entwurfsId": "kultura",
-      "belegUrl": "https://www.bergedorf.de/kultur/kunst/kultura/",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/6-1-kultura",
       "übernommeneFelder": {
         "name": "KulturA – Kulturzentrum Neuallermöhe",
         "category": "Freizeit",
@@ -1122,21 +1122,21 @@
           "Alle"
         ],
         "description": "Stadtteilkulturzentrum mit Veranstaltungen, Kursen und Gruppen.",
-        "providerId": "amt",
+        "providerId": "sprung",
         "address": "Otto-Grot-Straße 90, 21035 Hamburg",
         "phone": "040 735 97 025",
-        "email": "kultura@bergedorf.de",
+        "email": "kultura@sprungbrett-bergedorf.de",
         "lat": 53.4877105,
         "lon": 10.1572686,
         "district": "Neuallermöhe",
-        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+        "positionUrl": "https://www.openstreetmap.org/way/25964269",
+        "stepFree": true,
+        "hours": "Büro: Mo 14–16 Uhr, Di und Do 16–18 Uhr laut Trägerseite"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
         "Kosten",
         "Anmeldung",
-        "Öffnungszeiten",
-        "Barrierefreiheit",
         "Sprachen"
       ]
     },
@@ -1466,11 +1466,11 @@
         "lat": 53.491815,
         "lon": 10.1788858,
         "district": "Bergedorf",
-        "positionUrl": "https://www.openstreetmap.org/way/32790011"
+        "positionUrl": "https://www.openstreetmap.org/way/32790011",
+        "providerId": "amt"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Träger",
         "E-Mail",
         "Kosten",
         "Anmeldung",
@@ -1575,11 +1575,11 @@
         "lat": 53.4822233,
         "lon": 10.178062,
         "district": "Neuallermöhe",
-        "positionUrl": "https://www.openstreetmap.org/way/32790424"
+        "positionUrl": "https://www.openstreetmap.org/way/32790424",
+        "providerId": "amt"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Träger",
         "E-Mail",
         "Kosten",
         "Anmeldung",

@@ -303,7 +303,7 @@
   {
     "id": "kultura",
     "name": "KulturA – Kulturzentrum Neuallermöhe",
-    "source": "https://www.bergedorf.de/kultur/kunst/kultura/",
+    "source": "https://www.sprungbrett-bergedorf.de/6-1-kultura",
     "category": "Freizeit",
     "audiences": [
       "Alle"
@@ -312,14 +312,16 @@
     "originIds": [
       36
     ],
-    "providerId": "amt",
+    "providerId": "sprung",
     "address": "Otto-Grot-Straße 90, 21035 Hamburg",
     "phone": "040 735 97 025",
-    "email": "kultura@bergedorf.de",
+    "email": "kultura@sprungbrett-bergedorf.de",
     "lat": 53.4877105,
     "lon": 10.1572686,
     "district": "Neuallermöhe",
-    "positionUrl": "https://www.openstreetmap.org/way/25964269"
+    "positionUrl": "https://www.openstreetmap.org/way/25964269",
+    "stepFree": true,
+    "hours": "Büro: Mo 14–16 Uhr, Di und Do 16–18 Uhr laut Trägerseite"
   },
   {
     "id": "muetterzentrum",
@@ -417,7 +419,8 @@
     "lat": 53.491815,
     "lon": 10.1788858,
     "district": "Bergedorf",
-    "positionUrl": "https://www.openstreetmap.org/way/32790011"
+    "positionUrl": "https://www.openstreetmap.org/way/32790011",
+    "providerId": "amt"
   },
   {
     "id": "spielhaus-kiebitz",
@@ -472,7 +475,8 @@
     "lat": 53.4822233,
     "lon": 10.178062,
     "district": "Neuallermöhe",
-    "positionUrl": "https://www.openstreetmap.org/way/32790424"
+    "positionUrl": "https://www.openstreetmap.org/way/32790424",
+    "providerId": "amt"
   },
   {
     "id": "unser-haus",
@@ -1209,7 +1213,8 @@
     "lat": 53.4905595,
     "lon": 10.1860582,
     "district": "Bergedorf",
-    "positionUrl": "https://www.openstreetmap.org/way/33551272"
+    "positionUrl": "https://www.openstreetmap.org/way/33551272",
+    "providerId": "amt"
   },
   {
     "id": "jugendclub-im-quartier",
