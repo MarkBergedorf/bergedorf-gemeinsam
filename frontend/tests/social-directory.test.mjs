@@ -31,3 +31,35 @@ test('Transit links encode the destination and transmit no origin',()=>{
  assert.equal(url.searchParams.get('destination'),'Weg 5 & Hof, Hamburg');
  assert.equal(url.searchParams.has('origin'),false);
 });
+
+test('Sozialraum-Zuständigkeit und Besuchsort werden getrennt gefiltert',()=>{
+ assert.ok(filterSocialOffers({area:'Marschlande',reaches:'Tatenberg'}).some(offer=>offer.id==='mobelan'));
+ assert.ok(!filterSocialOffers({district:'Tatenberg'}).some(offer=>offer.id==='mobelan'));
+ assert.deepEqual(filterSocialOffers({language:'Ukrainisch',district:'Neuallermöhe'}).map(offer=>offer.id),['mobile-ukraine-hilfe']);
+ assert.deepEqual(filterSocialOffers({age:16,district:'Lohbrügge',category:'Offene Kinder- und Jugendarbeit'}).map(offer=>offer.id),['greenkids-maedchen']);
+});
+
+test('Zeit- und Umkreisfilter verwenden belegte Regelzeiten und Positionen',()=>{
+ const now=new Date('2026-12-29T16:00:00+01:00');
+ assert.ok(filterSocialOffers({openNow:true,now}).some(offer=>offer.id==='musik-1000-steine'));
+ assert.ok(!filterSocialOffers({openNow:true,now}).some(offer=>offer.id==='mobelan'));
+ const start=socialFacilities.find(facility=>facility.id==='1000-steine-bergedorf');
+ const sameBuilding=filterSocialOffers({start,radius:0.01});
+ assert.ok(sameBuilding.some(offer=>offer.id==='musik-1000-steine'));
+ assert.ok(!sameBuilding.some(offer=>offer.id==='nummer-gegen-kummer'));
+});
+
+test('Alle 101 Ausgangspositionen haben einen Entwurfseintrag oder einen dokumentierten offenen Befund',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const file=new URL('../../docs/arbeitsauftrag-71-1-abgleich.json',import.meta.url);
+ const {einträge:records}=JSON.parse(await readFile(file,'utf8'));
+ const publishedIds=new Set([...socialOffers,...socialFacilities].map(entry=>entry.id));
+ assert.deepEqual(records.map(record=>record.nr),Array.from({length:101},(_,index)=>index+1));
+ for(const record of records){
+  if(record.entwurfsId)assert.ok(publishedIds.has(record.entwurfsId),record.name);
+  else{
+   assert.match(record.status,/zurückgestellt/u);
+   assert.ok(record.prüfvermerk);
+  }
+ }
+});

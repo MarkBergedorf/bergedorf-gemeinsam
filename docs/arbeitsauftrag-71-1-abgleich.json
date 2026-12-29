@@ -37,7 +37,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Einrichtung einzeln im Trägerangebot auffinden; Verzeichnis-PLZ Fleetplatz mit Träger abgleichen."
+      "prüfvermerk": "Einrichtung einzeln im Trägerangebot auffinden; Verzeichnis-PLZ Fleetplatz mit Träger abgleichen.",
+      "entwurfsId": "begegnungszentrum-allermoehe",
+      "belegUrl": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+      "übernommeneFelder": {
+        "name": "Begegnungszentrum Allermöhe",
+        "category": "Psychosoziale Gesundheit",
+        "audiences": [
+          "Erwachsene",
+          "Psychisch erkrankte Menschen"
+        ],
+        "description": "Begegnung und Gruppenangebote von Der Begleiter in Neuallermöhe.",
+        "providerId": "begleiter",
+        "address": "Fleetplatz 1, 21035 Hamburg",
+        "phone": "040 897 25 070",
+        "format": "Gruppe",
+        "lat": 53.489672,
+        "lon": 10.1588339,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/node/2562518160"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 4,
@@ -48,7 +76,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Trägerseite umfasst mehrere Standorte; die einzelne Standortangabe noch abgleichen."
+      "prüfvermerk": "Trägerseite umfasst mehrere Standorte; die einzelne Standortangabe noch abgleichen.",
+      "entwurfsId": "begegnungszentrum-lohbruegge",
+      "belegUrl": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+      "übernommeneFelder": {
+        "name": "Begegnungszentrum Lohbrügge",
+        "category": "Psychosoziale Gesundheit",
+        "audiences": [
+          "Erwachsene",
+          "Psychisch erkrankte Menschen"
+        ],
+        "description": "Begegnungsstätte mit Gruppenangeboten in Lohbrügge.",
+        "providerId": "begleiter",
+        "address": "Harders Kamp 1, 21031 Hamburg",
+        "phone": "040 80 60 99 230",
+        "format": "Gruppe"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 5,
@@ -59,7 +112,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Trägerseite umfasst mehrere Standorte; Einzelkontakt abgleichen."
+      "prüfvermerk": "Trägerseite umfasst mehrere Standorte; Einzelkontakt abgleichen.",
+      "entwurfsId": "begegnungszentrum-bergedorf",
+      "belegUrl": "https://der-begleiter.de/wp-content/uploads/2024/02/Offene-Gruppenangebote.pdf#page=1",
+      "übernommeneFelder": {
+        "name": "Beratungs- und Begegnungszentrum Bergedorf",
+        "category": "Psychosoziale Gesundheit",
+        "audiences": [
+          "Erwachsene",
+          "Psychisch erkrankte Menschen"
+        ],
+        "description": "Beratung und Begegnung im Bergedorfer Zentrum.",
+        "providerId": "begleiter",
+        "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+        "phone": "040 724 10 666",
+        "lat": 53.4888376,
+        "lon": 10.2121877,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 6,
@@ -70,7 +150,37 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Kontakt der bezirklichen Jugendberatung, nicht sämtliche Partnerkontakte der JBA."
+      "prüfvermerk": "Kontakt der bezirklichen Jugendberatung, nicht sämtliche Partnerkontakte der JBA.",
+      "entwurfsId": "jugendberatung-schule-beruf",
+      "belegUrl": "https://www.bergedorf.de/ueber-uns/ausbildung-und-arbeit/jugendberufsagentur",
+      "übernommeneFelder": {
+        "name": "Bezirkliche Jugendberatung Schule–Beruf",
+        "category": "Beratung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Beratung beim Übergang von der Schule in Ausbildung und Beruf.",
+        "keywords": [
+          "Berufswahl"
+        ],
+        "providerId": "amt",
+        "address": "Johann-Meyer-Straße 55, 21031 Hamburg",
+        "phone": "040 428 91 14 55",
+        "email": "jugendberufsagentur@bergedorf.hamburg.de",
+        "lat": 53.4906155,
+        "lon": 10.2064327,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/571073869"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 7,
@@ -81,7 +191,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "blaue-welle",
+      "belegUrl": "https://www.drk-kiju.de/einrichtungen/blaue-welle/kontakt.html",
+      "übernommeneFelder": {
+        "name": "Blaue Welle – ISA und ElternChanceN",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Inklusive Unterstützung für Familien und Einzelpersonen in Neuallermöhe. Der Träger beschreibt den Ort und die Anfahrt.",
+        "providerId": "drk",
+        "phone": "040 73591913",
+        "areas": [
+          "Neuallermöhe"
+        ]
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 8,
@@ -140,7 +278,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "ekiz-froschfamilie",
+      "belegUrl": "https://frosch-kita.de/ekiz/",
+      "übernommeneFelder": {
+        "name": "Eltern-Kind-Zentrum Froschfamilie",
+        "category": "Betreuung",
+        "audiences": [
+          "Eltern",
+          "Kleinkinder",
+          "Familien"
+        ],
+        "description": "Eltern und kleine Kinder können sich im Eltern-Kind-Zentrum treffen.",
+        "providerId": "frosch",
+        "address": "Am Gleisdreieck 4a/b, 21033 Hamburg",
+        "phone": "040 41 49 33 80"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 13,
@@ -151,7 +314,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "ekiz-regenbogen",
+      "belegUrl": "https://www.drk-kiju.de/einrichtungen/ekiz-regenbogen/kontakt.html",
+      "übernommeneFelder": {
+        "name": "Eltern-Kind-Zentrum Regenbogen",
+        "category": "Betreuung",
+        "audiences": [
+          "Eltern",
+          "Kleinkinder",
+          "Familien"
+        ],
+        "description": "Eltern-Kind-Angebot an der DRK-Kita Regenbogen.",
+        "providerId": "drk",
+        "address": "Röpraredder 70, 21031 Hamburg",
+        "phone": "040 636 562 70",
+        "lat": 53.510847,
+        "lon": 10.2104843,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/2626887359"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 14,
@@ -162,7 +353,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "AWO-Seite enthält mehrere EKiZ; nur Neuallermöhe-Kontakt übernommen."
+      "prüfvermerk": "AWO-Seite enthält mehrere EKiZ; nur Neuallermöhe-Kontakt übernommen.",
+      "entwurfsId": "ekiz-neuallermoehe",
+      "belegUrl": "https://www.awo-hamburg.de/kinder-jugend-familie/eltern-kind-zentren/",
+      "übernommeneFelder": {
+        "name": "AWO Eltern-Kind-Zentrum Neuallermöhe",
+        "category": "Betreuung",
+        "audiences": [
+          "Eltern",
+          "Kleinkinder",
+          "Familien"
+        ],
+        "description": "Treffpunkt für Eltern mit kleinen Kindern.",
+        "providerId": "awo",
+        "address": "Fanny-Lewald-Ring 130a, 21035 Hamburg",
+        "phone": "040 73 59 430",
+        "email": "eltern-kind-zentrum@awo-hamburg.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 15,
@@ -173,7 +389,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "ekiz-neuer-mohnhof",
+      "belegUrl": "https://www.wabe.de/standort/eltern-kind-zentrum-neuer-mohnhof/",
+      "übernommeneFelder": {
+        "name": "Eltern-Kind-Zentrum Neuer Mohnhof",
+        "category": "Betreuung",
+        "audiences": [
+          "Eltern",
+          "Kleinkinder",
+          "Familien"
+        ],
+        "description": "Eltern-Kind-Angebot am WABE-Standort Neuer Mohnhof.",
+        "providerId": "wabe",
+        "address": "Hinterm Graben 37, 21029 Hamburg",
+        "phone": "040 248 351 51"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 16,
@@ -184,7 +425,40 @@
       "httpStatus": 503,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "elternschule-bergedorf",
+      "belegUrl": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/familie-senioren/elternschule-56326",
+      "übernommeneFelder": {
+        "name": "Elternschule Bergedorf",
+        "category": "Bildung",
+        "audiences": [
+          "Eltern",
+          "Alleinerziehende",
+          "Werdende Eltern",
+          "Familien"
+        ],
+        "description": "Treffen, Eltern-Kind-Gruppen und Kurse zu Erziehungs- und Familienthemen.",
+        "keywords": [
+          "Erziehung",
+          "alleinerziehend"
+        ],
+        "providerId": "amt",
+        "address": "Billwerder Billdeich 648a, 21033 Hamburg",
+        "phone": "040 428 91 26 85",
+        "email": "anmeldung-elternschule@bergedorf.hamburg.de",
+        "lat": 53.4918649,
+        "lon": 10.1835987,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/3147899556"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 17,
@@ -207,7 +481,40 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "erziehungsberatung-commit",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/erziehungsberatungsstelle-commit.html",
+      "übernommeneFelder": {
+        "name": "Erziehungsberatungsstelle Commit",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Eltern",
+          "Familien"
+        ],
+        "description": "Unterstützung bei Erziehungsfragen und familiären Konflikten.",
+        "keywords": [
+          "Erziehung",
+          "familiäre Konflikte"
+        ],
+        "providerId": "kiju",
+        "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+        "phone": "040 735 92 72 10",
+        "email": "info@eb-commit.de",
+        "lat": 53.4877105,
+        "lon": 10.1572686,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 19,
@@ -218,7 +525,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "haus-warwisch",
+      "belegUrl": "https://www.hauswarwisch.de/kontakt/",
+      "übernommeneFelder": {
+        "name": "Freizeitheim und Segelzentrum Haus Warwisch",
+        "category": "Freizeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Gruppenaufenthalte und naturbezogene Freizeitangebote für Kinder und Jugendliche.",
+        "providerId": "warwisch",
+        "address": "Wrauster Bogen 54, 21037 Hamburg"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 20,
@@ -229,7 +561,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "haus-23",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/9-1-haus-23",
+      "übernommeneFelder": {
+        "name": "Haus 23 – Treffpunkt und Beratung",
+        "category": "Beratung",
+        "audiences": [
+          "Geflüchtete Menschen",
+          "Familien"
+        ],
+        "description": "Treff und Anlaufstelle für geflüchtete Menschen mit Unterstützung im Alltag und bei Behördenfragen.",
+        "providerId": "sprung",
+        "address": "Am Gleisdreieck 23, 21033 Hamburg",
+        "phone": "040 41 49 32 10",
+        "email": "info@haus23.org"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 21,
@@ -240,7 +596,34 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "haus-bruegge",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/11-1-bruegge-ein-haus-fuer-alle",
+      "übernommeneFelder": {
+        "name": "Mehrgenerationenhaus brügge",
+        "category": "Freizeit",
+        "audiences": [
+          "Alle"
+        ],
+        "description": "Treffpunkt für verschiedene Generationen in Lohbrügge, mit Gruppen, Veranstaltungen und Nachbarschaftsangeboten.",
+        "keywords": [
+          "Begegnung",
+          "einsam"
+        ],
+        "providerId": "sprung",
+        "address": "Leuschnerstraße 86, 21031 Hamburg"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 22,
@@ -251,7 +634,34 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "pink-haus",
+      "belegUrl": "https://jip.hamburg.de/institution/haus-der-jugend-heckkaten-pink-haus/",
+      "übernommeneFelder": {
+        "name": "Haus der Jugend Heckkaten / Pink Haus",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Jugendtreff am Oberen Landweg. Im selben Gebäude befindet sich auch das Musikangebot 1000 Steine.",
+        "address": "Oberer Landweg 2, 21033 Hamburg",
+        "phone": "040 724 746 7",
+        "email": "hdjheckkaten@web.de",
+        "lat": 53.4905595,
+        "lon": 10.1860582,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/33551272"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 23,
@@ -262,7 +672,8 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Amtliche Unterlage zur Förderung 2024; kein Nachweis aktueller Öffnung oder direkter Betreiber-Kontakt."
+      "prüfvermerk": "Förderunterlage 2024 und Verzeichnis belegen den Namen. Direkter aktueller Zugang und sichere Besuchsposition konnten in der Suche nicht bestätigt werden.",
+      "status": "Ohne aktuellen Einzelbeleg zurückgestellt"
     },
     {
       "nr": 24,
@@ -273,7 +684,34 @@
       "httpStatus": 404,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Widerspruch Verzeichnis vs. TSG: gleis1@tsg-bergedorf.de gegenüber juzena@tsg-bergedorf.de, auch Telefon abweichend. TSG-Kontakt bevorzugen, Erreichbarkeit separat klären."
+      "prüfvermerk": "Widerspruch Verzeichnis vs. TSG: gleis1@tsg-bergedorf.de gegenüber juzena@tsg-bergedorf.de, auch Telefon abweichend. TSG-Kontakt bevorzugen, Erreichbarkeit separat klären.",
+      "entwurfsId": "jugendclub-gleis-1",
+      "belegUrl": "https://tsg-bergedorf.de/de/soziales/offene-kinder--und-jugendarbeit/jugendclub-gleis-1-/",
+      "übernommeneFelder": {
+        "name": "Jugendclub Gleis 1",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Jugendclub am Mittleren Landweg mit offenen Freizeitangeboten und Werkstätten.",
+        "providerId": "tsg",
+        "address": "Am Gleisdreieck 1, 21033 Hamburg",
+        "lat": 53.4952296,
+        "lon": 10.1292489,
+        "district": "Billwerder",
+        "positionUrl": "https://www.openstreetmap.org/node/6981748312"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 25,
@@ -284,7 +722,31 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "jugendclub-im-quartier",
+      "belegUrl": "https://www.entschlossen-offen.de/jugendtreffs/name/hdj-lichtwarkhaus/",
+      "übernommeneFelder": {
+        "name": "Jugendclub im Quartier",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Offener Jugendclub am Standort Am Hohen Stege.",
+        "address": "Am Hohen Stege 1, 21029 Hamburg",
+        "phone": "040 428 912 510",
+        "email": "info@lichtwarkhaus.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 26,
@@ -295,7 +757,35 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "steinjuz",
+      "belegUrl": "https://www.hamburg.de/branchenbuch/hamburg/eintrag/1070639/",
+      "übernommeneFelder": {
+        "name": "Jugendclub SteinJuz",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Jugendliche"
+        ],
+        "description": "Offener Treff mit Freizeitangeboten und Unterstützung beim Lernen. Aktuelle Zeiten bitte direkt erfragen.",
+        "address": "Marta-Damkowski-Kehre 14, 21035 Hamburg",
+        "phone": "040 318 143 36",
+        "email": "steinjuz@gmx.net",
+        "minAge": 14,
+        "maxAge": 19,
+        "lat": 53.48232,
+        "lon": 10.1770713,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/171641198"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 27,
@@ -306,7 +796,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "jugendzentrum-kap",
+      "belegUrl": "https://www.juz-kap.de/",
+      "übernommeneFelder": {
+        "name": "Jugendfreizeit- und Beratungszentrum KAP",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Freizeitangebote und Beratung am Kurt-Adams-Platz.",
+        "providerId": "kap",
+        "address": "Kurt-Adams-Platz 9, 21031 Hamburg",
+        "lat": 53.5082571,
+        "lon": 10.2092113,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/13049655127"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 28,
@@ -329,7 +846,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Bootshaus als eigener Angebotsort innerhalb derselben Einrichtung prüfen."
+      "prüfvermerk": "Bootshaus als eigener Angebotsort innerhalb derselben Einrichtung prüfen.",
+      "entwurfsId": "juzena",
+      "belegUrl": "https://tsg-bergedorf.de/de/soziales/offene-kinder--und-jugendarbeit/jugendzentrum-neuallermoehe-/",
+      "übernommeneFelder": {
+        "name": "Jugendzentrum Neuallermöhe (Juzena)",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Offene Jugendarbeit am Jugendzentrum Neuallermöhe. Weitere Angebotsorte stehen auf der Trägerseite.",
+        "providerId": "tsg",
+        "address": "Sophie-Schoop-Weg 84, 21035 Hamburg",
+        "phone": "040 40 11 36 510",
+        "email": "juzena@tsg-bergedorf.de",
+        "lat": 53.4882801,
+        "lon": 10.1675597,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/33552920"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 30,
@@ -340,7 +884,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "E-Mail der Trägerseite ist als Spam-Schutz verfremdet und nicht versandfertig; info@kernkontor.de ist nicht belegt."
+      "prüfvermerk": "E-Mail der Trägerseite ist als Spam-Schutz verfremdet und nicht versandfertig; info@kernkontor.de ist nicht belegt.",
+      "entwurfsId": "kernkontor",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kernkontor.html",
+      "übernommeneFelder": {
+        "name": "Sozialraumprojekt Kernkontor",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Anlaufstelle für Kinder, Jugendliche und Familien im Sozialraum.",
+        "providerId": "kiju",
+        "address": "Weidenbaumsweg 2–4, 21029 Hamburg",
+        "phone": "040 79 69 19 13"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 31,
@@ -351,7 +920,31 @@
       "httpStatus": 404,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kiezgarten",
+      "belegUrl": "https://tsg-bergedorf.de/de/soziales/unser-sozialer-auftrag/",
+      "übernommeneFelder": {
+        "name": "Kiezgarten am Gleisdreieck",
+        "category": "Freizeit",
+        "audiences": [
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Spiel- und Bastelangebote für Kinder im Umfeld der Wohnunterkunft. Termine und Zugang direkt bei der TSG prüfen.",
+        "providerId": "tsg"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 32,
@@ -362,7 +955,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kiku",
+      "belegUrl": "https://www.kiku-hh.de/",
+      "übernommeneFelder": {
+        "name": "KIKU Kinderkulturhaus",
+        "category": "Bildung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Kulturelle Bildungsangebote für Kinder und Jugendliche.",
+        "providerId": "kiku",
+        "address": "Lohbrügger Markt 5, 21031 Hamburg",
+        "phone": "040 739 280 95",
+        "email": "info@kiku-hh.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 33,
@@ -373,7 +990,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kifaz-lohbruegge",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/4-1-kifaz-lohbruegge",
+      "übernommeneFelder": {
+        "name": "Kinder- und Familienhilfezentrum Lohbrügge",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Freiwillige Familienberatung und Unterstützung bei der Suche nach Hilfen.",
+        "providerId": "sprung",
+        "address": "Fritz-Lindemann-Weg 2, 21031 Hamburg",
+        "phone": "040 735 927 600",
+        "email": "kifaz.lo@sprungbrett-bergedorf.de",
+        "lat": 53.5099682,
+        "lon": 10.1863998,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/244875121"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 34,
@@ -384,7 +1029,35 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Stadtteilverzeichnis statt Originalseite; Sprungbrett-Familienteam bestätigt die Einrichtung als Standort, endgültigen Direktlink prüfen."
+      "prüfvermerk": "Stadtteilverzeichnis statt Originalseite; Sprungbrett-Familienteam bestätigt die Einrichtung als Standort, endgültigen Direktlink prüfen.",
+      "entwurfsId": "kifaz-neuallermoehe",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+      "übernommeneFelder": {
+        "name": "Kinder- und Familienhilfezentrum Neuallermöhe",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Anlaufstelle für Familien. Der Standort ist im Programm des Familienteams dokumentiert.",
+        "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+        "lat": 53.4877105,
+        "lon": 10.1572686,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 35,
@@ -395,7 +1068,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "koerberhaus",
+      "belegUrl": "https://koerberhaus.de/kontaktieren",
+      "übernommeneFelder": {
+        "name": "KörberHaus",
+        "category": "Freizeit",
+        "audiences": [
+          "Alle"
+        ],
+        "description": "Kultur- und Begegnungsort mit verschiedenen Einrichtungen und Veranstaltungen unter einem Dach.",
+        "address": "Holzhude 1, 21029 Hamburg",
+        "phone": "040 725 702-20",
+        "email": "info@koerberhaus.de",
+        "lat": 53.4872747,
+        "lon": 10.2090516,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/1660983172"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 36,
@@ -406,7 +1105,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kultura",
+      "belegUrl": "https://www.bergedorf.de/kultur/kunst/kultura/",
+      "übernommeneFelder": {
+        "name": "KulturA – Kulturzentrum Neuallermöhe",
+        "category": "Freizeit",
+        "audiences": [
+          "Alle"
+        ],
+        "description": "Stadtteilkulturzentrum mit Veranstaltungen, Kursen und Gruppen.",
+        "providerId": "amt",
+        "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+        "phone": "040 735 97 025",
+        "email": "kultura@bergedorf.de",
+        "lat": 53.4877105,
+        "lon": 10.1572686,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 37,
@@ -417,7 +1142,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "muetterzentrum",
+      "belegUrl": "https://www.muetterzentrumbergedorf.de/",
+      "übernommeneFelder": {
+        "name": "Leben mit Kindern – Mütterzentrum Bergedorf",
+        "category": "Freizeit",
+        "audiences": [
+          "Eltern",
+          "Mütter",
+          "Familien"
+        ],
+        "description": "Begegnung und Austausch für Familien.",
+        "providerId": "muetter",
+        "address": "Reetwerder 11, 21029 Hamburg",
+        "email": "muetterzentrumbergedorf@gmx.de",
+        "lat": 53.4908487,
+        "lon": 10.2094088,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/6983536392"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 38,
@@ -428,7 +1181,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Projektseite nicht nachgewiesen; Verzeichniseintrag nennt Haus-Warwisch-Adresse und Kontakt. Keine fremden LUCIE-Angebote zuordnen."
+      "prüfvermerk": "Projektseite nicht nachgewiesen; Verzeichniseintrag nennt Haus-Warwisch-Adresse und Kontakt. Keine fremden LUCIE-Angebote zuordnen.",
+      "entwurfsId": "lucie-maedchengruppe",
+      "belegUrl": "https://www.hauswarwisch.de/kontakt/",
+      "übernommeneFelder": {
+        "name": "Lucie Mädchengruppe",
+        "category": "Betreuung",
+        "audiences": [
+          "Mädchen"
+        ],
+        "description": "Gruppenangebot von Haus Warwisch in Lohbrügge. Die Teilnahme wird über den Träger geklärt.",
+        "providerId": "warwisch",
+        "address": "Ludwig-Rosenberg-Ring 5, 21031 Hamburg",
+        "format": "Gruppe",
+        "lat": 53.4939948,
+        "lon": 10.2094212,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/2178057014"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 39,
@@ -439,7 +1219,30 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "maedchentreff-lohbruegge",
+      "belegUrl": "https://www.maedchentreff-lohbruegge.de/Kontakt/",
+      "übernommeneFelder": {
+        "name": "Mädchen*treff Lohbrügge",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Mädchen"
+        ],
+        "description": "Offener Mädchen*treff mit Freizeitangeboten.",
+        "providerId": "dolle",
+        "address": "Jakob-Kaiser-Straße 2, 21031 Hamburg",
+        "phone": "040 724 52 14",
+        "email": "maedchentreff-lohbruegge@dolledeerns.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 40,
@@ -450,7 +1253,30 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "maedchentreff-neuallermoehe",
+      "belegUrl": "https://www.dolledeerns.de/einrichtungen/m%C3%A4dchen-treff-neu-allerm%C3%B6he/",
+      "übernommeneFelder": {
+        "name": "Mädchen*treff Neuallermöhe",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Mädchen"
+        ],
+        "description": "Offener Mädchen*treff in Neuallermöhe.",
+        "providerId": "dolle",
+        "address": "Herbert-Pardo-Weg 122, 21035 Hamburg",
+        "phone": "040 723 74 231"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 41,
@@ -461,7 +1287,37 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Fachnetzwerk nennt dieselben Kontaktdaten wie Verzeichnis. Träger Haus Warwisch separat verifizieren."
+      "prüfvermerk": "Fachnetzwerk nennt dieselben Kontaktdaten wie Verzeichnis. Träger Haus Warwisch separat verifizieren.",
+      "entwurfsId": "mobelan",
+      "belegUrl": "https://www.hauswarwisch.de/kontakt/",
+      "übernommeneFelder": {
+        "name": "MoBeLan – Mobile Beratung im Landgebiet",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Aufsuchende Beratung und Unterstützung in den Vier- und Marschlanden.",
+        "providerId": "warwisch",
+        "phone": "040 7931 90 23",
+        "email": "mobelan@hauswarwisch.de",
+        "areas": [
+          "Marschlande",
+          "Vierlande"
+        ],
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 42,
@@ -472,7 +1328,37 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Nur Trägerstartseite eindeutig verlinkt; eigenständiges aktuelles Projekt und Zeiten prüfen."
+      "prüfvermerk": "Nur Trägerstartseite eindeutig verlinkt; eigenständiges aktuelles Projekt und Zeiten prüfen.",
+      "entwurfsId": "mobile-ukraine-hilfe",
+      "belegUrl": "https://www.anmeldung-veranstaltung-passage.de/index.php?id=61&offerId=619",
+      "übernommeneFelder": {
+        "name": "Mobile Ukraine-Hilfe – Otto-Grot-Straße",
+        "category": "Beratung",
+        "audiences": [
+          "Geflüchtete Menschen",
+          "Familien"
+        ],
+        "description": "Beratung auf Deutsch und Ukrainisch, etwa bei Behördenangelegenheiten oder bei der Suche nach Sprachkursen.",
+        "providerId": "sprung",
+        "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+        "languages": [
+          "Deutsch",
+          "Ukrainisch"
+        ],
+        "lat": 53.4877105,
+        "lon": 10.1572686,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit"
+      ]
     },
     {
       "nr": 43,
@@ -483,7 +1369,33 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Kontakt im Fachverzeichnis, nicht Trägerseite. Die E-Mail ist im Abruf doppelt zusammengezogen; keine versandfertige Adresse daraus konstruieren."
+      "prüfvermerk": "Kontakt im Fachverzeichnis, nicht Trägerseite. Die E-Mail ist im Abruf doppelt zusammengezogen; keine versandfertige Adresse daraus konstruieren.",
+      "entwurfsId": "ergotherapie-der-begleiter",
+      "belegUrl": "https://www.psk-hamburg.de/standorte/der-begleiter-bergedorf",
+      "übernommeneFelder": {
+        "name": "Ergotherapie Der Begleiter",
+        "category": "Betreuung",
+        "audiences": [
+          "Erwachsene"
+        ],
+        "description": "Ergotherapeutische Praxis im Bergedorfer Zentrum. Voraussetzungen für Behandlungen direkt mit der Praxis klären.",
+        "providerId": "begleiter",
+        "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+        "phone": "040 8540 5854",
+        "lat": 53.4888376,
+        "lon": 10.2121877,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 44,
@@ -495,7 +1407,33 @@
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
       "zielUrl": "https://www.internationaler-bund.de/standort/211993/mobile-familienhilfe-fuer-gefluechtete-hamburg-bergedorf?cHash=20c9ed1f19d1f0739d9c3e7dbaff5016",
-      "prüfvermerk": "IB-Seite für Mobile Familienhilfe ist verbunden, aber kein eigener Rotes-Haus-Eintrag; Standortbezug und direkten Kontakt separat abgleichen."
+      "prüfvermerk": "IB-Seite für Mobile Familienhilfe ist verbunden, aber kein eigener Rotes-Haus-Eintrag; Standortbezug und direkten Kontakt separat abgleichen.",
+      "entwurfsId": "mobile-familienhilfe",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211993",
+      "übernommeneFelder": {
+        "name": "Mobile Familienhilfe für Geflüchtete",
+        "category": "Beratung",
+        "audiences": [
+          "Familien",
+          "Geflüchtete Menschen"
+        ],
+        "description": "Familienhilfe für Bewohnerinnen und Bewohner von Unterkünften in Bergedorf, in Zusammenarbeit mit Haus 23 und Rotem Haus. Kontakt und passenden Beratungsort beim Träger erfragen.",
+        "providerId": "ib",
+        "format": "Mobil",
+        "access": "Zugang über den Anbieter klären."
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 45,
@@ -506,7 +1444,33 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "spielhaus-friedrich-frank-bogen",
+      "belegUrl": "https://hamburger-spielhaeuser.de/neu/spielhaus-friedrich-frank-bogen/",
+      "übernommeneFelder": {
+        "name": "Spielhaus Friedrich-Frank-Bogen",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder"
+        ],
+        "description": "Spiel- und Freizeitangebot für Kinder am Friedrich-Frank-Bogen.",
+        "address": "Friedrich-Frank-Bogen 25a, 21033 Hamburg",
+        "phone": "040 739 07 7",
+        "lat": 53.491815,
+        "lon": 10.1788858,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/32790011"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 46,
@@ -517,7 +1481,30 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "spielhaus-kiebitz",
+      "belegUrl": "https://www.spielhaus-kiebitz.de/willkommen.html",
+      "übernommeneFelder": {
+        "name": "Spielhaus Kiebitz",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder"
+        ],
+        "description": "Spielhaus mit offenen Freizeitangeboten.",
+        "providerId": "awo",
+        "address": "Konrad-Veix-Stieg 3b, 21035 Hamburg",
+        "phone": "040 72 37 46 47"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 47,
@@ -528,7 +1515,34 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "spielhaus-lola",
+      "belegUrl": "https://hamburger-spielhaeuser.de/neu/spielhaus-lohbruegger-landstrasse/",
+      "übernommeneFelder": {
+        "name": "Spielhaus und Kinder- und Jugendbude LoLa",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Offene Spiel- und Freizeitangebote in Lohbrügge.",
+        "address": "Lohbrügger Landstraße 55, 21031 Hamburg",
+        "phone": "040 739 82 72",
+        "lat": 53.4991001,
+        "lon": 10.2007922,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/234661852"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 48,
@@ -539,7 +1553,33 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "spielhaus-neuallermoehe",
+      "belegUrl": "https://hamburger-spielhaeuser.de/neu/spielhaus-neuallermoehe-ost/",
+      "übernommeneFelder": {
+        "name": "Spielhaus Neuallermöhe Ost",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder"
+        ],
+        "description": "Spielhaus in Neuallermöhe-Ost.",
+        "address": "Marta-Damkowski-Kehre 25, 21035 Hamburg",
+        "phone": "040 735 32 35",
+        "lat": 53.4822233,
+        "lon": 10.178062,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/32790424"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 49,
@@ -550,7 +1590,36 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "stabiloh",
+      "belegUrl": "https://www.juz-kap.de/stabiloh/",
+      "übernommeneFelder": {
+        "name": "StabiLoh Familienberatung",
+        "category": "Beratung",
+        "audiences": [
+          "Familien",
+          "Eltern",
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Familienberatung im Jugendfreizeit- und Beratungszentrum KAP.",
+        "providerId": "kooperation",
+        "address": "Kurt-Adams-Platz 9, 21031 Hamburg",
+        "lat": 53.5082571,
+        "lon": 10.2092113,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/13049655127"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 50,
@@ -561,7 +1630,31 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "unser-haus",
+      "belegUrl": "https://www.entschlossen-offen.de/jugendclubs/name/unser-haus/",
+      "übernommeneFelder": {
+        "name": "Jugend- und Kulturzentrum Unser Haus",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Offene Kinder- und Jugendarbeit in Selbstverwaltung.",
+        "providerId": "unser",
+        "address": "Wentorfer Straße 26, 21029 Hamburg",
+        "phone": "040 721 13 00",
+        "email": "info@unserhausev.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 51,
@@ -572,7 +1665,30 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "careleaving-patenschaften",
+      "belegUrl": "https://www.pfiff-hamburg.de/careleaving-patenschaften-ab-hier-gemeinsam/",
+      "übernommeneFelder": {
+        "name": "Ab hier gemeinsam: Careleaving-Patenschaften",
+        "category": "Begleitung",
+        "audiences": [
+          "Junge Erwachsene"
+        ],
+        "description": "Patenschaften für junge Menschen beim Übergang aus der Jugendhilfe ins eigenständige Leben.",
+        "providerId": "pfiff",
+        "phone": "040 4109 8481 07",
+        "email": "abhiergemeinsam@pfiff-hamburg.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 52,
@@ -583,7 +1699,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Trägerseite Ambulantes Team Bergedorf; exakte Identität und Standort Reetwerder prüfen."
+      "prüfvermerk": "Trägerseite Ambulantes Team Bergedorf; exakte Identität und Standort Reetwerder prüfen.",
+      "entwurfsId": "ambulantes-team-bergedorf",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/ambulantes-team-bergedorf.html",
+      "übernommeneFelder": {
+        "name": "Ambulantes Team Bergedorf",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien",
+          "Kinder",
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Ambulante Hilfen bei Schwierigkeiten in Familie, Schule und Beruf. Einsatzorte und Zugang beim Träger erfragen.",
+        "providerId": "kiju",
+        "phone": "040 28 41 08 63-0",
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 53,
@@ -594,7 +1737,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Angebotsort Nr. 5. Kein fremder ASP-Träger als Ersatz."
+      "prüfvermerk": "Angebotsort Nr. 5. Kein fremder ASP-Träger als Ersatz.",
+      "entwurfsId": "asp-begleiter",
+      "belegUrl": "https://der-begleiter.de/unterstuetzung/psychosoziale-unterstuetzung-in-bergedorf/",
+      "übernommeneFelder": {
+        "name": "Assistenz in der Sozialpsychiatrie",
+        "category": "Psychosoziale Gesundheit",
+        "audiences": [
+          "Erwachsene",
+          "Psychisch erkrankte Menschen"
+        ],
+        "description": "Unterstützung bei der Bewältigung des Alltags und bei gesellschaftlicher Teilhabe. Der Träger hat mehrere Beratungs- und Begegnungsorte.",
+        "providerId": "begleiter",
+        "address": "Bergedorfer Schlossstraße 9, 21029 Hamburg",
+        "lat": 53.4888376,
+        "lon": 10.2121877,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/node/13885438305"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 54,
@@ -605,7 +1775,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Trägerseite für Familienberatung Hamburg; Bergedorfer konkreten Standort prüfen."
+      "prüfvermerk": "Trägerseite für Familienberatung Hamburg; Bergedorfer konkreten Standort prüfen.",
+      "entwurfsId": "familienberatung-behinderung",
+      "belegUrl": "https://lmbhh.de/unsere-angebote/kinder-und-familie/familienberatung",
+      "übernommeneFelder": {
+        "name": "Familienberatung bei Behinderung eines Kindes",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Familien",
+          "Menschen mit Behinderungen"
+        ],
+        "description": "Hamburgweite Beratung für Familien mit einem Kind mit Behinderung. Den geeigneten Beratungstermin beim Träger erfragen.",
+        "keywords": [
+          "Behinderung"
+        ],
+        "providerId": "lmb",
+        "phone": "040 270 790 910"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 55,
@@ -628,7 +1826,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "bergedorfer-kinderchor",
+      "belegUrl": "https://bergedorferkinderchor.de/",
+      "übernommeneFelder": {
+        "name": "Bergedorfer Kinderchor",
+        "category": "Freizeit",
+        "audiences": [
+          "Kinder"
+        ],
+        "description": "Mitsingen im Bergedorfer Kinderchor. Der Chor veröffentlicht die passenden Gruppen und Anmeldemöglichkeiten.",
+        "format": "Gruppe"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 57,
@@ -639,7 +1861,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "IB-Seite zeigt Von-Halem-Straße 23 mit PLZ 20135; widersprüchlich zur lokalen Lage, deshalb nicht ungeprüft kartieren."
+      "prüfvermerk": "IB-Seite zeigt Von-Halem-Straße 23 mit PLZ 20135; widersprüchlich zur lokalen Lage, deshalb nicht ungeprüft kartieren.",
+      "entwurfsId": "bildungslotsen-bergedorf",
+      "belegUrl": "https://ib-nord.de/standort/212136/bildungslotsin-hamburg-bergedorf?cHash=7da5130d2b1b59be234757ea019a4ae1",
+      "übernommeneFelder": {
+        "name": "Bildungslotsen Bergedorf",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Begleitung für Eltern beim Übergang ihrer Kinder in die Schule oder auf eine weiterführende Schule.",
+        "providerId": "ib"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 58,
@@ -650,7 +1896,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "blaue-welle",
+      "belegUrl": "https://www.drk-kiju.de/einrichtungen/blaue-welle/kontakt.html",
+      "übernommeneFelder": {
+        "name": "Blaue Welle – ISA und ElternChanceN",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Inklusive Unterstützung für Familien und Einzelpersonen in Neuallermöhe. Der Träger beschreibt den Ort und die Anfahrt.",
+        "providerId": "drk",
+        "phone": "040 73591913",
+        "areas": [
+          "Neuallermöhe"
+        ]
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 59,
@@ -661,7 +1935,30 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "come-in-bergedorf",
+      "belegUrl": "https://mein-gsm.de/fuer-privatpersonen/beruf-leben/come-in-hamburg",
+      "übernommeneFelder": {
+        "name": "Come In Hamburg – Bergedorf",
+        "category": "Beratung",
+        "audiences": [
+          "Junge Erwachsene"
+        ],
+        "description": "Unterstützung beim Einstieg in Ausbildung oder Arbeit. Erreichbarkeit und Zugang beim Anbieter klären.",
+        "providerId": "gsm",
+        "phone": "040 32806106"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 60,
@@ -672,7 +1969,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "faktiv-bergedorf",
+      "belegUrl": "https://pestalozzi-hamburg.de/faktiv-bergedorf/",
+      "übernommeneFelder": {
+        "name": "F.aktiv Bergedorf-West",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien",
+          "Eltern",
+          "Kinder"
+        ],
+        "description": "Familienaktivierungsteam für Bergedorf-West und Boberg. Es berät und unterstützt Familien bei Fragen des Alltags.",
+        "providerId": "pestalozzi",
+        "address": "Oberer Landweg 2, 21033 Hamburg",
+        "lat": 53.4905595,
+        "lon": 10.1860582,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/33551272"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 61,
@@ -683,7 +2008,36 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "familiennetzwerk-kern",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/familiennetzwerk-kern.html",
+      "übernommeneFelder": {
+        "name": "Familiennetzwerk Kern",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien"
+        ],
+        "description": "Vernetzung und Unterstützung von Familien im Sozialraum Bergedorf-Kern.",
+        "providerId": "kiju",
+        "address": "Alte Holstenstraße 58, 21029 Hamburg",
+        "phone": "040 35 96 31 09 20",
+        "areas": [
+          "Bergedorf-Kern"
+        ],
+        "lat": 53.4900758,
+        "lon": 10.2086479,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/157259485"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 62,
@@ -694,7 +2048,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Trägerseite führt zwei Standorte; nur Fleetplatz ist in Bergedorf. Zentralen Trägerkontakt nicht als örtlichen Kontakt ausgeben."
+      "prüfvermerk": "Trägerseite führt zwei Standorte; nur Fleetplatz ist in Bergedorf. Zentralen Trägerkontakt nicht als örtlichen Kontakt ausgeben.",
+      "entwurfsId": "familienrat-bergedorf",
+      "belegUrl": "https://www.alsterdorf-assistenz-ost.de/angebot/familienratsbuero-bergedorf-wandsbek/",
+      "übernommeneFelder": {
+        "name": "Familienratsbüro Bergedorf",
+        "category": "Beratung",
+        "audiences": [
+          "Familien"
+        ],
+        "description": "Unterstützung bei der Organisation eines Familienrats, bei dem Familie und Bezugspersonen gemeinsam Lösungen entwickeln.",
+        "providerId": "alster",
+        "address": "Fleetplatz 3, 21035 Hamburg",
+        "lat": 53.4894635,
+        "lon": 10.158965,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/node/2562518186"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 63,
@@ -705,7 +2085,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Gemeinsame Trägerseite mit Nr. 64, keine Dublette; Standort Leuschnerstraße als Rechercheansatz."
+      "prüfvermerk": "Gemeinsame Trägerseite mit Nr. 64, keine Dublette; Standort Leuschnerstraße als Rechercheansatz.",
+      "entwurfsId": "familienteam-lohbruegge",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+      "übernommeneFelder": {
+        "name": "Familienteam Sprungbrett – Lohbrügge",
+        "category": "Beratung",
+        "audiences": [
+          "Werdende Eltern",
+          "Eltern",
+          "Familien"
+        ],
+        "description": "Beratung und Frühe Hilfen rund um Schwangerschaft und die erste Zeit mit dem Kind.",
+        "providerId": "sprung",
+        "address": "Leuschnerstraße 86, 21031 Hamburg",
+        "phone": "040 735 92 74 00",
+        "email": "familien.team@sprungbrett-bergedorf.de",
+        "areas": [
+          "Lohbrügge"
+        ]
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 64,
@@ -716,7 +2124,40 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Gemeinsame Trägerseite mit Nr. 63, keine Dublette; Standort Otto-Grot-Straße als Rechercheansatz."
+      "prüfvermerk": "Gemeinsame Trägerseite mit Nr. 63, keine Dublette; Standort Otto-Grot-Straße als Rechercheansatz.",
+      "entwurfsId": "familienteam-neuallermoehe",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/8-1-familienteam",
+      "übernommeneFelder": {
+        "name": "Familienteam Sprungbrett – Neuallermöhe, Vierlande und Marschlande",
+        "category": "Beratung",
+        "audiences": [
+          "Werdende Eltern",
+          "Eltern",
+          "Familien"
+        ],
+        "description": "Beratung und Frühe Hilfen für Familien in Neuallermöhe, den Vierlanden und den Marschlanden.",
+        "providerId": "sprung",
+        "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+        "phone": "040 735 92 74 00",
+        "email": "familien.team@sprungbrett-bergedorf.de",
+        "areas": [
+          "Neuallermöhe",
+          "Marschlande",
+          "Vierlande"
+        ],
+        "lat": 53.4877105,
+        "lon": 10.1572686,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 65,
@@ -727,7 +2168,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Trägerseite nennt Von-Halem-Straße 23; Verzeichnis-Angebotsort Rotes Haus/Wohnunterkunft ggf. zusätzlich separat prüfen."
+      "prüfvermerk": "Trägerseite nennt Von-Halem-Straße 23; Verzeichnis-Angebotsort Rotes Haus/Wohnunterkunft ggf. zusätzlich separat prüfen.",
+      "entwurfsId": "flex-bergedorf",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211992/flex-flexibles-unterstuetzungsangebot-fuer-junge-erwachsene-hamburg-bergedorf",
+      "übernommeneFelder": {
+        "name": "FLEX – Unterstützung für junge Erwachsene",
+        "category": "Begleitung",
+        "audiences": [
+          "Junge Erwachsene",
+          "Geflüchtete Menschen"
+        ],
+        "description": "Flexible Unterstützung und Beratung für junge Erwachsene mit Fluchterfahrung.",
+        "providerId": "ib",
+        "address": "Von-Halem-Straße 23, 21035 Hamburg",
+        "lat": 53.4851313,
+        "lon": 10.1650923,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 66,
@@ -738,7 +2206,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "fluechtlingskontor",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/fluechtlingskontor.html",
+      "übernommeneFelder": {
+        "name": "Flüchtlingskontor",
+        "category": "Begleitung",
+        "audiences": [
+          "Geflüchtete Menschen",
+          "Familien"
+        ],
+        "description": "Unterstützung für geflüchtete Menschen. Kontakt und Treffpunkt stehen auf der Trägerseite.",
+        "providerId": "kiju",
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 67,
@@ -749,7 +2242,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "freiraeume-ensino",
+      "belegUrl": "https://www.ensino.de/freiraum",
+      "übernommeneFelder": {
+        "name": "Freiräume von ENSINO",
+        "category": "Freizeit",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Raum und Unterstützung für junge Menschen, die eigene Freizeitideen umsetzen möchten.",
+        "providerId": "ensino"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 68,
@@ -760,7 +2277,36 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Träger nennt Mädchenangebot am Herzog-Carl-Friedrich-Platz 1 und Hauptstandort Neuengamme. Nicht verwechseln."
+      "prüfvermerk": "Träger nennt Mädchenangebot am Herzog-Carl-Friedrich-Platz 1 und Hauptstandort Neuengamme. Nicht verwechseln.",
+      "entwurfsId": "greenkids-maedchen",
+      "belegUrl": "https://www.greenkids-neuengamme.de/",
+      "übernommeneFelder": {
+        "name": "Greenkids – Angebote für Mädchen",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Mädchen",
+          "Jugendliche"
+        ],
+        "description": "Angebote für Mädchen von zehn bis 16 Jahren in Lohbrügge. Der Verein hat daneben Angebote in Neuengamme.",
+        "providerId": "greenkids",
+        "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+        "minAge": 10,
+        "maxAge": 16,
+        "lat": 53.4907796,
+        "lon": 10.2069472,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 69,
@@ -771,7 +2317,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "integra",
+      "belegUrl": "https://www.invia-hamburg.de/neu-in-deutschland/integra-edith-stein-gemeinde-bergedorf/",
+      "übernommeneFelder": {
+        "name": "INTEGRA – Angebote für Familien",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Begleitung und Orientierung für Familien rund um das Ankommen und die Teilhabe.",
+        "providerId": "invia",
+        "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+        "phone": "040 73508411",
+        "lat": 53.4865803,
+        "lon": 10.1805658,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/303531951"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 70,
@@ -782,7 +2355,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Projektweite Seite, konkreten Bergedorfer Trägerkontakt ermitteln."
+      "prüfvermerk": "Projektweite Seite, konkreten Bergedorfer Trägerkontakt ermitteln.",
+      "entwurfsId": "jugend-aktiv-plus",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211976",
+      "übernommeneFelder": {
+        "name": "Jugend Aktiv Plus – Bergedorf",
+        "category": "Begleitung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Begleitung bei persönlichen und beruflichen Hürden auf dem Weg zu Ausbildung und Arbeit.",
+        "providerId": "ib",
+        "address": "Ludwig-Rosenberg-Ring 1, 21031 Hamburg",
+        "email": "jugendaktivplus-hamburg@ib.de",
+        "lat": 53.4943618,
+        "lon": 10.2090537,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/2178056979"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 71,
@@ -793,7 +2393,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "jugihh-bergedorf",
+      "belegUrl": "https://www.internationaler-bund.de/standort/212165/jugihh-jugend-interaktiv-hamburg-bergedorf?cHash=b6fd6e193590bd6d7b04f3a60b70bdc6",
+      "übernommeneFelder": {
+        "name": "Jugend interaktiv Hamburg (JugiHH)",
+        "category": "Begleitung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Unterstützung junger Menschen bei Orientierung und Teilhabe.",
+        "providerId": "ib",
+        "address": "Lohbrügger Landstraße 59, 21031 Hamburg",
+        "email": "jugend-interaktiv-hamburg@ib.de",
+        "lat": 53.4996317,
+        "lon": 10.2005837,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/234661834"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 72,
@@ -804,7 +2431,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "IB und IN VIA betreiben je einen JMD in Bergedorf; Zuordnung dieser Verzeichnis-ID zum IB ist noch nicht bestätigt. Nicht zusammenlegen."
+      "prüfvermerk": "IB und IN VIA betreiben je einen JMD in Bergedorf; Zuordnung dieser Verzeichnis-ID zum IB ist noch nicht bestätigt. Nicht zusammenlegen.",
+      "entwurfsId": "jmd-ib",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211940/jugendmigrationsdienst-jmd-hamburg-bergedorf-und-tonndorf",
+      "übernommeneFelder": {
+        "name": "Jugendmigrationsdienst Bergedorf (Internationaler Bund)",
+        "category": "Beratung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Migrationsberatung für junge Menschen, unter anderem zu Bildung und beruflichen Perspektiven.",
+        "providerId": "ib",
+        "address": "Bergedorfer Straße 131, 21029 Hamburg",
+        "phone": "040 2395970-11",
+        "lat": 53.4868051,
+        "lon": 10.213205,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/238310436"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 73,
@@ -815,7 +2470,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Zuordnung dieser Verzeichnis-ID zu IN VIA noch nicht bestätigt. Nicht zusammenlegen."
+      "prüfvermerk": "Zuordnung dieser Verzeichnis-ID zu IN VIA noch nicht bestätigt. Nicht zusammenlegen.",
+      "entwurfsId": "jmd-invia",
+      "belegUrl": "https://www.invia-hamburg.de/neu-in-deutschland/jugendmigrationsdienst/",
+      "übernommeneFelder": {
+        "name": "Jugendmigrationsdienst Bergedorf (IN VIA)",
+        "category": "Beratung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Beratung für junge Menschen mit Einwanderungsgeschichte.",
+        "providerId": "invia",
+        "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+        "phone": "040 73508411",
+        "email": "jmd.bergedorf@invia-hamburg.de",
+        "lat": 53.4865803,
+        "lon": 10.1805658,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/303531951"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 74,
@@ -826,7 +2509,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "juko-bergedorf",
+      "belegUrl": "https://jhj-hamburg.de/angebote/beratungsstellen/juko/",
+      "übernommeneFelder": {
+        "name": "Jugendsuchtberatung JuKo Bergedorf",
+        "category": "Beratung",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene",
+          "Angehörige"
+        ],
+        "description": "Beratung zu Suchtmitteln, problematischem Konsum und weiteren Suchtthemen.",
+        "keywords": [
+          "Sucht"
+        ],
+        "providerId": "jhj",
+        "address": "Lohbrügger Landstraße 6, 21031 Hamburg",
+        "phone": "040 31 81 73 30",
+        "email": "juko.bergedorf@jhj.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 75,
@@ -837,7 +2548,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kirchliche-beratung-lohbruegge",
+      "belegUrl": "https://beratungsstelle-lohbruegge.de/",
+      "übernommeneFelder": {
+        "name": "Kirchliche Beratungsstelle Lohbrügge",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Erwachsene",
+          "Familien"
+        ],
+        "description": "Beratung zu Erziehungs-, Paar- und Lebensfragen.",
+        "address": "Lohbrügger Kirchstraße 9, 21033 Hamburg",
+        "phone": "040 724 76 03",
+        "lat": 53.4973363,
+        "lon": 10.2013736,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/233021988"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 76,
@@ -848,7 +2587,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kita-henriette",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211994/kita-projekt-henriette-hamburg-neuallermoehe?cHash=542d71b65942c9ddc46c6780e0411586",
+      "übernommeneFelder": {
+        "name": "Kita-Projekt Henriette",
+        "category": "Begleitung",
+        "audiences": [
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Ein Angebot des Internationalen Bundes an der Kita Edith Stein.",
+        "providerId": "ib",
+        "address": "Edith-Stein-Platz 1, 21035 Hamburg",
+        "lat": 53.4865803,
+        "lon": 10.1805658,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/303531951"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 77,
@@ -859,7 +2625,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Sprungbrett-Projekt, nicht das DRK-EKiZ Regenbogen; Verzeichnis-ID und Trägerzuordnung noch prüfen."
+      "prüfvermerk": "Sprungbrett-Projekt, nicht das DRK-EKiZ Regenbogen; Verzeichnis-ID und Trägerzuordnung noch prüfen.",
+      "entwurfsId": "kita-projekt-regenbogen",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/150-1-kita-regenbogen",
+      "übernommeneFelder": {
+        "name": "Kita-Projekt Regenbogen",
+        "category": "Begleitung",
+        "audiences": [
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Ein Projekt von Sprungbrett an der Kita Regenbogen, mit eigenem Kontakt beim Projektträger.",
+        "providerId": "sprung",
+        "address": "Röpraredder 70, 21031 Hamburg",
+        "lat": 53.510847,
+        "lon": 10.2104843,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/2626887359"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 78,
@@ -870,7 +2663,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "legato",
+      "belegUrl": "https://legato-hamburg.de/Kontakt.php",
+      "übernommeneFelder": {
+        "name": "Legato – Fach- und Beratungsstelle",
+        "category": "Beratung",
+        "audiences": [
+          "Jugendliche",
+          "Erwachsene",
+          "Angehörige"
+        ],
+        "description": "Beratung im Umgang mit religiös begründeter Radikalisierung. Termine über die Beratungsstelle vereinbaren.",
+        "phone": "040 38 90 29 52",
+        "email": "beratung@legato-hamburg.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 79,
@@ -881,7 +2699,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "lohbruegger-gesundheitszentrum",
+      "belegUrl": "https://der-begleiter.de/lohbruegger-gesundheitszentrum/",
+      "übernommeneFelder": {
+        "name": "Lohbrügger Gesundheitszentrum",
+        "category": "Beratung",
+        "audiences": [
+          "Erwachsene"
+        ],
+        "description": "Gesundheitsbezogene Beratung und Information im Stadtteil.",
+        "providerId": "begleiter",
+        "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+        "phone": "040 607733537",
+        "email": "LGZ@der-begleiter.de",
+        "lat": 53.4907796,
+        "lon": 10.2069472,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 80,
@@ -892,7 +2736,34 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "migrationsberatung-begleiter",
+      "belegUrl": "https://der-begleiter.de/beratung/migrationsberatung/",
+      "übernommeneFelder": {
+        "name": "Migrationsberatung Der Begleiter",
+        "category": "Beratung",
+        "audiences": [
+          "Erwachsene",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Unterstützung bei Fragen zur Einwanderung und zur Orientierung im Alltag.",
+        "providerId": "begleiter",
+        "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+        "email": "migration@der-begleiter.de",
+        "lat": 53.4907796,
+        "lon": 10.2069472,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/5496859744"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 81,
@@ -903,7 +2774,37 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Verweis auf Einrichtung Nr. 41; eigenständiges Angebot beibehalten."
+      "prüfvermerk": "Verweis auf Einrichtung Nr. 41; eigenständiges Angebot beibehalten.",
+      "entwurfsId": "mobelan",
+      "belegUrl": "https://www.hauswarwisch.de/kontakt/",
+      "übernommeneFelder": {
+        "name": "MoBeLan – Mobile Beratung im Landgebiet",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Aufsuchende Beratung und Unterstützung in den Vier- und Marschlanden.",
+        "providerId": "warwisch",
+        "phone": "040 7931 90 23",
+        "email": "mobelan@hauswarwisch.de",
+        "areas": [
+          "Marschlande",
+          "Vierlande"
+        ],
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 82,
@@ -914,7 +2815,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Zwei Angebotsorte, nicht Haus-23-Kontakt als einzigen für Rotes Haus angeben. Unbestätigte E-Mail mobile-familienhilfe-hamburg@ib.de nicht übernehmen."
+      "prüfvermerk": "Zwei Angebotsorte, nicht Haus-23-Kontakt als einzigen für Rotes Haus angeben. Unbestätigte E-Mail mobile-familienhilfe-hamburg@ib.de nicht übernehmen.",
+      "entwurfsId": "mobile-familienhilfe",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211993",
+      "übernommeneFelder": {
+        "name": "Mobile Familienhilfe für Geflüchtete",
+        "category": "Beratung",
+        "audiences": [
+          "Familien",
+          "Geflüchtete Menschen"
+        ],
+        "description": "Familienhilfe für Bewohnerinnen und Bewohner von Unterkünften in Bergedorf, in Zusammenarbeit mit Haus 23 und Rotem Haus. Kontakt und passenden Beratungsort beim Träger erfragen.",
+        "providerId": "ib",
+        "format": "Mobil",
+        "access": "Zugang über den Anbieter klären."
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 83,
@@ -925,7 +2852,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "mokija",
+      "belegUrl": "https://kap-kirche.de/kinder",
+      "übernommeneFelder": {
+        "name": "MoKiJa – Mobile Kinder- und Jugendarbeit",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Mobile Kinder- und Jugendarbeit. Treffpunkte und Zeiten beim Projekt erfragen.",
+        "providerId": "kap",
+        "phone": "0157 52444600",
+        "email": "mokija@kap-kirche.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 84,
@@ -936,7 +2887,8 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Haus Warwisch als Träger aus Angebotsort; genaue Projektseite und Kontakt noch ermitteln."
+      "prüfvermerk": "Gezielte Suche nach „Mona Lisa“ und Haus Warwisch ergab keinen aktuellen projektspezifischen Trägerbeleg. Keine Gleichsetzung mit Lucie.",
+      "status": "Ohne aktuellen Einzelbeleg zurückgestellt"
     },
     {
       "nr": 85,
@@ -947,7 +2899,35 @@
       "httpStatus": 503,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "muetterberatung-bergedorf",
+      "belegUrl": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/gesundheit/muetterberatung-56608",
+      "übernommeneFelder": {
+        "name": "Mütterberatung im Bezirk Bergedorf",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Sorgeberechtigte",
+          "Mütter",
+          "Väter"
+        ],
+        "description": "Kostenlose Beratung für Sorgeberechtigte von Kindern bis drei Jahren. Mehrere Sprechstundenorte stehen auf der Bezirksamtsseite.",
+        "providerId": "amt",
+        "email": "muetterberatung@bergedorf.hamburg.de",
+        "format": "Sprechstunde",
+        "cost": "Kostenlos",
+        "maxAge": 3
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 86,
@@ -958,7 +2938,35 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "PLZ-Differenz: Verzeichnis 21035, Frühe Hilfen 21033; vor Kartierung klären."
+      "prüfvermerk": "PLZ-Differenz: Verzeichnis 21035, Frühe Hilfen 21033; vor Kartierung klären.",
+      "entwurfsId": "nestlotsen",
+      "belegUrl": "https://fruehehilfen-hamburg.de/angebote/1234%3Afamilienteam-nestlotsen-bergedorf",
+      "übernommeneFelder": {
+        "name": "Familienteam Nestlotsen",
+        "category": "Begleitung",
+        "audiences": [
+          "Werdende Eltern",
+          "Eltern",
+          "Familien"
+        ],
+        "description": "Frühe Hilfen und Unterstützung für Eltern rund um Geburt und die erste Zeit mit dem Kind.",
+        "providerId": "pestalozzi",
+        "address": "Oberer Landweg 2, 21033 Hamburg",
+        "lat": 53.4905595,
+        "lon": 10.1860582,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/33551272"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 87,
@@ -970,7 +2978,32 @@
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
       "zielUrl": "https://www.nummergegenkummer.de/kinder-und-jugendberatung/",
-      "prüfvermerk": "Bundesweite Fernberatung, kein künstlicher lokaler Standort; Beratungstelefon statt Verwaltungs-E-Mail."
+      "prüfvermerk": "Bundesweite Fernberatung, kein künstlicher lokaler Standort; Beratungstelefon statt Verwaltungs-E-Mail.",
+      "entwurfsId": "nummer-gegen-kummer",
+      "belegUrl": "https://www.nummergegenkummer.de/kinder-und-jugendberatung",
+      "übernommeneFelder": {
+        "name": "Nummer gegen Kummer – Kinder- und Jugendtelefon",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche"
+        ],
+        "description": "Bundesweite, kostenlose und anonyme telefonische Beratung für Kinder und Jugendliche.",
+        "providerId": "ngk",
+        "phone": "116 111",
+        "format": "Telefonisch",
+        "cost": "Kostenlos"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "E-Mail",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 88,
@@ -981,7 +3014,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Trägerflyer; konkrete Kontaktangabe prüfen."
+      "prüfvermerk": "Trägerflyer; konkrete Kontaktangabe prüfen.",
+      "entwurfsId": "obitus",
+      "belegUrl": "https://www.hakiju.de/fileadmin/user_upload/Flyer_Kvl-Obitus_final.pdf#page=1",
+      "übernommeneFelder": {
+        "name": "OBiTuS – Beratung bei Trennung und Scheidung",
+        "category": "Beratung",
+        "audiences": [
+          "Eltern",
+          "Familien",
+          "Menschen in Trennungs- und Scheidungssituationen"
+        ],
+        "description": "Beratung in Trennungs- und Scheidungsangelegenheiten. Die Terminvergabe erfolgt nach telefonischem Erstkontakt.",
+        "providerId": "kiju",
+        "email": "obitus@hakiju.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 89,
@@ -992,7 +3050,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Standort außerhalb Bergedorfs; bezirksübergreifendes Angebot, entsprechend kennzeichnen."
+      "prüfvermerk": "Standort außerhalb Bergedorfs; bezirksübergreifendes Angebot, entsprechend kennzeichnen.",
+      "entwurfsId": "ombudsstelle-oha",
+      "belegUrl": "https://www.oha-verstaerker.de/kontakt",
+      "übernommeneFelder": {
+        "name": "OHA! Ombudsstelle in der Kinder- und Jugendhilfe",
+        "category": "Beratung",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Familien"
+        ],
+        "description": "Hamburgweite Ombudsstelle bei Fragen und Konflikten mit der Kinder- und Jugendhilfe. Persönlicher Standort in Altona.",
+        "providerId": "oha",
+        "address": "Große Bergstraße 219, 22767 Hamburg",
+        "phone": "040 2984187-0",
+        "email": "info@oha-verstaerker.de",
+        "externalLocation": true
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 90,
@@ -1003,7 +3087,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "perlentaucher-bergedorf",
+      "belegUrl": "https://www.praxisperlentaucher.de/praxen/team-bergedorf/",
+      "übernommeneFelder": {
+        "name": "Praxis Perlentaucher – Team Bergedorf",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien"
+        ],
+        "description": "Systemische Familientherapie und sozialpädagogische Familienhilfe.",
+        "providerId": "perle",
+        "address": "Serrahnstraße 3, 21029 Hamburg",
+        "lat": 53.4889836,
+        "lon": 10.2082018,
+        "district": "Bergedorf",
+        "positionUrl": "https://www.openstreetmap.org/way/217788372"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 91,
@@ -1014,7 +3124,33 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "schnitti-allermoehe",
+      "belegUrl": "https://ib-nord.de/standort/211991/schnittstellenprojekt-schnitti-hamburg-neuallermoehe?cHash=e89e74f1b6da25c208e94c8ba8f7362f",
+      "übernommeneFelder": {
+        "name": "Schnittstellenprojekt Allermöhe",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien"
+        ],
+        "description": "Sozialraumbezogenes Unterstützungsangebot des Internationalen Bundes.",
+        "providerId": "ib",
+        "address": "Von-Halem-Straße 23, 21035 Hamburg",
+        "email": "schnittstelle-hamburg@ib.de",
+        "lat": 53.4851313,
+        "lon": 10.1650923,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 92,
@@ -1025,7 +3161,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Angebotsort Nr. 4, nicht das Soziale Dienstleistungszentrum des Bezirksamts."
+      "prüfvermerk": "Angebotsort Nr. 4, nicht das Soziale Dienstleistungszentrum des Bezirksamts.",
+      "entwurfsId": "soziales-zentrum-lohbruegge",
+      "belegUrl": "https://anmeldung-veranstaltung-passage.de/index.php?id=61&offerId=534",
+      "übernommeneFelder": {
+        "name": "Soziales Zentrum / Treff Lohbrügge",
+        "category": "Beratung",
+        "audiences": [
+          "Erwachsene",
+          "Familien"
+        ],
+        "description": "Erste Orientierung in schwierigen Lebenslagen und Vermittlung an passende Beratungsstellen.",
+        "providerId": "begleiter",
+        "address": "Harders Kamp 1, 21031 Hamburg",
+        "email": "zentrum@der-begleiter.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 93,
@@ -1036,7 +3196,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "kita-mensch",
+      "belegUrl": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kita-mensch.html",
+      "übernommeneFelder": {
+        "name": "Sozialraumprojekt Kita MenSch",
+        "category": "Begleitung",
+        "audiences": [
+          "Familien",
+          "Kleinkinder"
+        ],
+        "description": "Sozialraumprojekt der Hamburger Kinder- und Jugendhilfe. Den individuellen Treffpunkt beim Träger erfragen.",
+        "providerId": "kiju"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 94,
@@ -1047,7 +3231,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Zentraler Trägerkontakt; wechselnde örtliche Spielmobil-Standorte aus Verzeichnis vor Veröffentlichung abgleichen."
+      "prüfvermerk": "Zentraler Trägerkontakt; wechselnde örtliche Spielmobil-Standorte aus Verzeichnis vor Veröffentlichung abgleichen.",
+      "entwurfsId": "falkenflitzer",
+      "belegUrl": "https://www.falkenflitzer.de/kontakt",
+      "übernommeneFelder": {
+        "name": "Spielmobil Falkenflitzer",
+        "category": "Freizeit",
+        "audiences": [
+          "Kinder",
+          "Familien"
+        ],
+        "description": "Mobiles Spielangebot mit wechselnden Einsatzorten. Aktuelle Standorte beim Träger erfragen.",
+        "phone": "040 75 12 81",
+        "email": "mail@falkenflitzer.de",
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Träger",
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 95,
@@ -1058,7 +3267,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar."
+      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar.",
+      "entwurfsId": "stadtteileltern-bergedorf-west",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+      "übernommeneFelder": {
+        "name": "Stadtteileltern Bergedorf-West",
+        "category": "Begleitung",
+        "audiences": [
+          "Eltern",
+          "Familien",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Begleitung von Familien im Alltag, etwa bei Kontakten mit Behörden oder Schulen.",
+        "providerId": "sprung"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 96,
@@ -1069,7 +3303,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar."
+      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar.",
+      "entwurfsId": "stadtteileltern-lohbruegge",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+      "übernommeneFelder": {
+        "name": "Stadtteileltern Lohbrügge",
+        "category": "Begleitung",
+        "audiences": [
+          "Eltern",
+          "Familien",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Unterstützung von Eltern und Familien im Stadtteil Lohbrügge.",
+        "providerId": "sprung",
+        "areas": [
+          "Lohbrügge"
+        ]
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 97,
@@ -1080,7 +3342,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar."
+      "prüfvermerk": "Stadtteil separat führen; Trägerseite derzeit nicht auslesbar.",
+      "entwurfsId": "stadtteileltern-neuallermoehe",
+      "belegUrl": "https://www.sprungbrett-bergedorf.de/5-1-stadtteileltern",
+      "übernommeneFelder": {
+        "name": "Stadtteileltern Neuallermöhe",
+        "category": "Begleitung",
+        "audiences": [
+          "Eltern",
+          "Familien",
+          "Menschen mit Migrationshintergrund"
+        ],
+        "description": "Unterstützung von Eltern und Familien im Stadtteil Neuallermöhe.",
+        "providerId": "sprung",
+        "areas": [
+          "Neuallermöhe"
+        ]
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 98,
@@ -1091,7 +3381,35 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen."
+      "prüfvermerk": "Feldprüfung anhand fachlich zuständiger Quelle fortsetzen.",
+      "entwurfsId": "streetwork-neuallermoehe",
+      "belegUrl": "https://www.internationaler-bund.de/standort/211975/streetwork-strassensozialarbeit-hamburg-neuallermoehe",
+      "übernommeneFelder": {
+        "name": "Streetwork Neuallermöhe",
+        "category": "Offene Kinder- und Jugendarbeit",
+        "audiences": [
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "description": "Aufsuchende Unterstützung für junge Menschen in Neuallermöhe. Kontakt und Sprechzeiten beim Träger prüfen.",
+        "providerId": "ib",
+        "address": "Von-Moltke-Bogen 38, 21035 Hamburg",
+        "areas": [
+          "Neuallermöhe"
+        ],
+        "format": "Mobil"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 99,
@@ -1102,7 +3420,32 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
-      "prüfvermerk": "Trägerseite nennt Glasbläserhöfe 13b; abweichende Adressen/keine privaten Wohnstandorte darstellen."
+      "prüfvermerk": "Trägerseite nennt Glasbläserhöfe 13b; abweichende Adressen/keine privaten Wohnstandorte darstellen.",
+      "entwurfsId": "team-glasblaeserhoefe",
+      "belegUrl": "https://www.alsterdorf-assistenz-ost.de/angebot/team-glasblaeserhoefe/",
+      "übernommeneFelder": {
+        "name": "Team Glasbläserhöfe",
+        "category": "Betreuung",
+        "audiences": [
+          "Erwachsene",
+          "Menschen mit Behinderungen"
+        ],
+        "description": "Unterstützung für Menschen mit Behinderungen. Den Zugang und die passende Anlaufstelle beim Anbieter erfragen.",
+        "providerId": "alster",
+        "access": "Zugang über den Anbieter klären."
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "E-Mail",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 100,
@@ -1113,7 +3456,31 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Haus Warwisch als Träger aus Angebotsort; genaue Projektseite noch ermitteln."
+      "prüfvermerk": "Haus Warwisch als Träger aus Angebotsort; genaue Projektseite noch ermitteln.",
+      "entwurfsId": "wir-sind-stark",
+      "belegUrl": "https://www.hauswarwisch.de/kontakt/",
+      "übernommeneFelder": {
+        "name": "Wir sind stark! – Gruppenangebot",
+        "category": "Betreuung",
+        "audiences": [
+          "Kinder"
+        ],
+        "description": "Gruppenangebot im Bunten Haus. Details zur Teilnahme beim Verein erfragen.",
+        "providerId": "warwisch",
+        "email": "wss@hauswarwisch.de",
+        "format": "Gruppe"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 101,
@@ -1125,7 +3492,32 @@
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
       "prüfvermerk": "PFIFF beschreibt das Patenschaftsangebot selbst. Sozialraum Altona führt denselben Angebotstitel. Bergedorfer Zugang und Zuordnung vor Eintrag prüfen; kein Besuchsort in Bergedorf bestätigt.",
-      "zusätzlicheQuelle": "https://www.pfiff-hamburg.de/patenschaften-fuer-kinder-psychisch-kranker-eltern/"
+      "zusätzlicheQuelle": "https://www.pfiff-hamburg.de/patenschaften-fuer-kinder-psychisch-kranker-eltern/",
+      "entwurfsId": "pfiff-kinderpatenschaften",
+      "belegUrl": "https://www.pfiff-hamburg.de/patenschaften-fuer-kinder-psychisch-kranker-eltern/",
+      "übernommeneFelder": {
+        "name": "Patenschaften für Kinder psychisch erkrankter Eltern",
+        "category": "Begleitung",
+        "audiences": [
+          "Kinder",
+          "Eltern",
+          "Familien"
+        ],
+        "description": "PFIFF vermittelt und begleitet Patenschaften. Die Verfügbarkeit für Familien aus Bergedorf bitte beim Träger erfragen.",
+        "providerId": "pfiff",
+        "email": "patenschaften@pfiff-hamburg.de"
+      },
+      "status": "Belegte Angaben im Entwurf übernommen",
+      "offeneFelder": [
+        "öffentlicher Besuchsort",
+        "Kartenposition",
+        "Telefon",
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     }
   ]
 }

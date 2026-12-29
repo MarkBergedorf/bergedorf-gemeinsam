@@ -73,10 +73,10 @@ export function editorialShareCatalog(publicState) {
   }
   add('#soziales',socialTitle,[socialIntro,...socialOffers.map(entry=>entry.name)],socialTitle);
   for (const facility of socialFacilities)
-    add('#soziales/einrichtung/'+facility.id,facility.name,[facility.provider,facility.address,facility.access,facility.source],socialTitle);
+    add('#soziales/einrichtung/'+facility.id,facility.name,[facility.provider,facility.address,facility.access,"Angebote und Kontaktinformationen im Sozialverzeichnis."],socialTitle);
   for (const offer of socialOffers){
     const facility=socialFacilities.find(entry=>entry.id===offer.facilityId);
-    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,facility.address,offer.cost,offer.hours,offer.phone,offer.email,offer.source??facility.source],socialTitle);
+    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,facility.address,offer.cost,offer.hours,offer.registration,offer.format,...(offer.areas??[]),...(offer.languages??[]),offer.phone],socialTitle);
   }
   for (const map of homepageMaps) add(map.href,map.title,map.description,map.area);
   for (const node of lonelinessIndex) {

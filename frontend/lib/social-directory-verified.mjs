@@ -38,7 +38,7 @@ export const verifiedSocialFacilities=[
 export const verifiedSocialOffers=[
  {id:'musik-1000-steine',facilityId:'1000-steine-bergedorf',name:'Musik machen bei 1000 Steine',category:'Offene Kinder- und Jugendarbeit',
   description:'Jugendliche und junge Erwachsene können Musik machen, Proberäume nutzen und sich bei musikalischen Fragen beraten lassen.',
-  hours:'Dienstag bis Freitag 16–21 Uhr laut Trägerseite',
+  hours:'Dienstag bis Freitag 16–21 Uhr laut Trägerseite',weeklyHours:[{days:['Tue','Wed','Thu','Fri'],start:960,end:1260}],
   phone:'040 724 87 10',email:'1000steinebergedorf@trockendock-hamburg.de',keywords:['Musik','Freizeit'],audiences:['Jugendliche','Junge Erwachsene']},
  {id:'offener-jungentreff',facilityId:'jungentreff-billebogen',name:'Offener Jungentreff am Billebogen',category:'Offene Kinder- und Jugendarbeit',
   description:'Ein AWO-Treff zum gemeinsamen Lernen und für Freizeitaktivitäten.',
@@ -54,7 +54,7 @@ export const verifiedSocialOffers=[
   phone:'040 723 96 00',email:'juzvierlande@gmx.de',keywords:['Freizeit','Sport'],audiences:['Kinder','Jugendliche']},
  {id:'offener-treff-clippo-boberg',facilityId:'clippo-boberg',name:'Offener Treff im Clippo Boberg',category:'Offene Kinder- und Jugendarbeit',
   description:'Offener Kinder- und Jugendtreff von IN VIA Hamburg.',
-  hours:'Mittwoch bis Freitag 14–19 Uhr laut Trägerseite',
+  hours:'Mittwoch bis Freitag 14–19 Uhr laut Trägerseite',weeklyHours:[{days:['Wed','Thu','Fri'],start:840,end:1140}],
   phone:'040 53 79 82 791',email:'clippo@invia-hamburg.de',keywords:['Freizeit','Boberg'],audiences:['Kinder','Jugendliche']},
  {id:'offener-treff-clippo-lohbruegge',facilityId:'clippo-lohbruegge',name:'Offener Treff im Clippo Lohbrügge',category:'Offene Kinder- und Jugendarbeit',
   description:'Der Treff bietet Spiel, Bewegung, kreatives Arbeiten und gemeinsames Kochen an.',
