@@ -43,7 +43,7 @@ function SocialMap({offers}:{offers:typeof socialOffers}){
     markers.clearLayers();
     for(const facility of socialFacilities){
      const entries=offersRef.current.filter(offer=>offer.facilityId===facility.id);
-     if(!entries.length)continue;
+     if(!entries.length||facility.lat===undefined||facility.lon===undefined)continue;
      const popup=document.createElement('div'),heading=document.createElement('strong');
      heading.textContent=facility.name;
      popup.append(heading);
@@ -60,7 +60,8 @@ function SocialMap({offers}:{offers:typeof socialOffers}){
      route.rel='noopener noreferrer';
      route.textContent='ÖPNV-Route in Google Maps planen';
      popup.append(route);
-     const symbol=entries.some(offer=>offer.category==='Psychosoziale Gesundheit')?'P':'B';
+     const symbols:Record<string,string>={'Psychosoziale Gesundheit':'P','Offene Kinder- und Jugendarbeit':'J',Bildung:'L'};
+     const symbol=symbols[entries[0].category]??'B';
      const icon=L.divIcon({className:'tourism-place-marker',html:'<span style="background:#315f46">'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]});
      L.marker([facility.lat,facility.lon],{alt:facility.name,title:facility.name,icon}).bindPopup(popup).addTo(markers);
     }
@@ -78,7 +79,7 @@ function SocialMap({offers}:{offers:typeof socialOffers}){
    <div ref={root} className="private-map tourism-map-canvas" aria-label="Karte der geprüften Einrichtungsstandorte"/>
    {failed&&<p role="status">Die Kartenansicht ist eingeschränkt. Die Ergebnisliste ist verfügbar.</p>}
   </>}
-  <details><summary>Kartenlegende</summary><p>B – Beratung · P – Psychosoziale Gesundheit. Ein Kartenpunkt kann mehrere Angebote enthalten. Die Position bezeichnet die Adresse.</p></details>
+  <details><summary>Kartenlegende</summary><p>B – Beratung · P – Psychosoziale Gesundheit · J – Jugendarbeit · L – Bildung. Ein Kartenpunkt kann mehrere Angebote enthalten. Die Position bezeichnet die Adresse.</p></details>
   {privacy.dialog}
  </section>;
 }
@@ -98,13 +99,14 @@ export function SocialDirectory(){
    {offer&&<><p>{offer.description}</p><p><a href={facilityHref(facility.id)}>{facility.name}</a> · {offer.category}</p></>}
    <dl><dt>Träger</dt><dd>{facility.provider}</dd><dt>Standort</dt><dd>{facility.address}{facility.access?' · '+facility.access:''}</dd>
    {offer&&<><dt>Zielgruppe</dt><dd>{offer.audiences.join(', ')}</dd><dt>Kosten</dt><dd>{offer.cost??'Nicht geprüft'}</dd>
-   <dt>Anmeldung, Öffnungszeiten und Barrierefreiheit</dt><dd>Aktuelle Angaben beim Anbieter erfragen.</dd></>}
+   {offer.hours&&<><dt>Öffnungszeiten</dt><dd>{offer.hours}</dd></>}
+   <dt>Anmeldung, {offer.hours?'abweichende Zeiten':'Öffnungszeiten'} und Barrierefreiheit</dt><dd>Aktuelle Angaben beim Anbieter erfragen.</dd></>}
    </dl>
    {offer?.phone&&<p>Telefon <a href={'tel:'+offer.phone.replace(/[^0-9+]/gu,'')}>{offer.phone}</a></p>}
    {offer?.email&&<p><a href={'mailto:'+offer.email}>{offer.email}</a></p>}
    <TransitLinks destination={facility.address}/>
    {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>entry.facilityId===facility.id).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
-   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Offizielle Informationen</a> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a> · Geprüft am 29.12.2026</p>
+   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Offizielle Informationen</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Geprüft am 29.12.2026</p>
   </article>:<>
    <p>{socialIntro}</p>
    <fieldset className="form-fields"><legend>Angebote filtern</legend>

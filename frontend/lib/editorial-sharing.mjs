@@ -76,7 +76,7 @@ export function editorialShareCatalog(publicState) {
     add('#soziales/einrichtung/'+facility.id,facility.name,[facility.provider,facility.address,facility.access,facility.source],socialTitle);
   for (const offer of socialOffers){
     const facility=socialFacilities.find(entry=>entry.id===offer.facilityId);
-    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,facility.address,offer.cost,offer.phone,offer.email,offer.source??facility.source],socialTitle);
+    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,facility.address,offer.cost,offer.hours,offer.phone,offer.email,offer.source??facility.source],socialTitle);
   }
   for (const map of homepageMaps) add(map.href,map.title,map.description,map.area);
   for (const node of lonelinessIndex) {

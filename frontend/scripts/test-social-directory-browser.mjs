@@ -3,6 +3,7 @@ import {spawn} from 'node:child_process';
 import {setTimeout as delay} from 'node:timers/promises';
 import {chromium,expect} from '@playwright/test';
 import chromiumBinary from '@sparticuz/chromium';
+import {socialFacilities} from '../lib/social-directory.mjs';
 
 const base='http://127.0.0.1:5187/bergedorf-gemeinsam/';
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','5187','--strictPort'],{stdio:'ignore'});
@@ -37,7 +38,7 @@ try {
  await page.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();
  await page.getByRole('button',{name:'Zustimmen',exact:true}).click();
  await expect(page.locator('.tourism-map-canvas')).toBeVisible();
- await expect(page.locator('.tourism-map-canvas .leaflet-marker-icon')).toHaveCount(3);
+ await expect(page.locator('.tourism-map-canvas .leaflet-marker-icon')).toHaveCount(socialFacilities.filter(facility=>facility.positionUrl).length);
 } finally {
  await browser?.close();
  server.kill();

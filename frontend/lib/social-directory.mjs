@@ -1,3 +1,5 @@
+import {verifiedSocialFacilities,verifiedSocialOffers} from './social-directory-verified.mjs';
+
 export const socialTitle='Soziales, Beratung & Hilfsangebote';
 export const socialIntro='Finde Beratung und Unterstützung im Bezirk Bergedorf. Die geprüften Einträge werden schrittweise ergänzt.';
 const hamburg='https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/';
@@ -6,6 +8,7 @@ export const socialAreas=['Bergedorf-Kern','Lohbrügge','Marschlande','Neuallerm
 export const socialCategories=['Begleitung','Beratung','Betreuung','Bildung','Freizeit','Offene Kinder- und Jugendarbeit','Psychosoziale Gesundheit'];
 const districtOffice='Bezirksamt Bergedorf';
 export const socialFacilities=[
+ ...verifiedSocialFacilities,
  {id:'soziales-dienstleistungszentrum',name:'Soziales Dienstleistungszentrum Bergedorf',provider:districtOffice,district:'Bergedorf',
   address:'Weidenbaumsweg 21, 21029 Hamburg',access:'Eingang C, 2. Obergeschoss',
   lat:53.4889256,lon:10.2070102,positionUrl:'https://www.openstreetmap.org/node/13931748301',
@@ -20,6 +23,7 @@ export const socialFacilities=[
   source:hamburg+'gesundheit/sozialpsychatrischer-dienst-34932'},
 ];
 export const socialOffers=[
+ ...verifiedSocialOffers,
  {id:'sozialleistungen',facilityId:'soziales-dienstleistungszentrum',name:'Anlaufstelle für Sozialleistungen',category:'Beratung',
   description:'Das Zentrum hilft bei Fragen zu finanziellen Hilfen, Wohnen, Pflege und Leistungen für Familien.',
   keywords:['finanzielle Probleme','Wohnen','Wohnungsnot','Pflege','Behördengänge'],audiences:['Erwachsene','Familien']},

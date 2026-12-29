@@ -8,15 +8,18 @@ test('Social directory links unique offers to sourced public facilities',()=>{
  assert.equal(new Set(socialOffers.map(entry=>entry.id)).size,socialOffers.length);
  for(const offer of socialOffers)assert.ok(socialFacilities.some(entry=>entry.id===offer.facilityId));
  for(const facility of socialFacilities){
-  assert.match(facility.source,/^https:\/\/www\.hamburg\.de\//u);
-  assert.match(facility.positionUrl,/^https:\/\/www\.openstreetmap\.org\/node\//u);
+  assert.equal(new URL(facility.source).protocol,'https:');
+  if(facility.positionUrl){
+   assert.match(facility.positionUrl,/^https:\/\/www\.openstreetmap\.org\/(node|way)\//u);
+   assert.ok(Number.isFinite(facility.lat)&&Number.isFinite(facility.lon));
+  }else assert.ok(facility.lat===undefined&&facility.lon===undefined);
  }
 });
 
 test('Social directory combines filters and preserves unknown costs',()=>{
  assert.deepEqual(filterSocialOffers({category:'Beratung',district:'Bergedorf',cost:'Kostenlos',query:'pflege angehörige'}).map(offer=>offer.id),['pflegeberatung']);
  assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Kostenlos'}).length,0);
- assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Unbekannt'}).length,1);
+ assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Unbekannt',category:'Psychosoziale Gesundheit'}).length,1);
 });
 
 test('Transit links encode the destination and transmit no origin',()=>{
