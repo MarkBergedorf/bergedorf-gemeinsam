@@ -10,7 +10,8 @@ test('Social directory links unique offers to sourced public facilities',()=>{
  for(const facility of socialFacilities){
   assert.equal(new URL(facility.source).protocol,'https:');
   if(facility.positionUrl){
-   assert.match(facility.positionUrl,/^https:\/\/www\.openstreetmap\.org\/(node|way)\//u);
+   const position=new URL(facility.positionUrl);
+   assert.ok(['www.openstreetmap.org','geodienste.hamburg.de'].includes(position.hostname));
    assert.ok(Number.isFinite(facility.lat)&&Number.isFinite(facility.lon));
   }else assert.ok(facility.lat===undefined&&facility.lon===undefined);
  }
@@ -19,7 +20,7 @@ test('Social directory links unique offers to sourced public facilities',()=>{
 test('Social directory combines filters and preserves unknown costs',()=>{
  assert.deepEqual(filterSocialOffers({category:'Beratung',district:'Bergedorf',cost:'Kostenlos',query:'pflege angehörige'}).map(offer=>offer.id),['pflegeberatung']);
  assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Kostenlos'}).length,0);
- assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Unbekannt',category:'Psychosoziale Gesundheit'}).length,1);
+ assert.ok(filterSocialOffers({district:'Lohbrügge',cost:'Unbekannt',category:'Psychosoziale Gesundheit'}).some(offer=>offer.id==='sozialpsychiatrische-beratung'));
 });
 
 test('Transit links encode the destination and transmit no origin',()=>{

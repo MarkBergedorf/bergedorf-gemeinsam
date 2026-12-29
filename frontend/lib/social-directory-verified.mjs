@@ -32,6 +32,7 @@ export const verifiedSocialFacilities=[
   source:'https://www.invia-hamburg.de/kinder-jugendliche/freizeitaktivitaeten/jugendhaus-clippo-boberg/'},
  {id:'clippo-lohbruegge',name:'Jugendhaus Clippo Lohbrügge',providerId:'invia',district:'Lohbrügge',
   address:'Bornbrook 12, 21031 Hamburg',
+  lat:53.50673314393596,lon:10.195044219041291,positionUrl:'https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601B492012&srsName=EPSG%3A4326',
   source:'https://www.invia-hamburg.de/kinder-jugendliche/freizeitaktivitaeten/jugendhaus-clippo-lohbruegge/'},
 ].map(facility=>({...facility,provider:providers[facility.providerId]}));
 

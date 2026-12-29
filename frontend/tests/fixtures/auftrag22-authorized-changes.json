@@ -138,15 +138,5 @@
     "path": "app/tourism.tsx",
     "before": "<p>Erst nach Ihrer Zustimmung werden Kartenkacheln von OpenFreeMap geladen. Dabei werden IP-Adresse, technische Verbindungsdaten, Seitenherkunft und Kartenausschnitt an den Kartendienst übertragen. Die Liste kann ohne Karte genutzt werden.</p><button className=\"outline small\" type=\"button\" onClick={privacy.ask}>Touristenkarte laden</button>",
     "after": "<button className=\"outline small\" type=\"button\" onClick={privacy.ask}>Touristenkarte laden</button>"
-  },
-  {
-    "path": "app/platform.tsx",
-    "before": "import {TourismPage} from './tourism';",
-    "after": "import {TourismPage} from './tourism';\nimport {SocialDirectory} from './social-directory';"
-  },
-  {
-    "path": "app/platform.tsx",
-    "before": "page==='tourismus'?<TourismPage/>:",
-    "after": "page==='tourismus'?<TourismPage/>:page==='soziales'?<SocialDirectory/>:"
   }
 ]

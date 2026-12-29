@@ -83,6 +83,7 @@ function SocialMap({offers}:{offers:typeof socialOffers}){
    {failed&&<p role="status">Die Kartenansicht ist eingeschränkt. Die Ergebnisliste ist verfügbar.</p>}
   </>}
   <details><summary>Kartenlegende</summary><p>B – Beratung · G – Begleitung · T – Betreuung · L – Bildung · F – Freizeit · J – Jugendarbeit · P – Psychosoziale Gesundheit · + – mehrere Kategorien. Ein Kartenpunkt kann mehrere Angebote enthalten. Die Position bezeichnet die Adresse.</p></details>
+  <p>Amtliche Adresspunkte: <a href="https://suche.transparenz.hamburg.de/dataset/inspire-hh-adressen-hauskoordinaten22" rel="noopener noreferrer" target="_blank">Landesbetrieb Geoinformation und Vermessung Hamburg</a>, <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener noreferrer" target="_blank">Datenlizenz Deutschland – Namensnennung 2.0</a>.</p>
   {privacy.dialog}
  </section>;
 }

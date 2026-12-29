@@ -90,11 +90,14 @@
         "providerId": "begleiter",
         "address": "Harders Kamp 1, 21031 Hamburg",
         "phone": "040 80 60 99 230",
-        "format": "Gruppe"
+        "format": "Gruppe",
+        "lat": 53.49393404841201,
+        "lon": 10.207866259442667,
+        "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601H13401&srsName=EPSG%3A4326",
+        "district": "Lohbrügge"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "E-Mail",
         "Kosten",
         "Anmeldung",
@@ -267,7 +270,8 @@
       "fachverzeichnis": false,
       "zuordnungUnsicher": false,
       "entwurfsId": "clippo-lohbruegge",
-      "prüfvermerk": "Träger nennt Bornbrook 12; abweichend genannte Adresse Bornbrook 2 aus anderen Projekten nicht übernehmen."
+      "prüfvermerk": "Träger nennt Bornbrook 12; abweichend genannte Adresse Bornbrook 2 aus anderen Projekten nicht übernehmen.",
+      "ergänzterKartenbeleg": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601B492012&srsName=EPSG%3A4326"
     },
     {
       "nr": 12,
@@ -575,11 +579,14 @@
         "providerId": "sprung",
         "address": "Am Gleisdreieck 23, 21033 Hamburg",
         "phone": "040 41 49 32 10",
-        "email": "info@haus23.org"
+        "email": "info@haus23.org",
+        "lat": 53.49476844318449,
+        "lon": 10.131927989937871,
+        "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026106110611A752023&srsName=EPSG%3A4326",
+        "district": "Billwerder"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -3174,11 +3181,14 @@
         "description": "Erste Orientierung in schwierigen Lebenslagen und Vermittlung an passende Beratungsstellen.",
         "providerId": "begleiter",
         "address": "Harders Kamp 1, 21031 Hamburg",
-        "email": "zentrum@der-begleiter.de"
+        "email": "zentrum@der-begleiter.de",
+        "lat": 53.49393404841201,
+        "lon": 10.207866259442667,
+        "positionUrl": "https://geodienste.hamburg.de/HH_WFS_INSPIRE_Adressen?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=Address_49026016010601H13401&srsName=EPSG%3A4326",
+        "district": "Lohbrügge"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "Telefon",
         "Kosten",
         "Anmeldung",
