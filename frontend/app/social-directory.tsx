@@ -1,4 +1,5 @@
 import {useEffect,useRef,useState} from 'react';
+import {operator} from '../lib/participation.mjs';
 import {useMapPrivacy} from './map-privacy-dialog';
 import {useRoute} from './navigation';
 import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,getSocialMapGroups,townsBySocialArea} from '../lib/social-directory.mjs';
@@ -162,5 +163,6 @@ export function SocialDirectory(){
    {!offers.length&&<p>Für diese Auswahl sind in diesem Ausbaustand keine geprüften Angebote erfasst.</p>}
    <p><a href="https://sozialraum-bergedorf.de/angebote/" target="_blank" rel="noopener noreferrer">Weitere Angebote bei Sozialraum Bergedorf</a></p>
   </>}
+  <p><a href={'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(offer?.name||facility?.name?' – '+(offer?.name??facility?.name):''))}>Fehlendes Angebot oder Korrektur melden</a></p>
  </section>;
 }

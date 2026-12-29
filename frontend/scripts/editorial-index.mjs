@@ -7,6 +7,7 @@ import {historyTopics} from '../lib/history-overview.mjs';
 import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
+import {socialOffers,socialLocations} from '../lib/social-directory.mjs';
 import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -25,7 +26,25 @@ const tourism = new Map(tourismItems.filter(item=>!item.hidden).map(item=>[touri
 const events = new Map(eventOccurrences.map(item=>[eventHref(item),item]));
 const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 
+const socialOffersByHref=new Map(socialOffers.map(offer=>['#soziales/angebot/'+offer.id,offer]));
 function details(entry) {
+  const socialOffer=socialOffersByHref.get(entry.href);
+  const facility=socialOffer?socialLocations.get(socialOffer.facilityId):
+    entry.href.startsWith('#soziales/einrichtung/')?socialLocations.get(entry.href.split('/').at(-1)):null;
+  if(facility){
+    const sources=[
+      {url:socialOffer?.source??facility.source,label:'Quelle zum Angebot oder zur Einrichtung'},
+      {url:facility.positionUrl,label:'Quelle zur Kartenposition'},
+    ].filter(source=>safeUrl(source.url));
+    const notes=[
+      facility.provider&&'Träger: '+facility.provider,
+      socialOffer?.email&&'E-Mail: '+socialOffer.email,
+      socialOffer?.areas?.length&&'Zuständige Sozialräume: '+socialOffer.areas.join(', '),
+      facility.externalLocation&&'Besuchsort außerhalb des Bezirks Bergedorf',
+    ].filter(Boolean);
+    return {notes,sources};
+  }
+
   const geo=geography.get(entry.href);
   if(geo)return {
     about:{'@type':'Place',name:geo.name},
