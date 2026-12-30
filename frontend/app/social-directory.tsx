@@ -35,7 +35,7 @@ function ContactFields({entry}:{entry:{phone?:string,email?:string,fax?:string,a
 function focusSocialMap(){
  const title=document.getElementById('social-map-title');
  title?.focus({preventScroll:true});
- title?.scrollIntoView({block:'center'});
+ title?.scrollIntoView({block:'center',behavior:'instant'});
 }
 
 export function SocialDirectory(){
@@ -93,7 +93,7 @@ export function SocialDirectory(){
   setMapTarget(current=>({id:focusOffer,address:target.address,request:current.request+1}));
   requestAnimationFrame(focusSocialMap);
  },[route.tab,focusOffer,focusSite,offers]);
- const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));focusSocialMap()};
+ const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));requestAnimationFrame(()=>requestAnimationFrame(focusSocialMap))};
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
  const reportHref=(name?:string)=>'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(name?' – '+name:''));
  const categories=[

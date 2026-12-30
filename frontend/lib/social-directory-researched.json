@@ -2864,5 +2864,25 @@
     "additionalSources": [
       "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf.html"
     ]
+  },
+  {
+    "id": "lmb-treffpunkt-bergedorf",
+    "name": "Leben mit Behinderung Hamburg – Treffpunkt Bergedorf",
+    "category": "Freizeit",
+    "providerId": "lmb",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Behinderung"
+    ],
+    "description": "Offener Treff mit Begegnung und Freizeitangeboten. Aktuelle Termine und gegebenenfalls nötige Anmeldung stehen beim jeweiligen Angebot.",
+    "phone": "040 270790-371",
+    "email": "sonja.bahr@lmbhh.de",
+    "source": "https://lmbhh.de/unsere-angebote/treffpunkte/treffpunkt-bergedorf",
+    "checkedOn": "2026-12-30",
+    "address": "Weidenbaumsweg 19, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.489034,
+    "lon": 10.2076726,
+    "positionUrl": "https://www.openstreetmap.org/way/217788362"
   }
 ]
