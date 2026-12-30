@@ -40,7 +40,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     .then(res=>res.ok?res.json():null).catch(()=>null),
   ]).then(([L,tiles,geometry])=>{
    if(!active||!root.current)return;
-   const map=L.map(root.current,{...mapInteractionOptions,zoomControl:false,doubleClickZoom:true,touchZoom:true});
+   const map=L.map(root.current,{...mapInteractionOptions,zoomControl:false,fadeAnimation:false,doubleClickZoom:true,touchZoom:true});
    const zoom=L.control.zoom({zoomInTitle:'Karte vergrößern',zoomOutTitle:'Karte verkleinern'}).addTo(map);
    zoom.getContainer()?.setAttribute('aria-label','Kartenzoom');
    reset.current=()=>map.fitBounds(districtBounds,{padding:[22,22],animate:false});
@@ -158,7 +158,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
       element.setAttribute('aria-expanded','false');
       cancelClose();
      });
-     element.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse')open(false)});
+     element.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse'&&!shouldZoom)open(false)});
      element.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse')closeSoon()});
      element.addEventListener('keydown',event=>{
       if(event.key==='Escape'){popup.close();return;}
