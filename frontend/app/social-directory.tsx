@@ -1,8 +1,8 @@
-import {useEffect,useRef,useState} from 'react';
+import {useState} from 'react';
 import {operator} from '../lib/participation.mjs';
-import {useMapPrivacy} from './map-privacy-dialog';
+import {SocialMap} from './social-map';
 import {useRoute} from './navigation';
-import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,getSocialMapGroups,townsBySocialArea} from '../lib/social-directory.mjs';
+import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea} from '../lib/social-directory.mjs';
 import {hvvJourneyPlanner,transitDirections} from '../lib/transit-links.mjs';
 
 const audiences=[...new Set(socialOffers.flatMap(offer=>offer.audiences))].sort((a,b)=>a.localeCompare(b,'de'));
@@ -18,76 +18,6 @@ function TransitLinks({destination}:{destination:string}){
  <a href={hvvJourneyPlanner} target="_blank" rel="noopener noreferrer">hvv-Fahrplanauskunft öffnen</a></p>;
 }
 
-function SocialMap({offers}:{offers:typeof socialOffers}){
- const [consent,setConsent]=useState(false);
- const [failed,setFailed]=useState(false);
- const root=useRef<HTMLDivElement>(null);
- const mapRef=useRef<any>(null);
- const refresh=useRef<()=>void>(()=>{});
- const offersRef=useRef(offers);
- offersRef.current=offers;
- const privacy=useMapPrivacy('openfreemap',()=>setConsent(true));
- useEffect(()=>{
-  if(!consent||!root.current)return;
-  let active=true;
-  const controller=new AbortController();
-  const bounds:any=[[53.39,10.02],[53.53,10.35]];
-  Promise.all([
-   import('leaflet'),import('../lib/history-tiles.mjs'),
-   fetch(import.meta.env.BASE_URL+'assets/bergedorf-stadtteile.geojson',{signal:controller.signal})
-    .then(res=>res.ok?res.json():null).catch(()=>null),
-  ]).then(([L,tiles,geometry])=>{
-   if(!active||!root.current)return;
-   const map=L.map(root.current,{scrollWheelZoom:false}).fitBounds(bounds);
-   mapRef.current=map;
-   tiles.historyTiles(L,()=>{if(active)setFailed(true)},{baseUrl:import.meta.env.BASE_URL}).addTo(map);
-   if(geometry)L.geoJSON(geometry,{style:{weight:1,fillOpacity:.04,color:'#315f46'}}).addTo(map);
-   const markers=L.layerGroup().addTo(map);
-   refresh.current=()=>{
-    markers.clearLayers();
-    for(const {facility,offers:entries} of getSocialMapGroups(offersRef.current)){
-     const popup=document.createElement('div'),heading=document.createElement('strong');
-     heading.textContent=facility.address;
-     popup.append(heading);
-     for(const offer of entries){
-      const line=document.createElement('div'),link=document.createElement('a');
-      link.href=offerHref(offer.id);
-      link.textContent=offer.name;
-      line.append(link);
-      popup.append(line);
-     }
-     const route=document.createElement('a');
-     route.href=transitDirections(facility.routeDestination??facility.address)!;
-     route.target='_blank';
-     route.rel='noopener noreferrer';
-     route.textContent='ÖPNV-Route in Google Maps planen';
-     popup.append(route);
-     const styles:Record<string,[string,string]>={'Psychosoziale Gesundheit':['P','#66528e'],'Offene Kinder- und Jugendarbeit':['J','#275483'],Bildung:['L','#39551c'],Freizeit:['F','#754720'],Betreuung:['T','#5c344f'],Begleitung:['G','#284d51'],Beratung:['B','#315f46']};
-     const categories=new Set(entries.map(entry=>entry.category));
-     const [symbol,color]=categories.size===1?(styles[entries[0].category]??styles.Beratung):['+','#35434a'];
-     const icon=L.divIcon({className:'tourism-place-marker',html:'<span style="background:'+color+'">'+symbol+'</span>',iconSize:[32,32],iconAnchor:[16,16]});
-     L.marker([facility.lat,facility.lon],{alt:facility.address,title:facility.address,icon}).bindPopup(popup).addTo(markers);
-    }
-   };
-   refresh.current();
-  }).catch(()=>{if(active)setFailed(true)});
-  return ()=>{active=false;controller.abort();refresh.current=()=>{};mapRef.current?.remove();mapRef.current=null};
- },[consent]);
- useEffect(()=>refresh.current(),[offers]);
- return <section className="panel" aria-labelledby="social-map-title">
-  <h2 id="social-map-title">Sozialraumkarte</h2>
-  {!consent?<button className="outline small" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button>:<>
-   <button className="outline small" onClick={()=>mapRef.current?.fitBounds([[53.39,10.02],[53.53,10.35]])}>Kartenausschnitt zurücksetzen</button>{' '}
-   <button className="outline small" onClick={()=>{setConsent(false);setFailed(false)}}>Karte entladen</button>
-   <div ref={root} className="private-map tourism-map-canvas" aria-label="Karte der geprüften Einrichtungsstandorte"/>
-   {failed&&<p role="status">Die Kartenansicht ist eingeschränkt. Die Ergebnisliste ist verfügbar.</p>}
-  </>}
-  <details><summary>Kartenlegende</summary><p>B – Beratung · G – Begleitung · T – Betreuung · L – Bildung · F – Freizeit · J – Jugendarbeit · P – Psychosoziale Gesundheit · + – mehrere Kategorien. Ein Kartenpunkt kann mehrere Angebote enthalten. Die Position bezeichnet die Adresse.</p></details>
-  <p>Amtliche Adresspunkte: <a href="https://suche.transparenz.hamburg.de/dataset/inspire-hh-adressen-hauskoordinaten22" rel="noopener noreferrer" target="_blank">Landesbetrieb Geoinformation und Vermessung Hamburg</a>, <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener noreferrer" target="_blank">Datenlizenz Deutschland – Namensnennung 2.0</a>.</p>
-  {privacy.dialog}
- </section>;
-}
-
 export function SocialDirectory(){
  const route=useRoute();
  const [filters,setFilters]=useState(initialFilters);
@@ -97,8 +27,10 @@ export function SocialDirectory(){
  const [locationMessage,setLocationMessage]=useState('');
  const [locationAnchor,setLocationAnchor]=useState('');
  const selectedFacility=socialFacilities.find(entry=>entry.id===locationAnchor);
+ const [visibleCategories,setVisibleCategories]=useState<Set<string>>(()=>new Set(socialCategories));
+ const toggleCategory=(category:string)=>setVisibleCategories(current=>{const next=new Set(current);if(!next.delete(category))next.add(category);return next});
  const offers=filterSocialOffers({...filters,age:filters.age===''?null:Number(filters.age),
-  radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow});
+  radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow}).filter(offer=>visibleCategories.has(offer.category));
  const offer=route.tab==='angebot'?socialOffers.find(entry=>entry.id===route.id):undefined;
  const facility=socialFacilities.find(entry=>entry.id===(offer?.facilityId??(route.tab==='einrichtung'?route.id:null)));
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
@@ -157,8 +89,8 @@ export function SocialDirectory(){
     <dl>{socialAreas.map(area=><div key={area}><dt>{area}</dt><dd>{townsBySocialArea[area].join(', ')}</dd></div>)}</dl>
     <p><a href="https://sozialraum-bergedorf.de/sozialraeume/" target="_blank" rel="noopener noreferrer">Zuschnitt der fünf Netzwerk-Sozialräume</a></p>
    </details>
-   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setStepFree(false);setOpenNow(false);setStart(null);setLocationAnchor('');setLocationMessage('')}}>Filter zurücksetzen</button></p>
-   <SocialMap offers={offers}/>
+   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setStepFree(false);setOpenNow(false);setStart(null);setLocationAnchor('');setLocationMessage('')}}>Filter zurücksetzen</button></p>
+   <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory}/>
    <h2>Ergebnisliste</h2><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p>
    <ul>{offers.map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a> · {entry.category}{!socialFacilities.find(facility=>facility.id===entry.facilityId)?.positionUrl&&' · Ohne Kartenpunkt'}<p>{entry.description}</p></li>)}</ul>
    {!offers.length&&<p>Für diese Auswahl sind in diesem Ausbaustand keine geprüften Angebote erfasst.</p>}
