@@ -35,10 +35,81 @@ try {
   await page.getByRole('link',{name:'Zur Übersicht'}).click();
  }
  await page.getByLabel('Suchbegriff').fill('');
- await page.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();
- await page.getByRole('button',{name:'Zustimmen',exact:true}).click();
- await expect(page.locator('.tourism-map-canvas')).toBeVisible();
- await expect(page.locator('.tourism-map-canvas .leaflet-marker-icon')).toHaveCount(getSocialMapGroups(socialOffers).length);
+ const enable=async tab=>{
+  await tab.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();
+  await tab.getByRole('button',{name:'Zustimmen',exact:true}).click();
+  const map=tab.getByRole('region',{name:'Karte der geprüften Einrichtungsstandorte'});
+  await expect(map.locator('.social-map-marker').first()).toBeVisible();
+  return map;
+ };
+ const zoom=async map=>Number(await map.getAttribute('data-zoom'));
+ const reset=tab=>tab.getByRole('button',{name:'Kartenausschnitt zurücksetzen'}).click();
+ const map=await enable(page);
+ const clusters=map.locator('.social-map-cluster');
+ await expect(clusters.first()).toBeVisible();
+ const sizes=await map.locator('.social-map-marker').evaluateAll(elements=>elements.map(element=>
+  element.classList.contains('social-map-cluster')?Number(element.textContent):1));
+ assert.equal(sizes.reduce((a,b)=>a+b,0),getSocialMapGroups(socialOffers).length);
+ let before=await zoom(map);
+ await page.getByRole('button',{name:'Karte vergrößern'}).click();
+ await expect.poll(()=>zoom(map)).toBeGreaterThan(before);
+ before=await zoom(map);
+ await page.getByRole('button',{name:'Karte verkleinern'}).click();
+ await expect.poll(()=>zoom(map)).toBeLessThan(before);
+ await reset(page);
+ before=await zoom(map);
+ await map.hover({position:{x:120,y:105}});
+ await page.mouse.wheel(0,-320);
+ await expect.poll(()=>zoom(map)).toBeGreaterThan(before);
+ await reset(page);
+ before=await zoom(map);
+ await map.dblclick({position:{x:120,y:105}});
+ await expect.poll(()=>zoom(map)).toBeGreaterThan(before);
+ await reset(page);
+ before=await zoom(map);
+ await clusters.first().click();
+ await expect.poll(()=>zoom(map)).toBeGreaterThan(before);
+ await expect(map.locator('.social-map-location').first()).toBeVisible();
+
+ await page.getByLabel('Suchbegriff').fill('Pflegestützpunkt');
+ await expect(map.locator('.social-map-location')).toHaveCount(1);
+ await expect.poll(()=>zoom(map)).toBe(16);
+ await map.locator('.social-map-location').click();
+ await expect(map.getByRole('link',{name:/Pflegestützpunkt/u})).toBeVisible();
+ await page.getByText('Kartenlegende und Kategorien',{exact:true}).click();
+ await page.getByRole('checkbox',{name:'Beratung',exact:true}).uncheck();
+ await expect(map.locator('.social-map-marker')).toHaveCount(0);
+ await expect(page.getByText('Für diese Auswahl gibt es keine Kartenpunkte.')).toBeVisible();
+ await page.getByRole('checkbox',{name:'Beratung',exact:true}).check();
+ await expect(map.locator('.social-map-location')).toHaveCount(1);
+ await page.getByRole('button',{name:'Karte entladen'}).click();
+ await expect(map).toHaveCount(0);
+
+ for(const width of [390,768]){
+  const touch=await browser.newPage({viewport:{width,height:900},hasTouch:true,isMobile:true,serviceWorkers:'block'});
+  await touch.route('https://tiles.openfreemap.org/**',route=>route.abort());
+  await touch.goto(base+'#soziales');
+  const touchMap=await enable(touch);
+  before=await zoom(touchMap);
+  await touch.getByRole('button',{name:'Karte vergrößern'}).tap();
+  await expect.poll(()=>zoom(touchMap)).toBeGreaterThan(before);
+  before=await zoom(touchMap);
+  await touch.getByRole('button',{name:'Karte verkleinern'}).tap();
+  await expect.poll(()=>zoom(touchMap)).toBeLessThan(before);
+  await reset(touch);
+  await touchMap.scrollIntoViewIfNeeded();
+  const rect=await touchMap.boundingBox();
+  assert.ok(rect);
+  const x=rect.x+rect.width/2,y=rect.y+rect.height/2;
+  const cdp=await touch.context().newCDPSession(touch);
+  const fingers=offset=>[{x:x-offset,y,id:1},{x:x+offset,y,id:2}];
+  before=await zoom(touchMap);
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:fingers(22)});
+  for(const offset of [28,42,60,82])await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:fingers(offset)});
+  await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  await expect.poll(()=>zoom(touchMap)).toBeGreaterThan(before);
+ }
+ console.log('Zoomtasten, Mausrad, Doppelklick, Cluster, Suche, Legende und Pinch-Zoom bei 390, 768 und 1440 Pixeln geprüft.');
 } finally {
  await browser?.close();
  server.kill();
