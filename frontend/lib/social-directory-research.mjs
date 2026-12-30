@@ -1,6 +1,9 @@
 import records from './social-directory-researched.json' with {type:'json'};
 
 const providers={
+ jgsz:'Jugendgruppen-Segelzentrum Dove-Elbe e.V.',
+ seeyou:'Stiftung Familienorientierte Nachsorge Hamburg SeeYou',
+ landfrauen:'LandFrauenverband Hamburg e.V. – Ortsverein Marschlande',
  amt:'Bezirksamt Bergedorf',
  alster:'alsterdorf assistenz ost',
  arbeit:'hamburger arbeit GmbH',
@@ -39,7 +42,7 @@ const providers={
 
 export const researchedSocialFacilities=records.map(record=>({
  id:record.id,name:record.name,provider:providers[record.providerId],source:record.source,
- address:record.address,district:record.district,access:record.access,
+ address:record.address,routeDestination:record.routeDestination,district:record.district,access:record.access,checkedOn:record.checkedOn,additionalSources:record.additionalSources,
  lat:record.lat,lon:record.lon,positionUrl:record.positionUrl,externalLocation:record.externalLocation,
 }));
 

@@ -19,7 +19,7 @@ test('Social directory links unique offers to sourced public facilities',()=>{
 
 test('Social directory combines filters and preserves unknown costs',()=>{
  assert.deepEqual(filterSocialOffers({category:'Beratung',district:'Bergedorf',cost:'Kostenlos',query:'pflege angehörige'}).map(offer=>offer.id),['pflegeberatung']);
- assert.equal(filterSocialOffers({district:'Lohbrügge',cost:'Kostenlos'}).length,0);
+ assert.ok(filterSocialOffers({district:'Lohbrügge',cost:'Kostenlos',format:'Sprechstunde'}).some(offer=>offer.id==='familienhebammensprechstunde-lohbruegge'));
  assert.ok(filterSocialOffers({district:'Lohbrügge',cost:'Unbekannt',category:'Psychosoziale Gesundheit'}).some(offer=>offer.id==='sozialpsychiatrische-beratung'));
 });
 
@@ -37,7 +37,7 @@ test('Sozialraum-Zuständigkeit und Besuchsort werden getrennt gefiltert',()=>{
  assert.ok(filterSocialOffers({area:'Marschlande',reaches:'Tatenberg'}).some(offer=>offer.id==='mobelan'));
  assert.ok(!filterSocialOffers({district:'Tatenberg'}).some(offer=>offer.id==='mobelan'));
  assert.deepEqual(filterSocialOffers({language:'Ukrainisch',district:'Neuallermöhe'}).map(offer=>offer.id),['mobile-ukraine-hilfe']);
- assert.deepEqual(filterSocialOffers({age:16,district:'Lohbrügge',category:'Offene Kinder- und Jugendarbeit'}).map(offer=>offer.id),['greenkids-maedchen']);
+ assert.deepEqual(filterSocialOffers({age:16,district:'Lohbrügge',category:'Offene Kinder- und Jugendarbeit'}).map(offer=>offer.id),['maedchentreff-lohbruegge','greenkids-maedchen']);
 });
 
 test('Zeit- und Umkreisfilter verwenden belegte Regelzeiten und Positionen',()=>{
@@ -63,4 +63,10 @@ test('Alle 101 Ausgangspositionen haben einen Entwurfseintrag oder einen dokumen
    assert.ok(record.prüfvermerk);
   }
  }
+});
+
+test('Ergänzte Angebote sind nach Zuständigkeit, Kosten und Teilnahmeform auffindbar',()=>{
+ assert.ok(filterSocialOffers({area:'Marschlande',format:'Gruppe',cost:'Kostenlos',audience:'Mädchen'}).some(offer=>offer.id==='mona-lisa-kunstgruppe'));
+ assert.ok(filterSocialOffers({query:'wassersport',district:'Allermöhe'}).some(offer=>offer.id==='segelzentrum-dove-elbe'));
+ assert.ok(filterSocialOffers({stepFree:true,language:'Deutsch',registration:'Erforderlich'}).some(offer=>offer.id==='familienhebammensprechstunde-lohbruegge'));
 });

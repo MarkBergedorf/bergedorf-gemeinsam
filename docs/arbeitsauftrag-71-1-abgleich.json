@@ -407,11 +407,15 @@
         "description": "Eltern-Kind-Angebot am WABE-Standort Neuer Mohnhof.",
         "providerId": "wabe",
         "address": "Hinterm Graben 37, 21029 Hamburg",
-        "phone": "040 248 351 51"
+        "phone": "040 248 351 51",
+        "lat": 53.4863803,
+        "lon": 10.2144053,
+        "district": "Bergedorf",
+        "checkedOn": "2026-12-30",
+        "positionUrl": "https://www.openstreetmap.org/node/12189058455"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "E-Mail",
         "Kosten",
         "Anmeldung",
@@ -542,13 +546,17 @@
         ],
         "description": "Gruppenaufenthalte und naturbezogene Freizeitangebote für Kinder und Jugendliche.",
         "providerId": "warwisch",
-        "address": "Wrauster Bogen 54, 21037 Hamburg"
+        "address": "Wrauster Bogen 54, 21037 Hamburg",
+        "additionalSources": [
+          "https://www.hauswarwisch.de/kontakt/"
+        ],
+        "phone": "040 723 04 58",
+        "email": "info@hauswarwisch.de",
+        "checkedOn": "2026-12-30"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
         "Kartenposition",
-        "Telefon",
-        "E-Mail",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -618,11 +626,15 @@
           "einsam"
         ],
         "providerId": "sprung",
-        "address": "Leuschnerstraße 86, 21031 Hamburg"
+        "address": "Leuschnerstraße 86, 21031 Hamburg",
+        "lat": 53.504437,
+        "lon": 10.2045856,
+        "district": "Lohbrügge",
+        "checkedOn": "2026-12-30",
+        "positionUrl": "https://www.openstreetmap.org/way/219692439"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "Telefon",
         "E-Mail",
         "Kosten",
@@ -679,8 +691,54 @@
       "httpStatus": 200,
       "fachverzeichnis": true,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Förderunterlage 2024 und Verzeichnis belegen den Namen. Direkter aktueller Zugang und sichere Besuchsposition konnten in der Suche nicht bestätigt werden.",
-      "status": "Ohne aktuellen Einzelbeleg zurückgestellt"
+      "prüfvermerk": "Der Eintrag ist öffentlich beschrieben und wird mit Quellenhinweis aufgenommen. Aktuelle Bestätigung für Teilnahme und Verfügbarkeit durch den Träger steht aus.",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
+      "entwurfsId": "segelzentrum-dove-elbe",
+      "belegUrl": "https://sozialraum-bergedorf.de/einrichtung/jgsz-dove-elbe-e-v-wassersport/",
+      "übernommeneFelder": {
+        "name": "Jugendgruppen-Segelzentrum Dove-Elbe",
+        "additionalSources": [
+          "https://bv-hh.de/bergedorf/documents/anpassung-der-zuwendungen-der-rahmenzuweisungen-kinder-und-jugendarbeit-und-familienfoerderung-auf-grund-von-tarifsteigerungen-und-mehrbedarfen-im-laufenden-haushaltsjahr-224170"
+        ],
+        "providerId": "jgsz",
+        "category": "Freizeit",
+        "audiences": [
+          "Kinder",
+          "Jugendliche",
+          "Junge Erwachsene"
+        ],
+        "format": "Gruppe",
+        "areas": [
+          "Marschlande",
+          "Neuallermöhe"
+        ],
+        "keywords": [
+          "Segeln",
+          "Angeln",
+          "Kanu",
+          "Wassersport",
+          "SUP",
+          "Schwimmen",
+          "Zelten"
+        ],
+        "address": "Moorfleeter Deich, gegenüber Hausnummer 433, 22113 Hamburg",
+        "district": "Allermöhe",
+        "lat": 53.4858176,
+        "lon": 10.0943678,
+        "positionUrl": "https://www.openstreetmap.org/way/250205728",
+        "phone": "0157 39712600",
+        "email": "jugendgruppensegelzentrum-dove-elbe@web.de",
+        "description": "Wassersport und Naturerlebnisse für Jugendgruppen. Das Netzwerk nennt Segelkurse, Angeln, Kanu, Stand-up-Paddling, Schwimmen und Zelten. Teilnahme, Termine und Kosten bitte beim Verein erfragen. Eine aktuelle Bestätigung des Vereins liegt noch nicht vor.",
+        "checkedOn": "2026-12-30",
+        "routeDestination": "53.4858176,10.0943678"
+      },
+      "offeneFelder": [
+        "Kosten",
+        "Anmeldung",
+        "Öffnungszeiten",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 24,
@@ -1204,12 +1262,18 @@
         "lat": 53.4939948,
         "lon": 10.2094212,
         "district": "Lohbrügge",
-        "positionUrl": "https://www.openstreetmap.org/node/2178057014"
+        "positionUrl": "https://www.openstreetmap.org/node/2178057014",
+        "additionalSources": [
+          "https://www.hauswarwisch.de/kontakt/"
+        ],
+        "phone": "0157 302 721 30",
+        "email": "lucie@hauswarwisch.de",
+        "minAge": 10,
+        "maxAge": 13,
+        "checkedOn": "2026-12-30"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Telefon",
-        "E-Mail",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -1239,11 +1303,20 @@
         "providerId": "dolle",
         "address": "Jakob-Kaiser-Straße 2, 21031 Hamburg",
         "phone": "040 724 52 14",
-        "email": "maedchentreff-lohbruegge@dolledeerns.de"
+        "email": "maedchentreff-lohbruegge@dolledeerns.de",
+        "additionalSources": [
+          "https://www.dolledeerns.de/einrichtungen/m%C3%A4dchen-treff-lohbr%C3%BCgge/"
+        ],
+        "minAge": 9,
+        "maxAge": 21,
+        "checkedOn": "2026-12-30",
+        "lat": 53.4961185,
+        "lon": 10.209102,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/node/2178056990"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Kartenposition",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -1272,12 +1345,17 @@
         "description": "Offener Mädchen*treff in Neuallermöhe.",
         "providerId": "dolle",
         "address": "Herbert-Pardo-Weg 122, 21035 Hamburg",
-        "phone": "040 723 74 231"
+        "phone": "040 723 74 231",
+        "email": "dolledeerns@maedchentreff-allermoehe.de",
+        "minAge": 9,
+        "checkedOn": "2026-12-30",
+        "lat": 53.4826782,
+        "lon": 10.1512207,
+        "district": "Neuallermöhe",
+        "positionUrl": "https://www.openstreetmap.org/way/245839331"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Kartenposition",
-        "E-Mail",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -2110,16 +2188,25 @@
         "email": "familien.team@sprungbrett-bergedorf.de",
         "areas": [
           "Lohbrügge"
-        ]
+        ],
+        "additionalSources": [
+          "https://fruehehilfen-hamburg.de/index.php/angebote/2689"
+        ],
+        "cost": "Kostenlos",
+        "languages": [
+          "Deutsch"
+        ],
+        "checkedOn": "2026-12-30",
+        "lat": 53.504437,
+        "lon": 10.2045856,
+        "district": "Lohbrügge",
+        "positionUrl": "https://www.openstreetmap.org/way/219692439"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Kartenposition",
-        "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
-        "Barrierefreiheit",
-        "Sprachen"
+        "Barrierefreiheit"
       ]
     },
     {
@@ -2155,15 +2242,21 @@
         "lat": 53.4877105,
         "lon": 10.1572686,
         "district": "Neuallermöhe",
-        "positionUrl": "https://www.openstreetmap.org/way/25964269"
+        "positionUrl": "https://www.openstreetmap.org/way/25964269",
+        "additionalSources": [
+          "https://fruehehilfen-hamburg.de/index.php/angebote/2689"
+        ],
+        "cost": "Kostenlos",
+        "languages": [
+          "Deutsch"
+        ],
+        "checkedOn": "2026-12-30"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
-        "Barrierefreiheit",
-        "Sprachen"
+        "Barrierefreiheit"
       ]
     },
     {
@@ -2534,11 +2627,15 @@
         "providerId": "jhj",
         "address": "Lohbrügger Landstraße 6, 21031 Hamburg",
         "phone": "040 31 81 73 30",
-        "email": "juko.bergedorf@jhj.de"
+        "email": "juko.bergedorf@jhj.de",
+        "lat": 53.4952796,
+        "lon": 10.2059183,
+        "district": "Lohbrügge",
+        "checkedOn": "2026-12-30",
+        "positionUrl": "https://www.openstreetmap.org/way/218331548"
       },
       "status": "Belegte Angaben im Entwurf übernommen",
       "offeneFelder": [
-        "Kartenposition",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",
@@ -2894,8 +2991,45 @@
       "httpStatus": 200,
       "fachverzeichnis": false,
       "zuordnungUnsicher": true,
-      "prüfvermerk": "Gezielte Suche nach „Mona Lisa“ und Haus Warwisch ergab keinen aktuellen projektspezifischen Trägerbeleg. Keine Gleichsetzung mit Lucie.",
-      "status": "Ohne aktuellen Einzelbeleg zurückgestellt"
+      "prüfvermerk": "Der Eintrag ist öffentlich beschrieben und wird mit Quellenhinweis aufgenommen. Aktuelle Bestätigung für Teilnahme und Verfügbarkeit durch den Träger steht aus.",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
+      "entwurfsId": "mona-lisa-kunstgruppe",
+      "belegUrl": "https://sozialraum-bergedorf.de/angebot/mona-lisa-maedchen-kunstgruppe/",
+      "übernommeneFelder": {
+        "name": "Mona Lisa – Mädchen-Kunstgruppe",
+        "additionalSources": [
+          "https://www.hauswarwisch.de/kontakt/"
+        ],
+        "providerId": "warwisch",
+        "category": "Begleitung",
+        "audiences": [
+          "Mädchen",
+          "Kinder"
+        ],
+        "areas": [
+          "Bergedorf-Kern",
+          "Lohbrügge",
+          "Marschlande",
+          "Neuallermöhe"
+        ],
+        "format": "Gruppe",
+        "cost": "Kostenlos",
+        "hours": "Mittwochs 16–17:30 Uhr laut Angebotsbeschreibung",
+        "address": "Billwerder Billdeich 648a, 21033 Hamburg",
+        "district": "Bergedorf",
+        "lat": 53.4918649,
+        "lon": 10.1835987,
+        "positionUrl": "https://www.openstreetmap.org/node/3147899556",
+        "phone": "040 723 04 58",
+        "email": "info@hauswarwisch.de",
+        "description": "Kreativgruppe für Grundschülerinnen ab der zweiten Klasse mit emotionalem oder sozialem Unterstützungsbedarf. Laut Sozialraum Bergedorf stehen acht Plätze je Schulhalbjahr zur Verfügung. Freie Plätze und Teilnahme bitte über die Geschäftsstelle von Haus Warwisch erfragen. Eine aktuelle Bestätigung des Trägers liegt noch nicht vor.",
+        "checkedOn": "2026-12-30"
+      },
+      "offeneFelder": [
+        "Anmeldung",
+        "Barrierefreiheit",
+        "Sprachen"
+      ]
     },
     {
       "nr": 85,
@@ -2962,17 +3096,26 @@
         "lat": 53.4905595,
         "lon": 10.1860582,
         "district": "Bergedorf",
-        "positionUrl": "https://www.openstreetmap.org/way/33551272"
+        "positionUrl": "https://www.openstreetmap.org/way/33551272",
+        "additionalSources": [
+          "https://fruehehilfen-hamburg.de/angebote/1234%3Afamilienteam-nestlotsen-bergedorf"
+        ],
+        "phone": "0176 642 647 18",
+        "email": "nestlotsen@pestalozzi-hamburg.de",
+        "cost": "Kostenlos",
+        "stepFree": false,
+        "languages": [
+          "Deutsch"
+        ],
+        "hours": "Hebammen- und Sozialsprechstunde: donnerstags 9–11 Uhr; Sozialsprechstunde auch nach Absprache",
+        "areas": [
+          "Bergedorf-Kern"
+        ],
+        "checkedOn": "2026-12-30"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "Telefon",
-        "E-Mail",
-        "Kosten",
-        "Anmeldung",
-        "Öffnungszeiten",
-        "Barrierefreiheit",
-        "Sprachen"
+        "Anmeldung"
       ]
     },
     {
@@ -3478,13 +3621,20 @@
         "description": "Gruppenangebot im Bunten Haus. Details zur Teilnahme beim Verein erfragen.",
         "providerId": "warwisch",
         "email": "wss@hauswarwisch.de",
-        "format": "Gruppe"
+        "format": "Gruppe",
+        "additionalSources": [
+          "https://www.hauswarwisch.de/kontakt/"
+        ],
+        "phone": "040 721 60 15",
+        "address": "Billwerder Billdeich 648a, 21033 Hamburg",
+        "district": "Bergedorf",
+        "lat": 53.4918649,
+        "lon": 10.1835987,
+        "positionUrl": "https://www.openstreetmap.org/node/3147899556",
+        "checkedOn": "2026-12-30"
       },
-      "status": "Belegte Angaben im Entwurf übernommen",
+      "status": "Veröffentlichtes Angebot redaktionell geprüft",
       "offeneFelder": [
-        "öffentlicher Besuchsort",
-        "Kartenposition",
-        "Telefon",
         "Kosten",
         "Anmeldung",
         "Öffnungszeiten",

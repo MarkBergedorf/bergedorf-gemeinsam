@@ -35,6 +35,7 @@ function details(entry) {
     const sources=[
       {url:socialOffer?.source??facility.source,label:'Quelle zum Angebot oder zur Einrichtung'},
       {url:facility.positionUrl,label:'Quelle zur Kartenposition'},
+      ...(facility.additionalSources??[]).map(url=>({url,label:'Weiterführender Beleg'})),
     ].filter(source=>safeUrl(source.url));
     const notes=[
       facility.provider&&'Träger: '+facility.provider,
