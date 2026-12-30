@@ -66,7 +66,7 @@ try{
   assert.equal(await zoomPage.evaluate(()=>innerWidth),width);
   const navbar=zoomPage.getByRole('navigation',{name:'Hauptnavigation'});
   await expect(navbar.locator('.primary-nav-list').first()).toBeVisible();
-  await zoomPage.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  await zoomPage.waitForTimeout(150);
   const button=navbar.getByRole('button',{name:'Weitere Reiter',exact:true});
   if(width===1920)await expect(button).toHaveCount(0);
   if(width<=768)await expect(button).toBeVisible();

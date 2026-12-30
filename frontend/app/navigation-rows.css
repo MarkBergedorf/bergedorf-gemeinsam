@@ -4,7 +4,7 @@
 .site-header.responsive-navigation .primary-nav-list {display:flex;justify-content:center;align-items:flex-end;gap:0}
 .site-header.responsive-navigation .nav-tab-slot {display:block;position:relative;flex-shrink:0;min-width:0}
 .site-header.responsive-navigation .nav-tab-slot>button {
- position:absolute;bottom:0;left:0;transform:rotate(-30deg);transform-origin:left bottom;
+ position:absolute;bottom:0;left:24px;transform:rotate(-30deg);transform-origin:left bottom;
  display:flex;align-items:center;justify-content:center;min-height:44px;
  font:600 14px/1.12 Arial,Helvetica,sans-serif;text-align:center;white-space:nowrap;
  padding:2px 7px;border:1px solid #14372733;border-bottom-width:3px;border-radius:5px 5px 0 0;
