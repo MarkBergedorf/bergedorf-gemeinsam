@@ -2,7 +2,7 @@ import {useEffect,useMemo,useState} from 'react';
 import {operator} from '../lib/participation.mjs';
 import {SocialMap} from './social-map';
 import {useRoute} from './navigation';
-import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea,socialLocations,getSocialMapGroups,distanceInKm,isOpenSocialOffer,mapLocationKey} from '../lib/social-directory.mjs';
+import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea,getSocialMapGroups,getSocialVisitSites,distanceInKm,isOpenSocialOffer,mapLocationKey} from '../lib/social-directory.mjs';
 import {shareUrl,editorialShareCatalog} from '../lib/editorial-sharing.mjs';
 import publicState from '../pages/public-state.json';
 import {hvvJourneyPlanner,transitDirections} from '../lib/transit-links.mjs';
@@ -36,7 +36,7 @@ export function SocialDirectory(){
  const toggleCategory=(category:string)=>setVisibleCategories(current=>{const next=new Set(current);if(!next.delete(category))next.add(category);return next});
  const origin=start??selectedFacility;
  const [group,setGroup]=useState('none'),[sort,setSort]=useState('name');
- const [selected,setSelected]=useState<string[]>([]),[mapTarget,setMapTarget]=useState({id:'',request:0});
+ const [selected,setSelected]=useState<string[]>([]),[mapTarget,setMapTarget]=useState<{id:string,address?:string,request:number}>({id:'',request:0});
  const [favorites,setFavorites]=useState<string[]>(()=>{try{const saved=JSON.parse(localStorage.getItem('bg-social-favorites')??'[]');return Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]}catch{return []}});
  const [onlySaved,setOnlySaved]=useState(false),[shareId,setShareId]=useState('');
  const [limit,setLimit]=useState(20);
@@ -45,15 +45,18 @@ export function SocialDirectory(){
   radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow}).filter(offer=>visibleCategories.has(offer.category)&&(!onlySaved||favorites.includes(offer.id))),[filters,origin,stepFree,openNow,visibleCategories,onlySaved,favorites]);
  useEffect(()=>{setLimit(20);setSelected([]);setMapTarget({id:'',request:0})},[offers]);
  useEffect(()=>setLimit(20),[sort,group]);
- const sorted=[...offers].sort((a,b)=>(sort==='distance'&&origin?(distanceInKm(origin,socialLocations.get(a.facilityId))-distanceInKm(origin,socialLocations.get(b.facilityId))||0):0)||a.name.localeCompare(b.name,'de'));
- const mapGroups=getSocialMapGroups(offers);
- const mappedOffers=mapGroups.reduce((sum,item)=>sum+item.offers.length,0);
+ const visitSites=(entry:typeof socialOffers[number])=>getSocialVisitSites(entry).filter(site=>!filters.district||site.district===filters.district);
+ const visitDistance=(entry:typeof socialOffers[number])=>Math.min(...visitSites(entry).map(site=>distanceInKm(origin,site)));
+ const sorted=[...offers].sort((a,b)=>(sort==='distance'&&origin?(visitDistance(a)-visitDistance(b)||0):0)||a.name.localeCompare(b.name,'de'));
+ const mapGroups=getSocialMapGroups(offers,filters.district);
+ const mappedOffers=new Set(mapGroups.flatMap(item=>item.offers.map(entry=>entry.id))).size;
  const display=[...sorted.filter(item=>selected.includes(item.id)),...sorted.filter(item=>!selected.includes(item.id))].slice(0,Math.max(limit,selected.length));
- const groupLabel=(entry:typeof sorted[number])=>group==='category'?entry.category:group==='district'?socialLocations.get(entry.facilityId)?.district??'Ohne zugeordneten Besuchsstadtteil':'';
+ const groupLabel=(entry:typeof sorted[number])=>group==='category'?entry.category:group==='district'?visitSites(entry)[0]?.district??'Ohne zugeordneten Besuchsstadtteil':'';
  const grouped=new Map<string,typeof sorted>();
  for(const entry of display){const name=groupLabel(entry);const existing=grouped.get(name)??[];existing.push(entry);grouped.set(name,existing)}
  const offer=route.tab==='angebot'?socialOffers.find(entry=>entry.id===route.id):undefined;
  const facility=socialFacilities.find(entry=>entry.id===(offer?.facilityId??(route.tab==='einrichtung'?route.id:null)));
+ const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));document.getElementById('social-map-title')?.focus()};
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
  const reportHref=(name?:string)=>'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(name?' – '+name:''));
  const categories=[
@@ -78,10 +81,13 @@ export function SocialDirectory(){
    {offer.hours&&<><dt>Öffnungszeiten</dt><dd>{offer.hours}</dd></>}
    <dt>Anmeldung, {offer.hours?'abweichende Zeiten':'Öffnungszeiten'} und Barrierefreiheit</dt><dd>Aktuelle Angaben beim Anbieter erfragen.</dd></>}
    </dl>
+   {offer?.contactHint&&<p>{offer.contactHint}</p>}
    {offer?.phone&&<p>Telefon <a href={'tel:'+offer.phone.replace(/[^0-9+]/gu,'')}>{offer.phone}</a></p>}
    {offer?.email&&<p><a href={'mailto:'+offer.email}>{offer.email}</a></p>}
    {facility.address&&<TransitLinks destination={facility.routeDestination??facility.address}/>}
-   {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>entry.facilityId===facility.id).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
+   {offer?.additionalFacilityIds?.length>0&&<><h2>Weitere Anlaufstellen</h2><ul>{getSocialVisitSites(offer).slice(1).map(site=><li key={site.id}><a href={facilityHref(site.id)}>{site.name}</a> · {site.address}{site.access&&' · '+site.access}<TransitLinks destination={site.routeDestination??site.address}/></li>)}</ul></>}
+   {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>getSocialVisitSites(entry).some(site=>site.id===facility.id)).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
+   {facility.additionalSources?.length>0&&<ul>{facility.additionalSources.map(url=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer">Weiterführender Beleg ({new URL(url).hostname})</a></li>)}</ul>}
    {facility.externalLocation&&<p>Persönlicher Besuchsort außerhalb des Bezirks Bergedorf.</p>}
    <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Quellenprüfung: {facility.checkedOn?.split('-').reverse().join('.')??'Datum nicht einzeln dokumentiert'}</p>
   </article>:<>
@@ -128,7 +134,7 @@ export function SocialDirectory(){
    <div className="social-counts"><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p><p>{mapGroups.length} Kartenstandorte · {offers.length-mappedOffers} Angebote ohne Kartenposition</p></div>
    <div className="social-layout">
     <div className="social-map-column">
-     <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory} target={mapTarget} onSelect={setSelected}/>
+     <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory} target={mapTarget} onSelect={setSelected} district={filters.district}/>
     </div>
     <div className="social-results">
      <h2 id="social-results-title" tabIndex={-1}>Ergebnisliste</h2>
@@ -141,15 +147,16 @@ export function SocialDirectory(){
      {selected.length>0&&<p role="status">{selected.length} Angebote am ausgewählten Standort hervorgehoben. <button className="outline small" onClick={()=>document.getElementById('social-results-title')?.focus()}>Zur Liste</button></p>}
      {[...grouped].map(([label,entries])=>{
       const cards=entries.map(entry=>{
-       const site=socialLocations.get(entry.facilityId);
+       const [site,...otherSites]=visitSites(entry);
        const position=mapLocationKey(site);
-       const distance=origin?distanceInKm(origin,site):Infinity;
+       const distance=visitDistance(entry);
        return <article className={'social-result-card'+(selected.includes(entry.id)?' social-result-card-selected':'')} key={entry.id}>
         <div className="social-badges"><span>{entry.category}</span>{entry.format&&<span>{entry.format}</span>}{!position&&<span>Ohne Kartenposition</span>}{entry.stepFree===true&&<span>Stufenfreier Zugang</span>}{entry.weeklyHours&&<span>{isOpenSocialOffer(entry)?'Jetzt geöffnet':'Außerhalb der Regelzeiten'}</span>}</div>
         <h3><a href={offerHref(entry.id)}>{entry.name}</a></h3>
         <p>{entry.description}</p>
+        {entry.contactHint&&<p>{entry.contactHint}</p>}
         <dl>
-         <dt>Besuchsort</dt><dd>{[site.district,site.address].filter(Boolean).join(' · ')||'Kein bestätigter Besuchsort'}{Number.isFinite(distance)?' · '+distance.toLocaleString('de',{maximumFractionDigits:1})+' km Luftlinie':''}</dd>
+         <dt>Besuchsort</dt><dd>{[site.district,site.address].filter(Boolean).join(' · ')||(entry.contactHint?'Kontakt ohne Kartenposition':'Kein bestätigter Besuchsort')}{Number.isFinite(distance)?' · '+distance.toLocaleString('de',{maximumFractionDigits:1})+' km Luftlinie':''}</dd>
          <dt>Telefon</dt><dd>{entry.phone?<a href={'tel:'+entry.phone.replace(/[^0-9+]/gu,'')}>{entry.phone}</a>:'Keine Angabe'}</dd>
          <dt>Öffnungszeiten</dt><dd>{entry.hours??'Keine Angabe'}</dd>
          <dt>Kosten und Anmeldung</dt><dd>Kosten: {entry.cost??'keine Angabe'} · Anmeldung: {entry.registration??'keine Angabe'}</dd>
@@ -158,12 +165,13 @@ export function SocialDirectory(){
         <p>Quellenprüfung: {site.checkedOn?.split('-').reverse().join('.')??'Kein Einzeldatum dokumentiert'}</p>
         <div className="social-card-actions">
          <a href={offerHref(entry.id)}>Angebotsdetails</a>
-         {position&&<button className="outline small" onClick={()=>{setSelected([entry.id]);setMapTarget(current=>({id:entry.id,request:current.request+1}));document.getElementById('social-map-title')?.focus()}}>Auf der Karte zeigen</button>}
+         {position&&<button className="outline small" onClick={()=>showOnMap(entry.id,site.address)}>Auf der Karte zeigen</button>}
          {site.address&&<a href={transitDirections(site.routeDestination??site.address)??hvvJourneyPlanner} target="_blank" rel="noopener noreferrer">ÖPNV-Route planen</a>}
          <button className="outline small" aria-pressed={favorites.includes(entry.id)} aria-label={'Favorit: '+entry.name} onClick={()=>toggleFavorite(entry.id)}>{favorites.includes(entry.id)?'★ Favorit':'☆ Favorit'}</button>
          <button className="outline small" aria-expanded={shareId===entry.id} onClick={()=>setShareId(shareId===entry.id?'':entry.id)}>Teilen</button>
          <a href={reportHref(entry.name)}>Korrektur melden</a>
         </div>
+        {otherSites.length>0&&<details><summary>Weitere Anlaufstellen ({otherSites.length})</summary><ul>{otherSites.map(other=><li key={other.id}>{other.name} · {other.address}{other.access&&' · '+other.access} {mapLocationKey(other)&&<button className="outline small" onClick={()=>showOnMap(entry.id,other.address)}>Auf der Karte zeigen</button>}<TransitLinks destination={other.routeDestination??other.address}/></li>)}</ul></details>}
         {shareId===entry.id&&<label>Angebotslink zum Kopieren<input readOnly value={shareUrl(shareCatalog.get(offerHref(entry.id))!)} onFocus={event=>event.target.select()}/></label>}
        </article>
       });

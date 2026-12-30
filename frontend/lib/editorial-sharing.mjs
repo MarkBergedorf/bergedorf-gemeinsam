@@ -1,4 +1,4 @@
-import {socialTitle,socialIntro,socialFacilities,socialOffers} from './social-directory.mjs';
+import {socialTitle,socialIntro,socialFacilities,socialOffers,getSocialVisitSites} from './social-directory.mjs';
 import {topicMenus} from './topic-navigation.mjs';
 import {homepageMaps} from './homepage-access.mjs';
 import {historicalPlaces, historicalMapHref, historicalPlaceHref, hasHistoricalMapPoint, lonelinessDistricts, districtHref} from './loneliness-local.mjs';
@@ -76,7 +76,7 @@ export function editorialShareCatalog(publicState) {
     add('#soziales/einrichtung/'+facility.id,facility.name,[facility.provider,facility.address,facility.access,"Angebote und Kontaktinformationen im Sozialverzeichnis."],socialTitle);
   for (const offer of socialOffers){
     const facility=socialFacilities.find(entry=>entry.id===offer.facilityId);
-    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,facility.address,offer.cost,offer.hours,offer.registration,offer.format,...(offer.areas??[]),...(offer.languages??[]),offer.phone],socialTitle);
+    add('#soziales/angebot/'+offer.id,offer.name,[offer.description,offer.category,...offer.audiences,facility.name,...getSocialVisitSites(offer).flatMap(site=>[site.address,site.access]),offer.contactHint,offer.cost,offer.hours,offer.registration,offer.format,...(offer.areas??[]),...(offer.languages??[]),offer.phone],socialTitle);
   }
   for (const map of homepageMaps) add(map.href,map.title,map.description,map.area);
   for (const node of lonelinessIndex) {
