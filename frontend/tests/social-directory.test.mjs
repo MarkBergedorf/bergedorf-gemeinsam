@@ -78,7 +78,7 @@ test('Mehrere Besuchsorte bleiben unter einem Angebot erreichbar und nach Besuch
  assert.equal(getSocialMapGroups([offer]).length,3);
  assert.equal(getSocialMapGroups([offer],'Neuallermöhe').length,1);
  assert.ok(filterSocialOffers({district:'Neuallermöhe',query:'Mütterberatung'}).includes(offer));
- assert.equal(socialOffers.length,115);
- assert.equal(getSocialMapGroups(socialOffers).length,77);
- assert.equal(socialOffers.filter(entry=>!getSocialVisitSites(entry).some(mapLocationKey)).length,12);
+ assert.equal(socialOffers.length,128);
+ assert.equal(getSocialMapGroups(socialOffers).length,83);
+ assert.equal(socialOffers.filter(entry=>!getSocialVisitSites(entry).some(mapLocationKey)).length,18);
 });

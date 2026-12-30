@@ -1,8 +1,8 @@
-import {useEffect,useMemo,useState} from 'react';
+import {useEffect,useMemo,useRef,useState} from 'react';
 import {operator} from '../lib/participation.mjs';
 import {SocialMap} from './social-map';
 import {useRoute} from './navigation';
-import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea,getSocialMapGroups,getSocialVisitSites,distanceInKm,isOpenSocialOffer,mapLocationKey} from '../lib/social-directory.mjs';
+import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea,getSocialMapGroups,getSocialVisitSites,distanceInKm,isOpenSocialOffer,mapLocationKey,getSocialFacilityOffers,getRelatedSocialOffers} from '../lib/social-directory.mjs';
 import {shareUrl,editorialShareCatalog} from '../lib/editorial-sharing.mjs';
 import publicState from '../pages/public-state.json';
 import {hvvJourneyPlanner,transitDirections} from '../lib/transit-links.mjs';
@@ -21,6 +21,15 @@ function TransitLinks({destination}:{destination:string}){
  const google=transitDirections(destination);
  return <p>{google&&<><a href={google} target="_blank" rel="noopener noreferrer">ÖPNV-Route in Google Maps planen</a> · </>}
  <a href={hvvJourneyPlanner} target="_blank" rel="noopener noreferrer">hvv-Fahrplanauskunft öffnen</a></p>;
+}
+
+function ContactFields({entry}:{entry:{phone?:string,email?:string,fax?:string,address?:string}}){
+ return <dl className="social-detail-facts">
+  {entry.address&&<><dt>Kontaktanschrift</dt><dd>{entry.address}</dd></>}
+  {entry.phone&&<><dt>Telefon</dt><dd><a href={'tel:'+entry.phone.replace(/[^0-9+]/gu,'')}>{entry.phone}</a></dd></>}
+  {entry.email&&<><dt>E-Mail</dt><dd><a href={'mailto:'+entry.email}>{entry.email}</a></dd></>}
+  {entry.fax&&<><dt>Fax</dt><dd>{entry.fax}</dd></>}
+ </dl>;
 }
 
 export function SocialDirectory(){
@@ -54,8 +63,30 @@ export function SocialDirectory(){
  const groupLabel=(entry:typeof sorted[number])=>group==='category'?entry.category:group==='district'?visitSites(entry)[0]?.district??'Ohne zugeordneten Besuchsstadtteil':'';
  const grouped=new Map<string,typeof sorted>();
  for(const entry of display){const name=groupLabel(entry);const existing=grouped.get(name)??[];existing.push(entry);grouped.set(name,existing)}
- const offer=route.tab==='angebot'?socialOffers.find(entry=>entry.id===route.id):undefined;
- const facility=socialFacilities.find(entry=>entry.id===(offer?.facilityId??(route.tab==='einrichtung'?route.id:null)));
+ const directOffer=route.tab==='angebot'?socialOffers.find(entry=>entry.id===route.id):undefined;
+ const facility=socialFacilities.find(entry=>entry.id===(directOffer?.facilityId??(route.tab==='einrichtung'?route.id:null)));
+ const facilityOffers=facility?getSocialFacilityOffers(facility):[];
+ const offer=directOffer??(facilityOffers.length===1?facilityOffers[0]:undefined);
+ const otherOffers=offer?getRelatedSocialOffers(offer):facilityOffers;
+ const detailSites=offer?getSocialVisitSites(offer):facility?[facility]:[];
+ const focusOffer=route.params?.kartenangebot;
+ const focusSite=route.params?.kartenort;
+ const appliedMapLink=useRef('');
+ useEffect(()=>{
+  if(route.tab||!focusOffer){appliedMapLink.current='';return;}
+  const link=focusOffer+'/' +focusSite;
+  if(appliedMapLink.current===link)return;
+  const entry=socialOffers.find(item=>item.id===focusOffer);
+  const target=entry&&getSocialVisitSites(entry).find(site=>site.id===focusSite&&mapLocationKey(site));
+  if(!target)return;
+  if(filters!==initialFilters||visibleCategories.size!==socialCategories.length||onlySaved||stepFree||openNow){
+   setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setOnlySaved(false);setStepFree(false);setOpenNow(false);return;
+  }
+  appliedMapLink.current=link;
+  setSelected([focusOffer]);
+  setMapTarget(current=>({id:focusOffer,address:target.address,request:current.request+1}));
+  requestAnimationFrame(()=>document.getElementById('social-map-title')?.focus());
+ },[route.tab,focusOffer,focusSite,offers]);
  const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));document.getElementById('social-map-title')?.focus()};
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
  const reportHref=(name?:string)=>'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(name?' – '+name:''));
@@ -69,8 +100,10 @@ export function SocialDirectory(){
   {route.tab&&<p><a href="#soziales">Zur Übersicht</a></p>}
   <h1>{offer?.name??facility?.name??socialTitle}</h1>
   {route.tab&&!facility?<p>Der Eintrag wurde nicht gefunden.</p>:facility?<article>
-   {offer&&<><p>{offer.description}</p><p><a href={facilityHref(facility.id)}>{facility.name}</a> · {offer.category}</p></>}
-   <dl><dt>Träger</dt><dd>{facility.provider??'Nicht bestätigt'}</dd><dt>Besuchsort</dt><dd>{facility.address??'Feststehenden Besuchsort beim Anbieter erfragen'}{facility.access?' · '+facility.access:''}</dd>
+   {offer&&<><p>{offer.description}</p>{facility.name!==offer.name&&<p>Einrichtung: {facility.name}</p>}</>}
+   <dl className="social-detail-facts"><dt>Träger</dt><dd>{facility.provider??'Nicht bestätigt'}</dd>
+   {offer&&<><dt>Kategorie</dt><dd>{offer.category}</dd></>}
+   {offer?.contactAddress&&<><dt>Kontaktanschrift</dt><dd>{offer.contactAddress}</dd></>}
    {offer&&<><dt>Zielgruppe</dt><dd>{offer.audiences.join(', ')}</dd><dt>Kosten</dt><dd>{offer.cost??'Nicht geprüft'}</dd>
    {offer.areas?.length>0&&<><dt>Zuständigkeit</dt><dd>{offer.areas.join(', ')}</dd></>}
    {offer.format&&<><dt>Angebotsform</dt><dd>{offer.format}</dd></>}
@@ -79,17 +112,27 @@ export function SocialDirectory(){
    {offer.registration&&<><dt>Anmeldung</dt><dd>{offer.registration}</dd></>}
    {offer.stepFree!=null&&<><dt>Stufenfreier Zugang</dt><dd>{offer.stepFree?'Bestätigt':'Laut Anbieter nicht barrierefrei'}</dd></>}
    {offer.hours&&<><dt>Öffnungszeiten</dt><dd>{offer.hours}</dd></>}
-   <dt>Anmeldung, {offer.hours?'abweichende Zeiten':'Öffnungszeiten'} und Barrierefreiheit</dt><dd>Aktuelle Angaben beim Anbieter erfragen.</dd></>}
+   </>}
    </dl>
    {offer?.contactHint&&<p>{offer.contactHint}</p>}
-   {offer?.phone&&<p>Telefon <a href={'tel:'+offer.phone.replace(/[^0-9+]/gu,'')}>{offer.phone}</a></p>}
-   {offer?.email&&<p><a href={'mailto:'+offer.email}>{offer.email}</a></p>}
-   {facility.address&&<TransitLinks destination={facility.routeDestination??facility.address}/>}
-   {offer?.additionalFacilityIds?.length>0&&<><h2>Weitere Anlaufstellen</h2><ul>{getSocialVisitSites(offer).slice(1).map(site=><li key={site.id}><a href={facilityHref(site.id)}>{site.name}</a> · {site.address}{site.access&&' · '+site.access}<TransitLinks destination={site.routeDestination??site.address}/></li>)}</ul></>}
-   {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>getSocialVisitSites(entry).some(site=>site.id===facility.id)).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
-   {facility.additionalSources?.length>0&&<ul>{facility.additionalSources.map(url=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer">Weiterführender Beleg ({new URL(url).hostname})</a></li>)}</ul>}
+   {offer&&(offer.phone||offer.email||offer.fax||offer.contactUrl||offer.contacts?.length>0)&&<section>
+    <h2>Kontakt</h2>
+    <ContactFields entry={offer}/>
+    {offer.contactUrl&&<p><a href={offer.contactUrl} target="_blank" rel="noopener noreferrer">Kontaktformular und Ansprechpersonen</a></p>}
+    {offer.contacts?.map(contact=><div key={contact.label}><h3>{contact.label}</h3><ContactFields entry={contact}/></div>)}
+   </section>}
+   <h2>{detailSites.length>1?'Besuchsorte':'Besuchsort'}</h2>
+   {detailSites.some(site=>site.address)?<ul>{detailSites.filter(site=>site.address).map(site=><li key={site.id}>
+    <strong>{site.name}</strong> · {site.address}{site.access&&' · '+site.access}
+    {mapLocationKey(site)&&offer&&<p><a href={'#soziales?'+new URLSearchParams({kartenangebot:offer.id,kartenort:site.id})}>Auf der Karte zeigen</a></p>}
+    {site.positionUrl&&<p><a href={site.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></p>}
+    <TransitLinks destination={site.routeDestination??site.address}/>
+   </li>)}</ul>:<p>Für dieses Angebot ist kein Besuchsort dokumentiert. Persönliche Termine bitte beim Anbieter erfragen.</p>}
+   {otherOffers.length>0&&<><h2>Weitere Angebote dieser Einrichtung</h2><ul>{otherOffers.map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
    {facility.externalLocation&&<p>Persönlicher Besuchsort außerhalb des Bezirks Bergedorf.</p>}
-   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Quellenprüfung: {facility.checkedOn?.split('-').reverse().join('.')??'Datum nicht einzeln dokumentiert'}</p>
+   <h2>Quellen</h2>
+   {facility.additionalSources?.length>0&&<ul>{facility.additionalSources.map(url=><li key={url}><a href={url} target="_blank" rel="noopener noreferrer">Weiterführender Beleg ({new URL(url).hostname})</a></li>)}</ul>}
+   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Internetseite des Anbieters</a> · Quellenprüfung: {facility.checkedOn?.split('-').reverse().join('.')??'Datum nicht einzeln dokumentiert'}</p>
   </article>:<>
    <p>{socialIntro}</p>
    <fieldset id="sozialfilter" tabIndex={-1} className="form-fields social-filters"><legend>Angebote filtern</legend>

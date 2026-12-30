@@ -3,7 +3,7 @@ import {spawn} from 'node:child_process';
 import {setTimeout as delay} from 'node:timers/promises';
 import {chromium,expect} from '@playwright/test';
 import chromiumBinary from '@sparticuz/chromium';
-import {socialOffers,getSocialMapGroups} from '../lib/social-directory.mjs';
+import {socialOffers,socialFacilities,getSocialFacilityOffers,getSocialMapGroups} from '../lib/social-directory.mjs';
 
 const base='http://127.0.0.1:5187/bergedorf-gemeinsam/';
 const server=spawn(process.execPath,['node_modules/vite/bin/vite.js','preview','--host','127.0.0.1','--port','5187','--strictPort'],{stdio:'ignore'});
@@ -42,8 +42,27 @@ try {
   const url=new URL(await link.getAttribute('href'));
   assert.equal(url.searchParams.get('travelmode'),'transit');
   assert.equal(url.searchParams.has('origin'),false);
+  await page.goto(base+'#soziales/einrichtung/fluechtlingskontor');
+  await expect(page.getByRole('heading',{name:'Flüchtlingskontor',exact:true})).toBeVisible();
+  await expect(page.getByRole('link',{name:'jhz.bergedorf@hakiju.de'})).toHaveAttribute('href','mailto:jhz.bergedorf@hakiju.de');
+  await expect(page.getByRole('main').getByRole('link',{name:'Flüchtlingskontor',exact:true})).toHaveCount(0);
+  await expect(page.getByRole('main').getByRole('link',{name:'Auf der Karte zeigen'})).toHaveCount(0);
+  await page.goto(base+'#soziales/angebot/ib-integrationszentrum');
+  await expect(page.getByRole('heading',{name:'Weitere Angebote dieser Einrichtung'})).toBeVisible();
+  await expect(page.getByRole('link',{name:'IB – Berufssprachkurse Deutsch B2'})).toBeVisible();
   await page.getByRole('link',{name:'Zur Übersicht'}).click();
  }
+ const detailHashes=socialOffers.map(offer=>['angebot/'+offer.id,offer.name]);
+ for(const facility of socialFacilities){
+  const matching=getSocialFacilityOffers(facility);
+  detailHashes.push(['einrichtung/'+facility.id,matching.length===1?matching[0].name:facility.name]);
+ }
+ for(const [path,name] of detailHashes){
+  await page.evaluate(path=>{location.hash='#soziales/'+path},path);
+  await expect(page.getByRole('heading',{level:1,name,exact:true})).toBeVisible();
+ }
+ await page.goto(base+'#soziales');
+
  await page.getByLabel('Suchbegriff').fill('');
  const enable=async tab=>{
   await tab.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();

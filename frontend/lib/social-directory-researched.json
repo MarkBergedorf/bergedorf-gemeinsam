@@ -569,8 +569,22 @@
       51
     ],
     "providerId": "pfiff",
-    "phone": "040 4109 8481 07",
-    "email": "abhiergemeinsam@pfiff-hamburg.de"
+    "phone": "040 41098481-07",
+    "email": "abhiergemeinsam@pfiff-hamburg.de",
+    "checkedOn": "2026-12-30",
+    "hours": "Telefonsprechstunde mittwochs 10–12 Uhr",
+    "contacts": [
+      {
+        "label": "PFIFF gGmbH – Zentrale",
+        "address": "Brauhausstieg 15–17, 22041 Hamburg",
+        "phone": "040 410984-60",
+        "fax": "040 410984-89",
+        "email": "pfiff@pfiff-hamburg.de"
+      }
+    ],
+    "additionalSources": [
+      "https://www.pfiff-hamburg.de/kontakt/"
+    ]
   },
   {
     "id": "familienberatung-behinderung",
@@ -590,9 +604,23 @@
       "Behinderung"
     ],
     "providerId": "lmb",
-    "phone": "040 270 790 910",
+    "phone": "040 270790-910",
     "format": "Telefonisch",
-    "contactHint": "Telefon- und Videoberatung. Kontakt auch über das Formular des Trägers."
+    "contactHint": "Telefon- und Videoberatung. Kontakt auch über das Formular des Trägers.",
+    "checkedOn": "2026-12-30",
+    "contactUrl": "https://lmbhh.de/unsere-angebote/kinder-und-familie/familienberatung",
+    "hours": "Ab Januar 2027 nennt der Träger donnerstags 16–18 Uhr im aktuellen Hinweis. Abweichende Angaben auf der Trägerseite bitte vorab abgleichen.",
+    "contacts": [
+      {
+        "label": "Leben mit Behinderung Hamburg – Zentrale",
+        "address": "Südring 36, 22303 Hamburg",
+        "phone": "040 270790-0",
+        "email": "info@lmbhh.de"
+      }
+    ],
+    "additionalSources": [
+      "https://lmbhh.de/kontakt"
+    ]
   },
   {
     "id": "come-in-bergedorf",
@@ -636,7 +664,12 @@
     "lat": 53.4900758,
     "lon": 10.2086479,
     "district": "Bergedorf",
-    "positionUrl": "https://www.openstreetmap.org/way/157259485"
+    "positionUrl": "https://www.openstreetmap.org/way/157259485",
+    "checkedOn": "2026-12-30",
+    "additionalFacilityIds": [
+      "familiennetzwerk-foxini",
+      "familiennetzwerk-schilfpark"
+    ]
   },
   {
     "id": "familienrat-bergedorf",
@@ -745,7 +778,13 @@
     "lat": 53.4851313,
     "lon": 10.1650923,
     "district": "Neuallermöhe",
-    "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+    "positionUrl": "https://www.openstreetmap.org/node/2571327555",
+    "checkedOn": "2026-12-30",
+    "phone": "0175 5668571",
+    "contactUrl": "https://ib-nord.de/standort/211992",
+    "additionalSources": [
+      "https://ib-nord.de/standort/211992"
+    ]
   },
   {
     "id": "integra",
@@ -787,7 +826,12 @@
     "lat": 53.4996317,
     "lon": 10.2005837,
     "district": "Lohbrügge",
-    "positionUrl": "https://www.openstreetmap.org/way/234661834"
+    "positionUrl": "https://www.openstreetmap.org/way/234661834",
+    "checkedOn": "2026-12-30",
+    "phone": "040 32806194",
+    "additionalSources": [
+      "https://ib-nord.de/standort/212165"
+    ]
   },
   {
     "id": "jmd-ib",
@@ -809,7 +853,17 @@
     "lat": 53.4868051,
     "lon": 10.213205,
     "district": "Bergedorf",
-    "positionUrl": "https://www.openstreetmap.org/way/238310436"
+    "positionUrl": "https://www.openstreetmap.org/way/238310436",
+    "checkedOn": "2026-12-30",
+    "email": "jmd-hamburg@ib.de",
+    "fax": "040 2395970-20",
+    "hours": "Bergedorf: Montag, Dienstag und Donnerstag 9–17 Uhr, Mittwoch und Freitag 9–13 Uhr laut IB. Beratung nach Terminvereinbarung.",
+    "additionalSources": [
+      "https://www.jugendmigrationsdienste.de/jmd/hamburg-bergedorfib"
+    ],
+    "additionalFacilityIds": [
+      "ib-jmd-tonndorf"
+    ]
   },
   {
     "id": "jmd-invia",
@@ -900,7 +954,13 @@
     "lat": 53.4865803,
     "lon": 10.1805658,
     "district": "Neuallermöhe",
-    "positionUrl": "https://www.openstreetmap.org/way/303531951"
+    "positionUrl": "https://www.openstreetmap.org/way/303531951",
+    "checkedOn": "2026-12-30",
+    "phone": "0175 9031239",
+    "contactUrl": "https://ib-nord.de/standort/211994",
+    "additionalSources": [
+      "https://ib-nord.de/standort/211994"
+    ]
   },
   {
     "id": "legato",
@@ -1075,7 +1135,13 @@
     "lat": 53.4851313,
     "lon": 10.1650923,
     "district": "Neuallermöhe",
-    "positionUrl": "https://www.openstreetmap.org/node/2571327555"
+    "positionUrl": "https://www.openstreetmap.org/node/2571327555",
+    "checkedOn": "2026-12-30",
+    "phone": "0151 57639283",
+    "contactUrl": "https://ib-nord.de/standort/211991",
+    "additionalSources": [
+      "https://ib-nord.de/standort/211991"
+    ]
   },
   {
     "id": "kita-mensch",
@@ -1225,7 +1291,11 @@
     "access": "Feste Anlaufstelle der mobilen Streetwork. Der LGV führt diesen Gebäudepunkt ohne amtlichen Adressstatus.",
     "additionalSources": [
       "https://www.internationaler-bund.de/news-details-hintergruende-und-perspektiven/article/streetwork-findet-nicht-nur-auf-der-strasse-statt"
-    ]
+    ],
+    "phone": "040 23933-431",
+    "email": "streetwork-hamburg@ib.de",
+    "hours": "Montag bis Donnerstag 13–19 Uhr laut IB.",
+    "contactUrl": "https://ib-nord.de/standort/211975"
   },
   {
     "id": "begegnungszentrum-allermoehe",
@@ -1497,7 +1567,31 @@
     ],
     "providerId": "kiju",
     "phone": "040 28 41 08 63-0",
-    "format": "Mobil"
+    "format": "Mobil",
+    "checkedOn": "2026-12-30",
+    "contactAddress": "Alte Holstenstraße 58, 21029 Hamburg",
+    "email": "jhz.bergedorf@hakiju.de",
+    "fax": "040 28410863-9",
+    "contacts": [
+      {
+        "label": "Sven Zibell – Leitung",
+        "phone": "040 28410863-5",
+        "email": "sven.zibell@hakiju.de"
+      },
+      {
+        "label": "Mascha Kemlein – Leitung",
+        "phone": "040 28410863-8",
+        "email": "mascha.kemlein@hakiju.de"
+      },
+      {
+        "label": "Cindy Sommer – Verwaltung",
+        "phone": "040 28410863-0",
+        "email": "cindy.sommer@hakiju.de"
+      }
+    ],
+    "additionalSources": [
+      "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf.html"
+    ]
   },
   {
     "id": "asp-begleiter",
@@ -1543,7 +1637,7 @@
   {
     "id": "fluechtlingskontor",
     "name": "Flüchtlingskontor",
-    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/fluechtlingskontor.html",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/fluechtlingskontor.html",
     "category": "Begleitung",
     "audiences": [
       "Geflüchtete Menschen",
@@ -1554,7 +1648,44 @@
       66
     ],
     "providerId": "kiju",
-    "format": "Mobil"
+    "format": "Mobil",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf.html",
+      "https://www.hakiju.de/jugendhilfezentrum/bezirk-altona/einrichtung/fluechtlingskontor.html"
+    ],
+    "phone": "01522 2634448",
+    "email": "aida.kyshtobekova@hakiju.de",
+    "contacts": [
+      {
+        "label": "Janina Krinke – Flüchtlingskontor",
+        "phone": "01522 2634711",
+        "email": "janina.krinke@hakiju.de"
+      },
+      {
+        "label": "Jugendhilfezentrum Bergedorf – Zentrale",
+        "address": "Alte Holstenstraße 58, 21029 Hamburg",
+        "phone": "040 28410863-0",
+        "fax": "040 28410863-9",
+        "email": "jhz.bergedorf@hakiju.de"
+      },
+      {
+        "label": "Sven Zibell – Leitung",
+        "phone": "040 28410863-5",
+        "email": "sven.zibell@hakiju.de"
+      },
+      {
+        "label": "Mascha Kemlein – Leitung",
+        "phone": "040 28410863-8",
+        "email": "mascha.kemlein@hakiju.de"
+      },
+      {
+        "label": "Cindy Sommer – Verwaltung",
+        "phone": "040 28410863-0",
+        "email": "cindy.sommer@hakiju.de"
+      }
+    ],
+    "contactHint": "Für das Flüchtlingskontor direkt Kontakt aufnehmen. Die Zentrale des Jugendhilfezentrums ist eine zusätzliche Kontaktstelle."
   },
   {
     "id": "greenkids-maedchen",
@@ -1902,8 +2033,11 @@
       "mobile-familienhilfe-rotes-haus-standort"
     ],
     "additionalSources": [
-      "https://sozialraum-bergedorf.de/einrichtung/rotes-haus/"
-    ]
+      "https://sozialraum-bergedorf.de/einrichtung/rotes-haus/",
+      "https://www.bildung-migration-hamburg.de/index.php?id=61&offerId=287"
+    ],
+    "phone": "040 41493210",
+    "email": "beratung-haus23-hh@ib.de"
   },
   {
     "id": "bergedorfer-kinderchor",
@@ -1943,7 +2077,15 @@
     "originIds": [
       57
     ],
-    "providerId": "ib"
+    "providerId": "ib",
+    "checkedOn": "2026-12-30",
+    "phone": "0151 53157029",
+    "contactAddress": "Von-Halem-Straße 23, 21035 Hamburg (Kontaktadresse des IB)",
+    "contactUrl": "https://ib-nord.de/standort/212136",
+    "additionalSources": [
+      "https://ib-nord.de/standort/212136",
+      "https://sozialraum-bergedorf.de/einrichtung/rotes-haus/"
+    ]
   },
   {
     "id": "freiraeume-ensino",
@@ -1979,7 +2121,13 @@
     "lat": 53.4943618,
     "lon": 10.2090537,
     "district": "Lohbrügge",
-    "positionUrl": "https://www.openstreetmap.org/node/2178056979"
+    "positionUrl": "https://www.openstreetmap.org/node/2178056979",
+    "checkedOn": "2026-12-30",
+    "phone": "040 72008119",
+    "contactUrl": "https://ib-nord.de/standort/211976",
+    "additionalSources": [
+      "https://ib-nord.de/standort/211976"
+    ]
   },
   {
     "id": "kita-projekt-regenbogen",
@@ -2447,5 +2595,274 @@
     "lon": 10.1863998,
     "positionUrl": "https://www.openstreetmap.org/way/244875121",
     "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ib-ambulante-hilfen",
+    "name": "IB – Ambulante Hilfen zur Erziehung",
+    "source": "https://ib-nord.de/standort/212037",
+    "providerId": "ib",
+    "category": "Begleitung",
+    "description": "Das Team unterstützt Familien und junge Menschen unter anderem mit sozialpädagogischer Familienhilfe, Erziehungsbeistandschaft und begleitetem Umgang. Beratung nach Abstimmung.",
+    "audiences": [
+      "Familien"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 8972596-15",
+    "fax": "040 8972596-20",
+    "address": "Mohnhof 12, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48650851,
+    "lon": 10.21616819,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443678542&srsName=EPSG%3A4326"
+  },
+  {
+    "id": "ib-integrationszentrum",
+    "name": "IB – Integrationszentrum Bergedorf",
+    "source": "https://ib-nord.de/standort/211965",
+    "providerId": "ib",
+    "category": "Beratung",
+    "description": "Migrationsberatung für Erwachsene und Unterstützung bei der Suche nach Sprachkursen, bei Behördenbriefen und bei Fragen zu Arbeit und Leistungen.",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Migrationsgeschichte"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 2395970-0",
+    "email": "iz-bergedorf@ib.de",
+    "cost": "Kostenlos",
+    "hours": "Offene Sprechstunde Montag 10–12 Uhr und Mittwoch 13–15 Uhr. Weitere Beratung nach telefonischer Vereinbarung.",
+    "address": "Bergedorfer Straße 131, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48692693,
+    "lon": 10.21327371,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443525037&srsName=EPSG%3A4326",
+    "access": "Integrationszentrum, 1. Etage."
+  },
+  {
+    "id": "ib-integrationskurse",
+    "name": "IB – Integrationskurse B1 und Leben in Deutschland",
+    "source": "https://ib-nord.de/standort/211968",
+    "providerId": "ib",
+    "category": "Bildung",
+    "description": "Sprachkurs mit dem Ziel B1 und Orientierungskurs Leben in Deutschland. Anmeldung und Einstufung nach Terminabsprache.",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Migrationsgeschichte"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 2395970-21",
+    "fax": "040 2395970-20",
+    "email": "integrationskurse-hamburg@ib.de",
+    "registration": "Erforderlich",
+    "additionalFacilityIds": [
+      "ib-integrationskurse-kultura"
+    ],
+    "address": "Bergedorfer Straße 131, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48692693,
+    "lon": 10.21327371,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443525037&srsName=EPSG%3A4326",
+    "access": "Integrationszentrum, 1. Etage."
+  },
+  {
+    "id": "ib-respekt-coaches",
+    "name": "JMD Respekt Coaches Bergedorf",
+    "source": "https://ib-nord.de/standort/211969",
+    "providerId": "ib",
+    "category": "Bildung",
+    "description": "Präventionsworkshops mit Schulen zur Stärkung von Respekt, Toleranz und Persönlichkeitsentwicklung. Die Adresse ist der Kontakt zum Projektbüro.",
+    "audiences": [
+      "Schülerinnen und Schüler",
+      "Fachkräfte"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "0170 5600096",
+    "fax": "040 2395970-20",
+    "contactAddress": "Bergedorfer Straße 131, 21029 Hamburg",
+    "contactUrl": "https://ib-nord.de/standort/211969",
+    "relatedFacilityId": "ib-integrationszentrum"
+  },
+  {
+    "id": "ib-berufssprachkurse",
+    "name": "IB – Berufssprachkurse Deutsch B2",
+    "source": "https://ib-nord.de/standort/211967",
+    "providerId": "ib",
+    "category": "Bildung",
+    "description": "Deutschkurse auf dem Niveau B2, die auf die Kommunikation im Berufsleben vorbereiten. Beratung nach Terminvereinbarung.",
+    "audiences": [
+      "Erwachsene",
+      "Menschen mit Migrationsgeschichte"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 2395970-21",
+    "fax": "040 2395970-20",
+    "email": "stella.uesseler@ib.de",
+    "registration": "Erforderlich",
+    "address": "Bergedorfer Straße 131, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48692693,
+    "lon": 10.21327371,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443525037&srsName=EPSG%3A4326",
+    "access": "Integrationszentrum, 1. Etage."
+  },
+  {
+    "id": "ib-wohngruppe-bergedorf",
+    "name": "IB – Jugendhilfe-Wohngruppenhaus Bergedorf-Kern",
+    "source": "https://ib-nord.de/standort/212028",
+    "providerId": "ib",
+    "category": "Betreuung",
+    "description": "Stationäre Jugendhilfe für Kinder und Jugendliche. Für Aufnahme und Besuchsvereinbarung zuerst den Träger kontaktieren.",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 29814-343",
+    "contactAddress": "Rothenhauschaussee 36, 21029 Hamburg",
+    "contactUrl": "https://ib-nord.de/standort/212028",
+    "fax": "040 29814-191"
+  },
+  {
+    "id": "ib-kita-schilfparkkinder",
+    "name": "IB – Kita Schilfparkkinder",
+    "source": "https://ib-nord.de/standort/211681",
+    "providerId": "ib",
+    "category": "Betreuung",
+    "description": "Krippen- und Elementarbetreuung. Anmeldungen und Besichtigungen mit der Kita abstimmen.",
+    "audiences": [
+      "Kinder",
+      "Eltern"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 1823518-18",
+    "fax": "040 1823518-20",
+    "email": "schilfparkkinder-hamburg@ib.de",
+    "hours": "Montag bis Freitag 7–17 Uhr",
+    "address": "Am Schilfpark 20a, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.47907176,
+    "lon": 10.20582285,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443516859&srsName=EPSG%3A4326"
+  },
+  {
+    "id": "ib-lerngruppe-lohbruegge",
+    "name": "IB – Integrative temporäre Lerngruppe Lohbrügge",
+    "source": "https://ib-nord.de/standort/212030",
+    "providerId": "ib",
+    "category": "Bildung",
+    "description": "Sozialpädagogische Unterstützung in einer Kleingruppe für Schülerinnen und Schüler der Jahrgänge 5 und 6. Aufnahme in Abstimmung mit Schule, ReBBZ und Jugendhilfe.",
+    "audiences": [
+      "Schülerinnen und Schüler",
+      "Eltern"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "0160 92158423",
+    "hours": "Bürozeiten 12–14 Uhr und nach Vereinbarung laut Anbieter.",
+    "contactUrl": "https://ib-nord.de/standort/212030",
+    "address": "Binnenfeldredder 7, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.50507929,
+    "lon": 10.20683053,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443529297&srsName=EPSG%3A4326",
+    "access": "In der Stadtteilschule Lohbrügge. Zugang für Teilnehmende nach Abstimmung."
+  },
+  {
+    "id": "ib-wohngruppe-neuallermoehe",
+    "name": "IB – Jugendhilfe-Wohngruppenhaus Neuallermöhe",
+    "source": "https://ib-nord.de/standort/212029",
+    "providerId": "ib",
+    "category": "Betreuung",
+    "description": "Stationäre sozialpädagogische Begleitung für Kinder und Jugendliche. Für Aufnahme und Besuchsvereinbarung zuerst den Träger kontaktieren.",
+    "audiences": [
+      "Kinder",
+      "Jugendliche"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 735975-56",
+    "fax": "040 73580754",
+    "contactAddress": "Von-Halem-Straße 23, 21035 Hamburg",
+    "contactUrl": "https://ib-nord.de/standort/212029"
+  },
+  {
+    "id": "ib-kita-fleetkinder",
+    "name": "IB – Kita Fleetkinder",
+    "source": "https://ib-nord.de/standort/211055",
+    "providerId": "ib",
+    "category": "Betreuung",
+    "description": "Bildung und Betreuung für Kinder von 0 bis 6 Jahren am Bildungsort Neuallermöhe. Kita-Platz und Besuch beim Träger anfragen.",
+    "audiences": [
+      "Kinder",
+      "Eltern"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 73597070-10",
+    "fax": "040 73597070-19",
+    "email": "fleetkinder-hamburg@ib.de",
+    "hours": "Montag bis Donnerstag 6–18 Uhr, Freitag 6–17 Uhr",
+    "address": "Walter-Rothenburg-Weg 39, 21035 Hamburg",
+    "district": "Neuallermöhe",
+    "lat": 53.48629717,
+    "lon": 10.15265919,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443794407&srsName=EPSG%3A4326"
+  },
+  {
+    "id": "ib-freiwilligendienste-hamburg",
+    "name": "IB Nord – Freiwilligendienste Hamburg",
+    "source": "https://ib-nord.de/standort/210890",
+    "providerId": "ib",
+    "category": "Bildung",
+    "description": "Beratung und Vermittlung für FSJ und BFD in Hamburg. Mögliche Einsatzorte und Beratungstermine beim Träger erfragen.",
+    "audiences": [
+      "Jugendliche",
+      "Junge Erwachsene",
+      "Erwachsene"
+    ],
+    "checkedOn": "2026-12-30",
+    "phone": "040 2780774-0",
+    "fax": "040 2780774-33",
+    "email": "freiwilligendienste-hamburg@ib.de",
+    "contactAddress": "Weidestraße 120a, 22083 Hamburg",
+    "contactUrl": "https://ib-nord.de/freiwillig-im-norden/hamburg",
+    "additionalSources": [
+      "https://www.hamburg.de/resource/blob/217184/a0b41b04b01531fc4559c074a9ba93a9/broschuere-fsj-foej-data.pdf#page=26"
+    ]
+  },
+  {
+    "id": "hakiju-familienkontor",
+    "name": "HaKiJu – Sozialraumprojekt Familienkontor",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-familienkontor.html",
+    "providerId": "kiju",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Beratung und Begleitung von Familien im Bezirk. Die Vermittlung in das Projekt erfolgt über das Jugendamt Bergedorf.",
+    "format": "Mobil",
+    "checkedOn": "2026-12-30",
+    "phone": "01522 2634041",
+    "email": "jennifer.schroeder@hakiju.de",
+    "contactAddress": "Weidenbaumsweg 2–4, 21029 Hamburg",
+    "additionalSources": [
+      "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf.html"
+    ]
+  },
+  {
+    "id": "hakiju-deliberatio",
+    "name": "HaKiJu – Kurzzeitintervention Deliberatio",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sha-kurzzeitintervention-deliberatio.html",
+    "providerId": "kiju",
+    "category": "Begleitung",
+    "audiences": [
+      "Familien"
+    ],
+    "description": "Vorübergehende Unterstützung für Familien in Neuallermöhe und Bergedorf-West. Das Team berät, begleitet und arbeitet bei Bedarf aufsuchend.",
+    "format": "Mobil",
+    "checkedOn": "2026-12-30",
+    "phone": "040 284108633",
+    "email": "joerdis.wetzel@hakiju.de",
+    "contactAddress": "Alte Holstenstraße 58, 21029 Hamburg",
+    "additionalSources": [
+      "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf.html"
+    ]
   }
 ]

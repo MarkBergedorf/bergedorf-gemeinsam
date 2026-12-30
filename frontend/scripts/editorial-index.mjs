@@ -7,7 +7,7 @@ import {historyTopics} from '../lib/history-overview.mjs';
 import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
-import {socialOffers,socialLocations,getSocialVisitSites} from '../lib/social-directory.mjs';
+import {socialOffers,socialLocations,getSocialVisitSites,getSocialFacilityOffers} from '../lib/social-directory.mjs';
 import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -28,10 +28,12 @@ const days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturda
 
 const socialOffersByHref=new Map(socialOffers.map(offer=>['#soziales/angebot/'+offer.id,offer]));
 function details(entry) {
-  const socialOffer=socialOffersByHref.get(entry.href);
+  let socialOffer=socialOffersByHref.get(entry.href);
   const facility=socialOffer?socialLocations.get(socialOffer.facilityId):
     entry.href.startsWith('#soziales/einrichtung/')?socialLocations.get(entry.href.split('/').at(-1)):null;
   if(facility){
+    const matching=getSocialFacilityOffers(facility);
+    socialOffer??=matching.length===1?matching[0]:undefined;
     const sources=[
       {url:socialOffer?.source??facility.source,label:'Quelle zum Angebot oder zur Einrichtung'},
       ...(socialOffer?getSocialVisitSites(socialOffer):[facility]).map(site=>({url:site.positionUrl,label:'Kartenposition '+(site.address??site.name)})),
@@ -39,6 +41,9 @@ function details(entry) {
     ].filter(source=>safeUrl(source.url));
     const notes=[
       facility.provider&&'Träger: '+facility.provider,
+      socialOffer?.contactAddress&&'Kontaktanschrift: '+socialOffer.contactAddress,
+      socialOffer?.fax&&'Fax: '+socialOffer.fax,
+      ...(socialOffer?.contacts??[]).map(contact=>[contact.label,contact.address,contact.phone,contact.email,contact.fax&&'Fax '+contact.fax].filter(Boolean).join(' · ')),
       socialOffer?.email&&'E-Mail: '+socialOffer.email,
       socialOffer?.areas?.length&&'Zuständige Sozialräume: '+socialOffer.areas.join(', '),
       facility.externalLocation&&'Besuchsort außerhalb des Bezirks Bergedorf',

@@ -33,3 +33,11 @@
  .social-result-card dl {grid-template-columns:minmax(0,1fr)}
  .social-result-card dd {margin-bottom:.3rem}
 }
+.social-detail-facts {display:grid;grid-template-columns:minmax(8rem,max-content) minmax(0,1fr);gap:.4rem 1rem}
+.social-detail-facts dt {font-weight:600}
+.social-detail-facts dd {margin:0;overflow-wrap:anywhere}
+.page-content:has(.social-detail-facts) a {text-decoration:underline;text-underline-offset:.15em}
+@media (max-width:480px) {
+ .social-detail-facts {grid-template-columns:minmax(0,1fr)}
+ .social-detail-facts dd {margin-bottom:.4rem}
+}
