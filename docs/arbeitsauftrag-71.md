@@ -76,7 +76,7 @@ Die farbigen Kürzel sind auch unabhängig von der Farbe unterscheidbar. Die Leg
 
 Vier Hauptfilter bleiben sichtbar, zusätzliche Filter sind aufklappbar, und die Liste zeigt zunächst 20 Angebote. Kartenstandorte werden aus allen Treffern ermittelt. Die Entfernungssortierung verwendet Luftlinien. Favoriten werden als Angebots-IDs im Browser gespeichert. Kartenhintergrund und Standortabfrage bleiben an die bestehenden freiwilligen Handlungen gebunden. Meldungen öffnen das E-Mail-Programm.
 
-Für die folgenden Fälle wurden die dokumentierte Besuchsadresse und ein [OpenStreetMap-Adressobjekt](https://www.openstreetmap.org/copyright) abgeglichen. Die geografischen Punkte bezeichnen Gebäude. Angaben zum Eingang und zur Zugänglichkeit sind davon unabhängig. Für Clippo Boberg (Bockhorster Weg 3a) lieferte die Suche nur das Straßenobjekt; der bisherige offene Befund bleibt bestehen. Die 29. Dezember 2026 dokumentierte Quellenprüfung wird separat von diesem Koordinatenabgleich angezeigt.
+Für die folgenden Fälle wurden die dokumentierte Besuchsadresse und ein [OpenStreetMap-Adressobjekt](https://www.openstreetmap.org/copyright) abgeglichen. Die geografischen Punkte bezeichnen Gebäude. Angaben zum Eingang und zur Zugänglichkeit sind davon unabhängig. Für Clippo Boberg (Bockhorster Weg 3a) lieferte die Suche nur das Straßenobjekt; der bisherige offene Befund bleibt bestehen. Die am 29. Dezember 2026 dokumentierte Quellenprüfung wird separat von diesem Koordinatenabgleich angezeigt.
 
 | Angebot | Bereits dokumentierte Anschrift und Quelle | Positionsbefund |
 | --- | --- | --- |
