@@ -1226,7 +1226,7 @@
   },
   {
     "title": "Wir sind stark! – Gruppenangebot",
-    "description": "Haus Warwisch e.V. Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "description": "Haus Warwisch e.V. Billwerder Billdeich 648a, 21033 Hamburg Angebote und Kontaktinformationen im Sozialverzeichnis.",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-wir-sind-stark/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-wir-sind-stark/quer.png"
@@ -1412,6 +1412,41 @@
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-seniorenkreis-ochsenwerder/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-seniorenkreis-ochsenwerder/quer.png"
+  },
+  {
+    "title": "Jugendgruppen-Segelzentrum Dove-Elbe",
+    "description": "Jugendgruppen-Segelzentrum Dove-Elbe e.V. Moorfleeter Deich, gegenüber Hausnummer 433, 22113 Hamburg Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-segelzentrum-dove-elbe/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-segelzentrum-dove-elbe/quer.png"
+  },
+  {
+    "title": "Mona Lisa – Mädchen-Kunstgruppe",
+    "description": "Haus Warwisch e.V. Billwerder Billdeich 648a, 21033 Hamburg Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-mona-lisa-kunstgruppe/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-mona-lisa-kunstgruppe/quer.png"
+  },
+  {
+    "title": "Babylotsen am Bethesda Krankenhaus",
+    "description": "Stiftung Familienorientierte Nachsorge Hamburg SeeYou Glindersweg 80, 21029 Hamburg Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-babylotsen-bethesda/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-babylotsen-bethesda/quer.png"
+  },
+  {
+    "title": "LandFrauenortsverein Marschlande",
+    "description": "LandFrauenverband Hamburg e.V. – Ortsverein Marschlande Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-landfrauen-marschlande/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-landfrauen-marschlande/quer.png"
+  },
+  {
+    "title": "Familienhebammensprechstunde im KiFaZ Lohbrügge",
+    "description": "Sprungbrett e.V. Fritz-Lindemann-Weg 2, 21031 Hamburg Angebote und Kontaktinformationen im Sozialverzeichnis.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-familienhebammensprechstunde-lohbruegge/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-einrichtung-familienhebammensprechstunde-lohbruegge/quer.png"
   },
   {
     "title": "Soziales Dienstleistungszentrum Bergedorf",
@@ -1688,14 +1723,14 @@
   },
   {
     "title": "Familienteam Sprungbrett – Lohbrügge",
-    "description": "Beratung und Frühe Hilfen rund um Schwangerschaft und die erste Zeit mit dem Kind. Beratung Werdende Eltern Eltern Familien Familienteam Sprungbrett – Lohbrügge Leuschnerstraße 86, 21031 Hamburg Lohbrügge 040 735 92 74 00",
+    "description": "Beratung und Frühe Hilfen rund um Schwangerschaft und die erste Zeit mit dem Kind. Beratung Werdende Eltern Eltern Familien Familienteam Sprungbrett – Lohbrügge Leuschnerstraße 86, 21031 Hamburg Kostenlos Lohbrügge Deutsch 040 735 92 74 00",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienteam-lohbruegge/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienteam-lohbruegge/quer.png"
   },
   {
     "title": "Familienteam Sprungbrett – Neuallermöhe, Vierlande und Marschlande",
-    "description": "Beratung und Frühe Hilfen für Familien in Neuallermöhe, den Vierlanden und den Marschlanden. Beratung Werdende Eltern Eltern Familien Familienteam Sprungbrett – Neuallermöhe, Vierlande und Marschlande Otto-Grot-Straße 90, 21035 Hamburg Neuallermöhe …",
+    "description": "Beratung und Frühe Hilfen für Familien in Neuallermöhe, den Vierlanden und den Marschlanden. Beratung Werdende Eltern Eltern Familien Familienteam Sprungbrett – Neuallermöhe, Vierlande und Marschlande Otto-Grot-Straße 90, 21035 Hamburg Kostenlos …",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienteam-neuallermoehe/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienteam-neuallermoehe/quer.png"
@@ -1884,7 +1919,7 @@
   },
   {
     "title": "Freizeitheim und Segelzentrum Haus Warwisch",
-    "description": "Gruppenaufenthalte und naturbezogene Freizeitangebote für Kinder und Jugendliche. Freizeit Kinder Jugendliche Familien Freizeitheim und Segelzentrum Haus Warwisch Wrauster Bogen 54, 21037 Hamburg",
+    "description": "Gruppenaufenthalte und naturbezogene Freizeitangebote für Kinder und Jugendliche. Freizeit Kinder Jugendliche Familien Freizeitheim und Segelzentrum Haus Warwisch Wrauster Bogen 54, 21037 Hamburg 040 723 04 58",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-haus-warwisch/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-haus-warwisch/quer.png"
@@ -1975,7 +2010,7 @@
   },
   {
     "title": "Familienteam Nestlotsen",
-    "description": "Frühe Hilfen und Unterstützung für Eltern rund um Geburt und die erste Zeit mit dem Kind. Begleitung Werdende Eltern Eltern Familien Familienteam Nestlotsen Oberer Landweg 2, 21033 Hamburg",
+    "description": "Frühe Hilfen und Unterstützung für Eltern rund um Geburt und die erste Zeit mit dem Kind. Begleitung Werdende Eltern Eltern Familien Familienteam Nestlotsen Oberer Landweg 2, 21033 Hamburg Kostenlos Hebammen- und Sozialsprechstunde: donnerstags 9–11 …",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-nestlotsen/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-nestlotsen/quer.png"
@@ -1989,7 +2024,7 @@
   },
   {
     "title": "Wir sind stark! – Gruppenangebot",
-    "description": "Gruppenangebot im Bunten Haus. Details zur Teilnahme beim Verein erfragen. Betreuung Kinder Wir sind stark! – Gruppenangebot Gruppe",
+    "description": "Gruppenangebot im Bunten Haus. Details zur Teilnahme beim Verein erfragen. Betreuung Kinder Wir sind stark! – Gruppenangebot Billwerder Billdeich 648a, 21033 Hamburg Gruppe 040 721 60 15",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-wir-sind-stark/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-wir-sind-stark/quer.png"
@@ -2115,7 +2150,7 @@
   },
   {
     "title": "Lucie Mädchengruppe",
-    "description": "Gruppenangebot von Haus Warwisch in Lohbrügge. Die Teilnahme wird über den Träger geklärt. Betreuung Mädchen Lucie Mädchengruppe Ludwig-Rosenberg-Ring 5, 21031 Hamburg Gruppe",
+    "description": "Gruppenangebot von Haus Warwisch in Lohbrügge. Die Teilnahme wird über den Träger geklärt. Betreuung Mädchen Lucie Mädchengruppe Ludwig-Rosenberg-Ring 5, 21031 Hamburg Gruppe 0157 302 721 30",
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-lucie-maedchengruppe/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-lucie-maedchengruppe/quer.png"
@@ -2175,6 +2210,41 @@
     "topic": "Soziales, Beratung & Hilfsangebote",
     "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-seniorenkreis-ochsenwerder/",
     "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-seniorenkreis-ochsenwerder/quer.png"
+  },
+  {
+    "title": "Jugendgruppen-Segelzentrum Dove-Elbe",
+    "description": "Wassersport und Naturerlebnisse für Jugendgruppen. Das Netzwerk nennt Segelkurse, Angeln, Kanu, Stand-up-Paddling, Schwimmen und Zelten. Teilnahme, Termine und Kosten bitte beim Verein erfragen.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-segelzentrum-dove-elbe/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-segelzentrum-dove-elbe/quer.png"
+  },
+  {
+    "title": "Mona Lisa – Mädchen-Kunstgruppe",
+    "description": "Kreativgruppe für Grundschülerinnen ab der zweiten Klasse mit emotionalem oder sozialem Unterstützungsbedarf. Laut Sozialraum Bergedorf stehen acht Plätze je Schulhalbjahr zur Verfügung.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-mona-lisa-kunstgruppe/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-mona-lisa-kunstgruppe/quer.png"
+  },
+  {
+    "title": "Babylotsen am Bethesda Krankenhaus",
+    "description": "Persönliche Beratung rund um die Geburt und Vermittlung passender Unterstützung. Eltern können direkt Kontakt aufnehmen oder mit ihrem Einverständnis über die Geburtshilfe vermittelt werden.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-babylotsen-bethesda/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-babylotsen-bethesda/quer.png"
+  },
+  {
+    "title": "LandFrauenortsverein Marschlande",
+    "description": "Begegnung, Vorträge, Bewegung und gemeinsame Ausflüge für Frauen, unter anderem aus Reitbrook, Allermöhe, Moorfleet und Ochsenwerder. Der Jahresbeitrag für die Mitgliedschaft beträgt laut Ortsverein 56 Euro.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-landfrauen-marschlande/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-landfrauen-marschlande/quer.png"
+  },
+  {
+    "title": "Familienhebammensprechstunde im KiFaZ Lohbrügge",
+    "description": "Beratung für werdende Eltern und Familien aus Lohbrügge und Boberg zu Schwangerschaft, Versorgung des Babys und Fragen nach der Geburt. Bitte einen Termin vereinbaren.",
+    "topic": "Soziales, Beratung & Hilfsangebote",
+    "url": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienhebammensprechstunde-lohbruegge/",
+    "image": "https://markbergedorf.github.io/bergedorf-gemeinsam/teilen/soziales-angebot-familienhebammensprechstunde-lohbruegge/quer.png"
   },
   {
     "title": "Anlaufstelle für Sozialleistungen",

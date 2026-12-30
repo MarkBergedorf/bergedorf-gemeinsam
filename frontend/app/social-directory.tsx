@@ -57,7 +57,7 @@ function SocialMap({offers}:{offers:typeof socialOffers}){
       popup.append(line);
      }
      const route=document.createElement('a');
-     route.href=transitDirections(facility.address)!;
+     route.href=transitDirections(facility.routeDestination??facility.address)!;
      route.target='_blank';
      route.rel='noopener noreferrer';
      route.textContent='ÖPNV-Route in Google Maps planen';
@@ -126,10 +126,10 @@ export function SocialDirectory(){
    </dl>
    {offer?.phone&&<p>Telefon <a href={'tel:'+offer.phone.replace(/[^0-9+]/gu,'')}>{offer.phone}</a></p>}
    {offer?.email&&<p><a href={'mailto:'+offer.email}>{offer.email}</a></p>}
-   {facility.address&&<TransitLinks destination={facility.address}/>}
+   {facility.address&&<TransitLinks destination={facility.routeDestination??facility.address}/>}
    {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>entry.facilityId===facility.id).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
    {facility.externalLocation&&<p>Persönlicher Besuchsort außerhalb des Bezirks Bergedorf.</p>}
-   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Geprüft am 29.12.2026</p>
+   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Geprüft am {facility.checkedOn?.split('-').reverse().join('.')??'29.12.2026'}</p>
   </article>:<>
    <p>{socialIntro}</p>
    <fieldset className="form-fields"><legend>Angebote filtern</legend>
