@@ -32,6 +32,12 @@ function ContactFields({entry}:{entry:{phone?:string,email?:string,fax?:string,a
  </dl>;
 }
 
+function focusSocialMap(){
+ const title=document.getElementById('social-map-title');
+ title?.focus({preventScroll:true});
+ title?.scrollIntoView({block:'center'});
+}
+
 export function SocialDirectory(){
  const route=useRoute();
  const [filters,setFilters]=useState(initialFilters);
@@ -85,9 +91,9 @@ export function SocialDirectory(){
   appliedMapLink.current=link;
   setSelected([focusOffer]);
   setMapTarget(current=>({id:focusOffer,address:target.address,request:current.request+1}));
-  requestAnimationFrame(()=>document.getElementById('social-map-title')?.focus());
+  requestAnimationFrame(focusSocialMap);
  },[route.tab,focusOffer,focusSite,offers]);
- const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));document.getElementById('social-map-title')?.focus()};
+ const showOnMap=(id:string,address:string)=>{setSelected([id]);setMapTarget(current=>({id,address,request:current.request+1}));focusSocialMap()};
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
  const reportHref=(name?:string)=>'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(name?' – '+name:''));
  const categories=[
