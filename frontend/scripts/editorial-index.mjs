@@ -7,7 +7,7 @@ import {historyTopics} from '../lib/history-overview.mjs';
 import {editorialHistoryScript,editorialNavigation,editorialStylesheet} from './editorial-navigation.mjs';
 import {editorialIndexLabel,editorialIndexPath} from '../lib/editorial-index-path.mjs';
 import {publicGeometry} from './editorial-coverage.mjs';
-import {socialOffers,socialLocations} from '../lib/social-directory.mjs';
+import {socialOffers,socialLocations,getSocialVisitSites} from '../lib/social-directory.mjs';
 import {editorialDetails} from './editorial-details.mjs';
 import {mkdir, writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
@@ -34,7 +34,7 @@ function details(entry) {
   if(facility){
     const sources=[
       {url:socialOffer?.source??facility.source,label:'Quelle zum Angebot oder zur Einrichtung'},
-      {url:facility.positionUrl,label:'Quelle zur Kartenposition'},
+      ...(socialOffer?getSocialVisitSites(socialOffer):[facility]).map(site=>({url:site.positionUrl,label:'Kartenposition '+(site.address??site.name)})),
       ...(facility.additionalSources??[]).map(url=>({url,label:'Weiterführender Beleg'})),
     ].filter(source=>safeUrl(source.url));
     const notes=[

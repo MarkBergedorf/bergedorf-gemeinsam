@@ -12,8 +12,8 @@ const styles:Record<string,[string,string]>={
 };
 const districtBounds:[[number,number],[number,number]]=[[53.39,10.02],[53.53,10.35]];
 
-export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSelect}:{
- target:{id:string,request:number};onSelect:(ids:string[])=>void;
+export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSelect,district}:{
+ target:{id:string,address?:string,request:number};onSelect:(ids:string[])=>void;district:string;
  offers:typeof socialOffers;visibleCategories:Set<string>;onToggleCategory:(category:string)=>void;
 }){
  const [consent,setConsent]=useState(false);
@@ -21,10 +21,10 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
  const root=useRef<HTMLDivElement>(null);
  const reset=useRef<()=>void>(()=>{});
  const update=useRef<()=>void>(()=>{});
- const highlight=useRef<(id:string)=>void>(()=>{});
+ const highlight=useRef<(id:string,address?:string)=>void>(()=>{});
  const targetRef=useRef(target);targetRef.current=target;
- const activeLocation=useRef('');
- const locations=getSocialMapGroups(offers);
+ const activeAddress=useRef('');
+ const locations=getSocialMapGroups(offers,district);
  const locationsRef=useRef(locations);
  locationsRef.current=locations;
  const privacy=useMapPrivacy('openfreemap',()=>setConsent(true));
@@ -43,7 +43,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
    const map=L.map(root.current,{...mapInteractionOptions,zoomControl:false,fadeAnimation:false,doubleClickZoom:true,touchZoom:true});
    const zoom=L.control.zoom({zoomInTitle:'Karte vergrößern',zoomOutTitle:'Karte verkleinern'}).addTo(map);
    zoom.getContainer()?.setAttribute('aria-label','Kartenzoom');
-   reset.current=()=>map.fitBounds(districtBounds,{padding:[22,22],animate:false});
+   reset.current=()=>map.fitBounds([...districtBounds,...locationsRef.current.filter(({facility})=>facility.externalLocation).map(({facility})=>[facility.lat,facility.lon] as [number,number])],{padding:[22,22],animate:false});
    reset.current();
    dispose=()=>map.remove();
    tiles.historyTiles(L,()=>{if(active)setFailed(true)},{baseUrl:import.meta.env.BASE_URL}).addTo(map);
@@ -63,6 +63,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     const address=document.createElement('p');
     address.textContent=entry.facility.address;
     location.append(heading,address);
+    if(entry.facility.access){const note=document.createElement('p');note.textContent=entry.facility.access;location.append(note);}
     const list=document.createElement('ul');
     for(const offer of entry.offers){
      const item=document.createElement('li'),link=document.createElement('a');
@@ -90,7 +91,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     map.getContainer().dataset.zoom=String(map.getZoom());
     markers.clearLayers();
     const entriesAtZoom=points();
-    const targetAddress=entriesAtZoom.find(entry=>entry.offers.some(offer=>offer.id===activeLocation.current))?.id;
+    const targetAddress=activeAddress.current;
     for(const group of displayClusters(entriesAtZoom,entry=>map.project([entry.lat,entry.lon]),targetAddress)){
      const entries=group.entries as ReturnType<typeof points>;
      const count=entries.length;
@@ -172,9 +173,9 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     }
    };
    const onZoom=()=>paint();
-   highlight.current=id=>{
-    const entry=points().find(point=>point.offers.some(offer=>offer.id===id));
-    activeLocation.current=id;
+   highlight.current=(id,address)=>{
+    const entry=points().find(point=>(!address||point.id===address)&&point.offers.some(offer=>offer.id===id));
+    activeAddress.current=entry?.id??'';
     if(entry){map.invalidateSize({pan:false});map.setView([entry.lat,entry.lon],Math.max(map.getZoom(),17),{animate:false});}
     paint();
     if(entry)openTarget?.();
@@ -190,14 +191,14 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
    };
    if(locationsRef.current.length!==getSocialMapGroups(socialOffers).length)fit();
    update.current();
-   if(targetRef.current.id)highlight.current(targetRef.current.id);
+   if(targetRef.current.id)highlight.current(targetRef.current.id,targetRef.current.address);
    observer=new ResizeObserver(()=>map.invalidateSize({pan:false}));
    observer.observe(root.current);
   }).catch(()=>{if(active)setFailed(true)});
   return ()=>{active=false;controller.abort();observer?.disconnect();update.current=()=>{};reset.current=()=>{};highlight.current=()=>{};dispose()};
  },[consent]);
- useEffect(()=>update.current(),[offers]);
- useEffect(()=>highlight.current(target.id),[target]);
+ useEffect(()=>update.current(),[offers,district]);
+ useEffect(()=>highlight.current(target.id,target.address),[target]);
  return <section className="panel" aria-labelledby="social-map-title">
   <h2 id="social-map-title" tabIndex={-1}>Sozialraumkarte</h2>
   {!consent?<button className="outline small" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button>:<>
@@ -218,7 +219,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     </label>)}
    </fieldset>
   </section>
-  <p>Amtliche Adresspunkte: <a href="https://suche.transparenz.hamburg.de/dataset/inspire-hh-adressen-hauskoordinaten22" rel="noopener noreferrer" target="_blank">Landesbetrieb Geoinformation und Vermessung Hamburg</a>, <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener noreferrer" target="_blank">Datenlizenz Deutschland – Namensnennung 2.0</a>.</p>
+  <p>Hamburger Hauskoordinaten: <a href="https://suche.transparenz.hamburg.de/dataset/zentraler-adressservice-hamburg6" rel="noopener noreferrer" target="_blank">Landesbetrieb Geoinformation und Vermessung Hamburg</a>, <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener noreferrer" target="_blank">Datenlizenz Deutschland – Namensnennung 2.0</a>.</p>
   {privacy.dialog}
  </section>;
 }

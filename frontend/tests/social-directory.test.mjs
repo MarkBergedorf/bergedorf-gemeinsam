@@ -11,7 +11,7 @@ test('Social directory links unique offers to sourced public facilities',()=>{
   assert.equal(new URL(facility.source).protocol,'https:');
   if(facility.positionUrl){
    const position=new URL(facility.positionUrl);
-   assert.ok(['www.openstreetmap.org','geodienste.hamburg.de'].includes(position.hostname));
+   assert.ok(['www.openstreetmap.org','geodienste.hamburg.de','www.nordkirche.de','www.google.com'].includes(position.hostname));
    assert.ok(Number.isFinite(facility.lat)&&Number.isFinite(facility.lon));
   }else assert.ok(facility.lat===undefined&&facility.lon===undefined);
  }
@@ -69,4 +69,16 @@ test('Ergänzte Angebote sind nach Zuständigkeit, Kosten und Teilnahmeform auff
  assert.ok(filterSocialOffers({area:'Marschlande',format:'Gruppe',cost:'Kostenlos',audience:'Mädchen'}).some(offer=>offer.id==='mona-lisa-kunstgruppe'));
  assert.ok(filterSocialOffers({query:'wassersport',district:'Allermöhe'}).some(offer=>offer.id==='segelzentrum-dove-elbe'));
  assert.ok(filterSocialOffers({stepFree:true,language:'Deutsch',registration:'Erforderlich'}).some(offer=>offer.id==='familienhebammensprechstunde-lohbruegge'));
+});
+
+test('Mehrere Besuchsorte bleiben unter einem Angebot erreichbar und nach Besuchsstadtteil filterbar',async()=>{
+ const {getSocialMapGroups,getSocialVisitSites,mapLocationKey}=await import('../lib/social-directory.mjs');
+ const offer=socialOffers.find(entry=>entry.id==='muetterberatung-bergedorf');
+ assert.equal(getSocialVisitSites(offer).length,3);
+ assert.equal(getSocialMapGroups([offer]).length,3);
+ assert.equal(getSocialMapGroups([offer],'Neuallermöhe').length,1);
+ assert.ok(filterSocialOffers({district:'Neuallermöhe',query:'Mütterberatung'}).includes(offer));
+ assert.equal(socialOffers.length,115);
+ assert.equal(getSocialMapGroups(socialOffers).length,77);
+ assert.equal(socialOffers.filter(entry=>!getSocialVisitSites(entry).some(mapLocationKey)).length,12);
 });

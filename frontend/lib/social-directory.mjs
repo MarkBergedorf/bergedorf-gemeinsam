@@ -1,3 +1,4 @@
+import extraSites from './social-directory-extra-sites.json' with {type:'json'};
 import {researchedSocialFacilities,researchedSocialOffers} from './social-directory-research.mjs';
 import {verifiedSocialFacilities,verifiedSocialOffers} from './social-directory-verified.mjs';
 
@@ -9,8 +10,9 @@ export const socialAreas=['Bergedorf-Kern','Lohbrügge','Marschlande','Neuallerm
 export const socialCategories=['Begleitung','Beratung','Betreuung','Bildung','Freizeit','Offene Kinder- und Jugendarbeit','Psychosoziale Gesundheit'];
 const districtOffice='Bezirksamt Bergedorf';
 export const socialFacilities=[
- ...verifiedSocialFacilities.map(entry=>({...entry,checkedOn:'2026-12-29'})),
+ ...verifiedSocialFacilities.map(entry=>({...entry,checkedOn:entry.checkedOn??'2026-12-29'})),
  ...researchedSocialFacilities,
+ ...extraSites,
  {id:'soziales-dienstleistungszentrum',checkedOn:'2026-12-29',name:'Soziales Dienstleistungszentrum Bergedorf',provider:districtOffice,district:'Bergedorf',
   address:'Weidenbaumsweg 21, 21029 Hamburg',access:'Eingang C, 2. Obergeschoss',
   lat:53.4889256,lon:10.2070102,positionUrl:'https://www.openstreetmap.org/node/13931748301',
@@ -50,15 +52,19 @@ export const townsBySocialArea={
 };
 export const socialLocations=new Map(socialFacilities.map(facility=>[facility.id,facility]));
 export const mapLocationKey=facility=>facility.positionUrl&&facility.address;
-export function getSocialMapGroups(offers){
+export function getSocialVisitSites(offer){
+ return [offer.facilityId,...(offer.additionalFacilityIds??[])].map(id=>socialLocations.get(id));
+}
+export function getSocialMapGroups(offers,district=''){
  const groups=new Map();
  for(const offer of offers){
-  const facility=socialLocations.get(offer.facilityId);
-  const key=mapLocationKey(facility);
-  if(!key)continue;
-  const group=groups.get(key)??{facility,offers:[]};
-  group.offers.push(offer);
-  groups.set(key,group);
+  for(const facility of getSocialVisitSites(offer)){
+   const key=mapLocationKey(facility);
+   if(!key||(district&&district!==facility.district))continue;
+   const group=groups.get(key)??{facility,offers:[]};
+   if(!group.offers.includes(offer))group.offers.push(offer);
+   groups.set(key,group);
+  }
  }
  return [...groups.values()];
 }
@@ -73,10 +79,10 @@ export function distanceInKm(start,facility){
 }
 export function filterSocialOffers(filters={}){
  return socialOffers.filter(offer=>{
-  const facility=socialLocations.get(offer.facilityId);
-  const haystack=normalize([offer.name,offer.description,offer.category,...offer.keywords,...offer.audiences,facility.name,facility.provider,facility.district,facility.address].join(' '));
+  const sites=getSocialVisitSites(offer);
+  const haystack=normalize([offer.name,offer.description,offer.category,...offer.keywords,...offer.audiences,...sites.flatMap(site=>[site.name,site.provider,site.district,site.address])].join(' '));
   return (!filters.category||offer.category===filters.category||offer.categories?.includes(filters.category))&&
-    (!filters.district||facility.district===filters.district)&&
+    (!filters.district||sites.some(site=>site.district===filters.district))&&
     (!filters.area||offer.areas?.includes(filters.area))&&
     (!filters.reaches||offer.areas?.some(area=>townsBySocialArea[area]?.includes(filters.reaches)))&&
     (!filters.registration||(offer.registration??'Unbekannt')===filters.registration)&&
@@ -85,7 +91,7 @@ export function filterSocialOffers(filters={}){
     (!filters.language||offer.languages?.includes(filters.language))&&
     (filters.age==null||((offer.minAge!=null||offer.maxAge!=null)&&filters.age>=(offer.minAge??0)&&filters.age<=(offer.maxAge??Infinity)))&&
     (!filters.openNow||isOpenSocialOffer(offer,filters.now))&&
-    (!filters.radius||distanceInKm(filters.start,facility)<=filters.radius)&&
+    (!filters.radius||sites.some(site=>(!filters.district||site.district===filters.district)&&distanceInKm(filters.start,site)<=filters.radius))&&
     (!filters.audience||offer.audiences.includes(filters.audience))&&
     (!filters.cost||(offer.cost||'Unbekannt')===filters.cost)&&
     normalize(filters.query??'').trim().split(/\s+/u).every(term=>haystack.includes(term));

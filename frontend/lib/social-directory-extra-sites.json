@@ -1,0 +1,110 @@
+[
+  {
+    "id": "schuldnerberatung-eilbek-standort",
+    "address": "Hammer Steindamm 44, 22089 Hamburg",
+    "district": "Eilbek",
+    "lat": 53.56619017,
+    "lon": 10.05656768,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443601460&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "name": "hamburger arbeit – Beratungsstelle Eilbek",
+    "source": "https://www.hamburger-arbeit.de/schuldner-und-insolvenzberatung/",
+    "externalLocation": true
+  },
+  {
+    "id": "muetterberatung-kifaz-standort",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "district": "Neuallermöhe",
+    "lat": 53.48780581,
+    "lon": 10.15717013,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443700967&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "name": "Mütterberatung im Kinder- und Familienzentrum Allermöhe",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/gesundheit/muetterberatung-56608",
+    "access": "Donnerstags 14–15 Uhr."
+  },
+  {
+    "id": "muetterberatung-roepraredder-standort",
+    "address": "Röpraredder 70, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.5108648,
+    "lon": 10.21045282,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443720896&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "name": "Mütterberatung im Eltern-Kind-Zentrum Lohbrügge Ost",
+    "source": "https://www.hamburg.de/politik-und-verwaltung/bezirke/bergedorf/themen/gesundheit/muetterberatung-56608",
+    "access": "Donnerstags 10–11 Uhr."
+  },
+  {
+    "id": "kita-mensch-wackelzahn-standort",
+    "address": "Bornbrook 15, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.50587563,
+    "lon": 10.19468459,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443533198&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "name": "Kita MenSch – Kita Wackelzahn",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kita-mensch.html",
+    "access": "Mittwochs 9–11 Uhr und donnerstags 12–14 Uhr laut Projektseite."
+  },
+  {
+    "id": "mobile-familienhilfe-rotes-haus-standort",
+    "address": "Curslacker Neuer Deich 78/80, 21029 Hamburg",
+    "district": "Curslack",
+    "lat": 53.47241402,
+    "lon": 10.20169695,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443547723&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "name": "Mobile Familienhilfe – Rotes Haus",
+    "source": "https://www.internationaler-bund.de/standort/211993",
+    "access": "Adresspunkt Nr. 78 zur Orientierung auf dem Gelände. Beratungszugang beim Projekt erfragen."
+  },
+  {
+    "id": "mokija-bau-standort",
+    "name": "MoKiJa – Bauspielplatz Max-Eichholz-Ring",
+    "address": "Max-Eichholz-Ring, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.507852,
+    "lon": 10.2182373,
+    "source": "https://kap-kirche.de/kinder",
+    "positionUrl": "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q",
+    "access": "Montags laut Trägerprogramm, aktuelle Zeiten prüfen.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "mokija-gruen-standort",
+    "name": "MoKiJa – Kunstrasenplatz Grünes Zentrum",
+    "address": "Grünes Zentrum Lohbrügge, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.5068802,
+    "lon": 10.2078595,
+    "source": "https://kap-kirche.de/kinder",
+    "positionUrl": "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q",
+    "access": "Dienstags laut Trägerprogramm. Ausweichort bei schlechtem Wetter beim Träger prüfen.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "mokija-korach-standort",
+    "name": "MoKiJa – Spielplatz Korachstraße",
+    "address": "Korachstraße, hinter Haus 3, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.5092203,
+    "lon": 10.2089908,
+    "source": "https://kap-kirche.de/kinder",
+    "positionUrl": "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q",
+    "access": "Mittwochs laut Trägerprogramm.",
+    "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "mokija-binnen-standort",
+    "name": "MoKiJa – Treffpunkt Binnenfeldredder",
+    "address": "Binnenfeldredder 90, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.5055943,
+    "lon": 10.2231388,
+    "source": "https://kap-kirche.de/kinder",
+    "positionUrl": "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q",
+    "access": "Donnerstags am veröffentlichten Treffpunkt auf dem Gelände. Zugang vorab beim Träger prüfen.",
+    "checkedOn": "2026-12-30"
+  }
+]

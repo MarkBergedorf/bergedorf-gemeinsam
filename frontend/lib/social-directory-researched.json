@@ -40,7 +40,13 @@
     ],
     "providerId": "frosch",
     "address": "Am Gleisdreieck 4a/b, 21033 Hamburg",
-    "phone": "040 41 49 33 80"
+    "phone": "040 41 49 33 80",
+    "district": "Billwerder",
+    "lat": 53.49420135,
+    "lon": 10.13206474,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443516782&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Adresspunkt 4a zur Orientierung. Der Träger veröffentlicht 4a/b."
   },
   {
     "id": "ekiz-regenbogen",
@@ -266,7 +272,13 @@
     ],
     "providerId": "kiju",
     "address": "Weidenbaumsweg 2–4, 21029 Hamburg",
-    "phone": "040 79 69 19 13"
+    "phone": "040 79 69 19 13",
+    "district": "Bergedorf",
+    "lat": 53.48983687,
+    "lon": 10.20862834,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443781198&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Adresspunkt Nr. 2 zur Orientierung. Der Träger nennt den Bereich 2–4."
   },
   {
     "id": "kiku",
@@ -430,7 +442,17 @@
       "Marschlande",
       "Vierlande"
     ],
-    "format": "Mobil"
+    "format": "Mobil",
+    "address": "Kirchwerder Landweg 552, 21037 Hamburg",
+    "district": "Kirchwerder",
+    "lat": 53.42034626,
+    "lon": 10.14828688,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443643595&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Projektgeschäftsstelle mit veröffentlichtem Anfahrtslink. Termin vorab vereinbaren.",
+    "additionalSources": [
+      "https://suchtpraevention-vm.de/mobelan/"
+    ]
   },
   {
     "id": "spielhaus-friedrich-frank-bogen",
@@ -568,7 +590,9 @@
       "Behinderung"
     ],
     "providerId": "lmb",
-    "phone": "040 270 790 910"
+    "phone": "040 270 790 910",
+    "format": "Telefonisch",
+    "contactHint": "Telefon- und Videoberatung. Kontakt auch über das Formular des Trägers."
   },
   {
     "id": "come-in-bergedorf",
@@ -583,7 +607,13 @@
       59
     ],
     "providerId": "gsm",
-    "phone": "040 32806106"
+    "phone": "040 32806106",
+    "address": "Alte Holstenstraße 23, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.49287447,
+    "lon": 10.20737974,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443499922&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30"
   },
   {
     "id": "familiennetzwerk-kern",
@@ -887,7 +917,8 @@
       78
     ],
     "phone": "040 38 90 29 52",
-    "email": "beratung@legato-hamburg.de"
+    "email": "beratung@legato-hamburg.de",
+    "contactHint": "Kontakt telefonisch oder online. Einen persönlichen Termin beim Träger abstimmen."
   },
   {
     "id": "lohbruegger-gesundheitszentrum",
@@ -950,7 +981,18 @@
     "email": "muetterberatung@bergedorf.hamburg.de",
     "format": "Sprechstunde",
     "cost": "Kostenlos",
-    "maxAge": 3
+    "maxAge": 3,
+    "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.49075316,
+    "lon": 10.20703651,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443626353&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Gesundheitsamt, 4. Obergeschoss, dienstags 9–11 Uhr.",
+    "additionalFacilityIds": [
+      "muetterberatung-kifaz-standort",
+      "muetterberatung-roepraredder-standort"
+    ]
   },
   {
     "id": "nummer-gegen-kummer",
@@ -968,7 +1010,8 @@
     "providerId": "ngk",
     "phone": "116 111",
     "format": "Telefonisch",
-    "cost": "Kostenlos"
+    "cost": "Kostenlos",
+    "contactHint": "Telefonberatung. Für dieses Angebot gibt es keinen Besuchsort."
   },
   {
     "id": "ombudsstelle-oha",
@@ -988,7 +1031,12 @@
     "address": "Große Bergstraße 219, 22767 Hamburg",
     "phone": "040 2984187-0",
     "email": "info@oha-verstaerker.de",
-    "externalLocation": true
+    "externalLocation": true,
+    "district": "Altona-Altstadt",
+    "lat": 53.55196042,
+    "lon": 9.94218925,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443591980&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30"
   },
   {
     "id": "perlentaucher-bergedorf",
@@ -1042,7 +1090,21 @@
     "originIds": [
       93
     ],
-    "providerId": "kiju"
+    "providerId": "kiju",
+    "address": "Mendelstraße 39a, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.50783354,
+    "lon": 10.18683627,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443675683&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Offene Sprechstunde in der Kita Mendelstraße, freitags 8:30–10 Uhr.",
+    "additionalFacilityIds": [
+      "kita-mensch-wackelzahn-standort"
+    ],
+    "additionalSources": [
+      "https://www.elbkinder-kitas.de/de/fuer-familien/kitas/kita-mendelstrasse",
+      "https://www.nordkirche.de/adressen/institutionen/detailansicht/institution/kindertagesstaette-wackelzahn-gnadenkirchengemeinde-hamburg-lohbruegge"
+    ]
   },
   {
     "id": "falkenflitzer",
@@ -1075,7 +1137,14 @@
     "originIds": [
       95
     ],
-    "providerId": "sprung"
+    "providerId": "sprung",
+    "address": "Friedrich-Frank-Bogen 29, 21033 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.49055601,
+    "lon": 10.18075983,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443580832&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Kita Friedrich-Frank-Bogen."
   },
   {
     "id": "stadtteileltern-lohbruegge",
@@ -1094,7 +1163,14 @@
     "providerId": "sprung",
     "areas": [
       "Lohbrügge"
-    ]
+    ],
+    "address": "Leuschnerstraße 86, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.50438242,
+    "lon": 10.20439623,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443661854&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Haus Brügge."
   },
   {
     "id": "stadtteileltern-neuallermoehe",
@@ -1113,7 +1189,14 @@
     "providerId": "sprung",
     "areas": [
       "Neuallermöhe"
-    ]
+    ],
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "district": "Neuallermöhe",
+    "lat": 53.48780581,
+    "lon": 10.15717013,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443700967&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Kinder- und Familienhilfezentrum Neuallermöhe."
   },
   {
     "id": "streetwork-neuallermoehe",
@@ -1133,7 +1216,16 @@
     "areas": [
       "Neuallermöhe"
     ],
-    "format": "Mobil"
+    "format": "Mobil",
+    "district": "Neuallermöhe",
+    "lat": 53.48715067,
+    "lon": 10.16174426,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443776234&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Feste Anlaufstelle der mobilen Streetwork. Der LGV führt diesen Gebäudepunkt ohne amtlichen Adressstatus.",
+    "additionalSources": [
+      "https://www.internationaler-bund.de/news-details-hintergruende-und-perspektiven/article/streetwork-findet-nicht-nur-auf-der-strasse-statt"
+    ]
   },
   {
     "id": "begegnungszentrum-allermoehe",
@@ -1219,6 +1311,15 @@
     "phone": "040 73591913",
     "areas": [
       "Neuallermöhe"
+    ],
+    "address": "Wilhelm-Osterhold-Stieg 23, 21035 Hamburg",
+    "district": "Neuallermöhe",
+    "lat": 53.48398497,
+    "lon": 10.15989497,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443794330&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://buchstart-hamburg.de/gedichte-fuer-wichte/drk-kinderhaus-springmaus-blaue-welle/"
     ]
   },
   {
@@ -1492,7 +1593,24 @@
     ],
     "providerId": "kap",
     "phone": "0157 52444600",
-    "email": "mokija@kap-kirche.de"
+    "email": "mokija@kap-kirche.de",
+    "address": "Kurt-Adams-Platz 9, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.50824616,
+    "lon": 10.20920908,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443653245&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Jugendzentrum KAP, Montagstreff und Ausweichort bei schlechtem Wetter laut Träger. Zeiten vorab prüfen.",
+    "format": "Mobil",
+    "additionalSources": [
+      "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q"
+    ],
+    "additionalFacilityIds": [
+      "mokija-bau-standort",
+      "mokija-gruen-standort",
+      "mokija-korach-standort",
+      "mokija-binnen-standort"
+    ]
   },
   {
     "id": "nestlotsen",
@@ -1643,7 +1761,14 @@
     ],
     "description": "Beratung und Beschwerdestelle für Menschen in Wohn- und Pflegeeinrichtungen und deren Angehörige.",
     "providerId": "amt",
-    "email": "wohn-pflege-aufsicht@bergedorf.hamburg.de"
+    "email": "wohn-pflege-aufsicht@bergedorf.hamburg.de",
+    "address": "Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.49075316,
+    "lon": 10.20703651,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443626353&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Gesundheitsamt Bergedorf, 3. Obergeschoss."
   },
   {
     "id": "verbraucherzentrale-bergedorf",
@@ -1681,7 +1806,19 @@
     "phone": "040 428 68 4455",
     "email": "schuldnerberatung@hamburger-arbeit.de",
     "stepFree": false,
-    "registration": "Erforderlich"
+    "registration": "Erforderlich",
+    "district": "Lohbrügge",
+    "lat": 53.49347759,
+    "lon": 10.20819431,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443759672&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://www.hamburger-arbeit.de/ueber-uns/unsere-standorte/",
+      "https://www.google.de/maps/place/Sander+Markt+12,21031+Hamburg"
+    ],
+    "additionalFacilityIds": [
+      "schuldnerberatung-eilbek-standort"
+    ]
   },
   {
     "id": "kiezgarten",
@@ -1754,7 +1891,19 @@
     ],
     "providerId": "ib",
     "format": "Mobil",
-    "access": "Zugang über den Anbieter klären."
+    "access": "Beratung im Haus 23 für Familien aus Wohnunterkünften. Zugang und Zeiten beim Projekt erfragen.",
+    "address": "Am Gleisdreieck 23, 21033 Hamburg",
+    "district": "Billwerder",
+    "lat": 53.49476844,
+    "lon": 10.131928,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443516732&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalFacilityIds": [
+      "mobile-familienhilfe-rotes-haus-standort"
+    ],
+    "additionalSources": [
+      "https://sozialraum-bergedorf.de/einrichtung/rotes-haus/"
+    ]
   },
   {
     "id": "bergedorfer-kinderchor",
@@ -1768,7 +1917,18 @@
     "originIds": [
       56
     ],
-    "format": "Gruppe"
+    "format": "Gruppe",
+    "address": "Lohbrügger Landstraße 8, 21031 Hamburg",
+    "district": "Lohbrügge",
+    "lat": 53.49542365,
+    "lon": 10.20572522,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443663909&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "Proben im LOLA Kulturzentrum.",
+    "additionalSources": [
+      "https://www.kiku-hh.de/pf/bergedorfer-kinderchor/",
+      "https://bergedorferkinderchor.de/impressum-datenschutz/"
+    ]
   },
   {
     "id": "bildungslotsen-bergedorf",
@@ -1856,7 +2016,14 @@
       88
     ],
     "providerId": "kiju",
-    "email": "obitus@hakiju.de"
+    "email": "obitus@hakiju.de",
+    "address": "Weidenbaumsweg 2–4, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48983687,
+    "lon": 10.20862834,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443781198&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "access": "In den Räumen des Kernkontors. Termin nach telefonischem Erstkontakt."
   },
   {
     "id": "team-glasblaeserhoefe",
@@ -1872,7 +2039,13 @@
       99
     ],
     "providerId": "alster",
-    "access": "Zugang über den Anbieter klären."
+    "access": "Veröffentlichte Kontaktstelle des Teams. Besuch bitte vorher abstimmen.",
+    "address": "Glasbläserhöfe 13b, 21035 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48366785,
+    "lon": 10.20289259,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443597756&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30"
   },
   {
     "id": "pfiff-kinderpatenschaften",
@@ -1959,6 +2132,14 @@
     "keywords": [
       "Begegnung",
       "einsam"
+    ],
+    "lat": 53.4830553,
+    "lon": 10.1290825,
+    "positionUrl": "https://www.nordkirche.de/adressen/institutionen/detailansicht/institution/gemeindehaus-allermoehe",
+    "checkedOn": "2026-12-30",
+    "access": "Positionsangabe des Kirchenverzeichnisses.",
+    "additionalSources": [
+      "https://www.nordkirche.de/adressen/institutionen/detailansicht/institution/gemeindehaus-allermoehe"
     ]
   },
   {
@@ -1999,6 +2180,13 @@
     "keywords": [
       "Begegnung",
       "einsam"
+    ],
+    "lat": 53.44979107,
+    "lon": 10.22802436,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443717732&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://serviceportal.kirche-hamburg.de/gemeinden/ev-luth-kirchengemeinde-st-johannis-zu-curslack/kontakte.html"
     ]
   },
   {
@@ -2059,6 +2247,14 @@
     "keywords": [
       "Begegnung",
       "einsam"
+    ],
+    "address": "Billwerder Billdeich 140, 22113 Hamburg",
+    "lat": 53.51411352,
+    "lon": 10.12787872,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443528679&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://www.hamburg.de/resource/blob/104684/6c9d6b70f6f8a6fb7069a8b3c11527b8/d-denkmalschutz-denkmalliste-bergedorf-data.pdf#page=38"
     ]
   },
   {
@@ -2076,6 +2272,14 @@
     "keywords": [
       "Begegnung",
       "einsam"
+    ],
+    "address": "Alter Kirchdeich 8, 21037 Hamburg",
+    "lat": 53.4754998,
+    "lon": 10.08446708,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443500756&srsName=EPSG%3A4326",
+    "checkedOn": "2026-12-30",
+    "additionalSources": [
+      "https://www.ochsenwerder.de/daten/OW%20Mappe%202023.pdf#page=5"
     ]
   },
   {
