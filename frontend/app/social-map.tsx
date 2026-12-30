@@ -12,7 +12,8 @@ const styles:Record<string,[string,string]>={
 };
 const districtBounds:[[number,number],[number,number]]=[[53.39,10.02],[53.53,10.35]];
 
-export function SocialMap({offers,visibleCategories,onToggleCategory}:{
+export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSelect,shown}:{
+ target:{id:string,request:number};onSelect:(ids:string[])=>void;shown:boolean;
  offers:typeof socialOffers;visibleCategories:Set<string>;onToggleCategory:(category:string)=>void;
 }){
  const [consent,setConsent]=useState(false);
@@ -20,6 +21,9 @@ export function SocialMap({offers,visibleCategories,onToggleCategory}:{
  const root=useRef<HTMLDivElement>(null);
  const reset=useRef<()=>void>(()=>{});
  const update=useRef<()=>void>(()=>{});
+ const highlight=useRef<(id:string)=>void>(()=>{});
+ const targetRef=useRef(target);targetRef.current=target;
+ const activeLocation=useRef('');
  const locations=getSocialMapGroups(offers);
  const locationsRef=useRef(locations);
  locationsRef.current=locations;
@@ -92,6 +96,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory}:{
      const label=count>1?count+' Standorte – zum Vergrößern öffnen':entries[0].facility.address+' · '+categories.join(', ');
      const icon=L.divIcon({className:count>1?'social-map-marker social-map-cluster':'social-map-marker social-map-location',html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
      const marker=L.marker([lat,lon],{title:label,alt:label,icon}).addTo(markers);
+     if(entries.some(entry=>entry.offers.some(offer=>offer.id===activeLocation.current)))marker.getElement()?.classList.add('social-map-selected');
      marker.getElement()?.setAttribute('aria-label',label);
      if(count>1&&map.getZoom()<map.getMaxZoom()){
       marker.on('click',()=>{
@@ -104,8 +109,15 @@ export function SocialMap({offers,visibleCategories,onToggleCategory}:{
       popup.className='social-map-popup';
       entries.forEach(entry=>showLocation(popup,entry));
       marker.bindPopup(popup,{maxHeight:230});
+      marker.on('click',()=>onSelect(entries.flatMap(entry=>entry.offers.map(offer=>offer.id))));
      }
     }
+   };
+   highlight.current=id=>{
+    const entry=points().find(point=>point.offers.some(offer=>offer.id===id));
+    activeLocation.current=id;
+    if(entry){map.invalidateSize({pan:false});map.setView([entry.lat,entry.lon],Math.max(map.getZoom(),17),{animate:false});}
+    paint();
    };
    map.on('zoomend',paint);
    let previousSelection:string|undefined;
@@ -117,12 +129,14 @@ export function SocialMap({offers,visibleCategories,onToggleCategory}:{
    };
    if(locationsRef.current.length!==getSocialMapGroups(socialOffers).length)fit();
    update.current();
+   if(targetRef.current.id)highlight.current(targetRef.current.id);
    observer=new ResizeObserver(()=>map.invalidateSize({pan:false}));
    observer.observe(root.current);
   }).catch(()=>{if(active)setFailed(true)});
-  return ()=>{active=false;controller.abort();observer?.disconnect();update.current=()=>{};reset.current=()=>{};dispose()};
+  return ()=>{active=false;controller.abort();observer?.disconnect();update.current=()=>{};reset.current=()=>{};highlight.current=()=>{};dispose()};
  },[consent]);
  useEffect(()=>update.current(),[offers]);
+ useEffect(()=>highlight.current(target.id),[target,shown]);
  return <section className="panel" aria-labelledby="social-map-title">
   <h2 id="social-map-title">Sozialraumkarte</h2>
   {!consent?<button className="outline small" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button>:<>

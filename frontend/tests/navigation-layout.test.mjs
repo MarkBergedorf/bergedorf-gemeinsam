@@ -5,7 +5,7 @@ import {navigationTabLayout} from '../lib/navigation-tab-layout.mjs';
 
 const extraLabels=['Nachrichten aus Bergedorf','Aktuelle Veranstaltungen','Einsamkeit in Bergedorf','Mietkosten bei Grundsicherung','Gäste und Tourismus'];
 
-test('Desktop-Hauptnavigation zeigt alle zwölf unveränderten Ziele in einer geneigten Reihe',async()=>{
+test('Desktop-Hauptnavigation bündelt die bestehenden Ziele in sieben Menüpunkten',async()=>{
  const component=await readFile(new URL('../app/site-header.tsx',import.meta.url),'utf8');
  const data=await readFile(new URL('../lib/data.ts',import.meta.url),'utf8');
  const topics=await readFile(new URL('../lib/main-navigation.mjs',import.meta.url),'utf8');
@@ -16,7 +16,8 @@ test('Desktop-Hauptnavigation zeigt alle zwölf unveränderten Ziele in einer ge
  for(const label of ['Startseite',...extraLabels])assert.ok(topics.includes(label),label);
  for(const label of extraLabels)assert.ok(topics.includes(label),label);
  assert.ok(topics.includes("sections.filter(s=>s.id!=='ueber'&&s.short!=='Über uns')"));
- assert.ok(component.includes('aria-current={page===item.id?\'page\':undefined}'));
+ assert.ok(component.includes('aria-current={item.topics.some(id=>id===page)?\'page\':undefined}'));
+ assert.equal(component.split(' const groups=[')[1].split('] as const;')[0].match(/^  \[/gm).length,7);
  assert.ok(component.includes("'nav-tab-slot topic-nav-slot'"));
  assert.ok(component.includes('navigationTabLayout(widths,width)'));
  assert.ok(topics.includes("lines:['Mietkosten bei','Grundsicherung']"));

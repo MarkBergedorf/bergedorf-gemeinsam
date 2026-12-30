@@ -1,14 +1,19 @@
-import {useState} from 'react';
+import {useEffect,useMemo,useState} from 'react';
 import {operator} from '../lib/participation.mjs';
 import {SocialMap} from './social-map';
 import {useRoute} from './navigation';
-import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea} from '../lib/social-directory.mjs';
+import {socialTitle,socialIntro,socialFacilities,socialOffers,socialDistricts,socialAreas,socialCategories,filterSocialOffers,townsBySocialArea,socialLocations,getSocialMapGroups,distanceInKm,isOpenSocialOffer,mapLocationKey} from '../lib/social-directory.mjs';
+import {shareUrl,editorialShareCatalog} from '../lib/editorial-sharing.mjs';
+import publicState from '../pages/public-state.json';
 import {hvvJourneyPlanner,transitDirections} from '../lib/transit-links.mjs';
 
 const audiences=[...new Set(socialOffers.flatMap(offer=>offer.audiences))].sort((a,b)=>a.localeCompare(b,'de'));
 const helpTopics=['Erziehung','familiäre Konflikte','finanzielle Probleme','Schulden','Pflege','psychologische Unterstützung','Wohnungsnot','Berufswahl','alleinerziehend','Behinderung','Behördengänge','Freizeit','Begegnung','einsam','Ehrenamt'];
 const languages=[...new Set(socialOffers.flatMap(offer=>offer.languages??[]))].sort((a,b)=>a.localeCompare(b,'de'));
-const initialFilters={query:'',category:'',district:'',reaches:'',area:'',audience:'',cost:'',registration:'',format:'',language:'',age:'',radius:''};
+import './social-directory.css';
+
+const initialFilters={help:'',query:'',category:'',district:'',reaches:'',area:'',audience:'',cost:'',registration:'',format:'',language:'',age:'',radius:''};
+const shareCatalog=editorialShareCatalog(publicState);
 const facilityHref=(id:string)=>'#soziales/einrichtung/'+id;
 const offerHref=(id:string)=>'#soziales/angebot/'+id;
 
@@ -29,11 +34,28 @@ export function SocialDirectory(){
  const selectedFacility=socialFacilities.find(entry=>entry.id===locationAnchor);
  const [visibleCategories,setVisibleCategories]=useState<Set<string>>(()=>new Set(socialCategories));
  const toggleCategory=(category:string)=>setVisibleCategories(current=>{const next=new Set(current);if(!next.delete(category))next.add(category);return next});
- const offers=filterSocialOffers({...filters,age:filters.age===''?null:Number(filters.age),
-  radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow}).filter(offer=>visibleCategories.has(offer.category));
+ const origin=start??selectedFacility;
+ const [view,setView]=useState('list'),[group,setGroup]=useState('none'),[sort,setSort]=useState('name');
+ const [selected,setSelected]=useState<string[]>([]),[mapTarget,setMapTarget]=useState({id:'',request:0});
+ const [favorites,setFavorites]=useState<string[]>(()=>{try{const saved=JSON.parse(localStorage.getItem('bg-social-favorites')??'[]');return Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]}catch{return []}});
+ const [onlySaved,setOnlySaved]=useState(false),[shareId,setShareId]=useState('');
+ const [limit,setLimit]=useState(20);
+ const toggleFavorite=(id:string)=>{const next=favorites.includes(id)?favorites.filter(item=>item!==id):[...favorites,id];setFavorites(next);try{localStorage.setItem('bg-social-favorites',JSON.stringify(next))}catch{}};
+ const offers=useMemo(()=>filterSocialOffers({...filters,query:[filters.query,filters.help].filter(Boolean).join(' '),age:filters.age===''?null:Number(filters.age),
+  radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow}).filter(offer=>visibleCategories.has(offer.category)&&(!onlySaved||favorites.includes(offer.id))),[filters,origin,stepFree,openNow,visibleCategories,onlySaved,favorites]);
+ useEffect(()=>{setLimit(20);setSelected([]);setMapTarget({id:'',request:0})},[offers]);
+ useEffect(()=>setLimit(20),[sort,group]);
+ const sorted=[...offers].sort((a,b)=>(sort==='distance'&&origin?(distanceInKm(origin,socialLocations.get(a.facilityId))-distanceInKm(origin,socialLocations.get(b.facilityId))||0):0)||a.name.localeCompare(b.name,'de'));
+ const mapGroups=getSocialMapGroups(offers);
+ const mappedOffers=mapGroups.reduce((sum,item)=>sum+item.offers.length,0);
+ const display=[...sorted.filter(item=>selected.includes(item.id)),...sorted.filter(item=>!selected.includes(item.id))].slice(0,Math.max(limit,selected.length));
+ const groupLabel=(entry:typeof sorted[number])=>group==='category'?entry.category:group==='district'?socialLocations.get(entry.facilityId)?.district??'Ohne zugeordneten Besuchsstadtteil':'';
+ const grouped=new Map<string,typeof sorted>();
+ for(const entry of display){const name=groupLabel(entry);const existing=grouped.get(name)??[];existing.push(entry);grouped.set(name,existing)}
  const offer=route.tab==='angebot'?socialOffers.find(entry=>entry.id===route.id):undefined;
  const facility=socialFacilities.find(entry=>entry.id===(offer?.facilityId??(route.tab==='einrichtung'?route.id:null)));
  const patch=(key:keyof typeof filters,value:string)=>setFilters(current=>({...current,[key]:value}));
+ const reportHref=(name?:string)=>'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(name?' – '+name:''));
  const categories=[
   ['category','Kategorie',socialCategories],['district','Stadtteil des Besuchsorts',socialDistricts],
   ['reaches','Hilfe für meinen Stadtteil',socialDistricts],['area','Sozialraum der Zuständigkeit',socialAreas],['audience','Zielgruppe',audiences],
@@ -61,22 +83,26 @@ export function SocialDirectory(){
    {facility.address&&<TransitLinks destination={facility.routeDestination??facility.address}/>}
    {!offer&&<><h2>Angebote am Standort</h2><ul>{socialOffers.filter(entry=>entry.facilityId===facility.id).map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a></li>)}</ul></>}
    {facility.externalLocation&&<p>Persönlicher Besuchsort außerhalb des Bezirks Bergedorf.</p>}
-   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Geprüft am {facility.checkedOn?.split('-').reverse().join('.')??'29.12.2026'}</p>
+   <p><a href={offer?.source??facility.source} target="_blank" rel="noopener noreferrer">Informationen zur Einrichtung oder zum Angebot</a>{facility.positionUrl&&<> · <a href={facility.positionUrl} target="_blank" rel="noopener noreferrer">Positionsquelle</a></>} · Quellenprüfung: {facility.checkedOn?.split('-').reverse().join('.')??'Datum nicht einzeln dokumentiert'}</p>
   </article>:<>
    <p>{socialIntro}</p>
-   <fieldset className="form-fields"><legend>Angebote filtern</legend>
+   <fieldset id="sozialfilter" tabIndex={-1} className="form-fields social-filters"><legend>Angebote filtern</legend>
      <label>Suchbegriff<input type="search" value={filters.query} onChange={event=>patch('query',event.target.value)}/></label>
-     <label>Ich suche Hilfe bei<select value={helpTopics.includes(filters.query)?filters.query:''} onChange={event=>patch('query',event.target.value)}>
+     <label>Ich suche Hilfe bei<select value={filters.help} onChange={event=>patch('help',event.target.value)}>
       <option value="">Bitte auswählen</option>{helpTopics.map(label=><option key={label}>{label}</option>)}
      </select></label>
-     {categories.map(([key,label,values])=><label key={key}>{label}<select value={filters[key]} onChange={event=>patch(key,event.target.value)}><option value="">Alle</option>{values.map(value=><option key={value}>{value}</option>)}</select></label>)}
+     {categories.slice(0,2).map(([key,label,values])=><label key={key}>{label}<select value={filters[key]} onChange={event=>patch(key,event.target.value)}><option value="">Alle</option>{values.map(value=><option key={value}>{value}</option>)}</select></label>)}
+   </fieldset>
+   <details className="social-more-filters"><summary>Weitere Filter</summary>
+   <fieldset className="form-fields"><legend>Weitere Kriterien</legend>
+     {categories.slice(2).map(([key,label,values])=><label key={key}>{label}<select value={filters[key]} onChange={event=>patch(key,event.target.value)}><option value="">Alle</option>{values.map(value=><option key={value}>{value}</option>)}</select></label>)}
      <label>Alter in Jahren<input type="number" min="0" max="120" value={filters.age} onChange={event=>patch('age',event.target.value)}/></label>
      <label><input type="checkbox" checked={stepFree} onChange={event=>setStepFree(event.target.checked)}/> Bestätigter stufenfreier Zugang</label>
      <label><input type="checkbox" checked={openNow} onChange={event=>setOpenNow(event.target.checked)}/> Aktuell geöffnet laut bestätigten Regelzeiten</label>
    </fieldset>
    <details><summary>Umkreis und Sozialräume</summary>
     <p>Der Umkreis misst die Luftlinie. Die Anreise kann länger sein. Standort und Eingaben bleiben in dieser Ansicht.</p>
-    <label>Startpunkt<select value={locationAnchor} onChange={event=>{setStart(null);setLocationAnchor(event.target.value)}}>
+    <label>Startpunkt<select id="social-start" value={locationAnchor} onChange={event=>{setStart(null);setLocationAnchor(event.target.value)}}>
      <option value="">Bitte auswählen</option>{socialFacilities.filter(entry=>entry.positionUrl).map(entry=><option key={entry.id} value={entry.id}>{entry.name}</option>)}
     </select></label>{' '}
     <button className="outline small" onClick={()=>navigator.geolocation?navigator.geolocation.getCurrentPosition(position=>{
@@ -89,11 +115,69 @@ export function SocialDirectory(){
     <dl>{socialAreas.map(area=><div key={area}><dt>{area}</dt><dd>{townsBySocialArea[area].join(', ')}</dd></div>)}</dl>
     <p><a href="https://sozialraum-bergedorf.de/sozialraeume/" target="_blank" rel="noopener noreferrer">Zuschnitt der fünf Netzwerk-Sozialräume</a></p>
    </details>
-   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setStepFree(false);setOpenNow(false);setStart(null);setLocationAnchor('');setLocationMessage('')}}>Filter zurücksetzen</button></p>
-   <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory}/>
-   <h2>Ergebnisliste</h2><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p>
-   <ul>{offers.map(entry=><li key={entry.id}><a href={offerHref(entry.id)}>{entry.name}</a> · {entry.category}{!socialFacilities.find(facility=>facility.id===entry.facilityId)?.positionUrl&&' · Ohne Kartenpunkt'}<p>{entry.description}</p></li>)}</ul>
-   {!offers.length&&<p>Für diese Auswahl sind in diesem Ausbaustand keine geprüften Angebote erfasst.</p>}
+   </details>
+   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setStepFree(false);setOpenNow(false);setStart(null);setLocationAnchor('');setLocationMessage('');setOnlySaved(false);setSort('name')}}>Filter zurücksetzen</button></p>
+   <ul className="social-filter-chips" aria-label="Aktive Filter">
+    {Object.entries(filters).filter(([,value])=>value).map(([key,value])=><li key={key}><button onClick={()=>patch(key as keyof typeof filters,'')} aria-label={value+' als Filter entfernen'}>{value}{key==='radius'?' km':''} ×</button></li>)}
+    {stepFree&&<li><button onClick={()=>setStepFree(false)}>Stufenfreier Zugang ×</button></li>}
+    {openNow&&<li><button onClick={()=>setOpenNow(false)}>Aktuell geöffnet ×</button></li>}
+    {onlySaved&&<li><button onClick={()=>setOnlySaved(false)}>Nur Favoriten ×</button></li>}
+    {socialCategories.filter(category=>!visibleCategories.has(category)).map(category=><li key={category}><button onClick={()=>toggleCategory(category)}>{category} wieder anzeigen ×</button></li>)}
+    {origin&&<li><button onClick={()=>{setStart(null);setLocationAnchor('');setLocationMessage('');patch('radius','');setSort('name')}}>Startpunkt entfernen ×</button></li>}
+   </ul>
+   <div className="social-counts"><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p><p>{mapGroups.length} Kartenstandorte · {offers.length-mappedOffers} Angebote ohne Kartenposition</p></div>
+   <div className="social-view-switch" role="group" aria-label="Ansicht">
+    <button className="outline small" aria-pressed={view==='list'} onClick={()=>setView('list')}>Liste</button>
+    <button className="outline small" aria-pressed={view==='map'} onClick={()=>setView('map')}>Karte</button>
+   </div>
+   <div className={'social-layout social-view-'+view}>
+    <div className="social-results">
+     <h2>Ergebnisliste</h2>
+     <div className="social-result-controls">
+      <label>Gruppieren<select value={group} onChange={event=>setGroup(event.target.value)}><option value="none">Ohne Gruppen</option><option value="category">Nach Kategorie</option><option value="district">Nach Stadtteil</option></select></label>
+      <label>Sortieren<select value={sort} onChange={event=>setSort(event.target.value)}><option value="name">Alphabetisch</option><option value="distance" disabled={!origin}>Entfernung</option></select></label>
+      <label><input type="checkbox" checked={onlySaved} onChange={event=>setOnlySaved(event.target.checked)}/> Nur Favoriten</label>
+      {!origin&&<button className="outline small" onClick={()=>{const details=document.querySelector<HTMLDetailsElement>('.social-more-filters');if(details)details.open=true;const start=document.getElementById('social-start');if(start){(start.closest('details') as HTMLDetailsElement).open=true;start.focus()}}}>Startpunkt für Entfernung wählen</button>}
+     </div>
+     {selected.length>0&&<p role="status">{selected.length} Angebote am ausgewählten Standort hervorgehoben. <button className="outline small" onClick={()=>setView('list')}>Zur Liste</button></p>}
+     {[...grouped].map(([label,entries])=>{
+      const cards=entries.map(entry=>{
+       const site=socialLocations.get(entry.facilityId);
+       const position=mapLocationKey(site);
+       const distance=origin?distanceInKm(origin,site):Infinity;
+       return <article className={'social-result-card'+(selected.includes(entry.id)?' social-result-card-selected':'')} key={entry.id}>
+        <div className="social-badges"><span>{entry.category}</span>{entry.format&&<span>{entry.format}</span>}{!position&&<span>Ohne Kartenposition</span>}{entry.stepFree===true&&<span>Stufenfreier Zugang</span>}{entry.weeklyHours&&<span>{isOpenSocialOffer(entry)?'Jetzt geöffnet':'Außerhalb der Regelzeiten'}</span>}</div>
+        <h3><a href={offerHref(entry.id)}>{entry.name}</a></h3>
+        <p>{entry.description}</p>
+        <dl>
+         <dt>Besuchsort</dt><dd>{[site.district,site.address].filter(Boolean).join(' · ')||'Kein bestätigter Besuchsort'}{Number.isFinite(distance)?' · '+distance.toLocaleString('de',{maximumFractionDigits:1})+' km Luftlinie':''}</dd>
+         <dt>Telefon</dt><dd>{entry.phone?<a href={'tel:'+entry.phone.replace(/[^0-9+]/gu,'')}>{entry.phone}</a>:'Keine Angabe'}</dd>
+         <dt>Öffnungszeiten</dt><dd>{entry.hours??'Keine Angabe'}</dd>
+         <dt>Kosten und Anmeldung</dt><dd>Kosten: {entry.cost??'keine Angabe'} · Anmeldung: {entry.registration??'keine Angabe'}</dd>
+         <dt>Barrierefreiheit</dt><dd>{entry.stepFree===true?'Stufenfreier Zugang bestätigt':entry.stepFree===false?'Kein bestätigter stufenfreier Zugang':'Keine Angabe'}</dd>
+        </dl>
+        <p>Quellenprüfung: {site.checkedOn?.split('-').reverse().join('.')??'Kein Einzeldatum dokumentiert'}</p>
+        <div className="social-card-actions">
+         <a href={offerHref(entry.id)}>Angebotsdetails</a>
+         {position&&<button className="outline small" onClick={()=>{setSelected([entry.id]);setMapTarget(current=>({id:entry.id,request:current.request+1}));setView('map')}}>Auf der Karte zeigen</button>}
+         {site.address&&<a href={transitDirections(site.routeDestination??site.address)??hvvJourneyPlanner} target="_blank" rel="noopener noreferrer">ÖPNV-Route planen</a>}
+         <button className="outline small" aria-pressed={favorites.includes(entry.id)} aria-label={'Favorit: '+entry.name} onClick={()=>toggleFavorite(entry.id)}>{favorites.includes(entry.id)?'★ Favorit':'☆ Favorit'}</button>
+         <button className="outline small" aria-expanded={shareId===entry.id} onClick={()=>setShareId(shareId===entry.id?'':entry.id)}>Teilen</button>
+         <a href={reportHref(entry.name)}>Korrektur melden</a>
+        </div>
+        {shareId===entry.id&&<label>Angebotslink zum Kopieren<input readOnly value={shareUrl(shareCatalog.get(offerHref(entry.id))!)} onFocus={event=>event.target.select()}/></label>}
+       </article>
+      });
+      return label?<details key={label} open><summary>{label} ({sorted.filter(item=>groupLabel(item)===label).length})</summary>{cards}</details>:<div key="alle">{cards}</div>;
+     })}
+     {!offers.length&&<p>Für diese Auswahl sind in diesem Ausbaustand keine geprüften Angebote erfasst.</p>}
+     {display.length<offers.length&&<button className="outline small" onClick={()=>setLimit(current=>current+20)}>Mehr anzeigen</button>}
+     <p><a href="#sozialfilter" onClick={event=>{event.preventDefault();document.getElementById('sozialfilter')?.focus();document.getElementById('sozialfilter')?.scrollIntoView()}}>Zurück zu den Filtern</a></p>
+    </div>
+    <div className="social-map-column">
+     <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory} target={mapTarget} onSelect={setSelected} shown={view==='map'}/>
+    </div>
+   </div>
    <p><a href="https://sozialraum-bergedorf.de/angebote/" target="_blank" rel="noopener noreferrer">Weitere Angebote bei Sozialraum Bergedorf</a></p>
   </>}
   <p><a href={'mailto:'+operator.email+'?subject='+encodeURIComponent('Hinweis zum Sozialverzeichnis'+(offer?.name||facility?.name?' – '+(offer?.name??facility?.name):''))}>Fehlendes Angebot oder Korrektur melden</a></p>

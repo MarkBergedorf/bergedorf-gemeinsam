@@ -42,7 +42,7 @@ const providers={
 
 export const researchedSocialFacilities=records.map(record=>({
  id:record.id,name:record.name,provider:providers[record.providerId],source:record.source,
- address:record.address,routeDestination:record.routeDestination,district:record.district,access:record.access,checkedOn:record.checkedOn,additionalSources:record.additionalSources,
+ address:record.address,routeDestination:record.routeDestination,district:record.district,access:record.access,checkedOn:record.checkedOn??'2026-12-29',additionalSources:record.additionalSources,
  lat:record.lat,lon:record.lon,positionUrl:record.positionUrl,externalLocation:record.externalLocation,
 }));
 

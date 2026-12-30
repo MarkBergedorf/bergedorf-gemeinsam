@@ -21,10 +21,17 @@ try {
   await page.setViewportSize({width,height:900});
   await page.goto(base+'#soziales');
   await page.reload();
-  await expect(page.getByRole('heading',{name:'Sozialraumkarte'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Ergebnisliste'})).toBeVisible();
   await expect(page.locator('.tourism-map-canvas')).toHaveCount(0);
   assert.equal(tileRequests,0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
+  await expect(page.locator('.social-result-card')).toHaveCount(20);
+  await expect(page.getByLabel('Beratungssprache')).toBeHidden();
+  await page.getByText('Weitere Filter',{exact:true}).click();
+  await expect(page.getByLabel('Beratungssprache')).toBeVisible();
+  await page.getByText('Weitere Filter',{exact:true}).click();
+  await page.getByRole('button',{name:'Mehr anzeigen',exact:true}).click();
+  await expect(page.locator('.social-result-card')).toHaveCount(40);
   await page.getByLabel('Suchbegriff').fill('Pflegestützpunkt');
   await expect(page.getByRole('status').filter({hasText:/^1 Angebot$/u})).toBeVisible();
   await page.getByRole('link',{name:/Pflegestützpunkt/u}).click();
@@ -36,6 +43,8 @@ try {
  }
  await page.getByLabel('Suchbegriff').fill('');
  const enable=async tab=>{
+  const mapSwitch=tab.getByRole('button',{name:'Karte',exact:true});
+  if(await mapSwitch.isVisible())await mapSwitch.click();
   await tab.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();
   await tab.getByRole('button',{name:'Zustimmen',exact:true}).click();
   const map=tab.getByRole('region',{name:'Karte der geprüften Einrichtungsstandorte'});
@@ -75,7 +84,14 @@ try {
  await expect(map.locator('.social-map-location')).toHaveCount(1);
  await expect.poll(()=>zoom(map)).toBe(16);
  await map.locator('.social-map-location').click();
+ await expect(page.locator('.social-result-card-selected')).toHaveCount(1);
  await expect(map.getByRole('link',{name:/Pflegestützpunkt/u})).toBeVisible();
+ await page.getByRole('button',{name:'Auf der Karte zeigen'}).click();
+ await expect(map.locator('.social-map-selected')).toBeVisible();
+ await page.getByRole('button',{name:/Favorit: Pflegestützpunkt/}).click();
+ await expect(page.getByRole('button',{name:/Favorit: Pflegestützpunkt/})).toHaveAttribute('aria-pressed','true');
+ await page.locator('.social-result-card').getByRole('button',{name:'Teilen',exact:true}).click();
+ await expect(page.getByLabel('Angebotslink zum Kopieren')).toHaveValue(/teilen\/soziales-angebot-pflegeberatung/u);
  await page.getByText('Kartenlegende und Kategorien',{exact:true}).click();
  await page.getByRole('checkbox',{name:'Beratung',exact:true}).uncheck();
  await expect(map.locator('.social-map-marker')).toHaveCount(0);

@@ -70,3 +70,28 @@ Die Sozialraumkarte übernahm bisher die Leaflet-Standardbedienung und deaktivie
 Die Karte nutzt jetzt dieselben Zoomvorgaben wie die Touristenkarte, beschriftete Plus-/Minus-Tasten und den vorhandenen Bildschirmabstands-Algorithmus zur Gruppierung. Die Zahl zählt unterschiedliche Besuchsadressen. Verschiedene Angebote an derselben Adresse bleiben in deren Popup getrennt erreichbar. Gruppen vergrößern den Ausschnitt und werden bei höherer Zoomstufe neu berechnet. Falls Punkte selbst am Zoomlimit noch überlagern, kann die Gruppe als Liste geöffnet werden.
 
 Die farbigen Kürzel sind auch unabhängig von der Farbe unterscheidbar. Die Legende schaltet einzelne Kategorien in Ergebnisliste und Karte gemeinsam ein und aus. Ändert sich die Menge der angezeigten Besuchsadressen, passt die Karte den Ausschnitt an. Bei einer leeren Kartenauswahl bleibt die Ergebnisliste als Zugang erhalten. Die Karte nutzt dieselbe Straßenbeschriftung und dieselben amtlichen Stadtteilnamen wie die Touristenkarte. Die Basiskarte wird erst nach der bisherigen Freigabe geladen.
+
+
+## Arbeitsauftrag 71.4 – Bedienung und Positionsprüfung vom 30. Dezember 2026
+
+Vier Hauptfilter bleiben sichtbar, zusätzliche Filter sind aufklappbar, und die Liste zeigt zunächst 20 Angebote. Kartenstandorte werden aus allen Treffern ermittelt. Die Entfernungssortierung verwendet Luftlinien. Favoriten werden als Angebots-IDs im Browser gespeichert. Kartenhintergrund und Standortabfrage bleiben an die bestehenden freiwilligen Handlungen gebunden. Meldungen öffnen das E-Mail-Programm.
+
+Für die folgenden Fälle wurden die dokumentierte Besuchsadresse und ein [OpenStreetMap-Adressobjekt](https://www.openstreetmap.org/copyright) abgeglichen. Die geografischen Punkte bezeichnen Gebäude. Angaben zum Eingang und zur Zugänglichkeit sind davon unabhängig. Für Clippo Boberg (Bockhorster Weg 3a) lieferte die Suche nur das Straßenobjekt; der bisherige offene Befund bleibt bestehen. Die am 29. Dezember 2026 dokumentierte Quellenprüfung wird separat von diesem Koordinatenabgleich angezeigt.
+
+| Angebot | Bereits dokumentierte Anschrift und Quelle | Positionsbefund |
+| --- | --- | --- |
+| Eltern-Kind-Zentrum Froschfamilie | [Am Gleisdreieck 4a/b, 21033 Hamburg](https://frosch-kita.de/ekiz/) | Offen: kein eindeutiger adressgenauer Treffer. |
+| AWO Eltern-Kind-Zentrum Neuallermöhe | [Fanny-Lewald-Ring 130a, 21035 Hamburg](https://www.awo-hamburg.de/kinder-jugend-familie/eltern-kind-zentren/) | [Kita Johanna-Kirchner-Haus](https://www.openstreetmap.org/way/35437158), 53.4816563, 10.1677138; Neuallermöhe (Abgleich mit Stadtteilgrenzen). |
+| Sozialraumprojekt Kernkontor | [Weidenbaumsweg 2–4, 21029 Hamburg](https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/sozialraumprojekt-kernkontor.html) | Offen: kein eindeutiger adressgenauer Treffer. |
+| KIKU Kinderkulturhaus | [Lohbrügger Markt 5, 21031 Hamburg](https://www.kiku-hh.de/) | [Kinderkulturhaus Lohbrügge](https://www.openstreetmap.org/way/218331505), 53.4954592, 10.2064702; Lohbrügge (Abgleich mit Stadtteilgrenzen). |
+| Spielhaus Kiebitz | [Konrad-Veix-Stieg 3b, 21035 Hamburg](https://www.spielhaus-kiebitz.de/willkommen.html) | [Spielhaus "Kiebitz"](https://www.openstreetmap.org/way/32789077), 53.4879434, 10.1503402; Neuallermöhe (Abgleich mit Stadtteilgrenzen). |
+| Jugend- und Kulturzentrum Unser Haus | [Wentorfer Straße 26, 21029 Hamburg](https://www.entschlossen-offen.de/jugendclubs/name/unser-haus/) | [Unser Haus](https://www.openstreetmap.org/way/154279024), 53.4871958, 10.2191627; Bergedorf (Abgleich mit Stadtteilgrenzen). |
+| OHA! Ombudsstelle in der Kinder- und Jugendhilfe | [Große Bergstraße 219, 22767 Hamburg](https://www.oha-verstaerker.de/kontakt) | Besuchsort in Altona, außerhalb des Kartengebiets. |
+| Streetwork Neuallermöhe | [Von-Moltke-Bogen 38, 21035 Hamburg](https://www.internationaler-bund.de/standort/211975/streetwork-strassensozialarbeit-hamburg-neuallermoehe) | Adressobjekt gefunden; die Trägerangaben belegen aufsuchende Arbeit. Ein fester Besuchsort für die Sprechstunde ist hier nicht bestätigt. |
+| Freizeitheim und Segelzentrum Haus Warwisch | [Wrauster Bogen 54, 21037 Hamburg](https://www.hauswarwisch.de/kontakt/) | [Haus Warwisch](https://www.openstreetmap.org/way/257820500), 53.4270724, 10.1322416; Kirchwerder (Abgleich mit Stadtteilgrenzen). |
+| Jugendclub im Quartier | [Am Hohen Stege 1, 21029 Hamburg](https://www.entschlossen-offen.de/jugendtreffs/name/hdj-lichtwarkhaus/) | [Jugendclub im Quartier](https://www.openstreetmap.org/way/1209896351), 53.4850695, 10.209243; Bergedorf (Abgleich mit Stadtteilgrenzen). |
+| Schuldnerberatung der hamburger arbeit | [Sander Markt 12, 21031 Hamburg](https://www.hamburger-arbeit.de/schuldner-und-insolvenzberatung/) | Offen: kein eindeutiger adressgenauer Treffer. |
+| Seniorenkreis Allermöhe | [Pastoratsweg 1, 21037 Hamburg](https://www.kirche-marschlande.de/angebote-und-gruppen) | Offen: kein eindeutiger adressgenauer Treffer. |
+| Gemeindenachmittag Altengamme | [Kirchenstegel 11, 21039 Hamburg](https://www.kirche-in-vierlanden.de/angebote) | [Adressobjekt](https://www.openstreetmap.org/way/260989173), 53.4290894, 10.2700679; Altengamme (Abgleich mit Stadtteilgrenzen). |
+| Gemeindenachmittag Curslack | [Rieckweg 3a, 21039 Hamburg](https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen) | Offen: kein eindeutiger adressgenauer Treffer. |
+| Seniorennachmittag Neuengamme | [Feldstegel 18, 21039 Hamburg](https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen) | [Gemeindehaus der Kirchengemeinde St. Johannis zu Neuengamme](https://www.openstreetmap.org/way/227901499), 53.4442186, 10.2201898; Neuengamme (Abgleich mit Stadtteilgrenzen). |

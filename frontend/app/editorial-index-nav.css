@@ -11,3 +11,6 @@
   outline: 3px solid #d49438;
   outline-offset: 3px;
 }
+.site-header .nav-subtopics {list-style:none;padding-inline-start:.85rem;margin:0}
+.site-header .topic-nav-submenu summary {padding:.45rem .7rem;cursor:pointer;color:#274d3f}
+.site-header .topic-nav-submenu > li+li {border-top:1px solid #dce5dd}

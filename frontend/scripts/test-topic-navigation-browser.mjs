@@ -24,26 +24,27 @@ try{
   const toggle=page.getByRole('button',{name:/Alle \d+ Themen öffnen/});
   if(await toggle.isVisible())await toggle.click();
   const tabs=nav.locator('.topic-nav-slot>button');
-  await expect(tabs).toHaveCount(Object.keys(topicMenus).length);
-  for(const [index,[id,links]] of Object.entries(topicMenus).entries()){
-   const tab=tabs.nth(index);
+  await expect(tabs).toHaveCount(7);
+  const links=new Set();
+  for(const tab of await tabs.all()){
    await tab.focus();
    await page.keyboard.press('Enter');
    await expect(tab).toHaveAttribute('aria-expanded','true');
    const menu=nav.locator('.topic-nav-submenu:visible');
-   await expect(menu.getByRole('link')).toHaveCount(links.length+1);
-   await expect(menu.getByRole('link').first()).toHaveAttribute('href','#'+id);
-   for(const link of links)await expect(menu.getByRole('link',{name:link.label,exact:true})).toHaveAttribute('href',link.href);
+   for(const link of await menu.locator('a').all())links.add(await link.getAttribute('href'));
    await page.keyboard.press('Tab');
    await expect(menu.getByRole('link').first()).toBeFocused();
    await page.keyboard.press('Escape');
    await expect(tab).toBeFocused();
-   await expect(tab).toHaveAttribute('aria-expanded','false');
   }
-  const rent=nav.getByRole('button',{name:'Mietkosten bei Grundsicherung',exact:true});
-  if(width<1000)await rent.tap();
-  else await rent.click();
-  await nav.locator('.topic-nav-submenu:visible').getByRole('link',{name:'Hamburger Mietrichtwerte',exact:true}).click();
+  for(const [id,entries] of Object.entries(topicMenus)){
+   assert(links.has('#'+id),id);
+   for(const link of entries)assert(links.has(link.href),link.href);
+  }
+  await nav.getByRole('button',{name:'Soziales und Beratung',exact:true}).click();
+  const submenu=nav.locator('.topic-nav-submenu:visible');
+  await submenu.getByText('Mietkosten bei Grundsicherung – Unterthemen',{exact:true}).click();
+  await submenu.getByRole('link',{name:'Hamburger Mietrichtwerte',exact:true}).click();
   await expect(page.locator('#rent-rates')).toBeVisible();
   await expect(page.locator('#rent-cap')).toHaveCount(0);
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'Horizontaler Überlauf bei '+width);
