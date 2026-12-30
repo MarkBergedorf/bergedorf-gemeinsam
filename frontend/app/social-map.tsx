@@ -1,6 +1,6 @@
 import {useEffect,useRef,useState} from 'react';
 import {useMapPrivacy} from './map-privacy-dialog';
-import {clusterPoints} from '../lib/map-clusters.mjs';
+import {displayClusters} from '../lib/map-clusters.mjs';
 import {mapInteractionOptions} from '../lib/map-constraints.mjs';
 import {getSocialMapGroups,socialCategories,socialOffers} from '../lib/social-directory.mjs';
 import {transitDirections} from '../lib/transit-links.mjs';
@@ -12,8 +12,8 @@ const styles:Record<string,[string,string]>={
 };
 const districtBounds:[[number,number],[number,number]]=[[53.39,10.02],[53.53,10.35]];
 
-export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSelect,shown}:{
- target:{id:string,request:number};onSelect:(ids:string[])=>void;shown:boolean;
+export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSelect}:{
+ target:{id:string,request:number};onSelect:(ids:string[])=>void;
  offers:typeof socialOffers;visibleCategories:Set<string>;onToggleCategory:(category:string)=>void;
 }){
  const [consent,setConsent]=useState(false);
@@ -59,14 +59,16 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
    };
    const showLocation=(popup:HTMLElement,entry:ReturnType<typeof points>[number])=>{
     const location=document.createElement('section'),heading=document.createElement('strong');
-    heading.textContent=entry.facility.address;
-    location.append(heading);
+    heading.textContent=entry.facility.name;
+    const address=document.createElement('p');
+    address.textContent=entry.facility.address;
+    location.append(heading,address);
     const list=document.createElement('ul');
     for(const offer of entry.offers){
      const item=document.createElement('li'),link=document.createElement('a');
      link.href='#soziales/angebot/'+offer.id;
      link.textContent=offer.name;
-     item.append(link);
+     item.append(link,document.createTextNode(' · '+offer.category));
      list.append(item);
     }
     location.append(list);
@@ -78,10 +80,18 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
     location.append(route);
     popup.append(location);
    };
+   let closeTimer:number|undefined;
+   let openTarget:(()=>void)|undefined;
+   const cancelClose=()=>window.clearTimeout(closeTimer);
    const paint=()=>{
+    cancelClose();
+    map.closePopup();
+    openTarget=undefined;
     map.getContainer().dataset.zoom=String(map.getZoom());
     markers.clearLayers();
-    for(const group of clusterPoints(points(),entry=>map.project([entry.lat,entry.lon]),42)){
+    const entriesAtZoom=points();
+    const targetAddress=entriesAtZoom.find(entry=>entry.offers.some(offer=>offer.id===activeLocation.current))?.id;
+    for(const group of displayClusters(entriesAtZoom,entry=>map.project([entry.lat,entry.lon]),targetAddress)){
      const entries=group.entries as ReturnType<typeof points>;
      const count=entries.length;
      const lat=entries.reduce((sum,entry)=>sum+entry.lat,0)/count;
@@ -94,32 +104,83 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
      html.setAttribute('aria-hidden','true');
      const size=count>1?40:32;
      const label=count>1?count+' Standorte – zum Vergrößern öffnen':entries[0].facility.address+' · '+categories.join(', ');
+     const isTarget=entries.some(entry=>entry.id===targetAddress);
      const icon=L.divIcon({className:count>1?'social-map-marker social-map-cluster':'social-map-marker social-map-location',html,iconSize:[size,size],iconAnchor:[size/2,size/2]});
-     const marker=L.marker([lat,lon],{title:label,alt:label,icon}).addTo(markers);
-     if(entries.some(entry=>entry.offers.some(offer=>offer.id===activeLocation.current)))marker.getElement()?.classList.add('social-map-selected');
+     const marker=L.marker([lat,lon],{title:label,alt:label,icon,zIndexOffset:isTarget?1000:0}).addTo(markers);
+     if(isTarget)marker.getElement()?.classList.add('social-map-selected');
      marker.getElement()?.setAttribute('aria-label',label);
-     if(count>1&&map.getZoom()<map.getMaxZoom()){
-      marker.on('click',()=>{
-       const bounds=L.latLngBounds(entries.map(entry=>[entry.lat,entry.lon]));
-       const next=Math.max(map.getZoom()+1,map.getBoundsZoom(bounds,false,L.point(64,64)));
-       map.setView([lat,lon],Math.min(next,map.getMaxZoom()),{animate:false});
+     const shouldZoom=count>1&&!isTarget&&map.getZoom()<map.getMaxZoom();
+     const zoomToGroup=()=>{
+      const bounds=L.latLngBounds(entries.map(entry=>[entry.lat,entry.lon]));
+      const next=Math.max(map.getZoom()+1,map.getBoundsZoom(bounds,false,L.point(64,64)));
+      map.setView([lat,lon],Math.min(next,map.getMaxZoom()),{animate:false});
+     };
+     const content=document.createElement('div');
+     content.className='social-map-popup';
+     entries.forEach(entry=>showLocation(content,entry));
+     const popup=L.popup({maxHeight:230,maxWidth:260,autoPanPadding:[16,16]},marker).setContent(content);
+     const element=marker.getElement()!;
+     let pinned=false;
+     const closeSoon=()=>{
+      cancelClose();
+      if(!pinned)closeTimer=window.setTimeout(()=>{
+       if(!popup.getElement()?.contains(document.activeElement))popup.close();
+      },350);
+     };
+     const open=(activate:boolean,focus=false)=>{
+      cancelClose();
+      if(popup.isOpen()&&!activate)return;
+      pinned=activate;
+      const below=!activate&&map.latLngToContainerPoint(marker.getLatLng()).y<210;
+      popup.options.autoPan=activate;
+      popup.options.className=below?'social-map-popup-below':'';
+      popup.getElement()?.classList.toggle('social-map-popup-below',below);
+      popup.options.offset=L.point(0,below?18:-16);
+      if(popup.isOpen())popup.close();
+      popup.setLatLng(marker.getLatLng()).openOn(map);
+      if(activate)onSelect(entries.flatMap(entry=>entry.offers.map(offer=>offer.id)));
+      if(focus)content.querySelector('a')?.focus({preventScroll:true});
+     };
+     element.setAttribute('aria-expanded','false');
+     popup.on('add',()=>element.setAttribute('aria-expanded','true'));
+     popup.once('add',()=>{
+      const windowElement=popup.getElement();
+      windowElement?.addEventListener('pointerenter',cancelClose);
+      windowElement?.addEventListener('pointerleave',closeSoon);
+      windowElement?.addEventListener('keydown',event=>{
+       if(event.key!=='Escape')return;
+       event.stopPropagation();
+       popup.close();
+       element.focus({preventScroll:true});
       });
-     }else{
-      const popup=document.createElement('div');
-      popup.className='social-map-popup';
-      entries.forEach(entry=>showLocation(popup,entry));
-      marker.bindPopup(popup,{maxHeight:230});
-      marker.on('click',()=>onSelect(entries.flatMap(entry=>entry.offers.map(offer=>offer.id))));
-     }
+     });
+     popup.on('remove',()=>{
+      element.setAttribute('aria-expanded','false');
+      cancelClose();
+     });
+     element.addEventListener('pointerenter',event=>{if(event.pointerType==='mouse')open(false)});
+     element.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse')closeSoon()});
+     element.addEventListener('keydown',event=>{
+      if(event.key==='Escape'){popup.close();return;}
+      if(event.key!=='Enter'&&event.key!==' ')return;
+      event.preventDefault();
+      event.stopPropagation();
+      if(shouldZoom)zoomToGroup();else open(true,true);
+     });
+     marker.on('click',()=>shouldZoom?zoomToGroup():open(true));
+     if(isTarget)openTarget=()=>open(true);
     }
    };
+   const onZoom=()=>paint();
    highlight.current=id=>{
     const entry=points().find(point=>point.offers.some(offer=>offer.id===id));
     activeLocation.current=id;
     if(entry){map.invalidateSize({pan:false});map.setView([entry.lat,entry.lon],Math.max(map.getZoom(),17),{animate:false});}
     paint();
+    if(entry)openTarget?.();
    };
-   map.on('zoomend',paint);
+   map.on('zoomend',onZoom);
+   dispose=()=>{cancelClose();map.remove()};
    let previousSelection:string|undefined;
    update.current=()=>{
     const key=points().map(entry=>entry.id).sort().join('\n');
@@ -136,9 +197,9 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
   return ()=>{active=false;controller.abort();observer?.disconnect();update.current=()=>{};reset.current=()=>{};highlight.current=()=>{};dispose()};
  },[consent]);
  useEffect(()=>update.current(),[offers]);
- useEffect(()=>highlight.current(target.id),[target,shown]);
+ useEffect(()=>highlight.current(target.id),[target]);
  return <section className="panel" aria-labelledby="social-map-title">
-  <h2 id="social-map-title">Sozialraumkarte</h2>
+  <h2 id="social-map-title" tabIndex={-1}>Sozialraumkarte</h2>
   {!consent?<button className="outline small" onClick={privacy.ask}>Datenschutz und Kartenfreigabe</button>:<>
    <div className="social-map-actions">
     <button className="outline small" onClick={()=>reset.current()}>Kartenausschnitt zurücksetzen</button>
@@ -148,7 +209,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
    <p role="status">{locations.length?locations.length+' Standorte auf der Karte':'Für diese Auswahl gibt es keine Kartenpunkte.'}</p>
    {failed&&<p role="status">Die Hintergrundkarte konnte nicht vollständig geladen werden. Die Ergebnisliste ist verfügbar.</p>}
   </>}
-  <details className="social-map-legend"><summary>Kartenlegende und Kategorien</summary>
+  <section className="social-map-legend" aria-labelledby="social-map-legend-title"><h3 id="social-map-legend-title">Kartenlegende und Kategorien</h3>
    <p>Eine Zahl fasst benachbarte Standorte zusammen. Über die Gruppe oder den Kartenzoom erscheinen die einzelnen Standorte. Ein Plus auf einem Kartenpunkt steht für mehrere Kategorien an derselben Adresse.</p>
    <fieldset><legend>Angebotskategorien anzeigen</legend>
     {socialCategories.map(category=><label key={category}>
@@ -156,7 +217,7 @@ export function SocialMap({offers,visibleCategories,onToggleCategory,target,onSe
      <span aria-hidden="true" style={{backgroundColor:styles[category][1]}}>{styles[category][0]}</span>{category}
     </label>)}
    </fieldset>
-  </details>
+  </section>
   <p>Amtliche Adresspunkte: <a href="https://suche.transparenz.hamburg.de/dataset/inspire-hh-adressen-hauskoordinaten22" rel="noopener noreferrer" target="_blank">Landesbetrieb Geoinformation und Vermessung Hamburg</a>, <a href="https://www.govdata.de/dl-de/by-2-0" rel="noopener noreferrer" target="_blank">Datenlizenz Deutschland – Namensnennung 2.0</a>.</p>
   {privacy.dialog}
  </section>;
