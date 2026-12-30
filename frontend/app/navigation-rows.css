@@ -19,6 +19,9 @@
 .site-header.responsive-navigation button:focus-visible {outline:3px solid #d49438;outline-offset:3px;z-index:2}
 .site-header.responsive-navigation .navigation-more {display:flex;align-items:center;gap:.45rem;margin:.5rem auto 0;padding:.3rem .85rem;min-height:44px;color:#214c3b;background:#fff;border:1px solid #91aa99;border-radius:.4rem;font:600 14px/1.2 Arial,Helvetica,sans-serif}
 .site-header.responsive-navigation .topic-nav-submenu {right:auto}
+@media (max-width: 360px) {
+ .site-header.responsive-navigation .header-actions>.editorial-index-link {display:block;white-space:normal;overflow-wrap:anywhere}
+}
 @media print {
  .site-header.responsive-navigation .navigation-overflow[hidden] {display:block!important}
  .site-header.responsive-navigation .primary-nav-list {flex-wrap:wrap!important;height:auto!important;justify-content:flex-start!important;gap:2mm 4mm!important}
