@@ -35,11 +35,11 @@ try {
     await expect(page.locator('#rente-drv')).toContainText('39,903 Mrd. €');
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Horizontaler Überlauf bei ' + width);
     const menu = page.getByRole('button', {name: /Alle \d+ Themen öffnen/});
-    const topic = page.getByRole('button', {name: 'Die Rente ist sicher', exact: true});
+    const topic = page.getByRole('button', {name: 'Soziales und Beratung', exact: true});
     if (!(await topic.isVisible()) && await menu.isVisible()) await menu.click();
     await expect(topic).toBeVisible();
     await topic.click();
-    await page.locator('.topic-nav-submenu:visible').getByRole('link',{name:'Themenübersicht',exact:true}).click();
+    await page.locator('.topic-nav-submenu:visible').getByRole('link',{name:'Die Rente ist sicher',exact:true}).click();
     await expect(page).toHaveURL(/#rente$/);
     assert.deepEqual(errors, [], width + ' px');
     if (process.env.PENSION_SCREENSHOT_DIR) {

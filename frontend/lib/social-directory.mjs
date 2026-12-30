@@ -9,17 +9,17 @@ export const socialAreas=['Bergedorf-Kern','Lohbrügge','Marschlande','Neuallerm
 export const socialCategories=['Begleitung','Beratung','Betreuung','Bildung','Freizeit','Offene Kinder- und Jugendarbeit','Psychosoziale Gesundheit'];
 const districtOffice='Bezirksamt Bergedorf';
 export const socialFacilities=[
- ...verifiedSocialFacilities,
+ ...verifiedSocialFacilities.map(entry=>({...entry,checkedOn:'2026-12-29'})),
  ...researchedSocialFacilities,
- {id:'soziales-dienstleistungszentrum',name:'Soziales Dienstleistungszentrum Bergedorf',provider:districtOffice,district:'Bergedorf',
+ {id:'soziales-dienstleistungszentrum',checkedOn:'2026-12-29',name:'Soziales Dienstleistungszentrum Bergedorf',provider:districtOffice,district:'Bergedorf',
   address:'Weidenbaumsweg 21, 21029 Hamburg',access:'Eingang C, 2. Obergeschoss',
   lat:53.4889256,lon:10.2070102,positionUrl:'https://www.openstreetmap.org/node/13931748301',
   source:hamburg+'soziales/soziales-dienstleistungszentrum-1110310'},
- {id:'erziehungsberatungsstelle',name:'Erziehungsberatungsstelle Bergedorf',provider:districtOffice,district:'Bergedorf',
+ {id:'erziehungsberatungsstelle',checkedOn:'2026-12-29',name:'Erziehungsberatungsstelle Bergedorf',provider:districtOffice,district:'Bergedorf',
   address:'Billwerder Billdeich 648a, 21033 Hamburg',
   lat:53.4918649,lon:10.1835987,positionUrl:'https://www.openstreetmap.org/node/3147899556',
   source:hamburg+'familie-senioren/erziehungsberatung-56344'},
- {id:'gesundheitsamt',name:'Gesundheitsamt Bergedorf',provider:districtOffice,district:'Lohbrügge',
+ {id:'gesundheitsamt',checkedOn:'2026-12-29',name:'Gesundheitsamt Bergedorf',provider:districtOffice,district:'Lohbrügge',
   address:'Herzog-Carl-Friedrich-Platz 1, 21031 Hamburg',
   lat:53.4907796,lon:10.2069472,positionUrl:'https://www.openstreetmap.org/node/5496859744',
   source:hamburg+'gesundheit/sozialpsychatrischer-dienst-34932'},

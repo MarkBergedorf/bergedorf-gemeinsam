@@ -81,7 +81,11 @@
     "providerId": "awo",
     "address": "Fanny-Lewald-Ring 130a, 21035 Hamburg",
     "phone": "040 73 59 430",
-    "email": "eltern-kind-zentrum@awo-hamburg.de"
+    "email": "eltern-kind-zentrum@awo-hamburg.de",
+    "lat": 53.4816563,
+    "lon": 10.1677138,
+    "positionUrl": "https://www.openstreetmap.org/way/35437158",
+    "district": "Neuallermöhe"
   },
   {
     "id": "ekiz-neuer-mohnhof",
@@ -280,7 +284,11 @@
     "providerId": "kiku",
     "address": "Lohbrügger Markt 5, 21031 Hamburg",
     "phone": "040 739 280 95",
-    "email": "info@kiku-hh.de"
+    "email": "info@kiku-hh.de",
+    "lat": 53.4954592,
+    "lon": 10.2064702,
+    "positionUrl": "https://www.openstreetmap.org/way/218331505",
+    "district": "Lohbrügge"
   },
   {
     "id": "kifaz-lohbruegge",
@@ -458,7 +466,11 @@
     ],
     "providerId": "awo",
     "address": "Konrad-Veix-Stieg 3b, 21035 Hamburg",
-    "phone": "040 72 37 46 47"
+    "phone": "040 72 37 46 47",
+    "lat": 53.4879434,
+    "lon": 10.1503402,
+    "positionUrl": "https://www.openstreetmap.org/way/32789077",
+    "district": "Neuallermöhe"
   },
   {
     "id": "spielhaus-lola",
@@ -516,7 +528,11 @@
     "providerId": "unser",
     "address": "Wentorfer Straße 26, 21029 Hamburg",
     "phone": "040 721 13 00",
-    "email": "info@unserhausev.de"
+    "email": "info@unserhausev.de",
+    "lat": 53.4871958,
+    "lon": 10.2191627,
+    "positionUrl": "https://www.openstreetmap.org/way/154279024",
+    "district": "Bergedorf"
   },
   {
     "id": "careleaving-patenschaften",
@@ -1226,7 +1242,11 @@
     ],
     "phone": "040 723 04 58",
     "email": "info@hauswarwisch.de",
-    "checkedOn": "2026-12-30"
+    "checkedOn": "2026-12-30",
+    "lat": 53.4270724,
+    "lon": 10.1322416,
+    "positionUrl": "https://www.openstreetmap.org/way/257820500",
+    "district": "Kirchwerder"
   },
   {
     "id": "haus-bruegge",
@@ -1289,7 +1309,11 @@
     ],
     "address": "Am Hohen Stege 1, 21029 Hamburg",
     "phone": "040 428 912 510",
-    "email": "info@lichtwarkhaus.de"
+    "email": "info@lichtwarkhaus.de",
+    "lat": 53.4850695,
+    "lon": 10.209243,
+    "positionUrl": "https://www.openstreetmap.org/way/1209896351",
+    "district": "Bergedorf"
   },
   {
     "id": "steinjuz",
@@ -1954,7 +1978,10 @@
       "Begegnung",
       "einsam"
     ],
-    "registration": "Nicht erforderlich"
+    "registration": "Nicht erforderlich",
+    "lat": 53.4290894,
+    "lon": 10.2700679,
+    "positionUrl": "https://www.openstreetmap.org/way/260989173"
   },
   {
     "id": "gemeindenachmittag-curslack",
@@ -1990,7 +2017,10 @@
     "keywords": [
       "Begegnung",
       "einsam"
-    ]
+    ],
+    "lat": 53.4442186,
+    "lon": 10.2201898,
+    "positionUrl": "https://www.openstreetmap.org/way/227901499"
   },
   {
     "id": "frauentreff-moorfleet",

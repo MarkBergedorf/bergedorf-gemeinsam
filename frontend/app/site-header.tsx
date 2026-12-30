@@ -26,7 +26,16 @@ export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{
   return()=>document.removeEventListener('pointerdown',dismiss);
  },[openTopic]);
  useEffect(()=>{setOpenTopic('');setMobile(false)},[page,tab]);
- const items=districtId==='bergedorf'?mainNavigation:[];
+ const groups=[
+  ['start','Startseite',['start']],
+  ['aktuelles','Aktuelles',['nachrichten','veranstaltungen']],
+  ['geschichte','Geschichte',['geschichte']],
+  ['tourismus','Gäste und Tourismus',['tourismus']],
+  ['soziales','Soziales und Beratung',['soziales','einsamkeit','mietkosten','rente']],
+  ['verzeichnis','Verzeichnisse',['verzeichnis','organisation']],
+  ['mehr','Mehr',['anliegen','erfahrung','politik','ueber']],
+ ] as const;
+ const items=districtId==='bergedorf'?groups.map(([id,label,topics])=>({id,label,topics,lines:undefined as string[]|undefined})):[];
  const itemKey=items.map(item=>item.id).join('|');
  const menuToggleLabel=mobile?'Themenübersicht schließen':`Alle ${items.length} Themen öffnen`;
  useEffect(()=>{
@@ -84,12 +93,17 @@ export function SiteHeader({page,tab='',permissions={},districtId='bergedorf'}:{
      return <span ref={expanded?topicMenu:undefined} className={'nav-tab-slot topic-nav-slot'+(expanded?' topic-nav-slot--open':'')} key={item.id} style={{width:slot+'px',flexBasis:slot+'px',height:(layout?.height??150)+'px'}} onKeyDown={event=>{
       if(event.key==='Escape'&&expanded){event.stopPropagation();setOpenTopic('');topicButton.current?.focus()}
      }}>
-      <button ref={expanded?topicButton:undefined} type="button" aria-label={item.label} aria-expanded={expanded} aria-controls={submenuId} aria-current={page===item.id?'page':undefined} style={layout?{width:base+'px',height:layout.tabHeight+'px',fontSize:layout.fontSize+'px'}:undefined} onClick={()=>setOpenTopic(expanded?'':item.id)}>
+      <button ref={expanded?topicButton:undefined} type="button" aria-label={item.label} aria-expanded={expanded} aria-controls={submenuId} aria-current={item.topics.some(id=>id===page)?'page':undefined} style={layout?{width:base+'px',height:layout.tabHeight+'px',fontSize:layout.fontSize+'px'}:undefined} onClick={()=>setOpenTopic(expanded?'':item.id)}>
        <span className="nav-tab-label" aria-hidden="true">{(item.lines||[item.label]).map((line:string,lineIndex:number)=><span key={lineIndex}>{line}</span>)}</span>
       </button>
       <ul className={'topic-nav-submenu'+(item.id==='tourismus'?' tourism-nav-submenu':'')} id={submenuId} hidden={!expanded}>
-       <li><a href={'#'+item.id} onClick={closeTopic}>{item.id==='tourismus'?'Tourismusübersicht':'Themenübersicht'}</a></li>
-       {topicMenus[item.id]?.map(link=><li key={link.href}><a href={link.href} onClick={closeTopic}>{link.label}</a></li>)}
+       {item.topics.map(id=>{
+        const name=mainNavigation.find(entry=>entry.id===id)?.label??'Über die Plattform & Kontakt';
+        const overview=<a href={'#'+id} onClick={closeTopic}>{item.topics.length===1?(id==='tourismus'?'Tourismusübersicht':'Themenübersicht'):name}</a>;
+        const links=topicMenus[id]??[];
+        return item.topics.length===1?<li key={id}>{overview}<ul className="nav-subtopics">{links.map(link=><li key={link.href}><a href={link.href} onClick={closeTopic}>{link.label}</a></li>)}</ul></li>:
+         <li key={id}>{overview}{links.length>0&&<details><summary>{name} – Unterthemen</summary><ul className="nav-subtopics">{links.map(link=><li key={link.href}><a href={link.href} onClick={closeTopic}>{link.label}</a></li>)}</ul></details>}</li>;
+       })}
       </ul>
      </span>;
 
