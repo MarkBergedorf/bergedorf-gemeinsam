@@ -8,7 +8,7 @@
 .social-result-card {border:1px solid #b4c3b4;border-radius:.65rem;background:#fff;margin:0;padding:1rem;overflow-wrap:anywhere}
 .social-result-card-selected {border-color:#255b45;box-shadow:inset 4px 0 #255b45;background:#eff8f1}
 .social-result-card h3 {margin:.45rem 0}
-.social-result-card dl {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:.3rem .6rem;margin:.75rem 0}
+.social-result-card dl {display:grid;grid-template-columns:minmax(min(44%,8rem),1fr) minmax(0,1.8fr);gap:.3rem .6rem;margin:.75rem 0}
 .social-result-card dd {margin:0}
 .social-result-card dt {font-weight:600}
 .social-card-actions,.social-badges,.social-result-controls,.social-counts,.social-filter-chips {display:flex;align-items:center;gap:.45rem .8rem;flex-wrap:wrap}
@@ -27,4 +27,9 @@
 @media (max-width: 600px) {
  .social-card-grid {grid-template-columns:minmax(0,1fr)}
  .social-map-column .social-map-canvas {height:clamp(300px,52vh,470px)}
+}
+
+@media (max-width: 360px) {
+ .social-result-card dl {grid-template-columns:minmax(0,1fr)}
+ .social-result-card dd {margin-bottom:.3rem}
 }
