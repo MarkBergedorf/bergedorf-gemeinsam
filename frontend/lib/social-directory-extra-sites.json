@@ -106,5 +106,58 @@
     "positionUrl": "https://www.google.com/maps/d/embed?mid=1Y4FbXbCzqVoczf2Y7_ztXpf8eyKk90Q",
     "access": "Donnerstags am veröffentlichten Treffpunkt auf dem Gelände. Zugang vorab beim Träger prüfen.",
     "checkedOn": "2026-12-30"
+  },
+  {
+    "id": "ib-integrationskurse-kultura",
+    "name": "IB – Kursberatung im KulturA",
+    "provider": "Internationaler Bund e.V. – IB Nord",
+    "source": "https://ib-nord.de/standort/211968",
+    "checkedOn": "2026-12-30",
+    "address": "Otto-Grot-Straße 90, 21035 Hamburg",
+    "district": "Neuallermöhe",
+    "lat": 53.48780581,
+    "lon": 10.15717013,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443700967&srsName=EPSG%3A4326",
+    "access": "Kursberatung freitags 10–12 Uhr laut Anbieter."
+  },
+  {
+    "id": "ib-jmd-tonndorf",
+    "name": "Jugendmigrationsdienst – Außenstelle Tonndorf",
+    "provider": "Internationaler Bund e.V. – IB Nord",
+    "source": "https://www.internationaler-bund.de/standort/211940/jugendmigrationsdienst-jmd-hamburg-bergedorf-und-tonndorf",
+    "checkedOn": "2026-12-30",
+    "externalLocation": true,
+    "address": "Tonndorfer Hauptstraße 90, 22045 Hamburg",
+    "district": "Tonndorf",
+    "lat": 53.58661776,
+    "lon": 10.12668048,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443766032&srsName=EPSG%3A4326",
+    "access": "Haus PM, 1. Etage, Zugang über das Foyer von Studio Hamburg. Mittwoch 9–16 Uhr nach Terminvereinbarung."
+  },
+  {
+    "id": "familiennetzwerk-foxini",
+    "name": "Familiennetzwerk Kern – Kita Foxini",
+    "provider": "Hamburger Kinder- und Jugendhilfe e.V.",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/familiennetzwerk-kern.html",
+    "checkedOn": "2026-12-30",
+    "address": "Brookdeich 68a, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.48192279,
+    "lon": 10.21984467,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443538395&srsName=EPSG%3A4326",
+    "access": "Dienstags 15–17 Uhr."
+  },
+  {
+    "id": "familiennetzwerk-schilfpark",
+    "name": "Familiennetzwerk Kern – Kita Schilfparkkinder",
+    "provider": "Hamburger Kinder- und Jugendhilfe e.V.",
+    "source": "https://www.hakiju.de/jugendhilfezentrum/bezirk-bergedorf/einrichtung/familiennetzwerk-kern.html",
+    "checkedOn": "2026-12-30",
+    "address": "Am Schilfpark 20a, 21029 Hamburg",
+    "district": "Bergedorf",
+    "lat": 53.47907176,
+    "lon": 10.20582285,
+    "positionUrl": "https://geodienste.hamburg.de/HH_WFS_GAGES?service=WFS&version=2.0.0&request=GetFeature&storedquery_id=urn%3Aogc%3Adef%3Aquery%3AOGC-WFS%3A%3AGetFeatureById&ID=HH_H_443516859&srsName=EPSG%3A4326",
+    "access": "Donnerstags 13:30–15 Uhr."
   }
 ]

@@ -107,3 +107,15 @@ export function isOpenSocialOffer(offer,now=new Date()){
  const minutes=Number(parts.hour)*60+Number(parts.minute);
  return offer.weeklyHours.some(slot=>slot.days.includes(parts.weekday)&&minutes>=slot.start&&minutes<slot.end);
 }
+
+export function getSocialFacilityOffers(facility) {
+ return socialOffers.filter(offer=>getSocialVisitSites(offer).some(site=>site.id===facility.id));
+}
+
+export function getRelatedSocialOffers(offer) {
+ const relatedSites=entry=>[...getSocialVisitSites(entry),socialLocations.get(entry.relatedFacilityId)].filter(Boolean);
+ const sites=relatedSites(offer);
+ return socialOffers.filter(other=>other.id!==offer.id&&relatedSites(other).some(site=>
+  sites.some(own=>own.id===site.id||(own.provider&&own.provider===site.provider&&own.address&&own.address===site.address))
+ ));
+}

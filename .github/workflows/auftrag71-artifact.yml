@@ -1,7 +1,7 @@
 name: Auftrag 71 · Entwurfsartefakt sichern
 on:
   push:
-    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte]
+    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte, arbeitsauftrag-71-7-sozialdetails]
 permissions:
   contents: write
 jobs:
@@ -27,7 +27,7 @@ jobs:
         working-directory: frontend
       - name: Geprüfte Produktionsdateien ausschließlich im Entwurfszweig sichern
         run: |
-          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte) ;; *) exit 1 ;; esac
+          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte|refs/heads/arbeitsauftrag-71-7-sozialdetails) ;; *) exit 1 ;; esac
           git add -- 404.html index.html asset-integrity.json assets/ teilen/ sitemap.xml wissen/
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Auftrag 71: geprüfte Pages-Dateien erzeugen'

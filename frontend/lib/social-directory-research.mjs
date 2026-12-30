@@ -47,7 +47,7 @@ export const researchedSocialFacilities=records.map(record=>({
 }));
 
 export const researchedSocialOffers=records.map(({
- id,name,description,keywords=[],category,audiences,phone,email,areas=[],format,cost,minAge,maxAge,stepFree,registration,hours,languages=[],additionalFacilityIds,contactHint,
+ id,name,description,keywords=[],category,audiences,phone,email,areas=[],format,cost,minAge,maxAge,stepFree,registration,hours,languages=[],additionalFacilityIds,contactHint,contactAddress,contacts,fax,contactUrl,relatedFacilityId,
 })=>({
- id,facilityId:id,name,description,keywords,category,audiences,phone,email,areas,format,cost,minAge,maxAge,stepFree,registration,hours,languages,additionalFacilityIds,contactHint,
+ id,facilityId:id,name,description,keywords,category,audiences,phone,email,areas,format,cost,minAge,maxAge,stepFree,registration,hours,languages,additionalFacilityIds,contactHint,contactAddress,contacts,fax,contactUrl,relatedFacilityId,
 }));
