@@ -26,6 +26,9 @@ try {
   assert.equal(tileRequests,0);
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1),width);
   await expect(page.locator('.social-result-card')).toHaveCount(20);
+  assert(await page.locator('.social-map-column').evaluate(node=>Boolean(node.compareDocumentPosition(document.querySelector('.social-results'))&Node.DOCUMENT_POSITION_FOLLOWING)));
+  assert.equal(await page.locator('.social-card-grid').first().evaluate(node=>getComputedStyle(node).gridTemplateColumns.split(' ').length),width===390?1:2);
+  await expect(page.getByRole('heading',{name:'Kartenlegende und Kategorien'})).toBeVisible();
   await expect(page.getByLabel('Beratungssprache')).toBeHidden();
   await page.getByText('Weitere Filter',{exact:true}).click();
   await expect(page.getByLabel('Beratungssprache')).toBeVisible();
@@ -43,8 +46,6 @@ try {
  }
  await page.getByLabel('Suchbegriff').fill('');
  const enable=async tab=>{
-  const mapSwitch=tab.getByRole('button',{name:'Karte',exact:true});
-  if(await mapSwitch.isVisible())await mapSwitch.click();
   await tab.getByRole('button',{name:'Datenschutz und Kartenfreigabe'}).click();
   await tab.getByRole('button',{name:'Zustimmen',exact:true}).click();
   const map=tab.getByRole('region',{name:'Karte der geprüften Einrichtungsstandorte'});
@@ -83,16 +84,35 @@ try {
  await page.getByLabel('Suchbegriff').fill('Pflegestützpunkt');
  await expect(map.locator('.social-map-location')).toHaveCount(1);
  await expect.poll(()=>zoom(map)).toBe(16);
- await map.locator('.social-map-location').click();
+ const marker=map.locator('.social-map-location');
+ const detail=map.getByRole('link',{name:/Pflegestützpunkt/u});
+ await marker.hover();
+ await expect(detail).toBeVisible();
+ await detail.hover();
+ await page.waitForTimeout(420);
+ await expect(detail).toBeVisible();
+ await expect(map.locator('.social-map-popup')).toContainText('Weidenbaumsweg 21');
+ await expect(map.locator('.social-map-popup')).toContainText('Beratung');
+ await expect(map.getByRole('link',{name:/ÖPNV-Route/})).toBeVisible();
+ await map.hover({position:{x:80,y:125}});
+ await expect(detail).toHaveCount(0);
+ await marker.focus();
+ await page.keyboard.press('Enter');
+ await expect(detail).toBeFocused();
+ await page.keyboard.press('Escape');
+ await expect(marker).toBeFocused();
+ await expect(detail).toHaveCount(0);
+ await marker.click();
  await expect(page.locator('.social-result-card-selected')).toHaveCount(1);
  await expect(map.getByRole('link',{name:/Pflegestützpunkt/u})).toBeVisible();
  await page.getByRole('button',{name:'Auf der Karte zeigen'}).click();
  await expect(map.locator('.social-map-selected')).toBeVisible();
+ await expect(detail).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Sozialraumkarte'})).toBeInViewport();
  await page.getByRole('button',{name:/Favorit: Pflegestützpunkt/}).click();
  await expect(page.getByRole('button',{name:/Favorit: Pflegestützpunkt/})).toHaveAttribute('aria-pressed','true');
  await page.locator('.social-result-card').getByRole('button',{name:'Teilen',exact:true}).click();
  await expect(page.getByLabel('Angebotslink zum Kopieren')).toHaveValue(/teilen\/soziales-angebot-pflegeberatung/u);
- await page.getByText('Kartenlegende und Kategorien',{exact:true}).click();
  await page.getByRole('checkbox',{name:'Beratung',exact:true}).uncheck();
  await expect(map.locator('.social-map-marker')).toHaveCount(0);
  await expect(page.getByText('Für diese Auswahl gibt es keine Kartenpunkte.')).toBeVisible();
@@ -124,8 +144,11 @@ try {
   for(const offset of [28,42,60,82])await cdp.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:fingers(offset)});
   await cdp.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   await expect.poll(()=>zoom(touchMap)).toBeGreaterThan(before);
+  await touch.getByLabel('Suchbegriff').fill('Pflegestützpunkt');
+  await touchMap.locator('.social-map-location').tap();
+  await expect(touchMap.getByRole('link',{name:/Pflegestützpunkt/u})).toBeVisible();
  }
- console.log('Zoomtasten, Mausrad, Doppelklick, Cluster, Suche, Legende und Pinch-Zoom bei 390, 768 und 1440 Pixeln geprüft.');
+ console.log('Raster, Legende, Zoom, Markerfenster mit Maus, Touch und Tastatur sowie Kartensprung bei 390, 768 und 1440 Pixeln geprüft.');
 } finally {
  await browser?.close();
  server.kill();

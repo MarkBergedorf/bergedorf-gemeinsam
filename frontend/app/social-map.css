@@ -26,3 +26,9 @@
 .social-map-legend label { display: flex; align-items: center; gap: .45rem; min-height: 32px; }
 .social-map-legend label > span { flex: 0 0 24px; height: 24px; border-radius: 50%; }
 .social-map-marker.social-map-selected span {outline:3px solid #fff;box-shadow:0 0 0 6px #174d35}
+.social-map-legend h3 {margin:.3rem 0}
+.social-map-popup p {margin:.3rem 0}
+.social-map-canvas .social-map-popup-below .leaflet-popup-content-wrapper {translate:0 100%}
+.social-map-canvas .social-map-popup-below .leaflet-popup-close-button {top:100%}
+.social-map-canvas .social-map-popup-below .leaflet-popup-tip {margin-top:11px}
+.social-map-canvas .social-map-popup-below .leaflet-popup-tip-container {bottom:auto;top:100%;margin-top:3px;scale:1 -1}

@@ -35,7 +35,7 @@ export function SocialDirectory(){
  const [visibleCategories,setVisibleCategories]=useState<Set<string>>(()=>new Set(socialCategories));
  const toggleCategory=(category:string)=>setVisibleCategories(current=>{const next=new Set(current);if(!next.delete(category))next.add(category);return next});
  const origin=start??selectedFacility;
- const [view,setView]=useState('list'),[group,setGroup]=useState('none'),[sort,setSort]=useState('name');
+ const [group,setGroup]=useState('none'),[sort,setSort]=useState('name');
  const [selected,setSelected]=useState<string[]>([]),[mapTarget,setMapTarget]=useState({id:'',request:0});
  const [favorites,setFavorites]=useState<string[]>(()=>{try{const saved=JSON.parse(localStorage.getItem('bg-social-favorites')??'[]');return Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]}catch{return []}});
  const [onlySaved,setOnlySaved]=useState(false),[shareId,setShareId]=useState('');
@@ -126,20 +126,19 @@ export function SocialDirectory(){
     {origin&&<li><button onClick={()=>{setStart(null);setLocationAnchor('');setLocationMessage('');patch('radius','');setSort('name')}}>Startpunkt entfernen ×</button></li>}
    </ul>
    <div className="social-counts"><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p><p>{mapGroups.length} Kartenstandorte · {offers.length-mappedOffers} Angebote ohne Kartenposition</p></div>
-   <div className="social-view-switch" role="group" aria-label="Ansicht">
-    <button className="outline small" aria-pressed={view==='list'} onClick={()=>setView('list')}>Liste</button>
-    <button className="outline small" aria-pressed={view==='map'} onClick={()=>setView('map')}>Karte</button>
-   </div>
-   <div className={'social-layout social-view-'+view}>
+   <div className="social-layout">
+    <div className="social-map-column">
+     <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory} target={mapTarget} onSelect={setSelected}/>
+    </div>
     <div className="social-results">
-     <h2>Ergebnisliste</h2>
+     <h2 id="social-results-title" tabIndex={-1}>Ergebnisliste</h2>
      <div className="social-result-controls">
       <label>Gruppieren<select value={group} onChange={event=>setGroup(event.target.value)}><option value="none">Ohne Gruppen</option><option value="category">Nach Kategorie</option><option value="district">Nach Stadtteil</option></select></label>
       <label>Sortieren<select value={sort} onChange={event=>setSort(event.target.value)}><option value="name">Alphabetisch</option><option value="distance" disabled={!origin}>Entfernung</option></select></label>
       <label><input type="checkbox" checked={onlySaved} onChange={event=>setOnlySaved(event.target.checked)}/> Nur Favoriten</label>
       {!origin&&<button className="outline small" onClick={()=>{const details=document.querySelector<HTMLDetailsElement>('.social-more-filters');if(details)details.open=true;const start=document.getElementById('social-start');if(start){(start.closest('details') as HTMLDetailsElement).open=true;start.focus()}}}>Startpunkt für Entfernung wählen</button>}
      </div>
-     {selected.length>0&&<p role="status">{selected.length} Angebote am ausgewählten Standort hervorgehoben. <button className="outline small" onClick={()=>setView('list')}>Zur Liste</button></p>}
+     {selected.length>0&&<p role="status">{selected.length} Angebote am ausgewählten Standort hervorgehoben. <button className="outline small" onClick={()=>document.getElementById('social-results-title')?.focus()}>Zur Liste</button></p>}
      {[...grouped].map(([label,entries])=>{
       const cards=entries.map(entry=>{
        const site=socialLocations.get(entry.facilityId);
@@ -159,7 +158,7 @@ export function SocialDirectory(){
         <p>Quellenprüfung: {site.checkedOn?.split('-').reverse().join('.')??'Kein Einzeldatum dokumentiert'}</p>
         <div className="social-card-actions">
          <a href={offerHref(entry.id)}>Angebotsdetails</a>
-         {position&&<button className="outline small" onClick={()=>{setSelected([entry.id]);setMapTarget(current=>({id:entry.id,request:current.request+1}));setView('map')}}>Auf der Karte zeigen</button>}
+         {position&&<button className="outline small" onClick={()=>{setSelected([entry.id]);setMapTarget(current=>({id:entry.id,request:current.request+1}));document.getElementById('social-map-title')?.focus()}}>Auf der Karte zeigen</button>}
          {site.address&&<a href={transitDirections(site.routeDestination??site.address)??hvvJourneyPlanner} target="_blank" rel="noopener noreferrer">ÖPNV-Route planen</a>}
          <button className="outline small" aria-pressed={favorites.includes(entry.id)} aria-label={'Favorit: '+entry.name} onClick={()=>toggleFavorite(entry.id)}>{favorites.includes(entry.id)?'★ Favorit':'☆ Favorit'}</button>
          <button className="outline small" aria-expanded={shareId===entry.id} onClick={()=>setShareId(shareId===entry.id?'':entry.id)}>Teilen</button>
@@ -168,14 +167,11 @@ export function SocialDirectory(){
         {shareId===entry.id&&<label>Angebotslink zum Kopieren<input readOnly value={shareUrl(shareCatalog.get(offerHref(entry.id))!)} onFocus={event=>event.target.select()}/></label>}
        </article>
       });
-      return label?<details key={label} open><summary>{label} ({sorted.filter(item=>groupLabel(item)===label).length})</summary>{cards}</details>:<div key="alle">{cards}</div>;
+      return label?<details key={label} open><summary>{label} ({sorted.filter(item=>groupLabel(item)===label).length})</summary><div className="social-card-grid">{cards}</div></details>:<div key="alle" className="social-card-grid">{cards}</div>;
      })}
      {!offers.length&&<p>Für diese Auswahl sind in diesem Ausbaustand keine geprüften Angebote erfasst.</p>}
      {display.length<offers.length&&<button className="outline small" onClick={()=>setLimit(current=>current+20)}>Mehr anzeigen</button>}
      <p><a href="#sozialfilter" onClick={event=>{event.preventDefault();document.getElementById('sozialfilter')?.focus();document.getElementById('sozialfilter')?.scrollIntoView()}}>Zurück zu den Filtern</a></p>
-    </div>
-    <div className="social-map-column">
-     <SocialMap offers={offers} visibleCategories={visibleCategories} onToggleCategory={toggleCategory} target={mapTarget} onSelect={setSelected} shown={view==='map'}/>
     </div>
    </div>
    <p><a href="https://sozialraum-bergedorf.de/angebote/" target="_blank" rel="noopener noreferrer">Weitere Angebote bei Sozialraum Bergedorf</a></p>

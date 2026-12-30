@@ -95,3 +95,9 @@ Für die folgenden Fälle wurden die dokumentierte Besuchsadresse und ein [OpenS
 | Gemeindenachmittag Altengamme | [Kirchenstegel 11, 21039 Hamburg](https://www.kirche-in-vierlanden.de/angebote) | [Adressobjekt](https://www.openstreetmap.org/way/260989173), 53.4290894, 10.2700679; Altengamme (Abgleich mit Stadtteilgrenzen). |
 | Gemeindenachmittag Curslack | [Rieckweg 3a, 21039 Hamburg](https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen) | Offen: kein eindeutiger adressgenauer Treffer. |
 | Seniorennachmittag Neuengamme | [Feldstegel 18, 21039 Hamburg](https://www.kirche-in-vierlanden.de/kalenderliste-senior-innen) | [Gemeindehaus der Kirchengemeinde St. Johannis zu Neuengamme](https://www.openstreetmap.org/way/227901499), 53.4442186, 10.2201898; Neuengamme (Abgleich mit Stadtteilgrenzen). |
+
+## Arbeitsauftrag 71.5 – Karte oberhalb der Ergebnisse
+
+Die Sozialraumkarte nutzt die volle Inhaltsbreite. Unterhalb folgen Angebotskarten in zwei gleich breiten Spalten und auf schmalen Bildschirmen in einer Spalte. Die sichtbare Legende erklärt die Kürzel und behält ihre Filter. „Auf der Karte zeigen“ führt zur Karte und öffnet das Fenster des ausgewählten Besuchsorts nach der erforderlichen Kartenfreigabe. Eng benachbarte Standorte überlagern die direkte Auswahl dabei nicht.
+
+Das Kartenfenster zeigt die Adresse, den Namen der Einrichtung und die einzelnen Angebote mit Kategorie und Detailverweis. Es ist per Maus, Antippen und Tastatur erreichbar. Die vorhandenen Kartenkürzel bleiben zur Wiedererkennung erhalten und werden unmittelbar in der Legende erklärt.
