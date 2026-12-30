@@ -17,7 +17,10 @@
 .social-counts p {margin:.25rem 0 .65rem}
 .social-view-switch {display:none}
 .social-result-controls {margin-block:.75rem}
-.social-result-controls label {display:flex;gap:.4rem;align-items:center}
+.social-result-controls label {display:grid;gap:.3rem;min-width:0}
+.social-result-controls label:has(input[type=checkbox]) {display:flex;align-items:center}
+.social-result-controls select {max-width:100%}
+.social-results h2,.social-results h3 {font-family:Arial,Helvetica,sans-serif}
 .social-results details summary,.social-more-filters summary {margin:.6rem 0;cursor:pointer;font-weight:600}
 .social-layout button[aria-pressed=true],.social-view-switch button[aria-pressed=true] {background:#dcece1;color:#214436}
 @media (max-width: 860px) {
