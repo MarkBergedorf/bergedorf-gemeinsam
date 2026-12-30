@@ -1,0 +1,29 @@
+.site-header.responsive-navigation nav {display:block;position:relative;padding:0 12px;background:#edf1eb;overflow:visible}
+.site-header.responsive-navigation nav>.navigation-row-section,.site-header.responsive-navigation nav>.navigation-overflow {display:block;max-width:none;padding:0;margin:0}
+.site-header.responsive-navigation nav>.navigation-overflow[hidden] {display:none}
+.site-header.responsive-navigation .primary-nav-list {display:flex;justify-content:center;align-items:flex-end;gap:0}
+.site-header.responsive-navigation .nav-tab-slot {display:block;position:relative;flex-shrink:0;min-width:0}
+.site-header.responsive-navigation .nav-tab-slot>button {
+ position:absolute;bottom:0;left:24px;transform:rotate(-30deg);transform-origin:left bottom;
+ display:flex;align-items:center;justify-content:center;min-height:44px;
+ font:600 14px/1.12 Arial,Helvetica,sans-serif;text-align:center;white-space:nowrap;
+ padding:2px 7px;border:1px solid #14372733;border-bottom-width:3px;border-radius:5px 5px 0 0;
+ background:#dce6dd;color:#173d2c;box-shadow:0 2px 4px #1830221a;
+}
+.site-header.responsive-navigation .nav-tab-label>span {display:block}
+.site-header.responsive-navigation .nav-tab-slot[data-tone="1"]>button {background:#b9cbbd}
+.site-header.responsive-navigation .nav-tab-slot[data-tone="2"]>button {background:#8fa99a;color:#102f21}
+.site-header.responsive-navigation .nav-tab-slot[data-tone="3"]>button {background:#f7f8f4}
+.site-header.responsive-navigation .nav-tab-slot>button[aria-current=page] {background:#285a48;color:#fff;border-color:#173d2c}
+.site-header.responsive-navigation .nav-tab-slot>button:hover {filter:brightness(.95)}
+.site-header.responsive-navigation button:focus-visible {outline:3px solid #d49438;outline-offset:3px;z-index:2}
+.site-header.responsive-navigation .navigation-more {display:flex;align-items:center;gap:.45rem;margin:.5rem auto 0;padding:.3rem .85rem;min-height:44px;color:#214c3b;background:#fff;border:1px solid #91aa99;border-radius:.4rem;font:600 14px/1.2 Arial,Helvetica,sans-serif}
+.site-header.responsive-navigation .topic-nav-submenu {right:auto}
+@media (max-width: 360px) {
+ .site-header.responsive-navigation .header-actions>.editorial-index-link {display:block;white-space:normal;overflow-wrap:anywhere}
+}
+@media print {
+ .site-header.responsive-navigation .navigation-overflow[hidden] {display:block!important}
+ .site-header.responsive-navigation .primary-nav-list {flex-wrap:wrap!important;height:auto!important;justify-content:flex-start!important;gap:2mm 4mm!important}
+ .site-header.responsive-navigation .navigation-more {display:none!important}
+}

@@ -34,7 +34,7 @@ try {
     await expect(page.locator('.pension-chart .recharts-wrapper > svg.recharts-surface')).toHaveCount(8);
     await expect(page.locator('#rente-drv')).toContainText('39,903 Mrd. €');
     assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'Horizontaler Überlauf bei ' + width);
-    const menu = page.getByRole('button', {name: /Alle \d+ Themen öffnen/});
+    const menu = page.getByRole('button', {name: /Weitere Reiter/});
     const topic = page.getByRole('button', {name: 'Soziales und Beratung', exact: true});
     if (!(await topic.isVisible()) && await menu.isVisible()) await menu.click();
     await expect(topic).toBeVisible();
