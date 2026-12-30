@@ -55,7 +55,7 @@ try {
     const errors=[];
     page.on('pageerror', error=>errors.push(error.message));
     await page.goto(base);
-    const menu=page.getByRole('button',{name:/Alle \d+ Themen öffnen/});
+    const menu=page.getByRole('button',{name:/Weitere Reiter/});
     const tourism=page.getByRole('button',{name:'Gäste und Tourismus',exact:true});
     if (await menu.isVisible()) await menu.click();
     await expect(tourism).toBeVisible();

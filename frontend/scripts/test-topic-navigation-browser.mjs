@@ -21,10 +21,10 @@ try{
   }
 
   const nav=page.getByRole('navigation',{name:'Hauptnavigation'});
-  const toggle=page.getByRole('button',{name:/Alle \d+ Themen öffnen/});
+  const toggle=page.getByRole('button',{name:/Weitere Reiter/});
   if(await toggle.isVisible())await toggle.click();
   const tabs=nav.locator('.topic-nav-slot>button');
-  await expect(tabs).toHaveCount(7);
+  await expect(tabs).toHaveCount(10);
   const links=new Set();
   for(const tab of await tabs.all()){
    await tab.focus();
@@ -56,6 +56,40 @@ try{
   await page.close();
  }
  const page=await browser.newPage();
+ // Device metrics combine the physical viewport with the effective CSS width at browser zoom.
+ const zoomPage=await browser.newPage({viewport:{width:1920,height:1000},hasTouch:true});
+ await zoomPage.goto(base);
+ const cdp=await zoomPage.context().newCDPSession(zoomPage);
+ for(const [physical,zoom] of [[1920,1],[1440,1.25],[1280,1],[1024,1.5],[768,1],[390,1],[390,1.25]]){
+  const width=Math.floor(physical/zoom);
+  await cdp.send('Emulation.setDeviceMetricsOverride',{width,height:900,deviceScaleFactor:zoom,mobile:false});
+  assert.equal(await zoomPage.evaluate(()=>innerWidth),width);
+  const navbar=zoomPage.getByRole('navigation',{name:'Hauptnavigation'});
+  await expect(navbar.locator('.primary-nav-list').first()).toBeVisible();
+  await zoomPage.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  const button=navbar.getByRole('button',{name:'Weitere Reiter',exact:true});
+  if(width===1920)await expect(button).toHaveCount(0);
+  if(width<=768)await expect(button).toBeVisible();
+  if(await button.isVisible()){
+   const top=await zoomPage.locator('main').evaluate(el=>el.getBoundingClientRect().top+scrollY);
+   await button.tap();
+   await expect(navbar.locator('.topic-nav-slot>button:visible')).toHaveCount(10);
+   assert((await zoomPage.locator('main').evaluate(el=>el.getBoundingClientRect().top+scrollY))>top);
+  }
+  await expect.poll(()=>navbar.locator('.primary-nav-list:visible').evaluateAll(rows=>rows.every(row=>{
+   const rects=[...row.querySelectorAll('.nav-tab-slot>button')].map(button=>button.getBoundingClientRect());
+   return rects.every((rect,i)=>rect.left>=0&&rect.right<=innerWidth+1&&(!i||rect.left>=rects[i-1].right-1));
+  })),{message:physical+' px at '+zoom}).toBe(true);
+  assert(await zoomPage.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  const less=navbar.getByRole('button',{name:'Weniger Reiter',exact:true});
+  if(await less.isVisible()){
+   await less.focus();
+   await zoomPage.keyboard.press('Escape');
+   await expect(button).toBeFocused();
+   await expect(button).toHaveAttribute('aria-expanded','false');
+  }
+ }
+ await zoomPage.close();
  const failures=[];
  page.on('pageerror',error=>failures.push(error.message));
  for(const [id,links] of Object.entries(topicMenus)){

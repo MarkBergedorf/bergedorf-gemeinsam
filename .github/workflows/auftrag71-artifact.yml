@@ -1,7 +1,7 @@
 name: Auftrag 71 · Entwurfsartefakt sichern
 on:
   push:
-    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte, arbeitsauftrag-71-7-sozialdetails]
+    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte, arbeitsauftrag-71-7-sozialdetails, arbeitsauftrag-72-hauptnavigation]
 permissions:
   contents: write
 jobs:
@@ -25,9 +25,21 @@ jobs:
         working-directory: frontend
       - run: pnpm build && pnpm test && node scripts/test-editorial-index-browser.mjs && node scripts/test-social-directory-browser.mjs
         working-directory: frontend
+      - name: Responsive Hauptnavigation im Browser prüfen
+        if: github.ref_name == 'arbeitsauftrag-72-hauptnavigation'
+        run: |
+          node node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4181 --strictPort &
+          preview=$!
+          trap 'kill "$preview"' EXIT
+          for attempt in {1..20}; do
+            if curl -fsS http://127.0.0.1:4181/bergedorf-gemeinsam/ -o /dev/null; then break; fi
+            sleep 1
+          done
+          node scripts/test-topic-navigation-browser.mjs
+        working-directory: frontend
       - name: Geprüfte Produktionsdateien ausschließlich im Entwurfszweig sichern
         run: |
-          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte|refs/heads/arbeitsauftrag-71-7-sozialdetails) ;; *) exit 1 ;; esac
+          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte|refs/heads/arbeitsauftrag-71-7-sozialdetails|refs/heads/arbeitsauftrag-72-hauptnavigation) ;; *) exit 1 ;; esac
           git add -- 404.html index.html asset-integrity.json assets/ teilen/ sitemap.xml wissen/
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Auftrag 71: geprüfte Pages-Dateien erzeugen'

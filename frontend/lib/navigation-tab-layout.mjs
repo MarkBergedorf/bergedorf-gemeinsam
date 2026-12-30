@@ -15,3 +15,23 @@ export function navigationTabLayout(textWidths,availableWidth,{minFont=12,maxFon
  }
  return null;
 }
+
+// A rotated button extends beyond its unrotated width. Reserve its full
+// projected width so neighboring hit areas stay separate at every zoom.
+export function navigationTabRows(textWidths,availableWidth){
+ const tabHeight=44;
+ const baseWidths=textWidths.map(width=>Math.ceil(width+20));
+ const slotWidths=baseWidths.map(width=>Math.ceil(width*cos+tabHeight*sin+4));
+ const rows=[];
+ for(const [index,width] of slotWidths.entries()){
+  let row=rows.at(-1);
+  if(!row||row.width+width>availableWidth){
+   row={indices:[],width:0,height:0};
+   rows.push(row);
+  }
+  row.indices.push(index);
+  row.width+=width;
+  row.height=Math.ceil(Math.max(row.height,baseWidths[index]*sin+tabHeight*cos+10));
+ }
+ return {rows,baseWidths,slotWidths,tabHeight,availableWidth};
+}

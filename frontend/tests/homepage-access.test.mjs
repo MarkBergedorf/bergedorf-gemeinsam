@@ -50,8 +50,8 @@ test('Direktlinks bewahren die vorhandene Karteneinwilligung; nur die Kopf-Besch
  const header=read('../app/site-header.tsx');
  assert.ok(!header.includes('private-preview'));
  assert.ok(!header.includes('Statische Testfassung'));
- assert.ok(header.includes('Alle ${items.length} Themen öffnen'));
- assert.ok(header.includes("mobile?'Themenübersicht schließen'"));
+ assert.ok(header.includes('Weitere Reiter'));
+ assert.ok(header.includes("Weniger Reiter"));
  const main=read('../pages/main.tsx');
  assert.ok(main.includes('!firebaseAuthConfigured&&<aside className="pages-test-banner">'));
  assert.ok(main.includes("if(firebaseAuthConfigured)document.title='Bergedorf gemeinsam – Unabhängige Bürgerplattform'"));
@@ -65,6 +65,6 @@ test('Projekt-Unterpfad, noindex, Navigation und bestehende Startseitenbereiche 
  assert.ok(main.includes('<Platform/>'));
  for(const text of ['Unser Bergedorf.','Unsere Geschichten.','Unsere Möglichkeiten.','Beiträge entdecken','alle 14 amtlichen Stadtteile','<HomepageCurrent/>'])assert.ok(platform.includes(text),text);
  for(const text of ['Aktuelles aus Bergedorf','Weitere Themen entdecken'])assert.ok(current.includes(text),text);
- assert.ok(header.includes('items.map((item,index)=>'));
+ assert.ok(header.includes('row.indices.map((index,rowSlot)=>'));
  assert.ok(header.includes('nav-tab-slot'));
 });
