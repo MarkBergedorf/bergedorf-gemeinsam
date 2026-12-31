@@ -2,9 +2,9 @@ import {useId,useRef} from 'react';
 import './politics-illustration.css';
 
 const illustrations={
- rathaus:{title:'Bergedorfer Rathaus',width:1024,height:1024},
- besuchertribuene:{title:'Besuchertribüne im Sitzungssaal',width:864,height:1152},
- buergerfragestunde:{title:'Redner am Rednerpult im Sitzungssaal',width:891,height:1120},
+ rathaus:{title:'Bergedorfer Rathaus',width:1024,height:1244},
+ besuchertribuene:{title:'Besuchertribüne im Sitzungssaal',width:864,height:1340},
+ buergerfragestunde:{title:'Redner am Rednerpult im Sitzungssaal',width:891,height:1314},
 };
 
 export function PoliticsIllustration({motif}:{motif:keyof typeof illustrations}){
