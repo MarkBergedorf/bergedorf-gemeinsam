@@ -23,8 +23,9 @@ def main():
         if len(derivatives) != 1:
             raise ValueError(f"{original.name}: genau eine veröffentlichte Großfassung erwartet.")
         path = derivatives[0]
-        if not path.with_name(path.stem + "-klein.webp").is_file():
-            raise ValueError(f"{path.name}: Vorschau fehlt.")
+        thumbnail = path.with_name(path.stem + "-klein.webp")
+        with Image.open(thumbnail) as preview:
+            check_qr(preview, path, "Vorschaudatei")
         with Image.open(original) as source, Image.open(path) as image:
             if source.width != image.width or source.height >= image.height:
                 raise ValueError(f"{path.name}: Abmessungen von Motiv und Signaturstreifen prüfen.")
@@ -32,7 +33,7 @@ def main():
             mobile = image.copy()
             mobile.thumbnail((370, 600), Image.Resampling.LANCZOS)
             check_qr(mobile, path, "schmale Bildansicht")
-        print(f"{path.name}: QR-Code in beiden Größen verifiziert.")
+        print(f"{path.name}: QR-Code in Großfassung, Vorschau und schmaler Ansicht verifiziert.")
 
 
 if __name__ == "__main__":

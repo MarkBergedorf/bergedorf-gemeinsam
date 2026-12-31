@@ -22,4 +22,4 @@ convert "$1" -strip -background '#f7f9f4' -gravity south -splice "0x${strip}" \
   -font DejaVu-Sans -pointsize 24 -fill '#214c3b' -gravity southeast \
   -annotate "+${text_inset}+${signature}" 'Bergedorf gemeinsam' -pointsize 17 -annotate "+${text_inset}+${caption}" 'KI-generierte Illustration' \
   -quality 88 "$2"
-convert "$2" -resize '330x330>' -quality 84 "$3"
+convert "$2" -resize '500x500>' -quality 84 "$3"
