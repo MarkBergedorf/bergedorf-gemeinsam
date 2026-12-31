@@ -40,7 +40,7 @@ try{
   await expect(page).toHaveURL(/#geschichte\/erinnerungen$/);
   await expect(page.getByRole('heading',{name:'Persönliche Erinnerungen',exact:true,level:1})).toBeVisible();
   await expect(page.getByRole('searchbox',{name:'Beiträge durchsuchen'})).toBeVisible();
-  await expect(page.locator('.history-memory-picture button')).toBeVisible();
+  await expect(page.locator('.history-memory-picture button.history-illustration')).toBeVisible();
   await page.getByRole('link',{name:'← Geschichte und Erinnerungen',exact:true}).click();
   await nav.getByRole('link',{name:/Orte und ihre Geschichte/}).click();
   await expect(page).toHaveURL(/#geschichte\/orte$/);
