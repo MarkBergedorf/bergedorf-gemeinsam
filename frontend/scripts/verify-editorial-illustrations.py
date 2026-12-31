@@ -28,17 +28,18 @@ def main():
             if len(derivatives) != 1:
                 raise ValueError(f"{original}: genau eine veröffentlichte Großfassung erwartet.")
             path = derivatives[0]
-            thumbnail = path.with_name(path.stem + "-klein.webp")
-            with Image.open(thumbnail) as preview:
-                check_qr(preview, path, "Vorschaudatei")
+            if not path.with_name(path.stem + "-klein.webp").is_file():
+                raise ValueError(f"{path.name}: Vorschau fehlt.")
             with archive.open(original) as member, Image.open(member) as source, Image.open(path) as image:
                 if source.size != image.size:
                     raise ValueError(f"{path.name}: Die Bildfläche muss exakt dem Original entsprechen.")
-                check_qr(image, path, "Großfassung")
-                mobile = image.copy()
-                mobile.thumbnail((370, 600), Image.Resampling.LANCZOS)
-                check_qr(mobile, path, "schmale Bildansicht")
-            print(f"{path.name}: QR-Code in Großfassung, Vorschau und schmaler Ansicht verifiziert.")
+                # Match the crop and scale of the dialog's optional QR detail.
+                width, height = image.size
+                edge = round(width * 168 / 1700)
+                detail = image.crop((width - edge, height - edge, width, height))
+                detail = detail.resize((168, 168), Image.Resampling.NEAREST)
+                check_qr(detail, path, "QR-Detail im Bilddialog")
+            print(f"{path.name}: eingebetteter QR-Code im Bilddialog verifiziert.")
 
 
 if __name__ == "__main__":

@@ -1,5 +1,6 @@
 import {useId,useRef} from 'react';
 import './history-illustration.css';
+import {IllustrationQrDetail} from './illustration-qr-detail';
 
 const images={
  'bergedorf-buch':'Buch mit Bergedorfer Wappen und Schriftzug Bergedorf',
@@ -25,6 +26,7 @@ export function HistoryIllustration({motif}:{motif:keyof typeof images}){
     <button type="button" autoFocus aria-label="Bildansicht schließen" onClick={close}>×</button>
     <img src={path+'.webp'} alt={label} loading="lazy"/>
     <figcaption id={title}>{label} · KI-generierte Illustration</figcaption>
+    <IllustrationQrDetail src={path+'.webp'}/>
    </figure>
   </dialog>
  </>;

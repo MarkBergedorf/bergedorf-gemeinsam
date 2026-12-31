@@ -21,7 +21,6 @@
 .history-directory-art>.history-illustration {border:0;border-radius:0 10px 10px 0}
 .history-directory-art>.history-illustration img {position:absolute;inset:0;height:100%;max-height:none;object-fit:cover;object-position:right bottom}
 .history-directory-art>.history-illustration:focus-visible {outline-offset:-4px}
-.history-memory-picture {max-width:180px;margin-bottom:1rem}
 .history-illustration-dialog {
  margin:auto;padding:0;width:fit-content;max-width:98vw;max-height:97dvh;overflow:auto;
  border:0;border-radius:.5rem;background:transparent;color:var(--ink);
@@ -43,3 +42,9 @@
  .history-directory-art>.history-illustration {aspect-ratio:1493/640;border-radius:0 0 10px 10px}
 }
 @media print {.history-illustration-dialog {display:none!important}}
+
+.history-themed-heading {display:grid;grid-template-columns:minmax(0,1fr) clamp(72px,16vw,132px);gap:1rem;align-items:start}
+.historic-intro-illustration {float:right;width:clamp(96px,25vw,270px);margin:0 0 .75rem 1rem}
+.historic-intro-illustration img {max-height:9rem}
+.loneliness-intro:has(>.historic-intro-illustration) {display:flow-root}
+.history-illustration-dialog img {max-height:81dvh}

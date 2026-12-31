@@ -1,5 +1,7 @@
 import {useId,useRef} from 'react';
 import './politics-illustration.css';
+import './politics-topic-illustration.css';
+import {IllustrationQrDetail} from './illustration-qr-detail';
 
 const illustrations={
  rathaus:{title:'Bergedorfer Rathaus',width:1024,height:1024},
@@ -30,6 +32,7 @@ export function PoliticsIllustration({motif}:{motif:keyof typeof illustrations})
      KI-generierte, symbolische Illustration.
      {motif==='besuchertribuene'&&' Der abgebildete Kalender enthält künstlich erzeugte Angaben. Verbindliche Termine stehen im amtlichen Sitzungskalender.'}
     </figcaption>
+    <IllustrationQrDetail src={path+'.webp'}/>
    </figure>
   </dialog>
  </>;

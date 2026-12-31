@@ -17,3 +17,5 @@ Die gelieferten Bildoriginale aus Auftrag 74 und die drei Fassungen aus Auftrag 
 Für neue KI-generierte redaktionelle Motive wird das unveränderte Original getrennt aufbewahrt. Das Skript frontend/scripts/brand-editorial-illustration.sh erzeugt aus der entpackten Originaldatei die WebP-Fassung und ihre Vorschau. Die QR-Adresse ist vor Freigabe aus der fertigen Datei und in verkleinerter Bildschirmdarstellung zu dekodieren. Historische Originalaufnahmen, fremde Bilder und Parteikennzeichen sind ausgenommen.
 
 Für direkte Datei-Einreichungen siehe [offener Folgepunkt zu Auftrag 74.1](arbeitsauftrag-74-1.md).
+
+Seit Auftrag 74.2 ist die Kennzeichnung verkleinert. Der Bilddialog hat eine zusätzliche Vergrößerung des eingebetteten QR-Ausschnitts. Maßgeblich für neue Motive ist der [aktualisierte Standard](arbeitsauftrag-74-2.md).

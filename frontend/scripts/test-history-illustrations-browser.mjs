@@ -32,6 +32,9 @@ try{
    const dialog=page.getByRole('dialog');
    await expect(dialog).toBeVisible();
    await expect(dialog).toContainText('KI-generierte Illustration');
+   await dialog.getByText('QR-Code im Bild vergrößern',{exact:true}).click();
+   await expect(dialog.locator('.illustration-qr-crop')).toBeVisible();
+   await dialog.getByText('QR-Code im Bild vergrößern',{exact:true}).click();
    await expect.poll(()=>dialog.getByRole('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(800);
    assert(await dialog.getByRole('img').evaluate(img=>{
     const image=img.getBoundingClientRect(),frame=img.closest('dialog').getBoundingClientRect();
@@ -46,6 +49,7 @@ try{
   await nav.getByRole('link',{name:/^Geschichte →/}).click();
   await expect(page).toHaveURL(/#geschichte\/geschichte$/);
   await expect(page.getByRole('heading',{name:'Geschichte',exact:true,level:1})).toBeVisible();
+  await expect(page.locator('.history-themed-heading [data-motif=bergedorf-buch]')).toBeVisible();
   await expect(page.getByRole('heading',{name:'Themen im Geschichtsarchiv',exact:true})).toBeVisible();
   await expect(page.getByRole('heading',{name:'Tatenberg',exact:true,level:4})).toBeVisible();
   await page.getByRole('searchbox',{name:'Geschichte und Literatur durchsuchen'}).fill('Straßen');
@@ -55,7 +59,7 @@ try{
   await expect(page).toHaveURL(/#geschichte\/erinnerungen$/);
   await expect(page.getByRole('heading',{name:'Persönliche Erinnerungen',exact:true,level:1})).toBeVisible();
   await expect(page.getByRole('searchbox',{name:'Beiträge durchsuchen'})).toBeVisible();
-  await expect(page.locator('.history-memory-picture button.history-illustration')).toBeVisible();
+  await expect(page.locator('.history-themed-heading button.history-illustration')).toBeVisible();
   await page.getByRole('link',{name:'← Geschichte und Erinnerungen',exact:true}).click();
   await nav.getByRole('link',{name:/Orte und ihre Geschichte/}).click();
   await expect(page).toHaveURL(/#geschichte\/orte(?:\?|$)/);
@@ -65,6 +69,13 @@ try{
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1), 'Horizontaler Überlauf bei '+width);
   await page.goto(base+'#geschichte?historyType=memory');
   await expect(page.getByRole('heading',{name:'Persönliche Erinnerungen',exact:true,level:1})).toBeVisible();
+  await page.goto(base+'#einsamkeit/stadtteile/t10-6');
+  const historicPicture=page.locator('.loneliness-intro [data-motif=historische-gaststaetten]');
+  await expect(historicPicture).toHaveCount(1);
+  await historicPicture.click();
+  await expect(page.getByRole('dialog')).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(historicPicture).toBeFocused();
   console.log(width+' px: Themenwechsel, Altlink, Suche, Bilddialog und Fokus geprüft.');
   await page.close();
  }
