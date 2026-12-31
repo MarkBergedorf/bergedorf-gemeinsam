@@ -1,0 +1,36 @@
+.politics-illustration-trigger {
+ display:grid;place-items:center;width:82px;height:82px;padding:3px;
+ background:#fff;border:1px solid #aebfb4;border-radius:.65rem;cursor:zoom-in;
+}
+.politics-illustration-trigger img {width:100%;height:100%;min-height:0;object-fit:contain}
+.politics-illustration-trigger:focus-visible,
+.politics-illustration-dialog button:focus-visible,
+.party-grid>a:focus-visible {outline:3px solid #945d1e;outline-offset:3px}
+.politics-illustration-dialog {
+ width:min(94vw,50rem);max-height:92dvh;overflow:auto;
+ padding:clamp(.65rem,2vw,1.25rem);border:1px solid #aebfb4;border-radius:.85rem;
+ background:#fff;color:var(--ink);
+}
+.politics-illustration-dialog::backdrop {background:#13291fbb}
+.politics-illustration-heading {display:flex;align-items:center;justify-content:space-between;gap:.65rem;margin-bottom:.6rem}
+.politics-illustration-heading button {
+ min-height:44px;padding:.3rem .65rem;background:#edf3ee;color:#214c3b;
+ border:1px solid #aebfb4;border-radius:.45rem;cursor:pointer;
+}
+.politics-illustration-dialog figure {margin:0}
+.politics-illustration-dialog img {display:block;width:auto;height:auto;max-width:100%;max-height:65dvh;margin:0 auto}
+.politics-illustration-dialog figcaption {margin-top:.65rem;font-size:.95rem;line-height:1.45}
+.question-guide .politics-illustration-trigger {margin-bottom:.65rem}
+.party-grid>a .politics-party-name {
+ display:grid;place-items:center;width:100%;min-height:3.5rem;
+ padding:.35rem;text-align:center;line-height:1.15;font-size:1.05rem;font-weight:700;
+ color:var(--party-ink,#214c3b);background:var(--party-paper,#f1f5f2);
+ border-radius:.35rem;
+}
+.politics-party-name[data-party="spd"] {--party-ink:#a40025;--party-paper:#fff0f2}
+.politics-party-name[data-party="cdu"] {--party-ink:#125968;--party-paper:#e7f7fa}
+.politics-party-name[data-party="gruene"] {--party-ink:#18562d;--party-paper:#eaf6e7}
+.politics-party-name[data-party="linke"] {--party-ink:#9d0d3a;--party-paper:#ffeff5}
+.politics-party-name[data-party="fdp"] {--party-ink:#4b3b00;--party-paper:#fff28e}
+.politics-party-name[data-party="afd"] {--party-ink:#00517a;--party-paper:#e5f5ff}
+@media print {.politics-illustration-dialog {display:none!important}}
