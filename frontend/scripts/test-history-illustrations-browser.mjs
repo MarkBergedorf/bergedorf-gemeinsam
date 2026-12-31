@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import binary from '@sparticuz/chromium';
+import {expectImageOnlyDialog} from './check-editorial-illustration-dialog.mjs';
 
 const base=process.env.HISTORY_TEST_URL||'http://127.0.0.1:4181/bergedorf-gemeinsam/';
 const browser=await chromium.launch({executablePath:await binary.executablePath(),args:binary.args.filter(arg=>arg!=='--single-process')});
@@ -31,15 +32,7 @@ try{
    assert.equal(page.url(),original);
    const dialog=page.getByRole('dialog');
    await expect(dialog).toBeVisible();
-   await expect(dialog).toContainText('KI-generierte Illustration');
-   await dialog.getByText('QR-Code im Bild vergrößern',{exact:true}).click();
-   await expect(dialog.locator('.illustration-qr-crop')).toBeVisible();
-   await dialog.getByText('QR-Code im Bild vergrößern',{exact:true}).click();
-   await expect.poll(()=>dialog.getByRole('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(800);
-   assert(await dialog.getByRole('img').evaluate(img=>{
-    const image=img.getBoundingClientRect(),frame=img.closest('dialog').getBoundingClientRect();
-    return image.left>=frame.left-1&&image.right<=frame.right+1&&image.left>=0&&image.right<=innerWidth+1;
-   }),'Bild einschließlich Signatur muss vollständig sichtbar sein');
+   await expectImageOnlyDialog(dialog);
    if(index===0)await page.keyboard.press('Escape');
    else if(index===1&&width<1000)await page.touchscreen.tap(0,0);
    else await dialog.getByRole('button',{name:'Bildansicht schließen'}).click();

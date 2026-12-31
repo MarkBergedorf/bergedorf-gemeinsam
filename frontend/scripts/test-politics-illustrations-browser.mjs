@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {chromium,expect} from '@playwright/test';
 import binary from '@sparticuz/chromium';
+import {expectImageOnlyDialog} from './check-editorial-illustration-dialog.mjs';
 import {readFile} from 'node:fs/promises';
 
 const base=process.env.POLITICS_TEST_URL||'http://127.0.0.1:4181/bergedorf-gemeinsam/';
@@ -25,11 +26,8 @@ try{
    else await trigger.click();
    const dialog=page.getByRole('dialog');
    await expect(dialog).toBeVisible();
-   await expect(dialog).toContainText('KI-generierte, symbolische Illustration.');
-   if(index===1)await expect(dialog).toContainText('künstlich erzeugte Angaben');
-   const image=dialog.getByRole('img');
-   await expect.poll(()=>image.evaluate(img=>img.naturalWidth)).toBeGreaterThan(800);
-   if(width<1000)await dialog.getByRole('button',{name:'Schließen',exact:true}).tap();
+   await expectImageOnlyDialog(dialog);
+   if(width<1000)await dialog.getByRole('button',{name:'Bildansicht schließen',exact:true}).tap();
    else await page.keyboard.press('Escape');
    await expect(dialog).toHaveCount(0);
    await expect(trigger).toBeFocused();

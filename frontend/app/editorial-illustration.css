@@ -1,0 +1,15 @@
+.editorial-illustration-dialog {
+ margin:auto;padding:0;width:fit-content;max-width:98vw;max-height:97dvh;
+ overflow:visible;border:0;border-radius:.5rem;background:transparent;
+}
+.editorial-illustration-dialog::backdrop {background:#13291fdf}
+.editorial-illustration-dialog>img {
+ display:block;width:auto;height:auto;max-width:98vw;max-height:97dvh;border-radius:inherit;
+}
+.editorial-illustration-dialog>button {
+ position:absolute;top:.4rem;right:.4rem;display:grid;place-items:center;
+ width:44px;height:44px;padding:0;border:1px solid #fff9;border-radius:.5rem;
+ background:#10231eea;color:#fff;font-size:1.75rem;line-height:1;cursor:pointer;
+}
+.editorial-illustration-dialog>button:focus-visible {outline:3px solid #ffc96f;outline-offset:2px}
+@media print {.editorial-illustration-dialog {display:none!important}}

@@ -18,4 +18,4 @@ Für neue KI-generierte redaktionelle Motive wird das unveränderte Original get
 
 Für direkte Datei-Einreichungen siehe [offener Folgepunkt zu Auftrag 74.1](arbeitsauftrag-74-1.md).
 
-Seit Auftrag 74.2 ist die Kennzeichnung verkleinert. Der Bilddialog hat eine zusätzliche Vergrößerung des eingebetteten QR-Ausschnitts. Maßgeblich für neue Motive ist der [aktualisierte Standard](arbeitsauftrag-74-2.md).
+Seit Auftrag 74.2 ist die Kennzeichnung verkleinert. Seit Auftrag 74.3 zeigt der Bilddialog ausschließlich das vollständige Motiv und das Schließkreuz. Maßgeblich für neue Motive ist der [aktualisierte Standard](arbeitsauftrag-74-2.md).
