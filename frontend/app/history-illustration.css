@@ -10,18 +10,19 @@
 .history-path-with-image,.history-directory-art {
  display:grid;grid-template-columns:minmax(0,1fr) clamp(90px,18vw,220px);gap:.65rem;align-items:center;
 }
-.history-path-with-image {grid-template-columns:minmax(0,1fr) 4rem}
-.history-path-with-image>.history-path {box-shadow:none;padding:0;border:0}
-.history-directory-art {margin-block:1rem}
-.history-directory-art>.historical-directory-entry {margin:0}
+.history-path-with-image {grid-template-columns:minmax(0,1fr) 4rem;border:2px solid #779286!important}
+.history-path-with-image>.history-path {box-shadow:none;padding:0;border:0!important}
+.history-directory-art {margin-block:1rem;padding:clamp(20px,4vw,32px);border:2px solid #52765e;border-radius:12px;background:#f1f5f0}
+.history-directory-art>.historical-directory-entry {margin:0;padding:0;border:0;background:transparent}
+.history-directory-art>.historical-directory-entry:hover .historical-directory-action {text-decoration:underline}
 .history-memory-picture {max-width:180px;margin-bottom:1rem}
 .history-illustration-dialog {
- margin:auto;padding:0;max-width:98vw;max-height:97dvh;overflow:auto;
+ margin:auto;padding:0;width:fit-content;max-width:98vw;max-height:97dvh;overflow:auto;
  border:0;border-radius:.5rem;background:transparent;color:var(--ink);
 }
 .history-illustration-dialog::backdrop {background:#13291fdf}
 .history-illustration-dialog figure {position:relative;margin:0;background:#fff}
-.history-illustration-dialog img {display:block;width:auto;height:auto;max-width:98vw;max-height:88dvh;margin:auto}
+.history-illustration-dialog img {display:block;width:auto;height:auto;max-width:100%;max-height:88dvh;margin:auto}
 .history-illustration-dialog figcaption {padding:.45rem .65rem;font-size:.95rem;line-height:1.35}
 .history-illustration-dialog button {
  position:absolute;right:.4rem;top:.4rem;min-width:44px;min-height:44px;
@@ -31,6 +32,7 @@
 .history-archive-topics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem}
 .history-archive-topics .panel {margin:0}
 @media(max-width:520px) {
+ .history-intro-layout>.history-illustration {align-self:start;aspect-ratio:864/1340}
  .history-directory-art {grid-template-columns:1fr}
  .history-directory-art>.history-illustration {justify-self:end;width:min(100%,16rem)}
 }

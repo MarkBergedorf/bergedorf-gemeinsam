@@ -22,6 +22,10 @@ try{
    await expect(dialog).toBeVisible();
    await expect(dialog).toContainText('KI-generierte Illustration');
    await expect.poll(()=>dialog.getByRole('img').evaluate(img=>img.naturalWidth)).toBeGreaterThan(800);
+   assert(await dialog.getByRole('img').evaluate(img=>{
+    const image=img.getBoundingClientRect(),frame=img.closest('dialog').getBoundingClientRect();
+    return image.left>=frame.left-1&&image.right<=frame.right+1&&image.left>=0&&image.right<=innerWidth+1;
+   }),'Bild einschließlich Signatur muss vollständig sichtbar sein');
    if(index===0)await page.keyboard.press('Escape');
    else if(index===1&&width<1000)await page.touchscreen.tap(0,0);
    else await dialog.getByRole('button',{name:'Bildansicht schließen'}).click();
