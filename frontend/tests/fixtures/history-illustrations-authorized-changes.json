@@ -11,6 +11,18 @@
   ],
   "app/history-entry.tsx": [
     {
+      "before": "export function HistoryEntry({mapSlot}:{mapSlot?:ReactNode}){const {state}=useWorkspace(),route=useRoute(),{values,update,hash}=useListState(),type=values.historyType,query=values.q.trim().toLocaleLowerCase('de');const topics=historyTopics.filter(t=>[t.title,...t.paragraphs.map(p=>p.text),...t.relations.map(r=>r.text),...t.places.map(id=>gazetteerById(id)?.name||id)].join(' ').toLocaleLowerCase('de').includes(query));return <section className=\"section history-entry\" aria-label=\"Geschichte und persönliche Erinnerungen entdecken\">{type==='historical'||type==='memory'?<header className=\"page-heading\">\n",
+      "after": "export function HistoryEntry({mapSlot}:{mapSlot?:ReactNode}){const {state}=useWorkspace(),route=useRoute(),{values,update,hash}=useListState(),type=values.historyType,query=values.q.trim().toLocaleLowerCase('de');const topics=historyTopics.filter(t=>[t.title,...t.paragraphs.map(p=>p.text),...t.relations.map(r=>r.text),...t.places.map(id=>gazetteerById(id)?.name||id)].join(' ').toLocaleLowerCase('de').includes(query));return <section className=\"section history-entry\" aria-label=\"Geschichte und persönliche Erinnerungen entdecken\">{type==='historical'||type==='memory'?<header className=\"page-heading history-themed-heading\">\n <div>\n"
+    },
+    {
+      "before": "",
+      "after": " </div>\n <HistoryIllustration motif={type==='memory'?'persoenliche-erinnerungen':'bergedorf-buch'}/>\n"
+    },
+    {
+      "before": " </>}<p className=\"history-list-links\"><a href=\"#einsamkeit/stadtteile/t10-6\">Historische Begegnungsorte: gemeinsame Standortgeschichten, Bildquellen und offene Recherchefragen →</a></p>{(type!=='memory'||route.params.view==='map')&&mapSlot}<p className=\"history-list-links\"><a href=\"#geschichte\">Alle Beitragsarten</a> · <a href=\"#geschichte?historyType=unknown\">Ohne eindeutige Zuordnung</a></p>{type==='memory'?<><div className=\"history-memory-picture\"><HistoryIllustration motif=\"persoenliche-erinnerungen\"/></div><p>{memoryNotice}</p><p>Erinnerungen an Kindheit, Schule, Arbeit, Familien und Nachbarschaften, frühere Geschäfte, Gaststätten, Vereine und Feste ergänzen die belegte Ortsgeschichte.</p><p>Erlebnisse und mündlich überlieferte Namen bleiben als persönliche Angaben erkennbar. Sie ersetzen keine amtlichen Benennungen oder Quellenbelege.</p>\n",
+      "after": " </>}<p className=\"history-list-links\"><a href=\"#einsamkeit/stadtteile/t10-6\">Historische Begegnungsorte: gemeinsame Standortgeschichten, Bildquellen und offene Recherchefragen →</a></p>{(type!=='memory'||route.params.view==='map')&&mapSlot}<p className=\"history-list-links\"><a href=\"#geschichte\">Alle Beitragsarten</a> · <a href=\"#geschichte?historyType=unknown\">Ohne eindeutige Zuordnung</a></p>{type==='memory'?<><p>{memoryNotice}</p><p>Erinnerungen an Kindheit, Schule, Arbeit, Familien und Nachbarschaften, frühere Geschäfte, Gaststätten, Vereine und Feste ergänzen die belegte Ortsgeschichte.</p><p>Erlebnisse und mündlich überlieferte Namen bleiben als persönliche Angaben erkennbar. Sie ersetzen keine amtlichen Benennungen oder Quellenbelege.</p>\n"
+    },
+    {
       "before": "",
       "after": "import {HistoryIllustration} from './history-illustration';\nimport {HistoryArchiveTopics} from './history-archive-topics';\nimport {historyCreateHref} from '../lib/history-navigation.mjs';\n"
     },
@@ -37,6 +49,16 @@
     {
       "before": "export function historyOrigin(value,fallback='#geschichte'){if(typeof value!=='string'||value.length>6000)return fallback;const r=parseRoute(value);return value.startsWith('#geschichte')&&r.page==='geschichte'&&['','orte','artikel'].includes(r.tab)?value:fallback}\nexport function historyReturnLabel(value){const r=parseRoute(historyOrigin(value));return r.tab==='orte'?'Zurück zum Ortsverzeichnis':r.params.historyType==='memory'?'Zurück zu den persönlichen Erinnerungen':'Zurück zur Geschichte'}\n",
       "after": "export function historyOrigin(value,fallback='#geschichte'){if(typeof value!=='string'||value.length>6000)return fallback;const r=parseRoute(value);return value.startsWith('#geschichte')&&r.page==='geschichte'&&['','orte','artikel','geschichte','erinnerungen'].includes(r.tab)?value:fallback}\nexport function historyReturnLabel(value){const r=parseRoute(historyOrigin(value));return r.tab==='orte'?'Zurück zum Ortsverzeichnis':(r.tab==='erinnerungen'||r.params.historyType==='memory')?'Zurück zu den persönlichen Erinnerungen':'Zurück zur Geschichte'}\n"
+    }
+  ],
+  "app/loneliness.tsx": [
+    {
+      "before": "",
+      "after": "import {HistoryIllustration} from './history-illustration';\n"
+    },
+    {
+      "before": " <header className=\"loneliness-intro\"><div className=\"eyebrow\">WISSEN · BEGEGNUNG · MITEINANDER</div><h1 ref={heading} tabIndex={-1}>{project?project.title:isRoot?'Einsamkeit in Bergedorf':detail?detailTitle:node?.title||'Thema nicht gefunden'}</h1>{!place&&(isRoot||node?.id==='t10-6')&&<EncounterReturn/>}<p>{project?project.description:isRoot?'Wählen Sie ein Thema oder suchen Sie gezielt nach einem Begriff.':detail?(place?'Standortgeschichte: Quellen, Erinnerungen und offene Fragen getrennt nachvollziehen.':district.intro):node?topicDescription(node):'Unter dieser Adresse ist kein Thema vorhanden. Über die Themenübersicht und die Suche finden Sie die verfügbaren Inhalte.'}</p></header>\n",
+      "after": " <header className=\"loneliness-intro\">{node?.id==='t10-6'&&!mapView&&!detail&&!invalidDetail&&<div className=\"historic-intro-illustration\"><HistoryIllustration motif=\"historische-gaststaetten\"/></div>}<div className=\"eyebrow\">WISSEN · BEGEGNUNG · MITEINANDER</div><h1 ref={heading} tabIndex={-1}>{project?project.title:isRoot?'Einsamkeit in Bergedorf':detail?detailTitle:node?.title||'Thema nicht gefunden'}</h1>{!place&&(isRoot||node?.id==='t10-6')&&<EncounterReturn/>}<p>{project?project.description:isRoot?'Wählen Sie ein Thema oder suchen Sie gezielt nach einem Begriff.':detail?(place?'Standortgeschichte: Quellen, Erinnerungen und offene Fragen getrennt nachvollziehen.':district.intro):node?topicDescription(node):'Unter dieser Adresse ist kein Thema vorhanden. Über die Themenübersicht und die Suche finden Sie die verfügbaren Inhalte.'}</p></header>\n"
     }
   ]
 }

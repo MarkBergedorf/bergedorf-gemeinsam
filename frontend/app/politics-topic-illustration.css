@@ -1,0 +1,4 @@
+.politics-grid>.panel:has(>.politics-illustration-trigger),
+.question-guide:has(>.politics-illustration-trigger) {display:flow-root}
+.politics-grid>.panel>.politics-illustration-trigger,
+.question-guide>.politics-illustration-trigger {float:right;margin:0 0 .65rem .8rem}
