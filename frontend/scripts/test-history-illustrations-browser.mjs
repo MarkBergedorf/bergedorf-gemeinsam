@@ -43,7 +43,7 @@ try{
   await expect(page.locator('.history-memory-picture button.history-illustration')).toBeVisible();
   await page.getByRole('link',{name:'← Geschichte und Erinnerungen',exact:true}).click();
   await nav.getByRole('link',{name:/Orte und ihre Geschichte/}).click();
-  await expect(page).toHaveURL(/#geschichte\/orte$/);
+  await expect(page).toHaveURL(/#geschichte\/orte(?:\?|$)/);
   await expect(page.getByRole('searchbox',{name:'Ortsnamen durchsuchen'})).toBeVisible();
   await page.getByRole('searchbox',{name:'Ortsnamen durchsuchen'}).fill('Billwerder');
   await expect(page.locator('.gazetteer-card').getByRole('link',{name:'Billwerder',exact:true})).toBeVisible();

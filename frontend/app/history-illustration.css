@@ -28,8 +28,6 @@
  border:1px solid #98ac9f;border-radius:.5rem;background:#fff;color:#214c3b;
  font-size:1.6rem;line-height:1;cursor:pointer;
 }
-.history-archive-links {display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin:0 0 1rem}
-.history-archive-links a {text-decoration:underline;text-underline-offset:.18em}
 .history-archive-topics {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem}
 .history-archive-topics .panel {margin:0}
 @media(max-width:520px) {
