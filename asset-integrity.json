@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "1aed672498e1e929ac10f8176da901270fb8ccbf1693958837d52b3f2ad55f55"
+      "sha256": "b74443363537e71212d98cb583c2ec59dc43413b38b2c61fc35f6b0ed349af29"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -90,6 +90,36 @@
       "path": "assets/editorial-index.css",
       "bytes": 3519,
       "sha256": "8a9817bd3fbbbc41475e80a498ba3ccfd8bda2966aa32e7b34028ef02d7ba47e"
+    },
+    {
+      "path": "assets/geschichte/bergedorf-buch-klein.webp",
+      "bytes": 16494,
+      "sha256": "8cde861e09b9c91e39a8f6f6ad3073de1e93b5676a2b13dc0626d48fb755d91e"
+    },
+    {
+      "path": "assets/geschichte/bergedorf-buch.webp",
+      "bytes": 56414,
+      "sha256": "5dc372492f8c4574f79863ac189dc5a3fbfcb9e9d818f4ce75a90b64b82714b7"
+    },
+    {
+      "path": "assets/geschichte/historische-gaststaetten-klein.webp",
+      "bytes": 38830,
+      "sha256": "0557cd754118c4f39fcd7c1ba7235518114e828fac904e18150728b96fec2c23"
+    },
+    {
+      "path": "assets/geschichte/historische-gaststaetten.webp",
+      "bytes": 270874,
+      "sha256": "9569e8a2f1e5eaef7f5654ef036654cebafee0fec04e884329555bc222bc9272"
+    },
+    {
+      "path": "assets/geschichte/persoenliche-erinnerungen-klein.webp",
+      "bytes": 42182,
+      "sha256": "dc5a6be4161e7641c5d9a6780ead463481d38114aafd364f056c8c5e8f9fd0f9"
+    },
+    {
+      "path": "assets/geschichte/persoenliche-erinnerungen.webp",
+      "bytes": 253468,
+      "sha256": "0fe33d3e4e58df3b9c8d05fde4f68df8c42561ee2b585975848e403b906f6136"
     },
     {
       "path": "assets/goep-naturwege-boberg.geojson",
@@ -192,9 +222,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-DHVfzBeb.js",
+      "path": "assets/history-tiles-CuBP-ecI.js",
       "bytes": 558642,
-      "sha256": "205803797c6ccbab9dac6b622cc6d3ba5e952d5de498456922ba890f774e6286"
+      "sha256": "1a704f16b3be9146914b116a9d9eec3668130325108fbaf9e74a9f97fce9f1c7"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -227,14 +257,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-BFqlD7sU.js",
-      "bytes": 4356928,
-      "sha256": "bbeb77724ae98210d22c591cd182004d1593b1620023ecf2f6573a5b39c799f4"
+      "path": "assets/index-ZBJJpwSo.css",
+      "bytes": 280111,
+      "sha256": "bc943ff3cd98a8643b6ac54590b80159ddb1eab1f9d02e207850e347347163d9"
     },
     {
-      "path": "assets/index-CFYHO2eE.css",
-      "bytes": 277460,
-      "sha256": "eda0a9d37eaa1360903cf55d6f84be345fcb0c52770f6a0fb5a7a939831fc766"
+      "path": "assets/index-omQiys--.js",
+      "bytes": 4367803,
+      "sha256": "91c0d547fce0204e8d5ea9bc3ff54df1d3e0b0397ee299daec3f07d4259b93e3"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -257,9 +287,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-B6HLTylf.js",
+      "path": "assets/leaflet-src-D4Ad8UQ6.js",
       "bytes": 148818,
-      "sha256": "48af187ded67c66fd0bdea6983a00fde9003eaa38e189bfc2c99f8452b6ba6b8"
+      "sha256": "94952694c66a1f7a4e13bef1c3a0d9af0790d4e99a47e2e2865ab4770de51385"
     },
     {
       "path": "assets/leaflet.css",
@@ -618,33 +648,33 @@
     },
     {
       "path": "assets/politik/besuchertribuene-klein.webp",
-      "bytes": 5858,
-      "sha256": "680a67d34aa46a958f275274646d2bfa29258bf4ecda2e07bb543d56a9d811e1"
+      "bytes": 24534,
+      "sha256": "8a28801cd0083c91aaefaed5123d06e3a60964d6146afc19427a8daca711816f"
     },
     {
       "path": "assets/politik/besuchertribuene.webp",
-      "bytes": 78442,
-      "sha256": "71c17916ef9c48fece4131814ae92de821a3b31d6bf16073d006b7b03f3b75f8"
+      "bytes": 106756,
+      "sha256": "4addf3185ce34ea4a3933fac4ae2cc434bb5405e3f98c5ff368f2da9328cc8c1"
     },
     {
       "path": "assets/politik/buergerfragestunde-klein.webp",
-      "bytes": 8616,
-      "sha256": "2ae219f684f075f3347030d7557542ecbb42793783525da4edb3060dc7f2741e"
+      "bytes": 38684,
+      "sha256": "612f33fc0bd98738abc02f7c68ef27f1cc68d0c637be53660557e04e3be9bf6b"
     },
     {
       "path": "assets/politik/buergerfragestunde.webp",
-      "bytes": 133422,
-      "sha256": "94176bfd369bfeb8affb6d5a17348414b1606787b87258853ddc7deab318eae9"
+      "bytes": 168570,
+      "sha256": "bffadf870a42d53dc76ea1d6cdbfe43cdc05ad5106457bf825aa638c4c94003f"
     },
     {
       "path": "assets/politik/rathaus-klein.webp",
-      "bytes": 3838,
-      "sha256": "a44112f60930da0fe70d018b3a8432718ef223ce23c87a0c35a2b4e2755c88e0"
+      "bytes": 17094,
+      "sha256": "46e46a71dbb6292124fa1191aaf7eca0ea2c14fa7de1879a52d3300ce96e6c1e"
     },
     {
       "path": "assets/politik/rathaus.webp",
-      "bytes": 35404,
-      "sha256": "f0bc744cfd5cbce3096f7c7b013fa883ea850d2b7cb091782bb57354889bb965"
+      "bytes": 55736,
+      "sha256": "70b66e0bf911c59dbc9badcf25aabe72571cf3e9576ac5dc1aed300336ca8653"
     },
     {
       "path": "assets/schloss-zu-schloss-bille-erweitert.gpx",
@@ -699,7 +729,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "1aed672498e1e929ac10f8176da901270fb8ccbf1693958837d52b3f2ad55f55"
+      "sha256": "b74443363537e71212d98cb583c2ec59dc43413b38b2c61fc35f6b0ed349af29"
     },
     {
       "path": "manifest.webmanifest",
