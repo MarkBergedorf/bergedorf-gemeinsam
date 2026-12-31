@@ -12,6 +12,17 @@ try{
   const nav=page.getByRole('navigation',{name:'Unterbereiche Geschichte und Erinnerungen'});
   const triggers=page.locator('button.history-illustration');
   await expect(triggers).toHaveCount(3);
+  const card=page.locator('.history-directory-art');
+  const cover=card.locator('button.history-illustration');
+  const frame=await card.boundingBox(),image=await cover.boundingBox();
+  assert(frame&&image);
+  assert(Math.abs(image.x+image.width-frame.x-frame.width)<=3);
+  if(width>520){
+   assert(image.width/frame.width>=.4&&image.width/frame.width<=.5);
+   assert(Math.abs(image.height-frame.height)<=4);
+  }else{
+   assert(image.y>frame.y&&image.width/frame.width>=.95);
+  }
   for(const [index,trigger] of (await triggers.all()).entries()){
    const original=page.url();
    if(width<1000)await trigger.tap();

@@ -12,6 +12,8 @@ Neuallermöhe wird als 2011 eingerichteter Stadtteil beschrieben. Frühere Bebau
 
 ## Gestaltungsstandard für KI-Illustrationen
 
-Die gelieferten Bildoriginale aus Auftrag 74 und die drei Fassungen aus Auftrag 73 bleiben unverändert in frontend/illustration-originals.zip erhalten. Die Website veröffentlicht WebP-Ableitungen mit fest eingebettetem Herkunftsnachweis, KI-Kennzeichnung und dem statischen QR-Code zur Startseite. Ein separater heller Streifen unter dem Bild schützt das Motiv vor Überdeckung. Vergrößerte Ansichten laden die große Fassung, die Kacheln verwenden kleine Ableitungen. Das Kalenderbild aus Auftrag 73 behält den Hinweis auf den amtlichen Sitzungskalender.
+Die gelieferten Bildoriginale aus Auftrag 74 und die drei Fassungen aus Auftrag 73 bleiben unverändert in frontend/illustration-originals.zip erhalten. Die Website veröffentlicht WebP-Ableitungen mit fest eingebettetem Herkunftsnachweis, KI-Kennzeichnung und dem statischen QR-Code zur Startseite. Seit Auftrag 74.1 sitzen Signatur, KI-Kennzeichnung und QR-Code in der unteren Ecke des Motivs. Die Pixelmaße der Großfassung entsprechen genau dem Original. Nur die Beschriftung und der Code erhalten einen kleinen kontrastreichen Hintergrund. Vergrößerte Ansichten laden die große Fassung, die Kacheln verwenden kleine Ableitungen. Das Kalenderbild aus Auftrag 73 behält den Hinweis auf den amtlichen Sitzungskalender.
 
 Für neue KI-generierte redaktionelle Motive wird das unveränderte Original getrennt aufbewahrt. Das Skript frontend/scripts/brand-editorial-illustration.sh erzeugt aus der entpackten Originaldatei die WebP-Fassung und ihre Vorschau. Die QR-Adresse ist vor Freigabe aus der fertigen Datei und in verkleinerter Bildschirmdarstellung zu dekodieren. Historische Originalaufnahmen, fremde Bilder und Parteikennzeichen sind ausgenommen.
+
+Für direkte Datei-Einreichungen siehe [offener Folgepunkt zu Auftrag 74.1](arbeitsauftrag-74-1.md).
