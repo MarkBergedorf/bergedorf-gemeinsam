@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "d3f9b3482afa3edd50f68537c91ea1095ca5d8bd334c2623c2bb2132fd1ca95b"
+      "sha256": "1aed672498e1e929ac10f8176da901270fb8ccbf1693958837d52b3f2ad55f55"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -192,9 +192,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-DF1NE2a6.js",
+      "path": "assets/history-tiles-DHVfzBeb.js",
       "bytes": 558642,
-      "sha256": "1d9e944b725bdc626aa7c4abfc0bd36970e3592ad6b84f18c1996d96a3c16778"
+      "sha256": "205803797c6ccbab9dac6b622cc6d3ba5e952d5de498456922ba890f774e6286"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -227,14 +227,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-D2U7Uv4P.js",
-      "bytes": 4355868,
-      "sha256": "f63903947d580c64efe652a30f976eef4a549df3aced8bca094e3ee2491c29e5"
+      "path": "assets/index-BFqlD7sU.js",
+      "bytes": 4356928,
+      "sha256": "bbeb77724ae98210d22c591cd182004d1593b1620023ecf2f6573a5b39c799f4"
     },
     {
-      "path": "assets/index-DvIRzAQA.css",
-      "bytes": 275336,
-      "sha256": "2adc07581eb7b9a1ccea594407266a56a0dfc7920ca47931326df6395fdad23b"
+      "path": "assets/index-CFYHO2eE.css",
+      "bytes": 277460,
+      "sha256": "eda0a9d37eaa1360903cf55d6f84be345fcb0c52770f6a0fb5a7a939831fc766"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -257,9 +257,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-Dc5OKezb.js",
+      "path": "assets/leaflet-src-B6HLTylf.js",
       "bytes": 148818,
-      "sha256": "a48845cae166e28dfb04bd372bbb238b2276d9c69fff1ddc35a43cb106c20164"
+      "sha256": "48af187ded67c66fd0bdea6983a00fde9003eaa38e189bfc2c99f8452b6ba6b8"
     },
     {
       "path": "assets/leaflet.css",
@@ -617,6 +617,36 @@
       "sha256": "355746970dfbcd7b16134bdf428ef6a2185e6c5389d2dfe61ef63a8113e922be"
     },
     {
+      "path": "assets/politik/besuchertribuene-klein.webp",
+      "bytes": 5858,
+      "sha256": "680a67d34aa46a958f275274646d2bfa29258bf4ecda2e07bb543d56a9d811e1"
+    },
+    {
+      "path": "assets/politik/besuchertribuene.webp",
+      "bytes": 78442,
+      "sha256": "71c17916ef9c48fece4131814ae92de821a3b31d6bf16073d006b7b03f3b75f8"
+    },
+    {
+      "path": "assets/politik/buergerfragestunde-klein.webp",
+      "bytes": 8616,
+      "sha256": "2ae219f684f075f3347030d7557542ecbb42793783525da4edb3060dc7f2741e"
+    },
+    {
+      "path": "assets/politik/buergerfragestunde.webp",
+      "bytes": 133422,
+      "sha256": "94176bfd369bfeb8affb6d5a17348414b1606787b87258853ddc7deab318eae9"
+    },
+    {
+      "path": "assets/politik/rathaus-klein.webp",
+      "bytes": 3838,
+      "sha256": "a44112f60930da0fe70d018b3a8432718ef223ce23c87a0c35a2b4e2755c88e0"
+    },
+    {
+      "path": "assets/politik/rathaus.webp",
+      "bytes": 35404,
+      "sha256": "f0bc744cfd5cbce3096f7c7b013fa883ea850d2b7cb091782bb57354889bb965"
+    },
+    {
       "path": "assets/schloss-zu-schloss-bille-erweitert.gpx",
       "bytes": 26065,
       "sha256": "37e51a1b1fb003962cda3606d57e0ea2b5e09cd5ff7aa269d4a5c802e1d3e13a"
@@ -669,7 +699,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "d3f9b3482afa3edd50f68537c91ea1095ca5d8bd334c2623c2bb2132fd1ca95b"
+      "sha256": "1aed672498e1e929ac10f8176da901270fb8ccbf1693958837d52b3f2ad55f55"
     },
     {
       "path": "manifest.webmanifest",
