@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2801,
-      "sha256": "40b707940cbb60e538c575d9aec5d1a74a4e82205612e2b7850b8dd794fcd30f"
+      "sha256": "abe82da1e2271d70cdda8a6e803f531015952a56446b780f5e7b56554627e745"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -93,33 +93,33 @@
     },
     {
       "path": "assets/geschichte/bergedorf-buch-klein.webp",
-      "bytes": 22136,
-      "sha256": "19584a6f8881dca11ee183f1f4f9b2a2323a8ceb53df7e682ce754c026370ae2"
+      "bytes": 19506,
+      "sha256": "5a42662d91ac5b19bdfda614461730a19eebec6b37c098e28c1630ac1354fac3"
     },
     {
       "path": "assets/geschichte/bergedorf-buch.webp",
-      "bytes": 53154,
-      "sha256": "b146395024cd8b3aecddc74e7ff2e5e6f42760702f8a394a19bca727b9922136"
+      "bytes": 46570,
+      "sha256": "5279013838378910fa71c1e3c2920ed82e311de17ada8483ccecc851e5b30489"
     },
     {
       "path": "assets/geschichte/historische-gaststaetten-klein.webp",
-      "bytes": 45568,
-      "sha256": "8ae57fa1ffa89e8858239b531cb2aa9f97fd3bf4a383ad6f308103d13e023c2a"
+      "bytes": 43502,
+      "sha256": "ad8a2fafe83609014d1987589678af5025c7590dcd05c6d1fc89a5e3eef818f0"
     },
     {
       "path": "assets/geschichte/historische-gaststaetten.webp",
-      "bytes": 244342,
-      "sha256": "ed2680be2e3bbfa2be57dedb7dc2fd9983949e745b13cd067cc5711602e56c86"
+      "bytes": 253888,
+      "sha256": "60e7f68d35afdd246c02b7321f5649d2f603aa01473e1bc8d8f41f9e5ae412d8"
     },
     {
       "path": "assets/geschichte/persoenliche-erinnerungen-klein.webp",
-      "bytes": 67936,
-      "sha256": "14e03549c55fd52d519b0b984bb82c2361f83e65253591269329d0d68f57c30c"
+      "bytes": 65988,
+      "sha256": "b0fcb26f032406e00b3740f4bd77603ca1b0fd89ad0ca5dbd360dab6fd3e2d8e"
     },
     {
       "path": "assets/geschichte/persoenliche-erinnerungen.webp",
-      "bytes": 241622,
-      "sha256": "87b82c7a159d2c78f1794c46cfc0931a87d924e1a7eabc2f88ecc2e3cc39e29b"
+      "bytes": 240188,
+      "sha256": "eaa336dfab586b8f213e58d01356ab706bee6087f7645c79061fa93d494a6565"
     },
     {
       "path": "assets/goep-naturwege-boberg.geojson",
@@ -222,14 +222,14 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
+      "path": "assets/history-tiles-CpOC50ey.js",
+      "bytes": 558642,
+      "sha256": "9569999ca6a17429b32039127814f525c7c8b54c930ea2ab2ef44adc8d5c7f36"
+    },
+    {
       "path": "assets/history-tiles-c_1sG1-7.css",
       "bytes": 5263,
       "sha256": "3a2b8467811c3aa89ce93c07ec06cb0598e8c8c6e9570c10da44590ddfd08c77"
-    },
-    {
-      "path": "assets/history-tiles-iB0lliC9.js",
-      "bytes": 558642,
-      "sha256": "d556e9767257248d150d20a0ecc23ae7d765350a26957dfa9482d7857ece4897"
     },
     {
       "path": "assets/images/layers-2x.png",
@@ -257,14 +257,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-D7YtPnXj.css",
-      "bytes": 280489,
-      "sha256": "89342c2b617b04bbf819be83c7c19a3879cc0cd2f21f702350b61334f49f9fea"
+      "path": "assets/index-BKjnfrKv.css",
+      "bytes": 281507,
+      "sha256": "4b7625267ac16b4aee9afb54da45ae70cea8f6d15d126e8504dfc230561e8dc2"
     },
     {
-      "path": "assets/index-jEUP5Ij6.js",
-      "bytes": 4367803,
-      "sha256": "037f3addaed56c5b6e2800b40900f94c303008a7ea4e8fd55167158b2ad58fe8"
+      "path": "assets/index-DW7OPgnd.js",
+      "bytes": 4368410,
+      "sha256": "fbf33becfa2d932fbd280839767d1e1ef60aa3408cfc6136582f028759068383"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -287,9 +287,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-Bk6F1Xfl.js",
+      "path": "assets/leaflet-src-BH7ofBTK.js",
       "bytes": 148818,
-      "sha256": "93a208b9a711ae366b3d7a3dd18c6b384ffff825e194b01861d12852568597d3"
+      "sha256": "d6a3d652fd28577924bedb6abc0cb32e5561271960419df8f855e260e4ee0529"
     },
     {
       "path": "assets/leaflet.css",
@@ -648,33 +648,33 @@
     },
     {
       "path": "assets/politik/besuchertribuene-klein.webp",
-      "bytes": 33844,
-      "sha256": "27e12ab82511020158ed70b7edf4cc2778aebc51766b9c1400887f7d8a20187a"
+      "bytes": 31354,
+      "sha256": "b30bdccf092e2175e6e99e084285efe018eb329088d9cd665efdaf2835f650da"
     },
     {
       "path": "assets/politik/besuchertribuene.webp",
-      "bytes": 101344,
-      "sha256": "d6342c8aad6d2ba1bc651ddf2546344072355aa5b3ff837b649f3dfc3f405a61"
+      "bytes": 95952,
+      "sha256": "b788f4ae54b50653fb763ffe2f9a30c6ae273bdd060bd6585e3f179dba295aa7"
     },
     {
       "path": "assets/politik/buergerfragestunde-klein.webp",
-      "bytes": 57240,
-      "sha256": "6d7fca9fd6d4ef8af788aa9d9b15fee89ce8d1a94b17da77fc784eb12dfba599"
+      "bytes": 54748,
+      "sha256": "2aebf711d47d7e4f4dab64e10bee9a0c9512f2255baee2cfad3b1a65f54b0749"
     },
     {
       "path": "assets/politik/buergerfragestunde.webp",
-      "bytes": 166070,
-      "sha256": "148b803b53f96a654080801bed6ef8d1fb47946141710ad8b1a9334d4f12657c"
+      "bytes": 160108,
+      "sha256": "4b0d966599d5c44c3bc57863481f56297dfea212d8c024b2854f2183d52e14f3"
     },
     {
       "path": "assets/politik/rathaus-klein.webp",
-      "bytes": 24860,
-      "sha256": "eacbbc6edd853bf5501740fdac336e11dd06609dfa4db5d49322c206715ec7fd"
+      "bytes": 20392,
+      "sha256": "6e6bc3c43dfa1356624c4ddfcc9522c0d044a53c3f30d63bcce5da9dafd17bcc"
     },
     {
       "path": "assets/politik/rathaus.webp",
-      "bytes": 53172,
-      "sha256": "ea452b23ca4cc1d5ce428dbb884be54d3470253d7dcb276feb8cdc83498bde3c"
+      "bytes": 45770,
+      "sha256": "0ed0d625a4b4fc643c5b27005033a88eb899da62b6493617535cd4bc85a6e121"
     },
     {
       "path": "assets/schloss-zu-schloss-bille-erweitert.gpx",
@@ -729,7 +729,7 @@
     {
       "path": "index.html",
       "bytes": 2801,
-      "sha256": "40b707940cbb60e538c575d9aec5d1a74a4e82205612e2b7850b8dd794fcd30f"
+      "sha256": "abe82da1e2271d70cdda8a6e803f531015952a56446b780f5e7b56554627e745"
     },
     {
       "path": "manifest.webmanifest",
