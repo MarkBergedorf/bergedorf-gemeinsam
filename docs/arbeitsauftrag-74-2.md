@@ -1,6 +1,6 @@
 # Arbeitsauftrag 74.2 – Bildkennzeichnung und Themenbilder
 
-Der QR-Code wird für das Bildmotiv als kompakter Code mit vier Modulen Weißrand erzeugt. Er enthält weiterhin die vollständige öffentliche Startseitenadresse. Die Großfassungen behalten die Originalmaße. Die Signatur und der KI-Hinweis stehen unmittelbar daneben. „QR-Code im Bild vergrößern“ zeigt einen Ausschnitt derselben Bilddatei. Dadurch bleibt die Kennzeichnung im Motiv klein und lässt sich im Dialog gezielt scannen. Der Prüflauf dekodiert den Bildausschnitt für sämtliche archivierten Motive. Das getrennte Originalarchiv bleibt erhalten.
+Der QR-Code wird für das Bildmotiv als kompakter Code mit vier Modulen Weißrand erzeugt. Er enthält weiterhin die vollständige öffentliche Startseitenadresse. Die Großfassungen behalten die Originalmaße. Die Signatur und der KI-Hinweis stehen unmittelbar daneben. Seit Auftrag 74.3 zeigt die Großansicht ausschließlich das Bild und das Schließkreuz. Der Prüflauf dekodiert den eingebetteten QR-Code direkt aus den unveränderten veröffentlichten Bilddateien. Das getrennte Originalarchiv bleibt erhalten.
 
 Die beiden Geschichtsseiten, das historische Verzeichnis und die drei Themenabschnitte der bestehenden Politikseite zeigen die passenden Motive am jeweiligen Einstieg. Die großflächige Gaststättenkachel und ihre Verlinkung bleiben erhalten.
 

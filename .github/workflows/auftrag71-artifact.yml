@@ -1,7 +1,7 @@
 name: Auftrag 71 · Entwurfsartefakt sichern
 on:
   push:
-    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte, arbeitsauftrag-71-7-sozialdetails, arbeitsauftrag-72-hauptnavigation, arbeitsauftrag-73-politik, arbeitsauftrag-74-geschichte, arbeitsauftrag-74-1-bildgestaltung, arbeitsauftrag-74-2-bildkennzeichnung]
+    branches: [arbeitsauftrag-71-sozialverzeichnis, arbeitsauftrag-71-2-sozialangebote, arbeitsauftrag-71-3-sozialraumkarte, arbeitsauftrag-71-4-sozialverzeichnis, arbeitsauftrag-71-5-sozialraumkarte, arbeitsauftrag-71-6-kartenstandorte, arbeitsauftrag-71-7-sozialdetails, arbeitsauftrag-72-hauptnavigation, arbeitsauftrag-73-politik, arbeitsauftrag-74-geschichte, arbeitsauftrag-74-1-bildgestaltung, arbeitsauftrag-74-2-bildkennzeichnung, arbeitsauftrag-74-3-bilddialog]
 permissions:
   contents: write
 jobs:
@@ -50,7 +50,7 @@ jobs:
           node scripts/test-politics-illustrations-browser.mjs
         working-directory: frontend
       - name: Geschichtsnavigation und Bilddialoge im Browser prüfen
-        if: github.ref_name == 'arbeitsauftrag-74-geschichte' || github.ref_name == 'arbeitsauftrag-74-1-bildgestaltung' || github.ref_name == 'arbeitsauftrag-74-2-bildkennzeichnung'
+        if: github.ref_name == 'arbeitsauftrag-74-geschichte' || github.ref_name == 'arbeitsauftrag-74-1-bildgestaltung' || github.ref_name == 'arbeitsauftrag-74-2-bildkennzeichnung' || github.ref_name == 'arbeitsauftrag-74-3-bilddialog'
         run: |
           python -m pip install Pillow==13.0.0 zxing-cpp==3.2.3
           python scripts/verify-editorial-illustrations.py
@@ -65,7 +65,7 @@ jobs:
         working-directory: frontend
       - name: Geprüfte Produktionsdateien ausschließlich im Entwurfszweig sichern
         run: |
-          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte|refs/heads/arbeitsauftrag-71-7-sozialdetails|refs/heads/arbeitsauftrag-72-hauptnavigation|refs/heads/arbeitsauftrag-73-politik|refs/heads/arbeitsauftrag-74-geschichte|refs/heads/arbeitsauftrag-74-1-bildgestaltung|refs/heads/arbeitsauftrag-74-2-bildkennzeichnung) ;; *) exit 1 ;; esac
+          case "$GITHUB_REF" in refs/heads/arbeitsauftrag-71-sozialverzeichnis|refs/heads/arbeitsauftrag-71-2-sozialangebote|refs/heads/arbeitsauftrag-71-3-sozialraumkarte|refs/heads/arbeitsauftrag-71-4-sozialverzeichnis|refs/heads/arbeitsauftrag-71-5-sozialraumkarte|refs/heads/arbeitsauftrag-71-6-kartenstandorte|refs/heads/arbeitsauftrag-71-7-sozialdetails|refs/heads/arbeitsauftrag-72-hauptnavigation|refs/heads/arbeitsauftrag-73-politik|refs/heads/arbeitsauftrag-74-geschichte|refs/heads/arbeitsauftrag-74-1-bildgestaltung|refs/heads/arbeitsauftrag-74-2-bildkennzeichnung|refs/heads/arbeitsauftrag-74-3-bilddialog) ;; *) exit 1 ;; esac
           git add -- 404.html index.html asset-integrity.json assets/ teilen/ sitemap.xml wissen/
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Auftrag 71: geprüfte Pages-Dateien erzeugen'

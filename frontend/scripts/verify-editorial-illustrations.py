@@ -33,13 +33,13 @@ def main():
             with archive.open(original) as member, Image.open(member) as source, Image.open(path) as image:
                 if source.size != image.size:
                     raise ValueError(f"{path.name}: Die Bildfläche muss exakt dem Original entsprechen.")
-                # Match the crop and scale of the dialog's optional QR detail.
+                # Inspect the small embedded QR in isolation without changing the published image.
                 width, height = image.size
                 edge = round(width * 168 / 1700)
                 detail = image.crop((width - edge, height - edge, width, height))
                 detail = detail.resize((168, 168), Image.Resampling.NEAREST)
-                check_qr(detail, path, "QR-Detail im Bilddialog")
-            print(f"{path.name}: eingebetteter QR-Code im Bilddialog verifiziert.")
+                check_qr(detail, path, "eingebettete Bildecke")
+            print(f"{path.name}: eingebetteter QR-Code in der Bilddatei verifiziert.")
 
 
 if __name__ == "__main__":
