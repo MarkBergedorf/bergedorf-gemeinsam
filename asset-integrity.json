@@ -8,8 +8,8 @@
     },
     {
       "path": "404.html",
-      "bytes": 2801,
-      "sha256": "6b2109d4cb905c2ca03ac8351e8de0dd2fbf3a7d526aa48776063e120053cfc3"
+      "bytes": 2809,
+      "sha256": "f2b2a5219f4408dd07ee67e2ad79ac8dac0229c4a4fdf0d68a6b239b169435d1"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -222,9 +222,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-DR0LWrOt.js",
+      "path": "assets/history-tiles-CIfcySfR.js",
       "bytes": 558642,
-      "sha256": "9d73ff92d20957b1af2b5439bc92d6d2f8ac468f8aa843ccfee7b33c0f403e04"
+      "sha256": "df1f1fdef1b7e02424a82a4a40c426a63576e0c9655b2c87eebc2615126fdefc"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -257,14 +257,14 @@
       "sha256": "264f5c640339f042dd729062cfc04c17f8ea0f29882b538e3848ed8f10edb4da"
     },
     {
-      "path": "assets/index-7hVWsZqU.js",
-      "bytes": 4367226,
-      "sha256": "bb257119a1c6d5a46f6b27adc91e40dcd02cc40bff17d277014fd0b4353f7dda"
+      "path": "assets/index-BQ4fxeDf.css",
+      "bytes": 280053,
+      "sha256": "458e849cc127152dc83636c4d7bfce665042f29fefce71fda424d9417cca5423"
     },
     {
-      "path": "assets/index-DygCJoQ3.css",
-      "bytes": 280039,
-      "sha256": "4387e452fe1e4ce35ed9ba73b447935afeddbf45cf282236b52cdbdc34905226"
+      "path": "assets/index-VR_650un.js",
+      "bytes": 4373395,
+      "sha256": "28a69bf71695be5df50e62f98cd25d2be867361610bdf86c433f5fa772f73fed"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -287,9 +287,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-DZ8e7rzm.js",
+      "path": "assets/leaflet-src-CUX6Ebgj.js",
       "bytes": 148818,
-      "sha256": "1f33ffdf9a8bdce38f89a8631bcd6a2675f01f81d93ec0c9f0037665cf6859aa"
+      "sha256": "4ed58a616a93118ba133277a03eea2a03c847dd30cd83f22a1d906cedce64863"
     },
     {
       "path": "assets/leaflet.css",
@@ -728,8 +728,8 @@
     },
     {
       "path": "index.html",
-      "bytes": 2801,
-      "sha256": "6b2109d4cb905c2ca03ac8351e8de0dd2fbf3a7d526aa48776063e120053cfc3"
+      "bytes": 2809,
+      "sha256": "f2b2a5219f4408dd07ee67e2ad79ac8dac0229c4a4fdf0d68a6b239b169435d1"
     },
     {
       "path": "manifest.webmanifest",
