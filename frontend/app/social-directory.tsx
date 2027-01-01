@@ -45,7 +45,10 @@ export function SocialDirectory(){
  const [openNow,setOpenNow]=useState(false);
  const [start,setStart]=useState<{lat:number,lon:number}|null>(null);
  const [locationMessage,setLocationMessage]=useState('');
+ const locationRequest=useRef(0);
+ useEffect(()=>()=>{locationRequest.current++},[]);
  const [locationAnchor,setLocationAnchor]=useState('');
+ const clearLocation=()=>{locationRequest.current++;setStart(null);setLocationAnchor('');setLocationMessage('')};
  const selectedFacility=socialFacilities.find(entry=>entry.id===locationAnchor);
  const [visibleCategories,setVisibleCategories]=useState<Set<string>>(()=>new Set(socialCategories));
  const toggleCategory=(category:string)=>setVisibleCategories(current=>{const next=new Set(current);if(!next.delete(category))next.add(category);return next});
@@ -55,6 +58,7 @@ export function SocialDirectory(){
  const [favorites,setFavorites]=useState<string[]>(()=>{try{const saved=JSON.parse(localStorage.getItem('bg-social-favorites')??'[]');return Array.isArray(saved)?saved.filter(id=>typeof id==='string'):[]}catch{return []}});
  const [onlySaved,setOnlySaved]=useState(false),[shareId,setShareId]=useState('');
  const [limit,setLimit]=useState(20);
+ const clearFavorites=()=>{setFavorites([]);setOnlySaved(false);try{localStorage.removeItem('bg-social-favorites')}catch{}};
  const toggleFavorite=(id:string)=>{const next=favorites.includes(id)?favorites.filter(item=>item!==id):[...favorites,id];setFavorites(next);try{localStorage.setItem('bg-social-favorites',JSON.stringify(next))}catch{}};
  const offers=useMemo(()=>filterSocialOffers({...filters,query:[filters.query,filters.help].filter(Boolean).join(' '),age:filters.age===''?null:Number(filters.age),
   radius:(start||selectedFacility)?Number(filters.radius):0,start:start??selectedFacility,stepFree,openNow}).filter(offer=>visibleCategories.has(offer.category)&&(!onlySaved||favorites.includes(offer.id))),[filters,origin,stepFree,openNow,visibleCategories,onlySaved,favorites]);
@@ -157,12 +161,19 @@ export function SocialDirectory(){
    </fieldset>
    <details><summary>Umkreis und Sozialräume</summary>
     <p>Der Umkreis misst die Luftlinie. Die Anreise kann länger sein. Standort und Eingaben bleiben in dieser Ansicht.</p>
-    <label>Startpunkt<select id="social-start" value={locationAnchor} onChange={event=>{setStart(null);setLocationAnchor(event.target.value)}}>
+    <label>Startpunkt<select id="social-start" value={locationAnchor} onChange={event=>{clearLocation();setLocationAnchor(event.target.value)}}>
      <option value="">Bitte auswählen</option>{socialFacilities.filter(entry=>entry.positionUrl).map(entry=><option key={entry.id} value={entry.id}>{entry.name}</option>)}
     </select></label>{' '}
-    <button className="outline small" onClick={()=>navigator.geolocation?navigator.geolocation.getCurrentPosition(position=>{
-     setLocationAnchor('');setStart({lat:position.coords.latitude,lon:position.coords.longitude});setLocationMessage('Aktueller Standort ausgewählt.');
-    },()=>setLocationMessage('Der Standort konnte nicht ermittelt werden. Bitte einen Startpunkt auswählen.')):setLocationMessage('Standortzugriff ist in diesem Browser nicht verfügbar.')}>Aktuellen Standort verwenden</button>
+    <button className="outline small" onClick={()=>{
+     clearLocation();
+     if(!navigator.geolocation){setLocationMessage('Standortzugriff ist in diesem Browser nicht verfügbar.');return}
+     const request=locationRequest.current;
+     navigator.geolocation.getCurrentPosition(position=>{
+      if(request!==locationRequest.current)return;
+      setStart({lat:position.coords.latitude,lon:position.coords.longitude});setLocationMessage('Aktueller Standort ausgewählt.');
+     },()=>{if(request===locationRequest.current)setLocationMessage('Der Standort konnte nicht ermittelt werden. Bitte einen Startpunkt auswählen.')});
+    }}>Aktuellen Standort verwenden</button>{' '}
+    <button className="outline small" onClick={clearLocation}>Standort zurücksetzen</button>
     {locationMessage&&<p role="status">{locationMessage}</p>}
     <label>Umkreis<select value={filters.radius} onChange={event=>patch('radius',event.target.value)}>
      <option value="">Alle Entfernungen</option>{[1,2,5,10,20].map(km=><option key={km} value={km}>{km} km</option>)}
@@ -171,7 +182,7 @@ export function SocialDirectory(){
     <p><a href="https://sozialraum-bergedorf.de/sozialraeume/" target="_blank" rel="noopener noreferrer">Zuschnitt der fünf Netzwerk-Sozialräume</a></p>
    </details>
    </details>
-   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setStepFree(false);setOpenNow(false);setStart(null);setLocationAnchor('');setLocationMessage('');setOnlySaved(false);setSort('name')}}>Filter zurücksetzen</button></p>
+   <p><button className="outline small" onClick={()=>{setFilters(initialFilters);setVisibleCategories(new Set(socialCategories));setStepFree(false);setOpenNow(false);clearLocation();setOnlySaved(false);setSort('name')}}>Filter zurücksetzen</button>{favorites.length>0&&<>{' '}<button className="outline small" onClick={clearFavorites}>Alle Favoriten auf diesem Gerät löschen</button></>}</p>
    <ul className="social-filter-chips" aria-label="Aktive Filter">
     {Object.entries(filters).filter(([,value])=>value).map(([key,value])=><li key={key}><button onClick={()=>patch(key as keyof typeof filters,'')} aria-label={value+' als Filter entfernen'}>{value}{key==='radius'?' km':''} ×</button></li>)}
     {stepFree&&<li><button onClick={()=>setStepFree(false)}>Stufenfreier Zugang ×</button></li>}

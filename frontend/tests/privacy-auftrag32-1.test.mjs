@@ -11,7 +11,7 @@ test('Auftrag 32.1: alle 18 Datenschutzbereiche sind direkt verlinkt und eindeut
  assert.equal(ids.length,18);
  assert.equal(new Set(ids).size,18);
  assert.equal(links.length,1);
- for(const term of ['Verantwortlicher und Kontakt','Hosting durch GitHub Pages','Benutzerkonto und Firebase Authentication','Lokale Browserdaten und Einstellungen','Karten und externe Kartendienste','Kontaktaufnahme per E-Mail','Meldung technischer Störungen','Lokal vorbereitete Meldungen','Betroffenenrechte','Datenschutzaufsicht','Stand: 27. November 2026'])assert(privacy.includes(term),term);
+ for(const term of ['Verantwortlicher und Kontakt','Hosting durch GitHub Pages','Benutzerkonto und Firebase Authentication','Lokale Browserdaten und Einstellungen','Karten und externe Kartendienste','Kontaktaufnahme per E-Mail','Meldung technischer Störungen','Lokal vorbereitete Meldungen','Betroffenenrechte','Datenschutzaufsicht','Redaktioneller Prüfstand: 1. Januar 2027'])assert(privacy.includes(term),term);
  assert(css.includes('.privacy-toc'));
  assert.match(css,/@media\s*\(max-width:\s*700px\)/);
 });
