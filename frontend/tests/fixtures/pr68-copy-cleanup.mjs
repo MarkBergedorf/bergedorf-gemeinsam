@@ -17,7 +17,7 @@ const encounterInclusionChanges=new Map([
  ['lib/encounter-supplements.json','66a6e3853b76a36e9997e12b5f38663566bc920b03bff6d72576114f1e1bd445'],
  ['lib/editorial-sharing.mjs','5101306fafdaf3eb5ec978fbe8914828bfd569015c3ffede4705a1e1f5e7f24d'],
 ]);
-function withoutEncounterInclusion(file,value){
+export function withoutEncounterInclusion(file,value){
  const path=file.replaceAll('\\','/').replace(/^frontend\//,'');
  if(encounterInclusionChanges.get(path)!==createHash('sha256').update(value).digest('hex'))return value;
  const original=execFileSync('git',['show','59fb15491f32a451c1473b97e5e52fa803da41bd:frontend/'+path]);
