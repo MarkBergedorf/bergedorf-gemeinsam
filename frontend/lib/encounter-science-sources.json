@@ -246,5 +246,221 @@
     "method": "Beobachtungen, präregistriertes Feldexperiment und Online-Experimente zur transparenten Kommunikation polizeilicher Kontaktabsicht.",
     "limits": "US-Kontext; keine Evaluation einer ständig besetzten Polizeifunktion im Bergedorfer Begegnungshaus.",
     "checked": "2026-11-14"
+  },
+  {
+    "id": "ink-219",
+    "title": "§ 219 SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__219.html",
+    "method": "Amtliche Rechtsquelle zu Werkstätten und ausgelagerte Arbeitsplätze.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-221",
+    "title": "§ 221 SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__221.html",
+    "method": "Amtliche Rechtsquelle zu Rechtsstellung und Arbeitsentgelt.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-60",
+    "title": "§ 60 SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__60.html",
+    "method": "Amtliche Rechtsquelle zu Andere Leistungsanbieter.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-61",
+    "title": "§ 61 SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__61.html",
+    "method": "Amtliche Rechtsquelle zu Budget für Arbeit.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-gewaltschutz",
+    "title": "§ 37a SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__37a.html",
+    "method": "Amtliche Rechtsquelle zu Gewaltschutz.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-beschaeftigung",
+    "title": "§ 164 SGB IX",
+    "url": "https://www.gesetze-im-internet.de/sgb_9_2018/__164.html",
+    "method": "Amtliche Rechtsquelle zu Behinderungsgerechte Beschäftigung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-arbeitsvertrag",
+    "title": "§ 611a BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__611a.html",
+    "method": "Amtliche Rechtsquelle zu Arbeitsvertrag.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-betreuung",
+    "title": "§ 1821 BGB",
+    "url": "https://www.gesetze-im-internet.de/bgb/__1821.html",
+    "method": "Amtliche Rechtsquelle zu Selbstbestimmung und rechtliche Betreuung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-milog",
+    "title": "§ 22 MiLoG",
+    "url": "https://www.gesetze-im-internet.de/milog/__22.html",
+    "method": "Amtliche Rechtsquelle zu Anwendungsbereich des Mindestlohns.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-aug",
+    "title": "§ 1 AÜG",
+    "url": "https://www.gesetze-im-internet.de/a_g/__1.html",
+    "method": "Amtliche Rechtsquelle zu Arbeitnehmerüberlassung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-unfall",
+    "title": "§ 2 SGB VII",
+    "url": "https://www.gesetze-im-internet.de/sgb_7/__2.html",
+    "method": "Amtliche Rechtsquelle zu Gesetzliche Unfallversicherung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-arbschg",
+    "title": "§§ 5, 7, 8 und 12 ArbSchG",
+    "url": "https://www.gesetze-im-internet.de/arbschg/",
+    "method": "Amtliche Rechtsquelle zu Arbeitsschutz und Unterweisung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-arbzg",
+    "title": "§§ 10 und 11 ArbZG",
+    "url": "https://www.gesetze-im-internet.de/arbzg/",
+    "method": "Amtliche Rechtsquelle zu Sonntagsarbeit und Ausgleich.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-ifsg",
+    "title": "§§ 42 und 43 IfSG",
+    "url": "https://www.gesetze-im-internet.de/ifsg/",
+    "method": "Amtliche Rechtsquelle zu Lebensmittelbezogene Tätigkeiten und Belehrungen.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-hygiene",
+    "title": "Verordnung (EG) Nr. 852/2004",
+    "url": "https://eur-lex.europa.eu/eli/reg/2004/852/oj",
+    "method": "Amtliche Rechtsquelle zu Lebensmittelhygiene und HACCP.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-allergene",
+    "title": "Verordnung (EU) Nr. 1169/2011",
+    "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj",
+    "method": "Amtliche Rechtsquelle zu Lebensmittel- und Allergeninformationen.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-dsgvo",
+    "title": "Art. 9 DSGVO",
+    "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+    "method": "Amtliche Rechtsquelle zu Schutz von Gesundheitsdaten.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-entlastung",
+    "title": "§ 45b SGB XI",
+    "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html",
+    "method": "Amtliche Rechtsquelle zu Zweckbindung des Entlastungsbetrags.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-einkommen",
+    "title": "§ 82 SGB XII",
+    "url": "https://www.gesetze-im-internet.de/sgb_12/__82.html",
+    "method": "Amtliche Rechtsquelle zu Berücksichtigung von Einkommen.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-rente",
+    "title": "§ 96a SGB VI",
+    "url": "https://www.gesetze-im-internet.de/sgb_6/__96a.html",
+    "method": "Amtliche Rechtsquelle zu Hinzuverdienst bei Erwerbsminderungsrenten.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-agg",
+    "title": "§§ 1 und 7 AGG",
+    "url": "https://www.gesetze-im-internet.de/agg/",
+    "method": "Amtliche Rechtsquelle zu Schutz vor Benachteiligung.",
+    "limits": "Die Anwendbarkeit hängt von der konkreten Tätigkeit, der Beschäftigungsform oder den beteiligten Stellen ab. Die Quelle begründet keine Zusage für das Bergedorfer Vorhaben.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-cochrane",
+    "title": "Cochrane: Kognitive Stimulation (2023)",
+    "url": "https://www.cochrane.org/de/evidence/CD005562_can-cognitive-stimulation-benefit-people-dementia",
+    "method": "Systematische Übersichtsarbeit über randomisierte Studien.",
+    "limits": "Die Intervention unterscheidet sich vom Begegnungsstättenbetrieb.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-kagehisa",
+    "title": "Takazumi Kagehisa: Dementia care and social inclusion (2022)",
+    "url": "https://www.jstage.jst.go.jp/article/commons/2022/1/2022_41/_article/-char/en",
+    "method": "Öffentliches Abstract zu den beiden Praxisbeispielen.",
+    "limits": "Keine Überprüfung der klinischen Wirksamkeit.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-japan",
+    "title": "JapanGov: Restaurant of Mistaken Orders (2019)",
+    "url": "https://www.japan.go.jp/tomodachi/2019/winter2019/restaurant_of_mistaken_orders.html",
+    "method": "Regierungsbericht zur Gründungsidee und zum zeitlich begrenzten Restaurant.",
+    "limits": "Praxisbericht, keine Wirksamkeitsstudie.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-klie",
+    "title": "Nationale Demenzstrategie: Juristische Expertise von Thomas Klie (2026)",
+    "url": "https://www.nationale-demenzstrategie.de/aktuelles/artikel/das-recht-laedt-dazu-ein-mit-demenz-leben-zu-lernen",
+    "method": "Geprüft wurde die offizielle Veröffentlichungsseite.",
+    "limits": "Der Volltext war beim Abruf nicht zugänglich. Reformempfehlungen sind kein geltendes Recht.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-dalzg",
+    "title": "Deutsche Alzheimer Gesellschaft: Umgang und Kommunikation",
+    "url": "https://www.deutsche-alzheimer.de/mit-demenz-leben/umgang-und-kommunikation",
+    "method": "Fachliche Anregungen zum Alltag.",
+    "limits": "Keine Vorgabe für einen gesetzlich geregelten Schulungsabschluss.",
+    "checked": "2027-01-01"
+  },
+  {
+    "id": "ink-hamburg",
+    "title": "Alzheimer Gesellschaft Hamburg: Umgang und Betreuung",
+    "url": "https://www.alzheimer-hamburg.de/demenz/umgang-betreuung",
+    "method": "Fachliche Orientierung zum Umgang mit Demenz.",
+    "limits": "Keine Übernahme einer Auswahl- oder Betreuungspflicht.",
+    "checked": "2027-01-01"
   }
 ]
