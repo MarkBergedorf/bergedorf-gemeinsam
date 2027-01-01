@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import ts from 'typescript';
 import {encounterNavigationTarget,encounterOverviewHref} from '../lib/encounter-navigation.mjs';
-const paths=['#politik/begegnungsorte','#politik/begegnungsorte/wissenschaft','#politik/begegnungsorte/betrieb','#politik/begegnungsorte/forschung','#einsamkeit/stadtteile/t10-6','#einsamkeit'];
-const selectors=['#encounter-policy-heading','#encounter-supplement-heading','#encounter-supplement-heading','#encounter-supplement-heading','.loneliness-intro h1','.loneliness-intro h1'];
+const paths=['#politik/begegnungsorte','#politik/begegnungsorte/wissenschaft','#politik/begegnungsorte/betrieb','#politik/begegnungsorte/forschung','#politik/begegnungsorte/inklusion','#einsamkeit/stadtteile/t10-6','#einsamkeit'];
+const selectors=['#encounter-policy-heading','#encounter-supplement-heading','#encounter-supplement-heading','#encounter-supplement-heading','#encounter-supplement-heading','.loneliness-intro h1','.loneliness-intro h1'];
 function compile(file,require){const exports={};new Function('require','exports',ts.transpileModule(readFileSync(file,'utf8'),{compilerOptions:{jsx:ts.JsxEmit.ReactJSX,module:ts.ModuleKind.CommonJS,esModuleInterop:true}}).outputText)(require,exports);return exports}
 for(const [i,path] of paths.entries())test('Renderabhängiger Fokus und Scrollen: '+path,()=>{
  let effect,cleanup,queue=[],cancelled=new Set(),serial=0,selected=null,route={path},focused=0,scrolled=0;

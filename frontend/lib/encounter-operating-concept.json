@@ -236,17 +236,17 @@
       },
       {
         "kind": "p",
-        "text": "Die vier nachfolgend beschriebenen Schlüsselfunktionen kommen **zusätzlich zum normalen Betriebspersonal** hinzu."
+        "text": "Die fünf nachfolgend beschriebenen Schlüsselfunktionen kommen **zusätzlich zum normalen Betriebspersonal** hinzu."
       }
     ]
   },
   {
     "number": 7,
-    "title": "Vier täglich anwesende Schlüsselfunktionen",
+    "title": "Fünf täglich anwesende Schlüsselfunktionen",
     "blocks": [
       {
         "kind": "p",
-        "text": "Neben den regulären Beschäftigten werden vier besonders wichtige Funktionen vorgesehen."
+        "text": "Neben den regulären Beschäftigten werden fünf besonders wichtige Funktionen vorgesehen."
       },
       {
         "kind": "p",
@@ -258,12 +258,13 @@
           "Ein bürgernaher Polizeibeamter.",
           "Eine Ansprechperson für Sucht- und Drogenthemen.",
           "Eine Ansprechperson für Armut, Wohnungslosigkeit und soziale Notlagen.",
-          "Eine Ansprechperson für Toleranz, Begegnung und gesellschaftliche Integration."
+          "Eine Ansprechperson für Toleranz, Begegnung und gesellschaftliche Integration.",
+          "Eine Ansprechperson aus dem eigenständigen Team Demenz und gesellschaftliche Teilhabe."
         ]
       },
       {
         "kind": "p",
-        "text": "**Alle vier Funktionen müssen an jedem Öffnungstag besetzt sein.**"
+        "text": "**Alle fünf Funktionen müssen an jedem Öffnungstag besetzt sein.**"
       },
       {
         "kind": "p",
@@ -275,7 +276,7 @@
       },
       {
         "kind": "p",
-        "text": "Diese vier Funktionen sind voneinander zu unterscheiden. Sie dürfen nicht einfach zu einer einzigen allgemeinen Sozialarbeitsstelle zusammengefasst werden."
+        "text": "Diese fünf Funktionen sind voneinander zu unterscheiden. Sie dürfen nicht einfach zu einer einzigen allgemeinen Sozialarbeitsstelle zusammengefasst werden."
       },
       {
         "kind": "subheading",
@@ -300,8 +301,7 @@
       {
         "kind": "ul",
         "items": [
-          "Mindestens zwei geeignete Personen als Grundbesetzung und Vertretung.",
-          "Vorzugsweise drei fest zugeordnete Personen, abhängig von Dienstzeiten und Beschäftigungsumfang.",
+          "Mindestens drei fest zugeordnete Personen je Funktion, insgesamt mindestens 15 Personen zusätzlich zum normalen Betriebspersonal.",
           "Bei geringeren individuellen Arbeitszeiten gegebenenfalls mehrere, beispielsweise fünf, fest zugeordnete Personen."
         ]
       },
@@ -625,7 +625,7 @@
   },
   {
     "number": 12,
-    "title": "Zusammenarbeit der vier Funktionen",
+    "title": "Zusammenarbeit der fünf Funktionen",
     "blocks": [
       {
         "kind": "p",
@@ -988,7 +988,7 @@
           "Bettelverbot innerhalb der Einrichtung.",
           "Freiwillige private Unterstützung durch Gutscheine.",
           "Flexible, sichere Nutzung von Tischen und Stühlen.",
-          "Unterstützung durch die vier Schlüsselfunktionen.",
+          "Unterstützung durch die fünf Schlüsselfunktionen.",
           "Klare, verhältnismäßige Maßnahmen bei tatsächlichen Regelverstößen."
         ]
       },
@@ -1483,7 +1483,7 @@
           "Barrierefreiheit des gesamten Gebäudes.",
           "Zufriedenheit mit Raumklima und Aufenthaltsqualität.",
           "Zugänglichkeit für Menschen in schwierigen sozialen Lebenslagen.",
-          "Vertrauen in die vier Schlüsselfunktionen.",
+          "Vertrauen in die fünf Schlüsselfunktionen.",
           "Wahrgenommene Sicherheit und respektvoller Umgang.",
           "Nutzung der anonymen Gutscheine.",
           "Freiwillige Beteiligung.",
@@ -1530,7 +1530,7 @@
           "Belüftung und Klimatisierung.",
           "Lange tägliche Öffnungszeiten.",
           "Ausreichendes reguläres Betriebs- und Servicepersonal.",
-          "Drei eigenständige soziale Schlüsselfunktionen.",
+          "Vier eigenständige soziale Schlüsselfunktionen.",
           "Die gewünschte tägliche bürgernahe Polizeipräsenz im Rahmen einer öffentlichen Kooperationsvereinbarung.",
           "Vollständige Vertretungsregelungen.",
           "Aus- und Fortbildung des Personals.",

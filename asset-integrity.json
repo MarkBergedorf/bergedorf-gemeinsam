@@ -9,7 +9,7 @@
     {
       "path": "404.html",
       "bytes": 2809,
-      "sha256": "f2b2a5219f4408dd07ee67e2ad79ac8dac0229c4a4fdf0d68a6b239b169435d1"
+      "sha256": "29db3906b6be69870e11c641e45069c7898af0ff044a33f439bc9cfdc0cc2af2"
     },
     {
       "path": "app-icons/icon-180.png",
@@ -222,9 +222,9 @@
       "sha256": "1927ee1b6546eb6a7190af09565623e7ffd21157b5ae61583936fcf0e9bf37eb"
     },
     {
-      "path": "assets/history-tiles-CIfcySfR.js",
+      "path": "assets/history-tiles-CIg0g0fC.js",
       "bytes": 558642,
-      "sha256": "df1f1fdef1b7e02424a82a4a40c426a63576e0c9655b2c87eebc2615126fdefc"
+      "sha256": "7ba22dfa281fab447cb9b019ca01ea74a03107426fb7f15b942eab0c7d81930b"
     },
     {
       "path": "assets/history-tiles-c_1sG1-7.css",
@@ -262,9 +262,9 @@
       "sha256": "458e849cc127152dc83636c4d7bfce665042f29fefce71fda424d9417cca5423"
     },
     {
-      "path": "assets/index-VR_650un.js",
-      "bytes": 4373395,
-      "sha256": "28a69bf71695be5df50e62f98cd25d2be867361610bdf86c433f5fa772f73fed"
+      "path": "assets/index-C_NiXrle.js",
+      "bytes": 4421850,
+      "sha256": "f8b1c655f7f46d5cd36bce05d33406315619cbd09d7c46c22c433a147dc134cb"
     },
     {
       "path": "assets/index.esm-CtlweBsQ.js",
@@ -287,9 +287,9 @@
       "sha256": "6133f76b698d5bb6c034fabea94fa5aeaa17f70e188dfa470bd1e2e51f7166bd"
     },
     {
-      "path": "assets/leaflet-src-CUX6Ebgj.js",
+      "path": "assets/leaflet-src-BuS-FSzu.js",
       "bytes": 148818,
-      "sha256": "4ed58a616a93118ba133277a03eea2a03c847dd30cd83f22a1d906cedce64863"
+      "sha256": "560a269eecd083844f58d8b572f7b53c0e4d49cc41fdf78b1d6cb9f43a034a20"
     },
     {
       "path": "assets/leaflet.css",
@@ -729,7 +729,7 @@
     {
       "path": "index.html",
       "bytes": 2809,
-      "sha256": "f2b2a5219f4408dd07ee67e2ad79ac8dac0229c4a4fdf0d68a6b239b169435d1"
+      "sha256": "29db3906b6be69870e11c641e45069c7898af0ff044a33f439bc9cfdc0cc2af2"
     },
     {
       "path": "manifest.webmanifest",
@@ -758,8 +758,8 @@
     },
     {
       "path": "sitemap.xml",
-      "bytes": 106375,
-      "sha256": "af404f84283b693bef8219a0008c0ec23ac737af97a85ed60e4b0d48b830aaae"
+      "bytes": 106490,
+      "sha256": "b7ba9562492b13774ee1dd6761b61b572bafe0bd7a9ee620c8de75b58c6d90f0"
     },
     {
       "path": "teilen/einsamkeit/hoch.svg",
@@ -15738,13 +15738,13 @@
     },
     {
       "path": "teilen/politik-begegnungsorte/hoch.svg",
-      "bytes": 13005,
-      "sha256": "51df6d3ca961244b2733ae35e7095f68a992d1a75135a626c6d96984fd776d0a"
+      "bytes": 13320,
+      "sha256": "9e08a57886239a7edd39df8849a770af854e71e4fa27def945741f31414dab49"
     },
     {
       "path": "teilen/politik-begegnungsorte/index.html",
-      "bytes": 4858,
-      "sha256": "7821dc97514b2d9fb08fd35a092d179884c8a1ca1351fe6694526b17b98b9d9b"
+      "bytes": 5193,
+      "sha256": "2593ff0cd36a691077b7d3601768ac69c47b7648065a911b3550034ec6e81008"
     },
     {
       "path": "teilen/politik-begegnungsorte/quadrat.svg",
@@ -15768,8 +15768,8 @@
     },
     {
       "path": "teilen/politik-begegnungsorte-betrieb/index.html",
-      "bytes": 27529,
-      "sha256": "65490718b08e2096156404b2ecae2bc1719685b62e7090f3ba3b80786397a860"
+      "bytes": 40915,
+      "sha256": "c2b366f8aca299f83453c012f2c77cb9c8caa4d4f4fae403e8e28746a59bf0b2"
     },
     {
       "path": "teilen/politik-begegnungsorte-betrieb/quadrat.svg",
@@ -15793,8 +15793,8 @@
     },
     {
       "path": "teilen/politik-begegnungsorte-forschung/index.html",
-      "bytes": 23810,
-      "sha256": "527896fe2b35af38aa3b4994e5da9f42970ac780a2bf38c0bc0973c4fc5950d0"
+      "bytes": 25745,
+      "sha256": "43e6b9de33fa70b57a043112fb340dec1f547b18af1a80fed03411b17113b466"
     },
     {
       "path": "teilen/politik-begegnungsorte-forschung/quadrat.svg",
@@ -15812,14 +15812,39 @@
       "sha256": "05cb3570565f284c925b64d38672db15480232878607cb1eaf558ab431b2339b"
     },
     {
+      "path": "teilen/politik-begegnungsorte-inklusion/hoch.svg",
+      "bytes": 13829,
+      "sha256": "140a516ca09df261815b3db2892e563dca0037362f8d1f61dc6a395a843fdf22"
+    },
+    {
+      "path": "teilen/politik-begegnungsorte-inklusion/index.html",
+      "bytes": 34878,
+      "sha256": "fd3ce9ae2d44edec7f9e8f16fcf6cab3923444db4137398e7ee9ac00803b3bcc"
+    },
+    {
+      "path": "teilen/politik-begegnungsorte-inklusion/quadrat.svg",
+      "bytes": 12609,
+      "sha256": "1358e37a03e437d6ae77e5ea2a787b1441617b92b4ca0e944686aefbc4712a25"
+    },
+    {
+      "path": "teilen/politik-begegnungsorte-inklusion/quer.png",
+      "bytes": 60367,
+      "sha256": "1aefcb2f3d67e098006a82b30cc3ea642965d4e23646ed0f5fba0ed6044a8e63"
+    },
+    {
+      "path": "teilen/politik-begegnungsorte-inklusion/quer.svg",
+      "bytes": 300920,
+      "sha256": "6975dd3166d05a9ad45fab11564118c9bb14a556d2676ca81c79adb621885142"
+    },
+    {
       "path": "teilen/politik-begegnungsorte-wissenschaft/hoch.svg",
       "bytes": 13701,
       "sha256": "05d3a232ed2bd1d348d01662bdfce3d6d7e1609b0846b3fb16e1b550e6a68c02"
     },
     {
       "path": "teilen/politik-begegnungsorte-wissenschaft/index.html",
-      "bytes": 26243,
-      "sha256": "4d8b1b80ab2e38d617af0a91af504be97afd4ad768401af90b88cb7d1f283b63"
+      "bytes": 38105,
+      "sha256": "def6be03710d512d86502bb721801a3a41c79c97d0b7af874b2e8848247cc45f"
     },
     {
       "path": "teilen/politik-begegnungsorte-wissenschaft/quadrat.svg",
@@ -31013,13 +31038,13 @@
     },
     {
       "path": "wissen/index.html",
-      "bytes": 296683,
-      "sha256": "8efe402aab5f44575d1183ea00b6a3757afcf94c054127e03ac8ff8476671a12"
+      "bytes": 297145,
+      "sha256": "daafa2b04110114c379347db204dd442e29d080c8f57d8902e753a1727be8c7e"
     },
     {
       "path": "wissen/inhalte.json",
-      "bytes": 491043,
-      "sha256": "d69e08396495a873af7eb72c7a1f3f8a9af92f35e2fc6242b98dcb8c6b5578fd"
+      "bytes": 491682,
+      "sha256": "3442df1c13521c9e8b64d3e39c01fdd59fa9354398a5eb95a1f1ee094e461bc4"
     }
   ]
 }

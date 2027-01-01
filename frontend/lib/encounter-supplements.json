@@ -97,11 +97,11 @@
       },
       {
         "id": "teams",
-        "title": "Korrektur: vier eigenständige Funktionsteams",
+        "title": "Fünf eigenständige Funktionsteams",
         "kind": "Verbindliche Konzeptpräzisierung",
         "paragraphs": [
-          "Die vier Schlüsselfunktionen bilden vier personell besetzte, organisatorisch und fachlich eigenständige Teams. Sie sind kein gemeinsames Gesamtteam. Eine fallbezogene Kooperation ist möglich; daraus entsteht keine gemeinsame organisatorische Einheit. Insbesondere bleibt die Polizei außerhalb eines allgemeinen sozialpädagogischen Fallteams.",
-          "Jedes Team organisiert tägliche Anwesenheit, feste bekannte Ansprechpartner, Einarbeitung und geeignete Vertretungen eigenständig. Die bisherigen Anforderungen an tägliche Funktionsbesetzung und vertraute Vertretungen bleiben bestehen. Personalbemessung muss lange Öffnung, Urlaub, Krankheit und weitere Ausfälle tatsächlich abdecken; eine beispielhafte Zahl von Teammitgliedern ist kein rechnerischer Nachweis ausreichender Besetzung.",
+          "Die fünf Schlüsselfunktionen bilden fünf personell besetzte, organisatorisch und fachlich eigenständige Teams. Sie sind kein gemeinsames Gesamtteam. Eine fallbezogene Kooperation ist möglich; daraus entsteht keine gemeinsame organisatorische Einheit. Insbesondere bleibt die Polizei außerhalb eines allgemeinen sozialpädagogischen Fallteams.",
+          "Jedes Team organisiert tägliche Anwesenheit, feste bekannte Ansprechpartner, Einarbeitung und geeignete Vertretungen eigenständig. Die bisherigen Anforderungen an tägliche Funktionsbesetzung und vertraute Vertretungen bleiben bestehen. Personalbemessung muss lange Öffnung, Urlaub, Krankheit und weitere Ausfälle tatsächlich abdecken; eine beispielhafte Zahl von Teammitgliedern ist kein rechnerischer Nachweis ausreichender Besetzung. Konzeptionell sind mindestens drei Personen je Team vorgesehen, zusammen mindestens 15 Personen zusätzlich zum normalen Betriebspersonal.",
           "Die bürgernahe Polizeifunktion soll freundlich, vertrauensbildend und unaufdringlich ansprechbar sein. Tatsächliche Präsenz, Zeiten und Zuständigkeiten bedürfen einer Vereinbarung mit der zuständigen Polizeibehörde. Gesetzliche Aufgaben bleiben bestehen. Dieses Konzept behauptet keine Personalzusage und schafft keine neuen polizeilichen Befugnisse."
         ],
         "refs": [],
@@ -109,7 +109,8 @@
           "Team 1 – Bürgernahe Polizeifunktion: polizeiliche Ansprechpartnerfunktion im alltäglichen gemeinsamen Aufenthalt.",
           "Team 2 – Suchtansprechfunktion: eigenständige Fachzuständigkeit für suchtbezogene Probleme, Beratung und Hilfsvermittlung.",
           "Team 3 – Armut und Wohnungslosigkeit: Unterstützung bei Armut, Wohnungslosigkeit und sozialen Notlagen.",
-          "Team 4 – Toleranz und Begegnung: respektvolles Miteinander, unaufdringliche Kontaktförderung, Konfliktbearbeitung und Unterstützung bei Diskriminierung."
+          "Team 4 – Toleranz und Begegnung: respektvolles Miteinander, unaufdringliche Kontaktförderung, Konfliktbearbeitung und Unterstützung bei Diskriminierung.",
+          "Team 5 – Demenz und gesellschaftliche Teilhabe: Unterstützung im Alltag, Schutz vor Überforderung, Tätigkeitsplanung und Zusammenarbeit mit den entsendenden Organisationen."
         ]
       },
       {
@@ -220,6 +221,175 @@
         ],
         "refs": [],
         "items": []
+      },
+      {
+        "id": "kooperation",
+        "title": "Zusammenarbeit mit sozialen Einrichtungen",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Begegnungsstätte soll weder eine Pflegeeinrichtung noch eine Werkstatt für behinderte Menschen ersetzen.",
+          "Für die organisierte Mitwirkung von Personen, die auf weitergehende Unterstützung angewiesen sind, ist eine Zusammenarbeit mit geeigneten bestehenden Organisationen vorzusehen.",
+          "Mögliche Kooperationspartner sind:"
+        ],
+        "refs": [
+          "ink-60",
+          "ink-aug"
+        ],
+        "items": [
+          "Werkstätten für behinderte Menschen.",
+          "Andere Leistungsanbieter nach § 60 SGB IX.",
+          "Stationäre Pflegeeinrichtungen.",
+          "Tagespflegeeinrichtungen.",
+          "Ambulante Pflege- und Betreuungsdienste.",
+          "Betreute Wohngemeinschaften.",
+          "Einrichtungen der Eingliederungshilfe.",
+          "Alzheimer Gesellschaft Hamburg.",
+          "Weitere geeignete soziale Träger.\n\nPflegestützpunkte, Gedächtnissprechstunden und ärztliche Stellen können zusätzlich als fachliche Netzwerkpartner berücksichtigt werden, ohne ihnen pauschal die Verantwortung für eine Personalauswahl zuzuweisen."
+        ]
+      },
+      {
+        "id": "schulung",
+        "title": "Verpflichtende Qualifizierung der Mitarbeiter",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Für alle nicht demenzerkrankten Mitarbeiter ist eine verbindliche Demenzschulung als Voraussetzung für die eigenständige Tätigkeit vorzusehen.",
+          "Dies gilt unabhängig von bereits vorhandenen Berufsabschlüssen, insbesondere auch für:"
+        ],
+        "refs": [
+          "ink-dalzg",
+          "ink-hamburg"
+        ],
+        "items": [
+          "Pflegefachkräfte.",
+          "Leitungskräfte.",
+          "Gastronomische Mitarbeiter.",
+          "Ehrenamtlich Tätige.",
+          "Mitarbeiter der fünf Funktionsteams.",
+          "Regelmäßig eingesetzte Mitarbeiter externer Kooperationspartner.\n\nDie Schulung muss erfolgreich abgeschlossen werden."
+        ]
+      },
+      {
+        "id": "einsatz",
+        "title": "Einsatzplanung und individuelle Tätigkeitspläne",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Mitwirkung von Menschen mit Demenz soll bevorzugt während ruhigerer Betriebszeiten erfolgen.",
+          "Der Sonntag wird ausdrücklich als besonders zu prüfender bevorzugter Einsatz- und möglicher Erprobungstag aufgenommen. Voraussetzung ist, dass das tatsächliche Besucheraufkommen und die Betriebsabläufe eine ruhige Tätigkeit ermöglichen.",
+          "Die Mitwirkung darf nicht ausschließlich auf Sonntage beschränkt werden.",
+          "Zu berücksichtigen sind:"
+        ],
+        "refs": [
+          "ink-arbzg"
+        ],
+        "items": [
+          "Individuelle Tagesform.",
+          "Persönliche Belastbarkeit.",
+          "Vermeidung von Hektik.",
+          "Flexible Tätigkeitsdauer.",
+          "Jederzeitige Pausen.",
+          "Vertraute Ansprechpartner.",
+          "Freiwillige Unterbrechung oder Beendigung der Tätigkeit.",
+          "Gesetzliche Arbeitszeit- und Sonntagsregelungen, soweit anwendbar.\n\nGemeinsam mit der jeweiligen Person und dem Kooperationspartner ist ein individuell geeigneter Tätigkeitsplan vorzusehen.\n\nDie Teilnahme an der organisierten Mitwirkung bleibt freiwillig. Davon unabhängig sind die jeweils vereinbarten Beschäftigungsbedingungen rechtlich korrekt auszugestalten."
+        ]
+      },
+      {
+        "id": "sicherheit",
+        "title": "Sicherheit, Hygiene und Notfallmanagement",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Das bestehende Betriebskonzept ist zu erweitern um:",
+          "Je nach Tätigkeit gelten die gesetzlichen Anforderungen an Lebensmittelhygiene einschließlich der HACCP-Verfahren und der Information über Allergene. Werden Beschäftigte mehrerer Arbeitgeber am selben Arbeitsplatz tätig, sind Gefahren und Schutzmaßnahmen nach § 8 ArbSchG abzustimmen."
+        ],
+        "refs": [
+          "ink-arbschg",
+          "ink-ifsg",
+          "ink-hygiene",
+          "ink-allergene"
+        ],
+        "items": [
+          "Individuelle tätigkeitsbezogene Gefährdungsbeurteilungen.",
+          "Erfüllung der einschlägigen Lebensmittelhygienebestimmungen.",
+          "Gesetzlich erforderliche Belehrungen nach dem Infektionsschutzgesetz.",
+          "Kontrollierte Abläufe bei Bestellungen und Allergieinformationen.",
+          "Geeignete Sicherheitsmaßnahmen bei heißen Getränken, Küchengeräten und scharfen Gegenständen.",
+          "Verfahren bei Stürzen, Desorientierung und gesundheitlichen Notfällen.",
+          "Zuständigkeitsregelungen bei ungeplantem Verlassen der Einrichtung.",
+          "Erreichbarkeit zuständiger Begleit- und Betreuungspersonen.",
+          "Organisation eines sicheren Hin- und Rückweges.\n\nDas Notfallmanagement muss die Selbstbestimmung respektieren. Es dürfen daraus keine allgemeinen freiheitsbeschränkenden Maßnahmen abgeleitet werden.\n\nDie Zusammenarbeit mehrerer Arbeitgeber beziehungsweise Organisationen beim Arbeitsschutz ist ausdrücklich zu berücksichtigen."
+        ]
+      },
+      {
+        "id": "barrierefreiheit",
+        "title": "Erweiterung der Barrierefreiheit",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die bisherigen Anforderungen an vollständige bauliche Barrierefreiheit, zentrale Erreichbarkeit und flexible Inneneinrichtung bleiben unverändert.",
+          "Zusätzlich sind vorzusehen:"
+        ],
+        "refs": [
+          "ink-beschaeftigung"
+        ],
+        "items": [
+          "Reizarme Tätigkeitsmöglichkeiten.",
+          "Geeignete Akustik.",
+          "Gute und blendfreie Beleuchtung.",
+          "Klare Wegeführung.",
+          "Gut lesbare und leicht verständliche Beschilderung.",
+          "Bildgestützte Arbeitsanleitungen.",
+          "Rückzugsmöglichkeiten.",
+          "Individuell geeignete Arbeitsmittel und Hilfsmittel.",
+          "Angepasste Arbeitsplätze.\n\nRückzugsmöglichkeiten dienen der individuellen Entlastung. Sie dürfen nicht zur regelmäßigen gesellschaftlichen Aussonderung genutzt werden."
+        ]
+      },
+      {
+        "id": "gewaltschutz",
+        "title": "Gewaltschutz und Beschwerdemanagement",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Ein eigener Regelungsabschnitt zum Gewaltschutz ist aufzunehmen.",
+          "Dieser umfasst den Schutz vor:"
+        ],
+        "refs": [
+          "ink-gewaltschutz",
+          "ink-agg"
+        ],
+        "items": [
+          "Körperlicher Gewalt.",
+          "Psychischer Gewalt.",
+          "Sexuellen Übergriffen.",
+          "Finanzieller Ausbeutung.",
+          "Diskriminierung.",
+          "Erniedrigung.",
+          "Unzulässiger Bevormundung.",
+          "Druck zur Arbeitsleistung.",
+          "Instrumentalisierung zu Werbe- oder Unterhaltungszwecken.\n\nEs sind geeignete Beschwerdewege für Mitwirkende, Angehörige, Mitarbeiter und Besucher vorzusehen.\n\nBeschwerden sollen persönlich, schriftlich und anonym möglich sein. Zusätzlich soll eine unabhängige Beschwerdemöglichkeit außerhalb des unmittelbar zuständigen Funktionsteams bestehen.\n\nBesucher dürfen ihre Plätze frei wählen oder auf eine Bestellung verzichten. Diskriminierende Ablehnung oder Herabwürdigung von Menschen aufgrund ihrer Behinderung wird dadurch nicht legitimiert."
+        ]
+      },
+      {
+        "id": "finanzierung",
+        "title": "Dauerhafte Finanzierung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die bisherigen Finanzierungsgrundsätze bleiben verbindlich.",
+          "Ergänzend sind folgende Kostenbereiche einzuplanen:"
+        ],
+        "refs": [
+          "ink-entlastung"
+        ],
+        "items": [
+          "Personal des fünften Funktionsteams.",
+          "Vertretung und Ausfallzeiten.",
+          "Vergütung der Mitwirkenden entsprechend der jeweiligen Zuständigkeit.",
+          "Verpflichtende Schulungen.",
+          "Wiederholungs- und Auffrischungsschulungen.",
+          "Fachliche Unterstützung und Entlastung.",
+          "Versicherungen.",
+          "Notwendige Begleit- und Transportleistungen.",
+          "Hilfsmittel.",
+          "Sicherheitsmaßnahmen.",
+          "Koordination der Kooperationen.",
+          "Wissenschaftliche Begleitung.\n\nAls mögliche ergänzende Finanzierungsinstrumente können kommunale Förderung, Stiftungsmittel, Modellprojektförderung und geeignete Leistungen der Eingliederungshilfe untersucht werden.\n\nLeistungen der Pflegeversicherung, insbesondere der Entlastungsbetrag, dürfen nicht als pauschal zur Verfügung stehende Finanzierungsmittel für Arbeitsentgelte oder den allgemeinen Betrieb dargestellt werden.\n\nDie dauerhafte öffentliche Finanzierung bleibt die zentrale politische Forderung.\n\nEs sind keine erfundenen Kostenbeträge, Förderzusagen oder Finanzierungsvereinbarungen zu veröffentlichen. Stattdessen sind die notwendigen Kostenarten und die Grundlagen einer späteren tatsächlichen Personal- und Finanzierungsberechnung darzustellen."
+        ]
       }
     ]
   },
@@ -565,6 +735,23 @@
         ],
         "refs": [],
         "items": []
+      },
+      {
+        "id": "inklusive-mitwirkung",
+        "title": "Forschungsbereich inklusive Mitwirkung",
+        "kind": "Offene Forschungsfragen",
+        "paragraphs": [
+          "Das wissenschaftlich begleitete Pilotprojekt untersucht positive und negative Auswirkungen. Ein ruhiger Sonntag kommt als möglicher Erprobungstag in Betracht. Geeignete Erfolgskriterien, Abbruchbedingungen und Zwischenauswertungen werden vor Beginn festgelegt.",
+          "Eine unabhängige wissenschaftliche Leitung bestimmt Untersuchungsverfahren, Vergleichsgruppen und den Bedarf einer Begutachtung durch eine Ethikkommission. Forschungsteilnahme bleibt freiwillig. Zugang und organisierte Mitwirkung stehen auch ohne Forschungsteilnahme offen."
+        ],
+        "refs": [],
+        "items": [
+          "Zugehörigkeitsgefühl, Selbstwert, Selbstbestimmung, Wohlbefinden und soziale Kontakte.",
+          "Erhalt und Nutzung vorhandener Fähigkeiten, geeignete Tätigkeiten und Einsatzzeiten, Überforderung und andere negative Auswirkungen.",
+          "Veränderung von Vorurteilen und Akzeptanz in der Bevölkerung.",
+          "Bedeutung des fünften Teams, Wirkung der Schulungen und Zusammenarbeit mit Kooperationspartnern.",
+          "Tatsächlicher personeller und finanzieller Aufwand."
+        ]
       }
     ]
   },
@@ -802,7 +989,605 @@
         "items": [],
         "paragraphs": [
           "Dobson, Dittmann und Yeager (2025) untersuchen, wie transparente Kommunikation der polizeilichen Kontaktabsicht wahrgenommenes Vertrauen beeinflusst. Das Forschungsprogramm verbindet Beobachtungen mit experimentellen Untersuchungen. Die Ergebnisse zeigen die Bedeutung der konkreten Ansprache; sie validieren keine Polizeifunktion im Begegnungshaus.",
-          "Für Bergedorf sind Vertrauen, Verständnis der Zuständigkeit und wahrgenommene Freiwilligkeit fachlicher Ansprache zu untersuchen. Auch Suchtansprechfunktion, Armutshilfe und Toleranzfunktion benötigen eigene Qualifikationsprofile, Handlungsgrenzen und Qualitätskontrolle. Das Vorhandensein fachlicher Methoden belegt nicht bereits den Nutzen ihrer vollständigen Kombination. Die vier Teams bleiben eigenständig."
+          "Für Bergedorf sind Vertrauen, Verständnis der Zuständigkeit und wahrgenommene Freiwilligkeit fachlicher Ansprache zu untersuchen. Auch Suchtansprechfunktion, Armutshilfe und Toleranzfunktion benötigen eigene Qualifikationsprofile, Handlungsgrenzen und Qualitätskontrolle. Das Vorhandensein fachlicher Methoden belegt nicht bereits den Nutzen ihrer vollständigen Kombination. Alle fünf Teams bleiben eigenständig."
+        ]
+      },
+      {
+        "id": "demenz-und-teilhabe",
+        "title": "Demenz, kognitive Stimulation und Teilhabe",
+        "kind": "Forschungsstand und Grenzen",
+        "paragraphs": [
+          "Die Cochrane-Übersicht von 2023 umfasst 37 randomisierte Studien mit 2.766 Teilnehmenden, vor allem Menschen mit leichter bis mittelschwerer Demenz. Sie fand kleine kurzfristige kognitive Vorteile und Verbesserungen bei Kommunikation und sozialer Interaktion. Wohlbefinden und Alltagsfähigkeiten verbesserten sich in Teilen der Studien geringfügig. Die Ergebnisse unterschieden sich zwischen Studien. Untersucht wurden strukturierte Angebote kognitiver Stimulation, sodass daraus keine Wirkungszusage für gastronomische Mitwirkung folgt.",
+          "Kagehisa untersuchte anhand japanischer Praxisbeispiele, wie aktive Rollen gesellschaftliche Teilhabe ermöglichen. Die veröffentlichte Zusammenfassung beschreibt den Gegensatz zwischen begrenzten Veranstaltungen und kontinuierlicher Mitwirkung. Die Untersuchung belegt weder eine Verlangsamung der Demenz noch einen ursächlichen gesundheitlichen Nutzen des Restaurantbetriebs. Eigenständige Vergleichs- oder Langzeitdaten für Bergedorf fehlen.",
+          "Die Geschäftsstelle der Nationalen Demenzstrategie stellt Klies juristische Expertise als Prüfung von Rechtslücken und Reformmöglichkeiten vor. Für das Konzept ergibt sich daraus die Aufgabe, Selbstbestimmung und Schutz praktisch zusammenzudenken. Der verlinkte Volltext war bei der Prüfung nicht zugänglich. Deshalb stützt sich die Einordnung auf die offizielle Veröffentlichungsseite und konkrete Rechtsaussagen auf die jeweiligen Normen."
+        ],
+        "refs": [
+          "ink-cochrane",
+          "ink-kagehisa",
+          "ink-klie"
+        ],
+        "items": []
+      }
+    ]
+  },
+  "inklusion": {
+    "title": "Inklusive Beschäftigung und gesellschaftliche Teilhabe von Menschen mit Demenz und anderen Behinderungen",
+    "intro": "Politischer Zukunftsvorschlag für Bergedorf. Menschen mit Demenz und anderen Behinderungen sollen im gemeinsamen Alltag der Begegnungsstätte nach ihren Fähigkeiten, Wünschen und ihrer Belastbarkeit mitwirken können. Der Besuch bleibt offen und spontan. Eine Gründung, Personalgewinnung oder Finanzierung ist mit dieser Veröffentlichung nicht verbunden.",
+    "sections": [
+      {
+        "id": "japan",
+        "title": "Zwei Anregungen aus Japan",
+        "kind": "Berichtete Praxisbeispiele",
+        "paragraphs": [
+          "Der japanische Regierungsbericht beschreibt, wie Shiro Oguni das zeitlich begrenzte Restaurant der falschen Bestellungen nach einer Begegnung in einer Demenz-Wohngruppe entwickelte. Menschen mit Demenz übernahmen Aufgaben im Service. Der Kontakt mit Gästen kann Verständnis fördern. Versehentliche Fehler werden respektvoll aufgefangen und weder herbeigeführt noch vorgeführt.",
+          "Takazumi Kagehisa beschreibt Chibaru Shokudo in Okazaki als dauerhaft angelegten Gastronomiebetrieb, in dem Menschen mit Demenz regelmäßig mitwirken. Das Fallbeispiel macht den Unterschied zwischen einer einzelnen Veranstaltung und einer kontinuierlichen Rolle im Alltag sichtbar. Für Bergedorf sind beide Beispiele Anregungen. Die Übertragbarkeit und die Wirkung des eigenen Modells sind gesondert zu prüfen."
+        ],
+        "refs": [
+          "ink-japan",
+          "ink-kagehisa"
+        ],
+        "items": []
+      },
+      {
+        "id": "grundverstaendnis",
+        "title": "Grundverständnis der inklusiven Mitwirkung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Menschen mit Demenz und anderen Behinderungen sollen nicht ausschließlich als Empfänger von Pflege, Betreuung oder Unterstützung betrachtet werden.",
+          "Sie sollen entsprechend ihren persönlichen Fähigkeiten, Interessen, Wünschen und ihrer Belastbarkeit aktiv am gesellschaftlichen Alltag der Begegnungsstätte mitwirken können.",
+          "Einzubeziehen sind unter anderem Menschen mit:",
+          "Die Mitwirkung darf nicht auf bestimmte Tische, getrennte Räumlichkeiten oder ausschließlich für diese Personengruppen vorgesehene Veranstaltungen beschränkt werden.",
+          "Die gesellschaftliche Durchmischung bleibt das zentrale Ziel."
+        ],
+        "refs": [],
+        "items": [
+          "Alzheimer und anderen Demenzerkrankungen.",
+          "Geistigen Behinderungen.",
+          "Körperlichen Behinderungen.",
+          "Psychischen Erkrankungen.",
+          "Neurologisch bedingten Einschränkungen.",
+          "Sinnesbehinderungen.",
+          "Weiteren Einschränkungen, die individuelle Unterstützung erforderlich machen."
+        ]
+      },
+      {
+        "id": "taetigkeiten",
+        "title": "Tätigkeitsbereiche",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Menschen mit Demenz und anderen Behinderungen sollen grundsätzlich in allen individuell geeigneten Tätigkeitsbereichen mitwirken können.",
+          "Dazu gehören beispielsweise:",
+          "Ein gemeinsames Gespräch mit Gästen darf ausdrücklich Bestandteil der Mitwirkung sein.",
+          "Die Tätigkeiten sind an die vorhandenen Fähigkeiten der jeweiligen Person anzupassen. Es besteht kein Leistungs- oder Zeitdruck."
+        ],
+        "refs": [],
+        "items": [
+          "Begrüßung und Empfang von Besuchern.",
+          "Aufnahme von Bestellungen.",
+          "Servieren von Speisen und Getränken.",
+          "Geeignete Tätigkeiten in der Küche.",
+          "Vorbereitung und Abräumen von Tischen.",
+          "Gestaltung und Pflege der Räumlichkeiten.",
+          "Vorbereitung und Unterstützung von Veranstaltungen.",
+          "Geeignete organisatorische Tätigkeiten.",
+          "Gemeinsame Gespräche und Aktivitäten."
+        ]
+      },
+      {
+        "id": "kooperation",
+        "title": "Zusammenarbeit mit sozialen Einrichtungen",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Begegnungsstätte soll weder eine Pflegeeinrichtung noch eine Werkstatt für behinderte Menschen ersetzen.",
+          "Für die organisierte Mitwirkung von Personen, die auf weitergehende Unterstützung angewiesen sind, ist eine Zusammenarbeit mit geeigneten bestehenden Organisationen vorzusehen.",
+          "Mögliche Kooperationspartner sind:",
+          "Pflegestützpunkte, Gedächtnissprechstunden und ärztliche Stellen können zusätzlich als fachliche Netzwerkpartner berücksichtigt werden, ohne ihnen pauschal die Verantwortung für eine Personalauswahl zuzuweisen."
+        ],
+        "refs": [
+          "ink-60",
+          "ink-aug"
+        ],
+        "items": [
+          "Werkstätten für behinderte Menschen.",
+          "Andere Leistungsanbieter nach § 60 SGB IX.",
+          "Stationäre Pflegeeinrichtungen.",
+          "Tagespflegeeinrichtungen.",
+          "Ambulante Pflege- und Betreuungsdienste.",
+          "Betreute Wohngemeinschaften.",
+          "Einrichtungen der Eingliederungshilfe.",
+          "Alzheimer Gesellschaft Hamburg.",
+          "Weitere geeignete soziale Träger."
+        ]
+      },
+      {
+        "id": "kooperation-4",
+        "title": "Aufgaben der Kooperationspartner",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die entsendenden Einrichtungen sollen insbesondere verantwortlich sein für:",
+          "Die Begegnungsstätte führt keine eigenständige medizinische oder pflegerische Eignungsdiagnostik durch."
+        ],
+        "refs": [
+          "ink-60",
+          "ink-aug"
+        ],
+        "items": [
+          "Die Gewinnung interessierter Personen.",
+          "Die individuelle fachliche Vorauswahl.",
+          "Die Einschätzung vorhandener Fähigkeiten.",
+          "Die Feststellung des individuellen Unterstützungsbedarfs.",
+          "Die Vorbereitung auf die vorgesehene Tätigkeit.",
+          "Die Klärung des Beschäftigungsstatus.",
+          "Die erforderliche pflegerische oder betreuerische Begleitung.",
+          "Die Organisation notwendiger Transporte und Begleitpersonen.",
+          "Die individuelle Überprüfung der Auswirkungen auf bestehende Sozialleistungen."
+        ]
+      },
+      {
+        "id": "kooperation-5",
+        "title": "Aufgaben der Begegnungsstätte",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Begegnungsstätte übernimmt insbesondere:",
+          "Die Kooperation mit sozialen Einrichtungen ist ausschließlich Voraussetzung für organisierte Tätigkeiten mit entsprechendem Unterstützungsbedarf. Sie darf nicht zur Zugangsvoraussetzung für gewöhnliche Besucher werden."
+        ],
+        "refs": [
+          "ink-60",
+          "ink-aug"
+        ],
+        "items": [
+          "Die Bereitstellung geeigneter Tätigkeitsmöglichkeiten.",
+          "Die sichere Gestaltung der betrieblichen Abläufe.",
+          "Die betriebliche Einweisung.",
+          "Die Koordination der Zusammenarbeit.",
+          "Die fachliche Unterstützung im gewöhnlichen gesellschaftlichen Miteinander.",
+          "Die Sicherstellung eines respektvollen und diskriminierungsfreien Arbeitsumfeldes."
+        ]
+      },
+      {
+        "id": "kooperation-6",
+        "title": "Spätere Kooperationsvereinbarungen",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Es ist konzeptionell vorzusehen, dass vor einer tatsächlichen Umsetzung schriftliche Vereinbarungen geschlossen werden.",
+          "Diese müssen unter anderem Beschäftigungsverhältnisse, Weisungsrechte, Vergütung, Sozialversicherung, Arbeitsschutz, Haftung, Betreuung, Datenschutz, Transporte und Zuständigkeiten regeln.",
+          "Die mögliche Anwendbarkeit des Arbeitnehmerüberlassungsgesetzes ist anhand der tatsächlichen späteren Zusammenarbeit zu prüfen."
+        ],
+        "refs": [
+          "ink-60",
+          "ink-aug"
+        ],
+        "items": []
+      },
+      {
+        "id": "verguetung",
+        "title": "Vergütung und Gleichbehandlung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Menschen mit Demenz und anderen Behinderungen sollen für vergleichbare Tätigkeiten unter vergleichbaren Beschäftigungsbedingungen nach einheitlichen und diskriminierungsfreien Grundsätzen vergütet werden.",
+          "Insbesondere sind folgende Beschäftigungsformen zu berücksichtigen:",
+          "Zum Werkstattangebot nach § 219 SGB IX können ausgelagerte Plätze gehören. Die Rechtsstellung und Vergütung im Arbeitsbereich einer anerkannten Werkstatt richtet sich nach § 221 SGB IX, soweit kein Arbeitsverhältnis oder eine abweichende sozialrechtliche Grundlage besteht. Das Budget für Arbeit nach § 61 SGB IX setzt unter anderem einen Anspruch auf Leistungen nach § 58 SGB IX und ein passendes sozialversicherungspflichtiges Arbeitsangebot voraus. Maßgeblich für die Einordnung eines Arbeitsverhältnisses sind die tatsächlichen Verhältnisse und Weisungsrechte gemäß § 611a BGB.",
+          "Gesetzliche oder tarifliche Vergütungsansprüche dürfen nicht unterschritten werden.",
+          "Das Arbeitsentgelt einer Werkstatt darf nicht ohne Prüfung auf Personen übertragen werden, die einem anderen Beschäftigungsverhältnis unterliegen.",
+          "Vor Tätigkeitsbeginn sind die Auswirkungen auf Grundsicherung, Erwerbsminderungsrente und sonstige Sozialleistungen individuell zu klären.",
+          "Die reguläre Personalbesetzung der Begegnungsstätte darf nicht durch kostengünstigere Beschäftigung unterstützungsbedürftiger Menschen ersetzt werden.",
+          "Eine konkrete Vergütungshöhe bleibt einer späteren rechtlichen und finanziellen Konkretisierung vorbehalten."
+        ],
+        "refs": [
+          "ink-219",
+          "ink-221",
+          "ink-60",
+          "ink-61",
+          "ink-arbeitsvertrag",
+          "ink-milog",
+          "ink-einkommen",
+          "ink-rente",
+          "ink-agg"
+        ],
+        "items": [
+          "Ausgelagerte Arbeitsplätze von Werkstätten für behinderte Menschen.",
+          "Werkstattbeschäftigungsverhältnisse.",
+          "Beschäftigung über andere Leistungsanbieter.",
+          "Beschäftigung unter Nutzung des Budgets für Arbeit.",
+          "Reguläre sozialversicherungspflichtige Beschäftigung.",
+          "Tatsächlich freiwilliges Ehrenamt mit gegebenenfalls zulässiger Aufwandsentschädigung."
+        ]
+      },
+      {
+        "id": "funktionsteams",
+        "title": "Erweiterung auf fünf eigenständige Funktionsteams",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Je drei Personen sind mindestens für die bürgernahe Polizeifunktion, Sucht, Armut und Wohnungslosigkeit, Toleranz und Begegnung sowie Demenz und gesellschaftliche Teilhabe vorgesehen. Das ergibt eine konzeptionelle Mindestbesetzung von insgesamt 15 Personen.",
+          "\nSämtliche bisherigen Darstellungen mit vier Funktionsteams sind entsprechend zu aktualisieren. Die bisherige organisatorische und fachliche Eigenständigkeit der Teams bleibt bestehen.",
+          "Die Mindestpersonenzahl stellt keine abschließende Personalbedarfsberechnung dar. Urlaub, Krankheit, Vertretung, Wochenenddienste, lange Öffnungszeiten und tatsächliche Einsatzzeiten müssen bei einer späteren Realisierung zusätzlich berücksichtigt werden."
+        ],
+        "refs": [],
+        "items": []
+      },
+      {
+        "id": "funktionsteams-9",
+        "title": "Aufgabenverständnis aller Funktionsteams",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Funktionsteams sind primär als fachlich qualifizierte und im Betrieb anwesende Ansprechpartner vorgesehen.",
+          "Sie sollen insbesondere:",
+          "Sie sollen keine eigenständigen Beratungsstellen ersetzen.",
+          "Die gesetzlichen Aufgaben und Befugnisse der Polizei bleiben unberührt."
+        ],
+        "refs": [],
+        "items": [
+          "Entstehende Schwierigkeiten erkennen.",
+          "Konflikten vorbeugen.",
+          "Bei Problemen fachgerecht einwirken.",
+          "Gegenseitiges Verständnis fördern.",
+          "Bei Bedarf an zuständige externe Einrichtungen vermitteln."
+        ]
+      },
+      {
+        "id": "funktionsteams-10",
+        "title": "Fünftes Funktionsteam: Demenz und gesellschaftliche Teilhabe",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Stellen sollen vorzugsweise mit Personen besetzt werden, die sowohl über praktische Erfahrung im Umgang mit Menschen mit Demenz als auch über Erfahrung in der Schulung anderer Personen zu diesem Krankheitsbild verfügen.",
+          "Aufgaben:",
+          "Die Beschäftigten des fünften Funktionsteams sollen innerhalb der Begegnungsstätte keine eigenständige Beratungsstelle betreiben oder dort regelmäßig Schulungsveranstaltungen durchführen.",
+          "Bei Ausfällen ist eine fachlich geeignete Vertretung vorzusehen. Unterstützungsabhängige Tätigkeiten sind erforderlichenfalls anzupassen oder zu verschieben. Der gewöhnliche Besuch bleibt davon unberührt."
+        ],
+        "refs": [],
+        "items": [
+          "Unterstützung der mitwirkenden Menschen.",
+          "Erkennung und Vermeidung von Überforderung.",
+          "Fachgerechtes Eingreifen in schwierigen Situationen.",
+          "Unterstützung der übrigen Mitarbeiter.",
+          "Förderung der Selbstbestimmung.",
+          "Vermittlung von Verständnis für das Krankheitsbild in alltäglichen Gesprächen.",
+          "Schutz vor Ausgrenzung und Bevormundung.",
+          "Mitwirkung bei der individuellen Tätigkeitsplanung.",
+          "Zusammenarbeit mit den entsendenden Organisationen."
+        ]
+      },
+      {
+        "id": "schulung",
+        "title": "Verpflichtende Qualifizierung der Mitarbeiter",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Für alle nicht demenzerkrankten Mitarbeiter ist eine verbindliche Demenzschulung als Voraussetzung für die eigenständige Tätigkeit vorzusehen.",
+          "Dies gilt unabhängig von bereits vorhandenen Berufsabschlüssen, insbesondere auch für:",
+          "Die Schulung muss erfolgreich abgeschlossen werden."
+        ],
+        "refs": [
+          "ink-dalzg",
+          "ink-hamburg"
+        ],
+        "items": [
+          "Pflegefachkräfte.",
+          "Leitungskräfte.",
+          "Gastronomische Mitarbeiter.",
+          "Ehrenamtlich Tätige.",
+          "Mitarbeiter der fünf Funktionsteams.",
+          "Regelmäßig eingesetzte Mitarbeiter externer Kooperationspartner."
+        ]
+      },
+      {
+        "id": "schulung-12",
+        "title": "Schulungsinhalte",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Vorzusehen sind theoretische und praktische Erfolgskontrollen, dokumentierte Schulungsnachweise, Wiederholungsmöglichkeiten bei nicht bestandener Prüfung und regelmäßige Auffrischungsschulungen.",
+          "Für Mitarbeiter und Funktionsteams sind außerdem Möglichkeiten fachlicher Reflexion, Unterstützung und Entlastung vorzusehen."
+        ],
+        "refs": [
+          "ink-dalzg",
+          "ink-hamburg"
+        ],
+        "items": [
+          "Grundlagen und unterschiedliche Erscheinungsformen von Demenz.",
+          "Verständliche und respektvolle Kommunikation.",
+          "Erkennen vorhandener Fähigkeiten.",
+          "Zusammenarbeit und individuelle Unterstützung.",
+          "Vermeidung von Überforderung.",
+          "Umgang mit Unruhe und Konflikten.",
+          "Selbstbestimmung und Persönlichkeitsrechte.",
+          "Sicherheit und Notfallverhalten.",
+          "Vermeidung von Ausgrenzung.",
+          "Umgang mit Besuchern.",
+          "Grundsätze des Gewaltschutzes.",
+          "Datenschutz und Vertraulichkeit."
+        ]
+      },
+      {
+        "id": "einsatz",
+        "title": "Einsatzplanung und individuelle Tätigkeitspläne",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Mitwirkung von Menschen mit Demenz soll bevorzugt während ruhigerer Betriebszeiten erfolgen.",
+          "Der Sonntag wird ausdrücklich als besonders zu prüfender bevorzugter Einsatz- und möglicher Erprobungstag aufgenommen. Voraussetzung ist, dass das tatsächliche Besucheraufkommen und die Betriebsabläufe eine ruhige Tätigkeit ermöglichen.",
+          "Die Mitwirkung darf nicht ausschließlich auf Sonntage beschränkt werden.",
+          "Zu berücksichtigen sind:",
+          "Gemeinsam mit der jeweiligen Person und dem Kooperationspartner ist ein individuell geeigneter Tätigkeitsplan vorzusehen.",
+          "Die Teilnahme an der organisierten Mitwirkung bleibt freiwillig. Davon unabhängig sind die jeweils vereinbarten Beschäftigungsbedingungen rechtlich korrekt auszugestalten."
+        ],
+        "refs": [
+          "ink-arbzg"
+        ],
+        "items": [
+          "Individuelle Tagesform.",
+          "Persönliche Belastbarkeit.",
+          "Vermeidung von Hektik.",
+          "Flexible Tätigkeitsdauer.",
+          "Jederzeitige Pausen.",
+          "Vertraute Ansprechpartner.",
+          "Freiwillige Unterbrechung oder Beendigung der Tätigkeit.",
+          "Gesetzliche Arbeitszeit- und Sonntagsregelungen, soweit anwendbar."
+        ]
+      },
+      {
+        "id": "information",
+        "title": "Information der Bevölkerung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die Bevölkerung soll bereits vor dem Betreten der Begegnungsstätte über das inklusive Betriebskonzept informiert werden.",
+          "Informationen sind vorzusehen:",
+          "Die Beschilderung darf nicht zur räumlichen Aussonderung von Menschen mit Demenz führen."
+        ],
+        "refs": [],
+        "items": [
+          "In den Schaufenstern.",
+          "Im Eingangsbereich.",
+          "Auf den Tischen.",
+          "In geeigneten Tätigkeitsbereichen.",
+          "Auf der Webseite."
+        ]
+      },
+      {
+        "id": "information-15",
+        "title": "Beispiel für einen Informationsaushang",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Bei uns ist jeder Mensch willkommen.",
+          "In unserer Begegnungsstätte wirken auch Menschen mit Demenz und anderen Behinderungen in unterschiedlichen Bereichen aktiv mit.",
+          "Eine Bestellung kann etwas länger dauern, verwechselt oder vergessen werden. Auch gemeinsame Gespräche gehören zu unserem Miteinander.",
+          "Wir begegnen einander mit Geduld, Verständnis und Respekt.",
+          "Für Mitarbeitende können einheitliche Funktionsschilder wie „Begegnungsteam“ vorgesehen werden.",
+          "Eine persönliche Kennzeichnung der Erkrankung ist nicht verpflichtend. Eine individuelle Offenlegung bedarf einer rechtlich zulässigen Grundlage und darf nicht zur Voraussetzung der Mitwirkung gemacht werden."
+        ],
+        "refs": [],
+        "items": []
+      },
+      {
+        "id": "hausordnung",
+        "title": "Ergänzung der Hausordnung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die 18 bestehenden Hausordnungsgrundsätze gelten weiter. Hinzu kommen diese Regeln für das inklusive Miteinander:",
+          "Gäste dürfen eine falsche Bestellung freundlich korrigieren lassen. Medizinisch oder ernährungsbedingt notwendige Anforderungen, insbesondere Allergien und Unverträglichkeiten, sind jederzeit verbindlich zu beachten.",
+          "Der verständnisvolle Umgang mit Fehlern bedeutet keinen Verzicht auf Lebensmittelsicherheit oder gesetzliche Verbraucherrechte."
+        ],
+        "refs": [],
+        "items": [
+          "Gleichberechtigte gesellschaftliche Mitwirkung.",
+          "Keine Ablehnung mitwirkender Personen allein aufgrund ihrer Erkrankung oder Behinderung.",
+          "Geduld bei längeren Wartezeiten.",
+          "Respektvoller Umgang mit versehentlichen Fehlern.",
+          "Verbot von Verspottung, Erniedrigung und Ausgrenzung.",
+          "Keine Bevormundung.",
+          "Keine unerlaubten Foto-, Video- oder Tonaufnahmen.",
+          "Schutz der persönlichen Gesundheitsinformationen.",
+          "Freiwillige gegenseitige Unterstützung.",
+          "Respektierung persönlicher Grenzen und Rückzugsmöglichkeiten."
+        ]
+      },
+      {
+        "id": "sicherheit",
+        "title": "Sicherheit, Hygiene und Notfallmanagement",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Das bestehende Betriebskonzept ist zu erweitern um:",
+          "Je nach Tätigkeit gelten die gesetzlichen Anforderungen an Lebensmittelhygiene einschließlich der HACCP-Verfahren und der Information über Allergene. Werden Beschäftigte mehrerer Arbeitgeber am selben Arbeitsplatz tätig, sind Gefahren und Schutzmaßnahmen nach § 8 ArbSchG abzustimmen.",
+          "Das Notfallmanagement muss die Selbstbestimmung respektieren. Es dürfen daraus keine allgemeinen freiheitsbeschränkenden Maßnahmen abgeleitet werden.",
+          "Die Zusammenarbeit mehrerer Arbeitgeber beziehungsweise Organisationen beim Arbeitsschutz ist ausdrücklich zu berücksichtigen."
+        ],
+        "refs": [
+          "ink-arbschg",
+          "ink-ifsg",
+          "ink-hygiene",
+          "ink-allergene"
+        ],
+        "items": [
+          "Individuelle tätigkeitsbezogene Gefährdungsbeurteilungen.",
+          "Erfüllung der einschlägigen Lebensmittelhygienebestimmungen.",
+          "Gesetzlich erforderliche Belehrungen nach dem Infektionsschutzgesetz.",
+          "Kontrollierte Abläufe bei Bestellungen und Allergieinformationen.",
+          "Geeignete Sicherheitsmaßnahmen bei heißen Getränken, Küchengeräten und scharfen Gegenständen.",
+          "Verfahren bei Stürzen, Desorientierung und gesundheitlichen Notfällen.",
+          "Zuständigkeitsregelungen bei ungeplantem Verlassen der Einrichtung.",
+          "Erreichbarkeit zuständiger Begleit- und Betreuungspersonen.",
+          "Organisation eines sicheren Hin- und Rückweges."
+        ]
+      },
+      {
+        "id": "barrierefreiheit",
+        "title": "Erweiterung der Barrierefreiheit",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die bisherigen Anforderungen an vollständige bauliche Barrierefreiheit, zentrale Erreichbarkeit und flexible Inneneinrichtung bleiben unverändert.",
+          "Zusätzlich sind vorzusehen:",
+          "Rückzugsmöglichkeiten dienen der individuellen Entlastung. Sie dürfen nicht zur regelmäßigen gesellschaftlichen Aussonderung genutzt werden."
+        ],
+        "refs": [
+          "ink-beschaeftigung"
+        ],
+        "items": [
+          "Reizarme Tätigkeitsmöglichkeiten.",
+          "Geeignete Akustik.",
+          "Gute und blendfreie Beleuchtung.",
+          "Klare Wegeführung.",
+          "Gut lesbare und leicht verständliche Beschilderung.",
+          "Bildgestützte Arbeitsanleitungen.",
+          "Rückzugsmöglichkeiten.",
+          "Individuell geeignete Arbeitsmittel und Hilfsmittel.",
+          "Angepasste Arbeitsplätze."
+        ]
+      },
+      {
+        "id": "selbstbestimmung",
+        "title": "Selbstbestimmung und Beteiligung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Menschen mit Demenz und anderen Behinderungen sind entsprechend ihren Möglichkeiten an der Planung, Erprobung und Weiterentwicklung des Konzeptes zu beteiligen.",
+          "Dazu gehören:",
+          "Angehörige und rechtliche Betreuer sind bei Bedarf einzubeziehen. Die Wünsche und Rechte der betroffenen Personen haben entsprechend den gesetzlichen Vorgaben maßgebliche Bedeutung.",
+          "Eine Demenzdiagnose darf nicht automatisch mit fehlender Entscheidungs- oder Einwilligungsfähigkeit gleichgesetzt werden.",
+          "Bei fortschreitender Erkrankung soll die Tätigkeit angepasst oder würdevoll beendet werden können, ohne dass dadurch die gesellschaftliche Zugehörigkeit verloren geht."
+        ],
+        "refs": [
+          "ink-betreuung",
+          "ink-klie"
+        ],
+        "items": [
+          "Freiwillige Rückmeldungen.",
+          "Geeignete Formen der Selbstvertretung.",
+          "Beteiligung am bestehenden demokratischen Kontroll- und Mitbestimmungskonzept.",
+          "Individuelle Mitsprache bei Tätigkeiten und Einsatzzeiten.",
+          "Möglichkeiten zur Änderung oder Beendigung der Mitwirkung."
+        ]
+      },
+      {
+        "id": "gewaltschutz",
+        "title": "Gewaltschutz und Beschwerdemanagement",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Ein eigener Regelungsabschnitt zum Gewaltschutz ist aufzunehmen.",
+          "Dieser umfasst den Schutz vor:",
+          "Es sind geeignete Beschwerdewege für Mitwirkende, Angehörige, Mitarbeiter und Besucher vorzusehen.",
+          "Beschwerden sollen persönlich, schriftlich und anonym möglich sein. Zusätzlich soll eine unabhängige Beschwerdemöglichkeit außerhalb des unmittelbar zuständigen Funktionsteams bestehen.",
+          "Besucher dürfen ihre Plätze frei wählen oder auf eine Bestellung verzichten. Diskriminierende Ablehnung oder Herabwürdigung von Menschen aufgrund ihrer Behinderung wird dadurch nicht legitimiert."
+        ],
+        "refs": [
+          "ink-gewaltschutz",
+          "ink-agg"
+        ],
+        "items": [
+          "Körperlicher Gewalt.",
+          "Psychischer Gewalt.",
+          "Sexuellen Übergriffen.",
+          "Finanzieller Ausbeutung.",
+          "Diskriminierung.",
+          "Erniedrigung.",
+          "Unzulässiger Bevormundung.",
+          "Druck zur Arbeitsleistung.",
+          "Instrumentalisierung zu Werbe- oder Unterhaltungszwecken."
+        ]
+      },
+      {
+        "id": "datenschutz",
+        "title": "Datenschutz und Persönlichkeitsrechte",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Für die spätere tatsächliche Umsetzung ist ein eigenständiges betriebliches Datenschutzkonzept vorzusehen.",
+          "Dieses muss insbesondere regeln:",
+          "Die Veröffentlichung von Diagnosen oder personenbezogenen Gesundheitsangaben ist nicht Bestandteil des allgemeinen Informationskonzeptes."
+        ],
+        "refs": [
+          "ink-dsgvo"
+        ],
+        "items": [
+          "Rechtmäßige Verarbeitung erforderlicher Gesundheitsinformationen.",
+          "Datenminimierung.",
+          "Zuständigkeiten zwischen den Organisationen.",
+          "Zugriffsberechtigungen.",
+          "Aufbewahrungs- und Löschfristen.",
+          "Vertraulichkeit.",
+          "Einwilligungen und Widerruf.",
+          "Notfallinformationen.",
+          "Foto-, Film- und Presseaufnahmen.",
+          "Trennung betrieblicher Daten von wissenschaftlichen Forschungsdaten."
+        ]
+      },
+      {
+        "id": "versicherung",
+        "title": "Versicherungen und Haftung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Konzeptionell vorzusehen sind:",
+          "Eine konkrete Versicherungsdeckung wird nicht behauptet, solange keine tatsächlichen Verträge bestehen."
+        ],
+        "refs": [
+          "ink-unfall",
+          "ink-arbschg"
+        ],
+        "items": [
+          "Klärung des zuständigen gesetzlichen Unfallversicherungsträgers.",
+          "Überprüfung des Versicherungsschutzes bei externen Tätigkeiten.",
+          "Klärung des Versicherungsschutzes auf den Wegen.",
+          "Betriebshaftpflicht einschließlich der mitwirkenden Personen.",
+          "Regelungen zur Verantwortung der Kooperationspartner.",
+          "Dokumentierte betriebliche Sicherheitsunterweisungen.",
+          "Klare Verfahren bei Unfällen und Schadensereignissen."
+        ]
+      },
+      {
+        "id": "finanzierung",
+        "title": "Dauerhafte Finanzierung",
+        "kind": "Politischer Konzeptvorschlag",
+        "paragraphs": [
+          "Die bisherigen Finanzierungsgrundsätze bleiben verbindlich.",
+          "Ergänzend sind folgende Kostenbereiche einzuplanen:",
+          "Als mögliche ergänzende Finanzierungsinstrumente können kommunale Förderung, Stiftungsmittel, Modellprojektförderung und geeignete Leistungen der Eingliederungshilfe untersucht werden.",
+          "Leistungen der Pflegeversicherung, insbesondere der Entlastungsbetrag, dürfen nicht als pauschal zur Verfügung stehende Finanzierungsmittel für Arbeitsentgelte oder den allgemeinen Betrieb dargestellt werden.",
+          "Die dauerhafte öffentliche Finanzierung bleibt die zentrale politische Forderung.",
+          "Es sind keine erfundenen Kostenbeträge, Förderzusagen oder Finanzierungsvereinbarungen zu veröffentlichen. Stattdessen sind die notwendigen Kostenarten und die Grundlagen einer späteren tatsächlichen Personal- und Finanzierungsberechnung darzustellen."
+        ],
+        "refs": [
+          "ink-entlastung"
+        ],
+        "items": [
+          "Personal des fünften Funktionsteams.",
+          "Vertretung und Ausfallzeiten.",
+          "Vergütung der Mitwirkenden entsprechend der jeweiligen Zuständigkeit.",
+          "Verpflichtende Schulungen.",
+          "Wiederholungs- und Auffrischungsschulungen.",
+          "Fachliche Unterstützung und Entlastung.",
+          "Versicherungen.",
+          "Notwendige Begleit- und Transportleistungen.",
+          "Hilfsmittel.",
+          "Sicherheitsmaßnahmen.",
+          "Koordination der Kooperationen.",
+          "Wissenschaftliche Begleitung."
+        ]
+      },
+      {
+        "id": "demenz-und-teilhabe",
+        "title": "Demenz, kognitive Stimulation und Teilhabe",
+        "kind": "Forschungsstand und Grenzen",
+        "paragraphs": [
+          "Die Cochrane-Übersicht von 2023 umfasst 37 randomisierte Studien mit 2.766 Teilnehmenden, vor allem Menschen mit leichter bis mittelschwerer Demenz. Sie fand kleine kurzfristige kognitive Vorteile und Verbesserungen bei Kommunikation und sozialer Interaktion. Wohlbefinden und Alltagsfähigkeiten verbesserten sich in Teilen der Studien geringfügig. Die Ergebnisse unterschieden sich zwischen Studien. Untersucht wurden strukturierte Angebote kognitiver Stimulation, sodass daraus keine Wirkungszusage für gastronomische Mitwirkung folgt.",
+          "Kagehisa untersuchte anhand japanischer Praxisbeispiele, wie aktive Rollen gesellschaftliche Teilhabe ermöglichen. Die veröffentlichte Zusammenfassung beschreibt den Gegensatz zwischen begrenzten Veranstaltungen und kontinuierlicher Mitwirkung. Die Untersuchung belegt weder eine Verlangsamung der Demenz noch einen ursächlichen gesundheitlichen Nutzen des Restaurantbetriebs. Eigenständige Vergleichs- oder Langzeitdaten für Bergedorf fehlen.",
+          "Die Geschäftsstelle der Nationalen Demenzstrategie stellt Klies juristische Expertise als Prüfung von Rechtslücken und Reformmöglichkeiten vor. Für das Konzept ergibt sich daraus die Aufgabe, Selbstbestimmung und Schutz praktisch zusammenzudenken. Der verlinkte Volltext war bei der Prüfung nicht zugänglich. Deshalb stützt sich die Einordnung auf die offizielle Veröffentlichungsseite und konkrete Rechtsaussagen auf die jeweiligen Normen."
+        ],
+        "refs": [
+          "ink-cochrane",
+          "ink-kagehisa",
+          "ink-klie"
+        ],
+        "items": []
+      },
+      {
+        "id": "inklusive-mitwirkung",
+        "title": "Forschungsbereich inklusive Mitwirkung",
+        "kind": "Offene Forschungsfragen",
+        "paragraphs": [
+          "Das wissenschaftlich begleitete Pilotprojekt untersucht positive und negative Auswirkungen. Ein ruhiger Sonntag kommt als möglicher Erprobungstag in Betracht. Geeignete Erfolgskriterien, Abbruchbedingungen und Zwischenauswertungen werden vor Beginn festgelegt.",
+          "Eine unabhängige wissenschaftliche Leitung bestimmt Untersuchungsverfahren, Vergleichsgruppen und den Bedarf einer Begutachtung durch eine Ethikkommission. Forschungsteilnahme bleibt freiwillig. Zugang und organisierte Mitwirkung stehen auch ohne Forschungsteilnahme offen."
+        ],
+        "refs": [],
+        "items": [
+          "Zugehörigkeitsgefühl, Selbstwert, Selbstbestimmung, Wohlbefinden und soziale Kontakte.",
+          "Erhalt und Nutzung vorhandener Fähigkeiten, geeignete Tätigkeiten und Einsatzzeiten, Überforderung und andere negative Auswirkungen.",
+          "Veränderung von Vorurteilen und Akzeptanz in der Bevölkerung.",
+          "Bedeutung des fünften Teams, Wirkung der Schulungen und Zusammenarbeit mit Kooperationspartnern.",
+          "Tatsächlicher personeller und finanzieller Aufwand."
         ]
       }
     ]

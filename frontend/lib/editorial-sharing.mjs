@@ -16,6 +16,7 @@ import {guide,rentTopics,rentValues} from './rent-guide.mjs';
 import {marketRegularLabel} from './week-markets.mjs';
 import {directoryCatalog} from './directory.mjs';
 import supplements from './encounter-supplements.json' with {type:'json'};
+import encounterSources from './encounter-science-sources.json' with {type:'json'};
 
 export const platformUrl = 'https://markbergedorf.github.io/bergedorf-gemeinsam/';
 export const formats = {quer:[1200,630], quadrat:[1080,1080], hoch:[1080,1920]};
@@ -103,7 +104,11 @@ export function editorialShareCatalog(publicState) {
     const series = eventSeriesById(event.seriesId);
     if (series) add(eventHref(event),series.title+' · '+eventDateLabel(event),[series.description,eventDateLabel(event),event.location,event.meetingPoint,event.route],'Veranstaltungen');
   }
-  for (const [id,article] of Object.entries(supplements)) add('#politik/begegnungsorte/'+id,article.title,[article.intro,article.sections],'Begegnungsstättenkonzept');
+  for (const [id,article] of Object.entries(supplements)) {
+    const referenceIds=new Set(article.sections.flatMap(section=>section.refs));
+    const sources=encounterSources.filter(source=>referenceIds.has(source.id));
+    add('#politik/begegnungsorte/'+id,article.title,[article.intro,article.sections,sources.map(source=>[source.title,source.url,source.method,source.limits,source.checked])],'Begegnungsstättenkonzept');
+  }
   // Freigabe über statische Betreiberkataloge. Laufzeitdokumente werden nie eingelesen.
   for (const entry of directoryCatalog({...publicState,documents:[]})) {
     add(entry.href,entry.title,[entry.description,entry.place,entry.address],'Bergedorfer Verzeichnis');

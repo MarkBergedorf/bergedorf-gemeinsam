@@ -93,8 +93,8 @@ const cases=[
  [5,'Freiwillige Platzfreigabe ohne Druck',['einmal freundlich gefragt','freiwillig','Ablehnung ist zu respektieren','nicht als Aufforderung, Erwartung, Druckmittel oder verpflichtende Anweisung']],
  [4,'Großzügiger gemeinsamer Saal und sichere Kapazität',['großzügiger gemeinsamer Saal','15 bis 30 Minuten','baurechtlichen Anforderungen','Barrierefreie Sanitäranlagen','Rettungswege']],
  [6,'Ausreichendes reguläres Betriebs- und Servicepersonal',['Spitzenzeiten','Reinigung und Hygiene','Krankheit, Urlaub','zusätzlich zum normalen Betriebspersonal']],
- [7,'Vier täglich besetzte eigenständige Funktionen',['Alle vier Funktionen müssen an jedem Öffnungstag besetzt sein','keinen einzigen Öffnungstag','einzigen allgemeinen Sozialarbeitsstelle']],
- [7,'Vertraute Vertretungspersonen und echte Dienstplanung',['Mindestens zwei','Vorzugsweise drei','fünf','Zeitarbeitspersonal','Dienstpläne','Krankheit, Urlaub']],
+ [7,'Fünf täglich besetzte eigenständige Funktionen',['Alle fünf Funktionen müssen an jedem Öffnungstag besetzt sein','keinen einzigen Öffnungstag','einzigen allgemeinen Sozialarbeitsstelle']],
+ [7,'Vertraute Vertretungspersonen und echte Dienstplanung',['Mindestens drei','15 Personen','fünf','Zeitarbeitspersonal','Dienstpläne','Krankheit, Urlaub']],
  [8,'Eine ruhige bürgernahe Polizeipräsenz ohne Fallteam',['genau einem','nicht, dass zwei oder drei','unaufdringliche Präsenz','gesetzlich vorgeschriebenen polizeilichen Aufgaben','Kooperationsvereinbarung','§ 163 StPO']],
  [9,'Eigenständige Suchtansprechperson und Beratung',['Täglich','Suchthilfe','keine zusätzliche Polizeikraft','keine allgemeine Überwachungsfunktion','Suchterkrankung allein ist kein Grund']],
  [10,'Eigenständige Hilfe bei Armut und Wohnungslosigkeit',['eigenständige','nicht einfach mit der Suchtansprechperson gleichgesetzt','Körpergeruchs','darf nicht zu einer','diskriminierenden Zugangskontrolle']],
@@ -113,7 +113,7 @@ const cases=[
  [23,'Versicherungsrechtliche Prüfung vor Tätigkeit',['zuständigen gesetzlichen Unfallversicherungsträger','nachträgliche Eintragung','rückwirkenden Versicherungsschutz','§ 2 Abs. 2 SGB VII','vor Beginn','datenschutzrechtlichen Anforderungen']],
  [24,'Ehrenamtliches demokratisches Gremium',['Mindestens zehn Mitglieder','Keine starre zahlenmäßige Obergrenze','OECD','Interessenkonflikten','Abberufungen','keine','hoheitlichen Befugnisse']],
  [25,'Datensparsame wissenschaftliche Erfolgskontrolle',['Besucherzahlen zu unterschiedlichen Tageszeiten','Wiederkehrende Besuche','anonymen Gutscheine','Gremiums','geeignete Untersuchungsergebnisse','nicht allein anhand des Aussehens']],
- [26,'Vollständige dauerhafte Wirtschaftsplanung',['Zentrale Standortlage','Klimatisierung','Drei eigenständige soziale Schlüsselfunktionen','Polizeipräsenz','Vertretungsregelungen','Versicherungsschutz','Gutscheinsystems','Evaluation','Verkehrsanbindung']]
+ [26,'Vollständige dauerhafte Wirtschaftsplanung',['Zentrale Standortlage','Klimatisierung','Vier eigenständige soziale Schlüsselfunktionen','Polizeipräsenz','Vertretungsregelungen','Versicherungsschutz','Gutscheinsystems','Evaluation','Verkehrsanbindung']]
 ];
 for(const [n,label,terms] of cases)test(label,()=>{const view=rendered(n);for(const term of terms)assert(view.includes(term),label+': '+term);assert(html.includes(view));});
 test('Vollständige Hausordnungsgrundsätze, alle 25 neuen Teilabschnitte und Quellverweise im tatsächlichen Artikel gerendert',()=>{

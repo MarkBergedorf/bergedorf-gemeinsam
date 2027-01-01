@@ -2730,10 +2730,10 @@
     "boroughs": {}
   },
   "financePublication": {
-    "currentYear": 2026,
+    "currentYear": 2027,
     "years": [
-      2026,
-      2027
+      2027,
+      2028
     ],
     "planReady": false,
     "accountingReady": false,
@@ -2743,7 +2743,7 @@
     "totals": null,
     "paidByYear": [
       {
-        "year": 2026,
+        "year": 2027,
         "paid": null,
         "fees": null,
         "costs": null,
@@ -2751,7 +2751,7 @@
         "estimated": null
       },
       {
-        "year": 2027,
+        "year": 2028,
         "paid": 0,
         "fees": null,
         "costs": null,
