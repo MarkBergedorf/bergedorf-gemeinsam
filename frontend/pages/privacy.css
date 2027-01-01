@@ -1,4 +1,4 @@
-.page-content .privacy-toc{border:1px solid #dce3dc;background:#fff;padding:1.25rem 1.5rem;margin:1.5rem 0 2.5rem;border-radius:6px}
+.page-content .privacy-toc{display:block;border:1px solid #dce3dc;background:#fff;padding:1.25rem 1.5rem;margin:1.5rem 0 2.5rem;border-radius:6px}
 .page-content .privacy-toc h2{font-family:Arial,Helvetica,sans-serif;font-size:1rem;font-weight:700;letter-spacing:0;margin-bottom:.75rem}
 .page-content .privacy-toc ol{columns:2;column-gap:2rem;margin:0;padding-left:1.4rem}
 .page-content .privacy-toc li{break-inside:avoid;margin:.25rem 0;font-size:.9rem}
