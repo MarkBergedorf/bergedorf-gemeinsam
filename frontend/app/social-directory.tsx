@@ -189,7 +189,7 @@ export function SocialDirectory(){
     {openNow&&<li><button onClick={()=>setOpenNow(false)}>Aktuell geöffnet ×</button></li>}
     {onlySaved&&<li><button onClick={()=>setOnlySaved(false)}>Nur Favoriten ×</button></li>}
     {socialCategories.filter(category=>!visibleCategories.has(category)).map(category=><li key={category}><button onClick={()=>toggleCategory(category)}>{category} wieder anzeigen ×</button></li>)}
-    {origin&&<li><button onClick={()=>{setStart(null);setLocationAnchor('');setLocationMessage('');patch('radius','');setSort('name')}}>Startpunkt entfernen ×</button></li>}
+    {origin&&<li><button onClick={()=>{clearLocation();patch('radius','');setSort('name')}}>Startpunkt entfernen ×</button></li>}
    </ul>
    <div className="social-counts"><p role="status">{offers.length} {offers.length===1?'Angebot':'Angebote'}</p><p>{mapGroups.length} Kartenstandorte · {offers.length-mappedOffers} Angebote ohne Kartenposition</p></div>
    <div className="social-layout">

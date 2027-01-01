@@ -18,6 +18,10 @@ try{
   await expect(page.locator('#datenschutz-karten')).toContainText('Standort zurücksetzen');
   await expect(page.locator('#datenschutz-browserdaten')).toContainText('Favoriten');
   await expect(page.locator('#datenschutz-redaktion')).toContainText('berufliche Namen');
+  await page.getByRole('link',{name:'Karten und externe Kartendienste',exact:true}).click();
+  await expect(page.locator('#datenschutz-karten h2')).toBeInViewport();
+  await page.goto(base+'#datenschutz-redaktion');
+  await expect(page.locator('#datenschutz-redaktion h2')).toBeInViewport();
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
   assert.equal(external.size,0,Array.from(external).join(', '));
   await page.goto(base+'#soziales');

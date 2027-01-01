@@ -21,7 +21,7 @@ Die Erklärung ergänzt Firestore und Authentifizierungsdaten, freiwilligen Stan
 
 ## Suchmaschinen und Hosting
 
-Hauptanwendung und öffentliche statische Leseansichten getrennt prüfen. Die Hauptanwendung trägt weiterhin noindex. Die vorhandene Sitemap und indexierbare Leseansichten unter wissen und teilen sind nur nach seitengenauer Prüfung personenbezogener Inhalte zur Einreichung freizugeben. Noindex ist kein Schutz für vertrauliche Dateien. Rohdaten, Logs, private Quellen und authentifizierte Inhalte aus dem öffentlichen Repository und Build ausschließen. Bestehende öffentlich indexierbare Fassungen separat prüfen.
+Hauptanwendung und öffentliche statische Leseansichten getrennt prüfen. Die Hauptanwendung trägt weiterhin noindex. Der Abruf der öffentlichen Sitemap am 01.01.2027 ergab 894 eindeutige URLs (893 unter teilen und eine unter wissen), ohne Konto-, Anmelde- oder Verwaltungsrouten. Die Sitemap und indexierbare Leseansichten unter wissen und teilen sind nur nach seitengenauer Prüfung personenbezogener Inhalte zur Einreichung freizugeben. Noindex ist kein Schutz für vertrauliche Dateien. Rohdaten, Logs, private Quellen und authentifizierte Inhalte aus dem öffentlichen Repository und Build ausschließen. Bestehende öffentlich indexierbare Fassungen separat prüfen.
 
 Für die spätere Google Search Console ist eine URL-Präfix-Property mit der vollständigen Pages-Adresse geeignet. Die von Google gelieferte HTML-Datei muss unter dem Projektpfad unverändert erreichbar und dauerhaft im Build berücksichtigt sein. Für eine eigene Domain kommt DNS-Bestätigung hinzu. Eine Anmeldung, ein erfundener Bestätigungstoken, Einreichung und Tracking sind nicht Bestandteil der Vorbereitung.
 
