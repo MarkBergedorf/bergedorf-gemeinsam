@@ -11,6 +11,7 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
   const operator=environment.authenticatedContext('consent-operator',{email_verified:true,accountConsentOperator:true}).firestore();
   const anonymous=environment.unauthenticatedContext().firestore();
   await environment.withSecurityRulesDisabled(async context=>{
+   await setDoc(doc(context.firestore(),'accountConsentOperators/consent-operator'),{enabled:true});
    for(const uid of ['consent-staff','consent-operator'])await setDoc(doc(context.firestore(),'platformStaff',uid),{role:'staff'});
   });
   const path='accountConsentRecords/consent-owner';
@@ -26,13 +27,14 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
   await assertFails(getDocs(query(collection(owner,'accountConsentRecords'),limit(100))));
   await assertSucceeds(getDocs(query(collection(operator,'accountConsentRecords'),limit(100))));
   const corrections=path+'/corrections/operator';
-  await assertFails(setDoc(doc(owner,corrections),{entries:['Test'],updatedAt:serverTimestamp()}));
-  await assertSucceeds(setDoc(doc(operator,corrections),{entries:['Erster Vermerk'],updatedAt:serverTimestamp()}));
-  await assertFails(updateDoc(doc(operator,corrections),{entries:['Überschrieben','Zweiter Vermerk'],updatedAt:serverTimestamp()}));
-  await assertSucceeds(updateDoc(doc(operator,corrections),{entries:['Erster Vermerk','Zweiter Vermerk'],updatedAt:serverTimestamp()}));
+  const note=text=>({note:text,at:serverTimestamp()});
+  await assertFails(setDoc(doc(owner,corrections),{count:1,entries:{0:note('Test')}}));
+  await assertSucceeds(setDoc(doc(operator,corrections),{count:1,entries:{0:note('Erster Vermerk')}}));
+  await assertFails(updateDoc(doc(operator,corrections),{count:2,'entries.0':note('Überschrieben'),'entries.1':note('Zweiter Vermerk')}));
+  await assertSucceeds(updateDoc(doc(operator,corrections),{count:2,'entries.1':note('Zweiter Vermerk')}));
   const withdraw=path+'/withdrawals/advance-account-v1';
-  await assertSucceeds(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp()}));
-  await assertFails(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp()}));
+  await assertSucceeds(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp(),source:'account'}));
+  await assertFails(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp(),source:'account'}));
   const lock='notificationDeletionLocks/consent-owner';
   await assertFails(setDoc(doc(owner,lock),{locked:true}));
   const batch=writeBatch(owner);
@@ -40,6 +42,6 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
   for(const entry of [path,withdraw,corrections])batch.delete(doc(owner,entry));
   await assertSucceeds(batch.commit());
   await assertFails(setDoc(doc(owner,path),record));
-  await assertFails(setDoc(doc(operator,corrections),{entries:['Vermerk'],updatedAt:serverTimestamp()}));
+  await assertFails(setDoc(doc(operator,corrections),{count:1,entries:{0:note('Vermerk')}}));
  }finally{await environment.cleanup()}
 });

@@ -7,7 +7,9 @@ function references(db, uid) {
   if (typeof uid !== 'string' || !uid || uid.length > 128 || /[/\u0000-\u001f]/u.test(uid) || uid === '.' || uid === '..') {
     throw new Error('Die interne Konto-ID ist ungültig.');
   }
+  const consent = db.collection('accountConsentRecords').doc(uid);
   return {
+    consent: [consent, consent.collection('withdrawals').doc('advance-account-v1'), consent.collection('corrections').doc('operator')],
     lock: db.collection('notificationDeletionLocks').doc(uid),
     preferences: db.collection('notificationAccounts').doc(uid)
   };
@@ -25,10 +27,11 @@ async function accountExists(auth, uid) {
 
 // Used before an authorized administrative Auth deletion.
 export async function lockNotificationDeletion(db, uid) {
-  const {lock, preferences} = references(db, uid);
+  const {lock, preferences, consent} = references(db, uid);
   const batch = db.batch();
   batch.set(lock, {locked:true});
   batch.delete(preferences);
+  for (const reference of consent) batch.delete(reference);
   await batch.commit();
 }
 
@@ -43,20 +46,22 @@ export async function inspectNotificationDeletion({db, auth, uid}) {
 }
 
 export async function reconcileNotificationDeletion({db, auth, uid}) {
-  const {lock, preferences} = references(db, uid);
+  const {lock, preferences, consent} = references(db, uid);
   return db.runTransaction(async transaction => {
-    const [marker, data] = await transaction.getAll(lock, preferences);
-    if (!marker.exists && !data.exists) return 'nothing-to-clean';
+    const [marker, data, ...proofs] = await transaction.getAll(lock, preferences, ...consent);
+    const storedProofs = proofs.filter(proof => proof.exists);
+    if (!marker.exists && !data.exists && !storedProofs.length) return 'nothing-to-clean';
     const observed = marker.get('authAbsenceConfirmedAt');
     if (await accountExists(auth, uid)) {
       if (observed !== undefined) transaction.update(lock,{authAbsenceConfirmedAt:FieldValue.delete()});
       return 'auth-still-present';
     }
     const age = observed instanceof Timestamp ? marker.readTime.toMillis()-observed.toMillis() : -1;
-    if (data.exists || marker.get('locked') !== true || age < 0) {
+    if (data.exists || storedProofs.length || marker.get('locked') !== true || age < 0) {
       // Also repairs an Auth-only deletion performed outside the coordinated workflow.
       transaction.set(lock,{locked:true,authAbsenceConfirmedAt:FieldValue.serverTimestamp()});
       if (data.exists) transaction.delete(preferences);
+      for (const proof of storedProofs) transaction.delete(proof.ref);
       return 'waiting-started';
     }
     if (age < quarantineMs) return 'waiting';

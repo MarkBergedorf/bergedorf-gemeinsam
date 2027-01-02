@@ -78,7 +78,7 @@ test('Wechsel der direkten Kontoroute schaltet Anmeldung und Registrierung passe
  assert.match(account,/const emailActionLink=useRef\(typeof window!=='undefined'&&emailLinkCandidate\(\)\?window\.location\.href:''\)/);
  assert.match(account,/window\.history\.replaceState\(window\.history\.state,'',window\.location\.pathname\+window\.location\.hash\)/);
  assert.match(account,/setMode\(emailActionLink\.current\?'completeEmailLink':route\.page==='registrieren'\?'register':'login'\)/);
- assert.match(account,/auth\.completeEmailLink\(email\.trim\(\),emailActionLink\.current\)/);
+ assert.match(account,/auth\.completeEmailLink\(email\.trim\(\),link\)/);
 });
 
 test('Datenschutzhinweis ordnet Firebase Authentication den Cloud-Bedingungen korrekt zu',()=>{
@@ -101,8 +101,8 @@ test('Firebase wird erst nach bewusster Aktivierung initialisiert und erhält ke
  assert(!auth.includes('getAuth(app)'));
  assert(!auth.includes("const sessionKey='bg-firebase-auth-session'"));
  assert.match(account,/checked=\{!!serviceConfirmed\}/);
- assert.match(account,/disabled=\{busy\|\|!serviceConfirmed\|\|\(requiresAccountConsent&&!confirmed\)\}/);
- assert(account.includes('requiresAccountConsent=mode===\'register\'||mode===\'emailLink\''));
+ assert.match(account,/disabled=\{busy\|\|!serviceConfirmed\}/);
+ assert(account.includes('<ConsentChoice checked={confirmed} onChange={setConfirmed}/>'));
  assert.match(account,/if\(!auth\.configured\|\|!auth\.ready\|\|!emailActionLink\.current\|\|handledEmailLink\.current\|\|reauthId\)return/);
  assert.equal([...account.matchAll(/await auth\.begin\(\)/g)].length,1);
  assert.match(account,/async function confirmAccountLink\(\)[\s\S]*?if\(!reauthId\|\|!link\)return;[\s\S]*?if\(!auth\.ready\)\{await auth\.begin\(\);return\}/);

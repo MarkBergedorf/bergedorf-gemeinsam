@@ -22,6 +22,7 @@ function messageFor(error:any,reauthentication=false){const code=codeOf(error);
    ?'Firebase verlangt eine frische Bestätigung für die endgültige Kontolöschung'+detail+'. Die Löschsperre bleibt wirksam. Fordern Sie im Löschbereich einen Bestätigungslink an.'
    :'Das Authentifizierungskonto konnte nicht endgültig gelöscht werden'+detail+'. Die Löschsperre bleibt wirksam.';
  }
+ if(code==='auth/no-existing-account')return 'Für diese Adresse ist kein bestehendes Konto vorhanden. Ein Vorabkonto erfordert Ihre Einwilligung.';
  if(code==='auth/user-mismatch')return 'Der Bestätigungslink passt nicht zu diesem Konto oder Vorgang.';
  if(reauthentication&&['auth/invalid-credential','auth/invalid-login-credentials'].includes(code))return 'Firebase konnte den Bestätigungslink nicht verwenden ('+code+'). Fordern Sie im Kontobereich einen neuen Link an.';
 if(['auth/invalid-credential','auth/wrong-password','auth/user-not-found','auth/invalid-login-credentials'].includes(code))return 'E-Mail-Adresse oder Passwort ist nicht korrekt.';if(code==='auth/invalid-email')return 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';if(code==='auth/weak-password'||code==='auth/password-does-not-meet-requirements')return 'Das Passwort erfüllt die Sicherheitsanforderungen nicht.';if(code==='auth/too-many-requests')return 'Zu viele Versuche. Bitte warten Sie und versuchen Sie es später erneut.';if(code==='auth/quota-exceeded')return 'Das Tageskontingent für passwortlose Anmeldelinks ist ausgeschöpft.';if(code==='auth/operation-not-allowed')return 'Diese Anmeldemethode ist in Firebase noch nicht freigeschaltet.';if(code==='auth/network-request-failed')return 'Keine Verbindung zum Anmeldedienst. Bitte prüfen Sie Ihre Internetverbindung.';if(code==='auth/email-already-in-use')return 'Das Konto konnte nicht angelegt werden. Falls Sie bereits ein Konto haben, melden Sie sich an oder setzen Sie Ihr Passwort zurück.';if(code==='auth/requires-recent-login')return 'Melden Sie sich aus Sicherheitsgründen erneut an und wiederholen Sie den Vorgang.';if(code==='auth/expired-action-code'||code==='auth/invalid-action-code')return 'Der Anmeldelink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.';return 'Der Vorgang konnte nicht abgeschlossen werden. Bitte versuchen Sie es später erneut.'}
@@ -116,16 +117,18 @@ export function ParticipantAccess(){
  },[auth.configured,auth.ready,auth.user?.uid,reauthId]);
  const authenticated=route.page==='konto';
  function switchMode(next:Mode){setMode(next);setConfirmed(false);setServiceConfirmed(false);setError('');setNotice('');setQuotaExhausted(false)}
- async function submit(event:React.FormEvent){
+ async function submit(event:React.FormEvent,existingOnly=false){
   event.preventDefault();setBusy(true);setError('');setNotice('');
   try{
    if(!auth.configured)throw Error('Die Anmeldung ist noch nicht eingerichtet.');
-   if(mode==='register'||mode==='completeEmailLink'){if(!confirmed)throw Error('Bitte bestätigen Sie die Einwilligung zum Vorabkonto.')}
+   if(mode==='register'||(mode==='completeEmailLink'&&!existingOnly)){if(!confirmed)throw Error('Bitte bestätigen Sie die Einwilligung zum Vorabkonto.')}
    await auth.begin(remember);
    if(!auth.ready){setNotice('Der Anmeldedienst wird verbunden. Bitte senden Sie das Formular gleich erneut.');return}
    if(mode==='register'){await auth.register(email.trim(),password,account=>saveAccountConsent(account,'registration'));setNotice('Das Konto wurde angelegt. Öffnen Sie die Bestätigungs-E-Mail und bestätigen Sie Ihre E-Mail-Adresse. Bis dahin ist das Konto nicht bestätigt.');setMode('login')}
    else if(mode==='emailLink'){await auth.sendEmailLink(email.trim());setNotice('Wenn die E-Mail-Adresse erreichbar ist, wurde ein Anmeldelink angefordert. Öffnen Sie ihn möglichst auf diesem Gerät. Falls Sie den Link auf einem anderen Gerät öffnen, geben Sie dort dieselbe E-Mail-Adresse ein. Nach der Anmeldung können Sie im Konto zusätzlich ein Passwort einrichten.')}
-   else if(mode==='completeEmailLink'){const account=await auth.completeEmailLink(email.trim(),emailActionLink.current);emailActionLink.current='';await saveAccountConsent(account,'registration');setNotice('Die E-Mail-Adresse wurde bestätigt und Sie sind angemeldet. Im Konto können Sie zusätzlich ein Passwort einrichten, um künftig beide Wege zu nutzen.');setMode('login')}
+   else if(mode==='completeEmailLink'){const link=emailActionLink.current;emailActionLink.current='';
+    const account=existingOnly?await auth.completeEmailLink(email.trim(),link,false):await auth.completeEmailLink(email.trim(),link);
+    if(!existingOnly)await saveAccountConsent(account,'registration');setNotice('Die E-Mail-Adresse wurde bestätigt und Sie sind angemeldet. Im Konto können Sie zusätzlich ein Passwort einrichten, um künftig beide Wege zu nutzen.');setMode('login')}
    else if(mode==='reset'){await auth.resetPassword(email.trim());setNotice('Falls zu dieser Adresse ein Konto gehört, wurde eine E-Mail zum Zurücksetzen des Passworts angefordert.')}
    else {await auth.signIn(email.trim(),password);setNotice('Anmeldung erfolgreich.')}
   }catch(e:any){if(isDailyEmailLinkQuotaError(e)&&mode==='emailLink'){setQuotaExhausted(true);setError('')}else setError(e?.message==='Die Anmeldung ist noch nicht eingerichtet.'||e?.message?.startsWith('Bitte bestätigen')?e.message:messageFor(e))}finally{setBusy(false)}
@@ -157,7 +160,8 @@ function AuthForm({mode,setMode,accessType,setAccessType,email,setEmail,password
   {showPassword&&<label>Passwort<input type="password" autoComplete={mode==='register'?'new-password':'current-password'} required minLength={mode==='register'?12:undefined} value={password} onChange={e=>setPassword(e.target.value)}/></label>}
   {(mode==='register'||mode==='completeEmailLink')&&<ConsentChoice checked={confirmed} onChange={setConfirmed}/>}
   {mode==='emailLink'&&<p>Für ein Vorabkonto wird die Einwilligung beim Bestätigen des Links erfasst.</p>}
-  {mode==='completeEmailLink'&&<p>Zum Schutz Ihres Kontos muss die hier angegebene Adresse mit der E-Mail-Adresse übereinstimmen, an die der Link gesendet wurde.</p>}
+  {mode==='completeEmailLink'&&<><p>Zum Schutz Ihres Kontos muss die hier angegebene Adresse mit der E-Mail-Adresse übereinstimmen, an die der Link gesendet wurde.</p>
+   <button type="button" className="outline small" disabled={busy||!email.trim()} onClick={event=>submit(event,true)}>Bestehendes Konto ohne neue Einwilligung verwalten</button></>}
   <button className="primary small" disabled={busy||!configured}>{busy?'Bitte warten …':mode==='register'?'Konto mit Passwort erstellen':mode==='reset'?'Link zum Zurücksetzen anfordern':mode==='emailLink'?'Anmeldelink anfordern':mode==='completeEmailLink'?'Mit E-Mail-Link anmelden':accessType==='organization'?'Mit E-Mail und Passwort anmelden':'Mit E-Mail und Passwort anmelden'}</button>
  </form>}
  {quotaExhausted&&<div className="auth-unavailable" role="alert"><p>{dailyEmailLinkQuotaMessage}</p><p>Wenn Sie bereits ein passwortloses Konto haben, registrieren Sie nicht erneut. Haben Sie diesem Konto schon ein Passwort hinzugefügt, melden Sie sich damit an oder nutzen Sie „Passwort vergessen?“. Bei einem Konto, das nur E-Mail-Links verwendet, warten Sie bitte, bis Firebase das Tageskontingent erneuert hat. Melden Sie sich dann an und richten Sie im Konto ein Passwort ein.</p><button type="button" className="outline small" onClick={()=>{setAccessType('private');setMode('register');setQuotaExhausted(false)}}>Neues Konto mit Passwort erstellen</button><button type="button" className="outline small" onClick={()=>{setAccessType('private');setMode('login');setQuotaExhausted(false)}}>Bereits registriert: anmelden oder Passwort zurücksetzen</button></div>}
