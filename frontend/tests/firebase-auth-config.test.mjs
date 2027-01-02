@@ -26,7 +26,8 @@ test('Kontoabläufe nutzen Firebase Auth und vergeben keine Beitrags- oder Admin
  for(const action of ['createUserWithEmailAndPassword','sendEmailVerification','signInWithEmailAndPassword','sendSignInLinkToEmail','isSignInWithEmailLink','signInWithEmailLink','sendPasswordResetEmail','signOut','verifyBeforeUpdateEmail','deleteUser'])assert(auth.includes(action),action);
  assert(account.includes('emailVerified'));
  assert.match(account,/minLength=\{mode==='register'\?12:undefined\}/);
- assert.match(account,/minLength=\{12\} required value=\{newPassword\}/);
+ assert(!auth.includes('updatePassword'));
+ assert(account.includes('Sicherheitslink anfordern'));
  assert(account.includes('E-Mail-Adresse bestätigen'));
  assert(account.includes("accessType==='private'"));
  assert(account.includes("accessType==='organization'"));
