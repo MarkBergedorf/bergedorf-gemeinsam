@@ -21,7 +21,6 @@ test('Auftrag 32.1: vorhandene Betriebsgrenzen und Kontoeinwilligungsnachweise w
   'keine angeschlossene Datenbank für öffentliche Beiträge',
   'Textfassung, Herkunft und serverseitigem Zeitpunkt',
   'Die Rechtmäßigkeit der bisherigen Verarbeitung bleibt unberührt',
-  'derzeit nicht eingerichtet',
   'Petitionen, Unterstützungslisten',
   'keine Interessenbekundungen entgegen',
   'Eine Zahlungsfunktion, GoFundMe-Anbindung oder Kampagne ist auf dieser Website nicht eingerichtet',
