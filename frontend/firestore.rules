@@ -91,17 +91,44 @@ service cloud.firestore {
         && request.resource.data.version == 'advance-account-v1'
         && request.resource.data.source in ['registration', 'account']
         && request.resource.data.grantedAt == request.time;
-      allow update, delete: if false;
+      allow update: if false;
+      allow delete: if signedIn() && request.auth.uid == uid
+        && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
 
       match /withdrawals/{version} {
         allow get: if consentOperator() || (signedIn() && request.auth.uid == uid);
         allow list: if consentOperator() && request.query.limit <= 100;
         allow create: if signedIn() && request.auth.uid == uid
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
           && version == 'advance-account-v1'
           && exists(/databases/$(database)/documents/accountConsentRecords/$(uid))
           && request.resource.data.keys().hasOnly(['withdrawnAt'])
           && request.resource.data.withdrawnAt == request.time;
-        allow update, delete: if false;
+        allow update: if false;
+        allow delete: if signedIn() && request.auth.uid == uid && version == 'advance-account-v1'
+          && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
+      }
+      match /corrections/{key} {
+        function validNote(next, size) {
+          return next.keys().hasOnly(['entries', 'updatedAt'])
+            && next.updatedAt == request.time && next.entries is list
+            && next.entries.size() == size + 1
+            && boundedText(next.entries[size], 500);
+        }
+        allow get: if consentOperator() && key == 'operator';
+        allow list: if false;
+        allow create: if consentOperator() && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+          && validNote(request.resource.data, 0);
+        allow update: if consentOperator() && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+          && resource.data.entries.size() < 30
+          && validNote(request.resource.data, resource.data.entries.size())
+          && request.resource.data.entries == resource.data.entries.concat([request.resource.data.entries[resource.data.entries.size()]]);
+        allow delete: if signedIn() && request.auth.uid == uid && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
       }
     }
 
@@ -129,10 +156,16 @@ service cloud.firestore {
       allow create: if signedIn() && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['locked'])
         && request.resource.data.locked == true
-        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
+        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v1)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/corrections/operator);
       allow update: if signedIn() && request.auth.uid == uid
         && request.resource.data == resource.data
-        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
+        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v1)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/corrections/operator);
       allow read, delete: if false;
     }
 

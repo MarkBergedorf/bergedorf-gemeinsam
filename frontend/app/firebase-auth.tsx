@@ -12,7 +12,7 @@ type AuthValue={
  configured:boolean;ready:boolean;user:User|null;error:string;
  begin:(rememberOnDevice?:boolean)=>Promise<void>;
  signIn:(email:string,password:string)=>Promise<void>;
- register:(email:string,password:string)=>Promise<User>;
+ register:(email:string,password:string,beforeVerification?:(account:User)=>Promise<void>)=>Promise<User>;
  sendEmailLink:(email:string)=>Promise<void>;
  isEmailSignInLink:(emailLink:string)=>Promise<boolean>;
  completeEmailLink:(email:string,emailLink:string)=>Promise<User>;
@@ -97,7 +97,7 @@ export function AuthProvider({children}:{children:React.ReactNode}){
  const value=useMemo<AuthValue>(()=>({configured,ready,user,error:error||loadError,
   begin:async(rememberOnDevice)=>{if(!configured){setError('Die Anmeldung ist noch nicht eingerichtet.');return}try{let keep=rememberOnDevice??false;try{if(rememberOnDevice===undefined)keep=sessionStorage.getItem(rememberChoiceKey)==='1'||(sessionStorage.getItem(rememberChoiceKey)===null&&localStorage.getItem(localSessionKey)==='1');sessionStorage.setItem(rememberChoiceKey,keep?'1':'0')}catch{}await clientAuth(keep);setLoadError('');setRequested(true)}catch{setLoadError('Der Anmeldedienst konnte nicht geöffnet werden. Bitte prüfen Sie Ihre Browsereinstellungen und versuchen Sie es erneut.')}},
   signIn:async(email,password)=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.signInWithEmailAndPassword(a,email,password)},
-  register:async(email,password)=>{const a=await clientAuth(),sdk=await import('firebase/auth');const credential=await sdk.createUserWithEmailAndPassword(a,email,password);await sdk.sendEmailVerification(credential.user,{url:actionUrl('#anmelden'),handleCodeInApp:false});return credential.user},
+  register:async(email,password,beforeVerification)=>{const a=await clientAuth(),sdk=await import('firebase/auth');const credential=await sdk.createUserWithEmailAndPassword(a,email,password);await beforeVerification?.(credential.user);await sdk.sendEmailVerification(credential.user,{url:actionUrl('#anmelden'),handleCodeInApp:false});return credential.user},
   sendEmailLink:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendSignInLinkToEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:true});try{sessionStorage.setItem(emailLinkKey,email)}catch{}},
   isEmailSignInLink:async emailLink=>{const a=await clientAuth(),sdk=await import('firebase/auth');return sdk.isSignInWithEmailLink(a,emailLink)},
   completeEmailLink:async(email,emailLink)=>{const a=await clientAuth(),sdk=await import('firebase/auth');if(!sdk.isSignInWithEmailLink(a,emailLink))throw Error('Der Anmeldelink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.');const credential=await sdk.signInWithEmailLink(a,email,emailLink);try{sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey)}catch{}return credential.user},
