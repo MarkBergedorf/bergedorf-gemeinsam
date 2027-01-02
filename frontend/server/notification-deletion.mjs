@@ -9,7 +9,7 @@ function references(db, uid) {
   }
   const consent = db.collection('accountConsentRecords').doc(uid);
   return {
-    consent: [consent, consent.collection('withdrawals').doc('advance-account-v1'), consent.collection('corrections').doc('operator')],
+    consent: [consent, consent.collection('withdrawals').doc('advance-account-v1'), consent.collection('withdrawals').doc('advance-account-v2'), consent.collection('corrections').doc('operator')],
     lock: db.collection('notificationDeletionLocks').doc(uid),
     preferences: db.collection('notificationAccounts').doc(uid)
   };

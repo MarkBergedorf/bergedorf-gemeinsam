@@ -89,7 +89,7 @@ export async function lockAndDeleteNotificationPreferences(user: User) {
   batch.delete(sdk.doc(db, path(user)));
   const consentPath = 'accountConsentRecords/'+user.uid;
   batch.delete(sdk.doc(db, consentPath));
-  batch.delete(sdk.doc(db, consentPath+'/withdrawals/advance-account-v1'));
+  for (const version of ['advance-account-v1','advance-account-v2']) batch.delete(sdk.doc(db, consentPath+'/withdrawals/'+version));
   batch.delete(sdk.doc(db, consentPath+'/corrections/operator'));
   await batch.commit();
 }

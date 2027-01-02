@@ -23,7 +23,7 @@ test('Firebase-Konfiguration erfordert keine privilegierten Dienstkontodaten',()
 test('Kontoabläufe nutzen Firebase Auth und vergeben keine Beitrags- oder Administrationsrechte',()=>{
  const auth=readFileSync(new URL('../app/firebase-auth.tsx',import.meta.url),'utf8');
  const account=readFileSync(new URL('../app/firebase-account.tsx',import.meta.url),'utf8');
- for(const action of ['createUserWithEmailAndPassword','sendEmailVerification','signInWithEmailAndPassword','sendSignInLinkToEmail','isSignInWithEmailLink','signInWithEmailLink','sendPasswordResetEmail','signOut','verifyBeforeUpdateEmail','updatePassword','deleteUser'])assert(auth.includes(action),action);
+ for(const action of ['createUserWithEmailAndPassword','sendEmailVerification','signInWithEmailAndPassword','sendSignInLinkToEmail','isSignInWithEmailLink','signInWithEmailLink','sendPasswordResetEmail','signOut','verifyBeforeUpdateEmail','deleteUser'])assert(auth.includes(action),action);
  assert(account.includes('emailVerified'));
  assert.match(account,/minLength=\{mode==='register'\?12:undefined\}/);
  assert.match(account,/minLength=\{12\} required value=\{newPassword\}/);

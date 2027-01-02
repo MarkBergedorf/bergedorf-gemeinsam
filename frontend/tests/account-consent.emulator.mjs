@@ -15,7 +15,7 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
    for(const uid of ['consent-staff','consent-operator'])await setDoc(doc(context.firestore(),'platformStaff',uid),{role:'staff'});
   });
   const path='accountConsentRecords/consent-owner';
-  const record={purpose:'advance-account',version:'advance-account-v1',source:'registration',grantedAt:serverTimestamp()};
+  const record={purpose:'advance-account',version:'advance-account-v2',source:'password-registration',grantedAt:serverTimestamp()};
   await assertFails(setDoc(doc(operator,path),record));
   await assertFails(setDoc(doc(owner,path),{...record,grantedAt:Timestamp.fromMillis(0)}));
   await assertFails(setDoc(doc(owner,path),{...record,email:'example@example.test'}));
@@ -32,7 +32,7 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
   await assertSucceeds(setDoc(doc(operator,corrections),{count:1,entries:{0:note('Erster Vermerk')}}));
   await assertFails(updateDoc(doc(operator,corrections),{count:2,'entries.0':note('Überschrieben'),'entries.1':note('Zweiter Vermerk')}));
   await assertSucceeds(updateDoc(doc(operator,corrections),{count:2,'entries.1':note('Zweiter Vermerk')}));
-  const withdraw=path+'/withdrawals/advance-account-v1';
+  const withdraw=path+'/withdrawals/advance-account-v2';
   await assertSucceeds(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp(),source:'account'}));
   await assertFails(setDoc(doc(owner,withdraw),{withdrawnAt:serverTimestamp(),source:'account'}));
   const lock='notificationDeletionLocks/consent-owner';
@@ -43,5 +43,12 @@ test('Vorabkonto: zustimmungseigene Schreibrechte, getrennter Betreiberzugang un
   await assertSucceeds(batch.commit());
   await assertFails(setDoc(doc(owner,path),record));
   await assertFails(setDoc(doc(operator,corrections),{count:1,entries:{0:note('Vermerk')}}));
+  const legacy=environment.authenticatedContext('consent-legacy',{email_verified:true}).firestore();
+  const legacyPath='accountConsentRecords/consent-legacy';
+  await environment.withSecurityRulesDisabled(context=>setDoc(doc(context.firestore(),legacyPath),
+   {...record,version:'advance-account-v1',source:'registration'}));
+  await assertFails(setDoc(doc(legacy,legacyPath+'/withdrawals/advance-account-v2'),{withdrawnAt:serverTimestamp(),source:'account'}));
+  await assertSucceeds(setDoc(doc(legacy,legacyPath+'/withdrawals/advance-account-v1'),{withdrawnAt:serverTimestamp(),source:'account'}));
+
  }finally{await environment.cleanup()}
 });

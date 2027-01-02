@@ -53,7 +53,7 @@ try{
  await passwordPage.getByRole('button',{name:'Konto mit Passwort erstellen'}).click();
  await passwordPage.getByRole('link',{name:'Mein Konto öffnen'}).waitFor();
  const owner=await auth.getUserByEmail(email);
- try{await expect.poll(async()=> (await proof(owner.uid).get()).get('version'),{timeout:15000}).toBe('advance-account-v1')}
+ try{await expect.poll(async()=> (await proof(owner.uid).get()).get('version'),{timeout:15000}).toBe('advance-account-v2')}
  catch(error){throw new Error((await passwordPage.getByRole('alert').allTextContents()).join(' | '),{cause:error})}
  await passwordPage.getByRole('link',{name:'Mein Konto öffnen'}).click();
  await expect(passwordPage.getByText('Status: erteilt')).toBeVisible();
@@ -100,8 +100,9 @@ try{
  await emailInput(linkPage).fill(linkEmail);
  await choice(linkPage).check();
  await linkPage.getByRole('button',{name:'Mit E-Mail-Link anmelden'}).click();
+ await linkPage.getByRole('link',{name:'Mein Konto öffnen'}).waitFor();
  const linked=await auth.getUserByEmail(linkEmail);
- await expect.poll(async()=> (await proof(linked.uid).get()).get('version')).toBe('advance-account-v1');
+ await expect.poll(async()=> (await proof(linked.uid).get()).get('version')).toBe('advance-account-v2');
  await passwordPage.getByText('Konto löschen',{exact:true}).click();
  await passwordPage.getByLabel('Ich möchte mein Konto löschen.').check();
  await passwordPage.getByLabel('Aktuelles Passwort (optional)').fill(password);
@@ -111,9 +112,25 @@ try{
   throw error;
  }))).toBe(false);
  assert.equal((await proof(owner.uid).get()).exists,false);
- assert.equal((await proof(owner.uid).collection('withdrawals').doc('advance-account-v1').get()).exists,false);
+ assert.equal((await proof(owner.uid).collection('withdrawals').doc('advance-account-v2').get()).exists,false);
  assert.equal((await proof(owner.uid).collection('corrections').doc('operator').get()).exists,false);
- console.log('Beide Registrierungswege, Widerruf, Betreibervermerk, Kontolöschung und vier Bildschirmbreiten geprüft.');
+ await linkPage.getByRole('link',{name:'Mein Konto öffnen'}).click();
+ await linkPage.getByText('Passwort einrichten oder ändern',{exact:true}).click();
+ await linkPage.getByRole('button',{name:'Sicherheitslink anfordern'}).click();
+ await expect(linkPage.getByText(/Der Sicherheitslink wurde angefordert/)).toBeVisible();
+ const reset=(await fetch(endpoint).then(response=>response.json())).oobCodes.find(code=>code.email===linkEmail&&code.requestType==='PASSWORD_RESET');
+ assert(reset?.oobCode,'Firebase stellt einen Passwortlink für das E-Mail-Link-Konto bereit.');
+ const web=await import('firebase/app'), sdk=await import('firebase/auth');
+ const resetApp=web.initializeApp({apiKey:'demo-only-not-a-secret',projectId},'account-reset-check');
+ try{
+  const client=sdk.getAuth(resetApp);
+  sdk.connectAuthEmulator(client,'http://'+authEmulator,{disableWarnings:true});
+  assert.equal(await sdk.verifyPasswordResetCode(client,reset.oobCode),linkEmail);
+  await sdk.confirmPasswordReset(client,reset.oobCode,password);
+  assert.equal((await sdk.signInWithEmailAndPassword(client,linkEmail,password)).user.uid,linked.uid);
+  await assert.rejects(sdk.verifyPasswordResetCode(client,reset.oobCode),{code:'auth/invalid-action-code'});
+ }finally{await web.deleteApp(resetApp)}
+ console.log('Beide Registrierungswege, Widerruf, Betreibervermerk, Kontolöschung, Passwortlink und vier Bildschirmbreiten geprüft.');
 }finally{
  await browser?.close();
  vite.kill('SIGTERM');

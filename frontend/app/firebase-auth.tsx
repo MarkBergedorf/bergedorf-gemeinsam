@@ -20,7 +20,6 @@ type AuthValue={
  pendingReauthentication:(user:User,id?:string)=>ReauthenticationRequest|null;
  reauthenticateWithEmailLink:(user:User,emailLink:string)=>Promise<ReauthenticationPurpose>;
  resetPassword:(email:string)=>Promise<void>;
- changePassword:(user:User,password:string)=>Promise<void>;
  changeEmail:(user:User,email:string,password:string)=>Promise<void>;
  changeEmailWithCurrentSession:(user:User,email:string)=>Promise<void>;
  deleteAccount:(user:User,password:string)=>Promise<void>;
@@ -129,7 +128,6 @@ export function AuthProvider({children}:{children:React.ReactNode}){
    return request.purpose;
   },
   resetPassword:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendPasswordResetEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:false})},
-  changePassword:async(account,password)=>{const sdk=await import('firebase/auth');await sdk.updatePassword(account,password)},
   changeEmail:async(account,email,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
   changeEmailWithCurrentSession:async(account,email)=>{const sdk=await import('firebase/auth');await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
   deleteAccount:async(account,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await deleteAuthenticatedAccount(account)},

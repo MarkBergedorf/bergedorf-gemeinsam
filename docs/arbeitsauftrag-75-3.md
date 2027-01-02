@@ -22,3 +22,16 @@ Die Website fordert die getrennte, freiwillige Zustimmung bei der Passwortregist
 Firebase Authentication und Firestore teilen keine Transaktion. Falls die Zustimmung nach angelegtem Konto wegen eines Schreibfehlers fehlt, bleibt der Nachweis als fehlend erkennbar. Das Konto kann die Einwilligung nach aktivem erneuten Klick erfassen oder gelöscht werden. Der ursprüngliche Zeitstempel wird niemals rückdatiert. Alte produktive Konten werden nicht verändert. Zusätzliche Funktionen führen ihre eigenen, vorab geprüften Einwilligungen.
 
 Bei einer ausschließlich administrativen Auth-Löschung erkennt die bestehende Betreiberbereinigung mit `reconcile` noch vorhandene Nachweise und entfernt sie zusammen mit den übrigen löschbaren Kontodaten. Sie wendet weiterhin die technische Wartefrist der Löschsperre an. Das ist eine fallbezogene Bereinigung für eine bekannte UID. Eine automatische Auswertung fälliger Fälle anhand eines abschließend festgelegten Aufbewahrungskalenders ist im aktuellen Stand nicht vorgesehen.
+
+## Ergänzung 75.3.2 – Textaktualisierung und Passwortschutz
+
+Die neue Fassung `advance-account-v2` nennt den Verantwortlichen, die Datenarten, Google als eingesetzten Anmeldedienst, die Verarbeitung in den USA und die Folgen des Widerrufs. Die Version 1 bleibt für frühere Nachweise lesbar. Neue Nachweise unterscheiden Passwortregistrierung und E-Mail-Link. Die Datenschutzerklärung öffnet aus dem Einwilligungsblock in einem separaten Tab, sodass Eingaben im Formular erhalten bleiben.
+
+Die direkte Passworteingabe im laufenden Kontobereich wird durch den Anforderungsweg für einen von Firebase versandten Sicherheitslink ersetzt. Nach Versand meldet die Oberfläche die aktuelle Sitzung ab. Die Eingabe neuer Zugangsdaten wird von Firebase verarbeitet. Das ist die kostenfreie vorgeschlagene Benutzerführung für das Ändern, erstmalige Einrichten und Wiederherstellen eines Passworts. Sie erzwingt keine globale doppelte Bestätigung in Firebase. Die offizielle Auth-Schnittstelle kennt Passwortänderung mit frischer Authentifizierung und kein Projektattribut, das den zusätzlichen E-Mail-Schritt für diese Operation fordert. Firestore-Regeln können diese Schnittstelle nicht steuern. Die verfügbaren Blocking Functions dokumentieren keine Sperre für den Passwortwechsel. Ein Passwortschutz mit beiden zwingenden Schritten ist deshalb vor einer wirksamen serverseitigen Lösung nicht als zugesichert zu veröffentlichen.
+
+- [Firebase Authentication – Nutzerverwaltung](https://firebase.google.com/docs/auth/web/manage-users)
+- [Google Cloud Identity Platform – Auth-Schnittstelle](https://docs.cloud.google.com/identity-platform/docs/use-rest-api#change_password)
+- [Firebase Authentication – E-Mail-Aktionen](https://firebase.google.com/docs/auth/custom-email-handler?hl=de)
+- [Firebase Authentication – Blocking Functions](https://firebase.google.com/docs/auth/extend-with-blocking-functions)
+
+Die produktive Betreiberrolle, die überarbeitete Regeldatei und die projektbezogenen Drittlandnachweise sind gesondert zu prüfen. Aus der Veröffentlichung der vorherigen Regelversion folgt keine Freigabe der Version 2. Die bestehende öffentliche Sammlung bleibt erhalten.
