@@ -76,6 +76,68 @@ service cloud.firestore {
         && !value.matches('(?s).*\\+?[0-9][0-9 ()/-]{6,}[0-9].*');
     }
 
+    // Separate from participation roles. Provision only for the responsible operator.
+    function consentOperator() {
+      return verified() && staff() && request.auth.token.accountConsentOperator == true
+        && exists(/databases/$(database)/documents/accountConsentOperators/$(request.auth.uid));
+    }
+
+    match /accountConsentOperators/{uid} { allow read, write: if false; }
+
+    match /accountConsentRecords/{uid} {
+      allow get: if consentOperator() || (signedIn() && request.auth.uid == uid);
+      allow list: if consentOperator() && request.query.limit <= 100;
+      allow create: if signedIn() && request.auth.uid == uid
+        && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+        && request.resource.data.keys().hasOnly(['purpose', 'version', 'source', 'grantedAt'])
+        && request.resource.data.purpose == 'advance-account'
+        && request.resource.data.version == 'advance-account-v2'
+        && request.resource.data.source in ['password-registration', 'email-link-registration', 'account']
+        && request.resource.data.grantedAt == request.time;
+      allow update: if false;
+      allow delete: if signedIn() && request.auth.uid == uid
+        && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
+
+      match /withdrawals/{version} {
+        allow get: if consentOperator() || (signedIn() && request.auth.uid == uid);
+        allow list: if consentOperator() && request.query.limit <= 100;
+        allow create: if ((signedIn() && request.auth.uid == uid && request.resource.data.source == 'account')
+            || (consentOperator() && request.resource.data.source == 'operator'))
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+          && version in ['advance-account-v1', 'advance-account-v2']
+          && get(/databases/$(database)/documents/accountConsentRecords/$(uid)).data.version == version
+          && request.resource.data.keys().hasOnly(['withdrawnAt', 'source'])
+          && request.resource.data.withdrawnAt == request.time;
+        allow update: if false;
+        allow delete: if signedIn() && request.auth.uid == uid && version in ['advance-account-v1', 'advance-account-v2']
+          && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
+      }
+      match /corrections/{key} {
+        function validNote(next, size) {
+          let entry = next.entries[string(size)];
+          return next.keys().hasOnly(['count', 'entries'])
+            && next.count == size + 1
+            && next.entries is map && next.entries.size() == size + 1
+            && entry.keys().hasOnly(['note', 'at'])
+            && entry.at == request.time && boundedText(entry.note, 500);
+        }
+        allow get: if consentOperator() && key == 'operator';
+        allow list: if false;
+        allow create: if consentOperator() && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+          && validNote(request.resource.data, 0);
+        allow update: if consentOperator() && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+          && !existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid))
+          && resource.data.count < 30
+          && validNote(request.resource.data, resource.data.count)
+          && request.resource.data.entries.diff(resource.data.entries).affectedKeys().hasOnly([string(resource.data.count)]);
+        allow delete: if signedIn() && request.auth.uid == uid && key == 'operator'
+          && existsAfter(/databases/$(database)/documents/notificationDeletionLocks/$(uid));
+      }
+    }
+
     match /notificationPublications/{publicationId} {
       allow get: if true;
       allow list: if request.query.limit <= 250;
@@ -100,10 +162,18 @@ service cloud.firestore {
       allow create: if signedIn() && request.auth.uid == uid
         && request.resource.data.keys().hasOnly(['locked'])
         && request.resource.data.locked == true
-        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
+        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v1)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v2)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/corrections/operator);
       allow update: if signedIn() && request.auth.uid == uid
         && request.resource.data == resource.data
-        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid));
+        && !existsAfter(/databases/$(database)/documents/notificationAccounts/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid))
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v1)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/withdrawals/advance-account-v2)
+        && !existsAfter(/databases/$(database)/documents/accountConsentRecords/$(uid)/corrections/operator);
       allow read, delete: if false;
     }
 

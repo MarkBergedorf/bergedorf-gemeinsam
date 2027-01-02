@@ -12,15 +12,14 @@ type AuthValue={
  configured:boolean;ready:boolean;user:User|null;error:string;
  begin:(rememberOnDevice?:boolean)=>Promise<void>;
  signIn:(email:string,password:string)=>Promise<void>;
- register:(email:string,password:string)=>Promise<User>;
+ register:(email:string,password:string,beforeVerification?:(account:User)=>Promise<void>)=>Promise<User>;
  sendEmailLink:(email:string)=>Promise<void>;
  isEmailSignInLink:(emailLink:string)=>Promise<boolean>;
- completeEmailLink:(email:string,emailLink:string)=>Promise<User>;
+ completeEmailLink:(email:string,emailLink:string,allowNewAccount?:boolean)=>Promise<User>;
  requestReauthenticationLink:(user:User,purpose:'changePassword'|'changeEmail'|'deleteAccount')=>Promise<void>;
  pendingReauthentication:(user:User,id?:string)=>ReauthenticationRequest|null;
  reauthenticateWithEmailLink:(user:User,emailLink:string)=>Promise<ReauthenticationPurpose>;
  resetPassword:(email:string)=>Promise<void>;
- changePassword:(user:User,password:string)=>Promise<void>;
  changeEmail:(user:User,email:string,password:string)=>Promise<void>;
  changeEmailWithCurrentSession:(user:User,email:string)=>Promise<void>;
  deleteAccount:(user:User,password:string)=>Promise<void>;
@@ -97,10 +96,10 @@ export function AuthProvider({children}:{children:React.ReactNode}){
  const value=useMemo<AuthValue>(()=>({configured,ready,user,error:error||loadError,
   begin:async(rememberOnDevice)=>{if(!configured){setError('Die Anmeldung ist noch nicht eingerichtet.');return}try{let keep=rememberOnDevice??false;try{if(rememberOnDevice===undefined)keep=sessionStorage.getItem(rememberChoiceKey)==='1'||(sessionStorage.getItem(rememberChoiceKey)===null&&localStorage.getItem(localSessionKey)==='1');sessionStorage.setItem(rememberChoiceKey,keep?'1':'0')}catch{}await clientAuth(keep);setLoadError('');setRequested(true)}catch{setLoadError('Der Anmeldedienst konnte nicht geöffnet werden. Bitte prüfen Sie Ihre Browsereinstellungen und versuchen Sie es erneut.')}},
   signIn:async(email,password)=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.signInWithEmailAndPassword(a,email,password)},
-  register:async(email,password)=>{const a=await clientAuth(),sdk=await import('firebase/auth');const credential=await sdk.createUserWithEmailAndPassword(a,email,password);await sdk.sendEmailVerification(credential.user,{url:actionUrl('#anmelden'),handleCodeInApp:false});return credential.user},
+  register:async(email,password,beforeVerification)=>{const a=await clientAuth(),sdk=await import('firebase/auth');const credential=await sdk.createUserWithEmailAndPassword(a,email,password);await beforeVerification?.(credential.user);await sdk.sendEmailVerification(credential.user,{url:actionUrl('#anmelden'),handleCodeInApp:false});return credential.user},
   sendEmailLink:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendSignInLinkToEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:true});try{sessionStorage.setItem(emailLinkKey,email)}catch{}},
   isEmailSignInLink:async emailLink=>{const a=await clientAuth(),sdk=await import('firebase/auth');return sdk.isSignInWithEmailLink(a,emailLink)},
-  completeEmailLink:async(email,emailLink)=>{const a=await clientAuth(),sdk=await import('firebase/auth');if(!sdk.isSignInWithEmailLink(a,emailLink))throw Error('Der Anmeldelink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.');const credential=await sdk.signInWithEmailLink(a,email,emailLink);try{sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey)}catch{}return credential.user},
+  completeEmailLink:async(email,emailLink,allowNewAccount=true)=>{const a=await clientAuth(),sdk=await import('firebase/auth');if(!sdk.isSignInWithEmailLink(a,emailLink))throw Error('Der Anmeldelink ist ungültig oder abgelaufen. Fordern Sie bitte einen neuen Link an.');const credential=await sdk.signInWithEmailLink(a,email,emailLink);try{sessionStorage.removeItem(emailLinkKey);sessionStorage.removeItem(reauthenticationKey)}catch{}if(!allowNewAccount&&sdk.getAdditionalUserInfo(credential)?.isNewUser){await deleteAuthenticatedAccount(credential.user);throw Object.assign(new Error('Kein bestehendes Konto gefunden.'),{code:'auth/no-existing-account'})}return credential.user},
   requestReauthenticationLink:async(account,purpose)=>{
    if(!account.email)throw Error('Für dieses Konto ist keine bestätigte E-Mail-Adresse verfügbar.');
    const a=await clientAuth(),sdk=await import('firebase/auth');
@@ -129,7 +128,6 @@ export function AuthProvider({children}:{children:React.ReactNode}){
    return request.purpose;
   },
   resetPassword:async email=>{const a=await clientAuth(),sdk=await import('firebase/auth');await sdk.sendPasswordResetEmail(a,email,{url:actionUrl('#anmelden'),handleCodeInApp:false})},
-  changePassword:async(account,password)=>{const sdk=await import('firebase/auth');await sdk.updatePassword(account,password)},
   changeEmail:async(account,email,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
   changeEmailWithCurrentSession:async(account,email)=>{const sdk=await import('firebase/auth');await sdk.verifyBeforeUpdateEmail(account,email,{url:actionUrl('#konto'),handleCodeInApp:false})},
   deleteAccount:async(account,password)=>{const sdk=await import('firebase/auth');const credential=sdk.EmailAuthProvider.credential(account.email||'',password);await sdk.reauthenticateWithCredential(account,credential);await deleteAuthenticatedAccount(account)},

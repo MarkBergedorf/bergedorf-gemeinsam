@@ -23,10 +23,11 @@ test('Firebase-Konfiguration erfordert keine privilegierten Dienstkontodaten',()
 test('Kontoabläufe nutzen Firebase Auth und vergeben keine Beitrags- oder Administrationsrechte',()=>{
  const auth=readFileSync(new URL('../app/firebase-auth.tsx',import.meta.url),'utf8');
  const account=readFileSync(new URL('../app/firebase-account.tsx',import.meta.url),'utf8');
- for(const action of ['createUserWithEmailAndPassword','sendEmailVerification','signInWithEmailAndPassword','sendSignInLinkToEmail','isSignInWithEmailLink','signInWithEmailLink','sendPasswordResetEmail','signOut','verifyBeforeUpdateEmail','updatePassword','deleteUser'])assert(auth.includes(action),action);
+ for(const action of ['createUserWithEmailAndPassword','sendEmailVerification','signInWithEmailAndPassword','sendSignInLinkToEmail','isSignInWithEmailLink','signInWithEmailLink','sendPasswordResetEmail','signOut','verifyBeforeUpdateEmail','deleteUser'])assert(auth.includes(action),action);
  assert(account.includes('emailVerified'));
  assert.match(account,/minLength=\{mode==='register'\?12:undefined\}/);
- assert.match(account,/minLength=\{12\} required value=\{newPassword\}/);
+ assert(!auth.includes('updatePassword'));
+ assert(account.includes('Sicherheitslink anfordern'));
  assert(account.includes('E-Mail-Adresse bestätigen'));
  assert(account.includes("accessType==='private'"));
  assert(account.includes("accessType==='organization'"));
@@ -78,7 +79,7 @@ test('Wechsel der direkten Kontoroute schaltet Anmeldung und Registrierung passe
  assert.match(account,/const emailActionLink=useRef\(typeof window!=='undefined'&&emailLinkCandidate\(\)\?window\.location\.href:''\)/);
  assert.match(account,/window\.history\.replaceState\(window\.history\.state,'',window\.location\.pathname\+window\.location\.hash\)/);
  assert.match(account,/setMode\(emailActionLink\.current\?'completeEmailLink':route\.page==='registrieren'\?'register':'login'\)/);
- assert.match(account,/auth\.completeEmailLink\(email\.trim\(\),emailActionLink\.current\)/);
+ assert.match(account,/auth\.completeEmailLink\(email\.trim\(\),link\)/);
 });
 
 test('Datenschutzhinweis ordnet Firebase Authentication den Cloud-Bedingungen korrekt zu',()=>{
@@ -101,8 +102,8 @@ test('Firebase wird erst nach bewusster Aktivierung initialisiert und erhält ke
  assert(!auth.includes('getAuth(app)'));
  assert(!auth.includes("const sessionKey='bg-firebase-auth-session'"));
  assert.match(account,/checked=\{!!serviceConfirmed\}/);
- assert.match(account,/disabled=\{busy\|\|!serviceConfirmed\|\|\(requiresAccountConsent&&!confirmed\)\}/);
- assert(account.includes('requiresAccountConsent=mode===\'register\'||mode===\'emailLink\''));
+ assert.match(account,/disabled=\{busy\|\|!serviceConfirmed\}/);
+ assert(account.includes('<ConsentChoice checked={confirmed} onChange={setConfirmed}/>'));
  assert.match(account,/if\(!auth\.configured\|\|!auth\.ready\|\|!emailActionLink\.current\|\|handledEmailLink\.current\|\|reauthId\)return/);
  assert.equal([...account.matchAll(/await auth\.begin\(\)/g)].length,1);
  assert.match(account,/async function confirmAccountLink\(\)[\s\S]*?if\(!reauthId\|\|!link\)return;[\s\S]*?if\(!auth\.ready\)\{await auth\.begin\(\);return\}/);

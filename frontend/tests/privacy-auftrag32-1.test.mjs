@@ -16,13 +16,11 @@ test('Auftrag 32.1: alle 18 Datenschutzbereiche sind direkt verlinkt und eindeut
  assert.match(css,/@media\s*\(max-width:\s*700px\)/);
 });
 
-test('Auftrag 32.1: vorhandene Betriebsgrenzen und offene Einwilligungsnachweise werden klar benannt',()=>{
+test('Auftrag 32.1: vorhandene Betriebsgrenzen und Kontoeinwilligungsnachweise werden klar benannt',()=>{
  for(const term of [
   'keine angeschlossene Datenbank für öffentliche Beiträge',
-  'nicht in einem serverseitigen Einwilligungsprotokoll',
-  'Textversion und Zeitstempel',
-  'Die rechtliche Bewertung und ein geeigneter Nachweisprozess sind noch offen',
-  'derzeit nicht eingerichtet',
+  'Textfassung, Herkunft und serverseitigem Zeitpunkt',
+  'Die Rechtmäßigkeit der bisherigen Verarbeitung bleibt unberührt',
   'Petitionen, Unterstützungslisten',
   'keine Interessenbekundungen entgegen',
   'Eine Zahlungsfunktion, GoFundMe-Anbindung oder Kampagne ist auf dieser Website nicht eingerichtet',

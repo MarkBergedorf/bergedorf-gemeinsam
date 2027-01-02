@@ -63,3 +63,15 @@ test('eine administrative Auth-Löschung ohne Sperre wird nachträglich abgesich
   assert.equal(result.lockExists,true);
   assert.ok(result.eligibleAfter);
 });
+
+test('administrative Auth-Löschung allein hinterlässt nach Bereinigung keine Einwilligungsnachweise',async()=>{
+  const uid='consent-admin-legacy-deletion';
+  const record=db.doc('accountConsentRecords/'+uid);
+  const related=[record,record.collection('withdrawals').doc('advance-account-v1'),record.collection('corrections').doc('operator')];
+  await auth.createUser({uid});
+  for(const reference of related)await reference.set({test:true});
+  await auth.deleteUser(uid);
+  assert.equal(await reconcileNotificationDeletion({db,auth,uid}),'waiting-started');
+  for(const reference of related)assert.equal((await reference.get()).exists,false);
+  assert.equal((await inspectNotificationDeletion({db,auth,uid})).lockExists,true);
+});
